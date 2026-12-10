@@ -48,6 +48,11 @@ const source = Object.freeze({
 function resolveClass(encounter) {
   if (!encounter || typeof encounter !== 'object') return null;
   if (encounter.类型 === 'wild') return null;
+  if (encounter.sourceTrainerId) {
+    const source=require('./public/data/frlg-key-item-services.json').trainers[encounter.sourceTrainerId];
+    if(encounter.sourceTrainerClass&&CLASS_VALUES[encounter.sourceTrainerClass]!==undefined)return {classId:encounter.sourceTrainerClass,approximate:false};
+    if (source && CLASS_VALUES[source.classId]!==undefined) return {classId:source.classId,approximate:false};
+  }
   if (encounter.类型 === 'gym') return { classId:'LEADER', approximate:false };
   if (encounter.specialId && SPECIAL_CLASSES[encounter.specialId]) return { ...SPECIAL_CLASSES[encounter.specialId] };
   if (encounter.campaignId === 'indigo-tournament') return { classId:'PKMN_TRAINER', approximate:true };

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "mythical-mew-unfinished-page",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "梦幻：空白也像邀请",
+    "speciesId": 151,
+    "level": 30,
+    "contact": {
+      "node": "cinnabar",
+      "npcName": "夏伯",
+      "npcId": "blaine"
+    },
+    "encounterNode": "route21",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "粉色身影在21号水道模仿你的动作，又叼走夏伯的笔。它没有把纸藏起来，只把笔尖停在未写完的地方。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "route21",
+        "speaker": "夏伯",
+        "npcId": "blaine",
+        "emotion": "neutral",
+        "text": "粉色身影在21号水道模仿你的动作，又叼走夏伯的笔。它没有把纸藏起来，只把笔尖停在未写完的地方。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "用石子拼一个笑脸给它看",
+            "intentPhrases": [
+              "用石子拼一个笑脸给它看",
+              "用石子拼",
+              "脸给它看"
+            ],
+            "text": "你用石子摆好笑脸，故意给一只眼睛留个空位。梦幻把笔放进去补上，歪着头等你评价；夏伯笑得差点拿不稳纸。",
+            "reply": "这次算它补完的。你看，它还挺在意你满不满意呢。"
+          },
+          {
+            "id": "approach-b",
+            "label": "模仿它刚才转圈的动作",
+            "intentPhrases": [
+              "模仿它刚才转圈的动作",
+              "模仿它刚",
+              "圈的动作"
+            ],
+            "text": "你学它转了一圈，刚停稳，它又倒着转回去。你们来回试了几次，梦幻终于把笔交还夏伯，像是在宣布游戏结束。",
+            "reply": "好啦，笔也累了。刚才那一圈，我可画不出来。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了梦幻。是否交战、观察或退开，由你决定。",
+      "observeText": "梦幻把尾巴绕成一圈，偷偷看你会不会再学。夏伯摊开那张没画完的纸，把笔留在你们伸手就能碰到的地方。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "粉色身影在21号水道模仿你的动作，又叼走夏伯的笔。它没有把纸藏起来，只把笔尖停在未写完的地方。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的梦幻与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了梦幻。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，梦幻仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "mythical-celebi-tomorrows-path",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "reportEmotion": "neutral",
+    "aftermathEmotions": {
+      "caught": "joy",
+      "defeated": "determined",
+      "observed": "joy",
+      "fled": "nervous"
+    },
+    "title": "时拉比：落叶指的路",
+    "speciesId": 251,
+    "level": 30,
+    "contact": {
+      "node": "sevii-three",
+      "npcName": "护林员·澄枝",
+      "npcId": "ranger-chengzhi"
+    },
+    "encounterNode": "berry-forest",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "同一棵树一半新叶一半枯叶，落叶沿旧路停成一条线。澄枝提到树果森林，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "berry-forest",
+        "speaker": "护林员·澄枝",
+        "npcId": "ranger-chengzhi",
+        "emotion": "neutral",
+        "text": "同一棵树一半新叶一半枯叶，落叶沿旧路停成一条线。澄枝提到树果森林，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "跟着落叶绕过断枝",
+            "intentPhrases": [
+              "跟着落叶绕过断枝",
+              "跟着落叶",
+              "绕过断枝"
+            ],
+            "text": "你跟着落叶绕过断枝，看见旧路上短暂浮出一行早已消失的脚印。澄枝认出那是旧巡护道，你们在树影合拢前走回新路。",
+            "reply": "原来它还记得这条路。回去我把旧路的位置补到巡护图上。"
+          },
+          {
+            "id": "approach-b",
+            "label": "和澄枝扶正眼前的小路板",
+            "intentPhrases": [
+              "和澄枝扶正眼前的小路板",
+              "和澄枝扶",
+              "的小路板"
+            ],
+            "text": "你和澄枝扶正松动的路板，重新压好两侧的石头。落叶绕过你们的手，在新铺平的木板上打了个转；树间响起一声轻笑。",
+            "reply": "明天有人走过这里，就不用再踩空了。它好像也挺高兴。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了时拉比。是否交战、观察或退开，由你决定。",
+      "observeText": "时拉比落在新叶和枯叶交界的枝头，轻轻晃动双腿。脚下的小路板稳稳当当，树影里偶尔还会闪过旧日的脚印。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "同一棵树一半新叶一半枯叶，落叶沿旧路停成一条线。澄枝提到树果森林，你可以准备好再去。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的时拉比与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了时拉比。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，时拉比仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "mythical-jirachi-ungranted-wishes",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "基拉祈：不急着许愿",
+    "speciesId": 385,
+    "level": 30,
+    "contact": {
+      "node": "pewter",
+      "npcName": "小刚",
+      "npcId": "brock"
+    },
+    "encounterNode": "mt-moon",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "许愿纸自己响起铃声，岩台上亮起一颗像刚睡醒的星。小刚提到月见山，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "mt-moon",
+        "speaker": "小刚",
+        "npcId": "brock",
+        "emotion": "neutral",
+        "text": "许愿纸自己响起铃声，岩台上亮起一颗像刚睡醒的星。小刚提到月见山，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "把愿望轻声说给铃声听",
+            "intentPhrases": [
+              "把愿望轻声说给铃声听",
+              "把愿望轻",
+              "给铃声听"
+            ],
+            "text": "你把愿望轻声说给铃声听，没有催着等答案。岩台上的小家伙睁开一只眼，把额前的纸片转向你，像是认真听见了。",
+            "reply": "愿望先让它听见就好。接下来，我们自己也做点什么。"
+          },
+          {
+            "id": "approach-b",
+            "label": "和小刚把纸折成小星星",
+            "intentPhrases": [
+              "和小刚把纸折成小星星",
+              "和小刚把",
+              "成小星星"
+            ],
+            "text": "你和小刚把纸角折好，捧出一颗有些歪的小星星。基拉祈伸手碰了碰它，自己也晃了一下，铃声跟着轻轻响起。",
+            "reply": "歪一点也没关系。它都没嫌弃，我也不好意思重折了。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了基拉祈。是否交战、观察或退开，由你决定。",
+      "observeText": "基拉祈捧着纸星睡意朦胧地打了个哈欠。小刚把背包挪开，让岩台上留出一块安静的地方。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "许愿纸自己响起铃声，岩台上亮起一颗像刚睡醒的星。小刚提到月见山，你可以准备好再去。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的基拉祈与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了基拉祈。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，基拉祈仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "mythical-deoxys-return-address",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "代欧奇希斯：没有地址的回信",
+    "speciesId": 386,
+    "level": 30,
+    "contact": {
+      "node": "sevii-one",
+      "npcName": "正辉",
+      "npcId": "bill"
+    },
+    "encounterNode": "birth-island",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "三角石留下的地面轨迹通向岛心，正辉停下解说，让你看清最后一步。诞生岛仍在前面，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "birth-island",
+        "speaker": "正辉",
+        "npcId": "bill",
+        "emotion": "neutral",
+        "text": "三角石留下的地面轨迹通向岛心，正辉停下解说，让你看清最后一步。诞生岛仍在前面，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "沿地面轨迹观察三角石",
+            "intentPhrases": [
+              "沿地面轨迹观察三角石",
+              "沿地面轨",
+              "察三角石"
+            ],
+            "text": "你沿地面的浅痕蹲下来，一段段辨认三角石刚才经过的方向。正辉在安全线外用手比画，把你指出的折角记在纸上。",
+            "reply": "先记清它怎么走，别急着碰。真正的移动还得你自己来试。"
+          },
+          {
+            "id": "approach-b",
+            "label": "从岛心确认三角石的方向",
+            "intentPhrases": [
+              "从岛心确认三角石的方向",
+              "从岛心确",
+              "石的方向"
+            ],
+            "text": "你退到岛心，重新看三角石与四周石柱的距离。最后一段轨迹忽然有了方向；正辉把纸转过来，与你看到的角度对齐。",
+            "reply": "换个位置就清楚多了。这张草图留给你，下一步由你决定。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "三角石留下的地面轨迹通向岛心，正辉停下解说，让你看清最后一步。诞生岛仍在前面，你可以准备好再去。",
+      "text": "你在眼前看见了代欧奇希斯。是否交战、观察或退开，由你决定。",
+      "observeText": "你暂时不碰三角石，先看阳光下的凹痕如何相接。正辉安静等在安全线外，岛上的移动谜题仍需要亲手完成。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的代欧奇希斯与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了代欧奇希斯。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，代欧奇希斯仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "existingEncounter": {
+      "id": "field-sevii-battle",
+      "payload": {
+        "encounterId": "sevii:deoxys"
+      }
+    }
+  }
+]

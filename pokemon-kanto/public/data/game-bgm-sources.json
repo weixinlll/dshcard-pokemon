@@ -1,0 +1,231 @@
+{
+  "hgss-kanto-wild": {
+    "file": "assets/audio/hgss-kanto-wild.ogg",
+    "track": "心金魂银 · 关都野生对战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20207%20Battle%21%20%28Wild%20Pokemon%20Kanto%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 207 Battle! (Wild Pokemon Kanto)",
+    "kind": "battle",
+    "sha256": "d9bc757afcff71c90c064f4f680af1590d1dbcda19a2335bc55484b1785a1426",
+    "loopStart": 47.36156,
+    "loopEnd": 109.49941
+  },
+  "hgss-kanto-trainer": {
+    "file": "assets/audio/hgss-kanto-trainer.ogg",
+    "track": "心金魂银 · 关都训练家对战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20229%20Battle%21%20%28Trainer%20Battle%20Kanto%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 229 Battle! (Trainer Battle Kanto)",
+    "kind": "battle",
+    "sha256": "5688aa6fceb79dc81e573a1cfa54b5ed59e5d54488bd47cc51f2059f5a2aa2ca",
+    "loopStart": 53.34401,
+    "loopEnd": 134.99782
+  },
+  "hgss-rocket": {
+    "file": "assets/audio/hgss-rocket.ogg",
+    "track": "心金魂银 · 火箭队对战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20135%20Battle%21%20%28Team%20Rocket%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 135 Battle! (Team Rocket)",
+    "kind": "battle",
+    "sha256": "94c134f5137f5251c14648eefaf4845201dc60cb87ee2a8f6d780f7bb2441c15",
+    "loopStart": 52.55692,
+    "loopEnd": 103.36342
+  },
+  "hgss-kanto-gym": {
+    "file": "assets/audio/hgss-kanto-gym.ogg",
+    "track": "心金魂银 · 关都道馆馆主战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20204%20Battle%21%20%28Gym%20Leader%20Kanto%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 204 Battle! (Gym Leader Kanto)",
+    "kind": "battle",
+    "sha256": "77a174933d51db7a5cd92c71b7917ab6ad79f4c94ed589764c4acf6ce29d75f9",
+    "loopStart": 11.70404,
+    "loopEnd": 74.3159
+  },
+  "hgss-rival": {
+    "file": "assets/audio/hgss-rival.ogg",
+    "track": "心金魂银 · 劲敌对战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20138%20Battle%21%20%28Rival%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 138 Battle! (Rival)",
+    "kind": "battle",
+    "sha256": "9d5900070853d1f1f1f0f66ad7616ead1c51d3909501417b6d229b16aade9611",
+    "loopStart": 43.01247,
+    "loopEnd": 98.71263
+  },
+  "hgss-champion": {
+    "file": "assets/audio/hgss-champion.ogg",
+    "track": "心金魂银 · 冠军对战",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20278%20Battle%21%20%28Champion%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 278 Battle! (Champion)",
+    "kind": "battle",
+    "sha256": "45a847462eeb6ba8ab9658b686b041b556b07d1f8170c55b484fe9f6eeeec5bf",
+    "loopStart": 35.76662,
+    "loopEnd": 80.13077
+  },
+  "frlg-legendary": {
+    "file": "assets/audio/frlg-legendary.ogg",
+    "track": "火红叶绿 · 传说宝可梦对战",
+    "source": "https://enls.eu/prelooped/downloads/FRLG/FRLG%2053%20Battle%21%20%28Legendary%20Pokemon%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=FRLG",
+    "sourceTitle": "FRLG 53 Battle! (Legendary Pokemon)",
+    "kind": "battle",
+    "sha256": "fc980398b65f34720e9e152c03d16269acb58e056a1fe1d57bad843f8bb3e800",
+    "loopStart": 13.23721,
+    "loopEnd": 45.04762
+  },
+  "rse-elite": {
+    "file": "assets/audio/rse-elite.ogg",
+    "track": "红宝石蓝宝石 · 四天王对战",
+    "source": "https://enls.eu/prelooped/downloads/RSE/RSE%20245%20Battle%21%20%28Elite%20Four%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=RSE",
+    "sourceTitle": "RSE 245 Battle! (Elite Four)",
+    "kind": "battle",
+    "sha256": "7ebcfca9a7b1eaf1bca5def68c1f4208be3699cfc264dbaba74a9ec79307dd48",
+    "loopStart": 48.3759,
+    "loopEnd": 99.01313
+  },
+  "emerald-frontier": {
+    "file": "assets/audio/emerald-frontier.ogg",
+    "track": "绿宝石 · 对战开拓区首脑战",
+    "source": "https://enls.eu/prelooped/downloads/RSE/RSE%20314%20Battle%21%20Frontier%20Brain.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=RSE",
+    "sourceTitle": "RSE 314 Battle! Frontier Brain",
+    "kind": "battle",
+    "sha256": "80313714ee6421c040a42fe70cc27c6a51b2109ad682bb85beae56304b7e0e2a",
+    "loopStart": 52.6756,
+    "loopEnd": 142.62923
+  },
+  "rse-trainer": {
+    "file": "assets/audio/rse-trainer.ogg",
+    "track": "红宝石蓝宝石 · 丰缘训练家对战",
+    "source": "https://enls.eu/prelooped/downloads/RSE/RSE%20117%20Battle%21%20%28Trainer%20Battle%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=RSE",
+    "sourceTitle": "RSE 117 Battle! (Trainer Battle)",
+    "kind": "battle",
+    "sha256": "1a0b1689c9bb54af1ecaf7de9d75d4dc0f4d7e42626887b8ff224f5a1c00cd72",
+    "loopStart": 63.71812,
+    "loopEnd": 141.5002
+  },
+  "hgss-mart": {
+    "file": "assets/audio/hgss-mart.ogg",
+    "track": "心金魂银 · 友好商店",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20125%20Poke%20Mart.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 125 Poke Mart",
+    "kind": "story",
+    "sha256": "afa26edb60cd2df26962f3edcea67515999938127988493350b9c38850b6607c",
+    "keywords": [
+      "友好商店",
+      "商店货架"
+    ],
+    "loopStart": 30.24494,
+    "loopEnd": 78.94726
+  },
+  "hgss-safari": {
+    "file": "assets/audio/hgss-safari.ogg",
+    "track": "心金魂银 · 狩猎地带",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20233%20Safari%20Zone.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 233 Safari Zone",
+    "kind": "story",
+    "sha256": "5df26bebc16565eeee8c2662d0ec26ddb0c2f76ab81d409f07915f83c8d9cf0f",
+    "keywords": [
+      "狩猎地带",
+      "原野狩猎区"
+    ],
+    "loopStart": 14.01993,
+    "loopEnd": 51.36154
+  },
+  "hgss-victory-road": {
+    "file": "assets/audio/hgss-victory-road.ogg",
+    "track": "心金魂银 · 冠军之路",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20276%20Victory%20Road.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 276 Victory Road",
+    "kind": "story",
+    "sha256": "3ccc641175ee1cd4c8a30c0dda2ce81de2f2355e6b24cd539dd1648f16ad8d2e",
+    "keywords": [
+      "冠军之路",
+      "联盟洞窟"
+    ],
+    "loopStart": 3.72714,
+    "loopEnd": 48.04726
+  },
+  "hgss-forest": {
+    "file": "assets/audio/hgss-forest.ogg",
+    "track": "心金魂银 · 常青森林",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20218%20Viridian%20Forest.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 218 Viridian Forest",
+    "kind": "story",
+    "sha256": "12a8d8541180bb61ae968e14290074db235c7f110c550ead53ef7645d201d5f2",
+    "keywords": [
+      "森林巡查",
+      "林中观测",
+      "常青森林夜行"
+    ],
+    "loopStart": 49.06431,
+    "loopEnd": 97.07918
+  },
+  "hgss-route24": {
+    "file": "assets/audio/hgss-route24.ogg",
+    "track": "心金魂银 · 24号道路",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20210%20Route%2024.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 210 Route 24",
+    "kind": "story",
+    "sha256": "122ff22a3161b7a3dc0b7c3c479823e1073e56d35df01166fcb099090b9780e9",
+    "keywords": [
+      "二十四号道路",
+      "二十五号道路",
+      "24号道路",
+      "25号道路"
+    ],
+    "loopStart": 31.80322,
+    "loopEnd": 63.51029
+  },
+  "hgss-cerulean": {
+    "file": "assets/audio/hgss-cerulean.ogg",
+    "track": "心金魂银 · 华蓝市",
+    "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20209%20Cerulean%20City.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+    "sourceTitle": "HGSS 209 Cerulean City",
+    "kind": "story",
+    "sha256": "f9325918c72000c5c621b9f2bdebb7ed604c4182df962d17fc7e572773c9ddd9",
+    "keywords": [
+      "华蓝市",
+      "华蓝市街道"
+    ],
+    "loopStart": 24.62594,
+    "loopEnd": 54.87433
+  },
+  "frlg-hall-of-fame": {
+    "file": "assets/audio/frlg-hall-of-fame.ogg",
+    "track": "火红叶绿 · 登入名人堂",
+    "source": "https://enls.eu/prelooped/downloads/FRLG/FRLG%2072%20Induction%20Into%20the%20Hall%20of%20Fame.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=FRLG",
+    "sourceTitle": "FRLG 72 Induction Into the Hall of Fame",
+    "kind": "story",
+    "sha256": "80f44ea43c3e39e9cc61124e7aecf7a2b3448141a3d49d9bd836df1c63d56112",
+    "keywords": [
+      "登入名人堂",
+      "联盟夺冠仪式"
+    ],
+    "loopStart": 1.66145,
+    "loopEnd": 28.61524
+  },
+  "frlg-mewtwo": {
+    "file": "assets/audio/frlg-mewtwo.ogg",
+    "track": "火红叶绿 · 超梦对战",
+    "source": "https://enls.eu/prelooped/downloads/FRLG/FRLG%2068%20Battle%21%20%28Mewtwo%29.ogg",
+    "sourceAlbum": "https://enls.eu/prelooped/album/?game=FRLG",
+    "sourceTitle": "FRLG 68 Battle! (Mewtwo)",
+    "kind": "battle",
+    "sha256": "e85f5d5ce3dfc775423b9b092c04dc408292d658a546026e01cdc0b9dab3030b",
+    "loopStart": 13.30184,
+    "loopEnd": 45.07565
+  }
+}

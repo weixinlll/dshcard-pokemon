@@ -169,13 +169,432 @@
       "source": "https://enls.eu/prelooped/downloads/FRLG/FRLG%2049%20The%20Poke%20Flute.ogg",
       "sha256": "fe032f057c24215f2ae462860dab68bf7620257182e053a6f55463dcda819ac7",
       "note": "ENLS prelooped recording of the original FRLG composition; not project-original music."
+    },
+    "anime-departure": {
+      "id": "anime-departure",
+      "name": "无印动画 · 启程",
+      "file": "assets/audio/anime-departure.ogg",
+      "track": "Setting Off",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/03.%2520Setting%2520Off.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 3,
+      "scene": "travel",
+      "duration": 76,
+      "sha256": "da1080859896e4ad1cc822b0ebcf34d19e4e497f83f77e713af8507f18c18ad3",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "温暖启程",
+        "旅行出发"
+      ]
+    },
+    "anime-holiday": {
+      "id": "anime-holiday",
+      "name": "无印动画 · 宝可梦假日",
+      "file": "assets/audio/anime-holiday.ogg",
+      "track": "Pokémon Holiday",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/09.%2520Pok%25C3%25A9mon%2520Holiday.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 9,
+      "scene": "rest",
+      "duration": 82.8,
+      "sha256": "4a6ba662b08548dc1135781eba27126eb1cb3a4796345840178e1003a325d6cb",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "伙伴日常",
+        "营地放松"
+      ]
+    },
+    "anime-lighthouse": {
+      "id": "anime-lighthouse",
+      "name": "无印动画 · 正辉灯塔",
+      "file": "assets/audio/anime-lighthouse.ogg",
+      "track": "Bill's Lighthouse",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/12.%2520Bill%2527s%2520Lighthouse.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 12,
+      "scene": "mystery",
+      "duration": 92,
+      "sha256": "d3483563a244881e9085cd450f8254dd8c287082b49bad1066b080b989d2287e",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "灯塔未知",
+        "海边悬念"
+      ]
+    },
+    "anime-rocket-boss": {
+      "id": "anime-rocket-boss",
+      "name": "无印动画 · 火箭队首领",
+      "file": "assets/audio/anime-rocket-boss.ogg",
+      "track": "Boss of Team Rocket's Theme",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/14.%2520Boss%2520of%2520Team%2520Rocket%2527s%2520Theme.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 14,
+      "scene": "rocket",
+      "duration": 92.2,
+      "sha256": "7a1ebe83469087bbf86e97d4e13a4aaed03a870a9d3cac86b9a0184524241ed4",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "火箭队首领气氛"
+      ]
+    },
+    "anime-rocket-plan": {
+      "id": "anime-rocket-plan",
+      "name": "无印动画 · 火箭队秘密计划",
+      "file": "assets/audio/anime-rocket-plan.ogg",
+      "track": "Team Rocket's Secret Plan",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/15.%2520Team%2520Rocket%2527s%2520Secret%2520Plan.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 15,
+      "scene": "investigation",
+      "duration": 116.3,
+      "sha256": "b282b2de80915647ff86db38d2750ef44e792bdf4423fe5a6376016befff2edf",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "火箭队调查",
+        "秘密计划"
+      ]
+    },
+    "anime-strong-opponent": {
+      "id": "anime-strong-opponent",
+      "name": "无印动画 · 强敌现身",
+      "file": "assets/audio/anime-strong-opponent.ogg",
+      "track": "A Strong Opponent Appears",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/18.%2520A%2520Strong%2520Opponent%2520Appears.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 18,
+      "scene": "elite",
+      "duration": 96.4,
+      "sha256": "c690d67cb1d0ca9e7035874ab5ac2d4a1fbe6e6d14a0f969ba433c42aed9d96e",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "强敌准备"
+      ]
+    },
+    "anime-attack": {
+      "id": "anime-attack",
+      "name": "无印动画 · 进攻",
+      "file": "assets/audio/anime-attack.ogg",
+      "track": "Attack!",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/19.%2520Attack%2521.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 19,
+      "scene": "trainer",
+      "duration": 88.4,
+      "sha256": "26772c61fb5da24120e9f18d9ec1f068eb8223222d697be3b86ea4bcd8e73474",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "迎战气氛"
+      ]
+    },
+    "anime-battle-royale": {
+      "id": "anime-battle-royale",
+      "name": "无印动画 · 混战",
+      "file": "assets/audio/anime-battle-royale.ogg",
+      "track": "Battle Royale",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/21.%2520Battle%2520Royale.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 21,
+      "scene": "double",
+      "duration": 95.7,
+      "sha256": "f02b5e77a16c426c492f8a7d551fca94a7dfc8f50af88c1d6ccc7db189219518",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "混战气氛"
+      ]
+    },
+    "anime-pokemon-battle": {
+      "id": "anime-pokemon-battle",
+      "name": "无印动画 · 宝可梦战斗",
+      "file": "assets/audio/anime-pokemon-battle.ogg",
+      "track": "Pokémon Battle",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/22.%2520Pok%25C3%25A9mon%2520Battle.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 22,
+      "scene": "wild",
+      "duration": 101.6,
+      "sha256": "ddf930876ff83c2007534fc69043447dd4d0a413ea486bfb604932f1abc391ad",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "野生对战动画配乐"
+      ]
+    },
+    "anime-burning-battlefield": {
+      "id": "anime-burning-battlefield",
+      "name": "无印动画 · 燃烧的战场",
+      "file": "assets/audio/anime-burning-battlefield.ogg",
+      "track": "Burning Battlefield",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/23.%2520Burning%2520Battlefield.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 23,
+      "scene": "gym",
+      "duration": 134.1,
+      "sha256": "6fb3d8ebb284b0ecec87705d4fcbf1c342a166dff7b04f1aec033b8460f4e088",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "道馆交锋动画配乐"
+      ]
+    },
+    "anime-prayer": {
+      "id": "anime-prayer",
+      "name": "无印动画 · 祈愿",
+      "file": "assets/audio/anime-prayer.ogg",
+      "track": "Prayer",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/26.%2520Prayer.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 26,
+      "scene": "reflection",
+      "duration": 78.5,
+      "sha256": "c2eccd409d524cb1fa8577818f5862a2297775c79510600e4e3321db60eb8ab2",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "安静自省",
+        "不强求回应"
+      ]
+    },
+    "anime-reunion": {
+      "id": "anime-reunion",
+      "name": "无印动画 · 再会",
+      "file": "assets/audio/anime-reunion.ogg",
+      "track": "Reunion",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/27.%2520Reunion.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 27,
+      "scene": "revisit",
+      "duration": 84.7,
+      "sha256": "4db90f17b44a6ee4414b041dda1dd71b7f0863561b3709b24a37ca246226289b",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "再会回访",
+        "朋友重逢"
+      ]
+    },
+    "anime-fighting-spirit": {
+      "id": "anime-fighting-spirit",
+      "name": "无印动画 · 斗志",
+      "file": "assets/audio/anime-fighting-spirit.ogg",
+      "track": "Fighting Spirit",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/30.%2520Fighting%2520Spirit.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 30,
+      "scene": "rival",
+      "duration": 104.2,
+      "sha256": "9880dbad812ba4e69371e44f97fd0ea93eed66d3cdf1344bd76e355d58c0aae2",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "竞技斗志"
+      ]
+    },
+    "anime-creeping-shadow": {
+      "id": "anime-creeping-shadow",
+      "name": "无印动画 · 逼近的暗影",
+      "file": "assets/audio/anime-creeping-shadow.ogg",
+      "track": "Creeping Shadow",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/32.%2520Creeping%2520Shadow.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 32,
+      "scene": "mystery",
+      "duration": 88.5,
+      "sha256": "794112aaca1d4f53d7a96842d5bf8b3fa2a11f6b6e5293b80c27f3dd16320e8e",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "线索未明",
+        "阴影逼近"
+      ]
+    },
+    "anime-desperate": {
+      "id": "anime-desperate",
+      "name": "无印动画 · 危急时刻",
+      "file": "assets/audio/anime-desperate.ogg",
+      "track": "Desperate Situation",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/33.%2520Desperate%2520Situation.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 33,
+      "scene": "crisis",
+      "duration": 100.6,
+      "sha256": "930121019db2083b57025905947459cb5436d9d7808b687d0f6eef664be15dc3",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "危机受阻"
+      ]
+    },
+    "anime-total-war": {
+      "id": "anime-total-war",
+      "name": "无印动画 · 全面对决",
+      "file": "assets/audio/anime-total-war.ogg",
+      "track": "Total War",
+      "album": "Pokémon Sound Anime Collection (1998)",
+      "composer": "Shinji Miyazaki",
+      "source": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection/35.%2520Total%2520War.mp3",
+      "sourceAlbum": "https://downloads.khinsider.com/game-soundtracks/album/pokemon-pocket-monsters-sound-anime-collection",
+      "sourceNumber": 35,
+      "scene": "champion",
+      "duration": 111.4,
+      "sha256": "a5758e44f98fef02d87cc1ee3207350392c10287f53c33dfd0cc87a115b2acf3",
+      "processing": "Local Ogg conversion; loudness normalized to -17 LUFS target. Full composition, no synthetic replacement.",
+      "distribution": "Third-party archival recording; original rights remain with their owners.",
+      "keywords": [
+        "联盟决战动画配乐"
+      ]
+    },
+    "hgss-mart": {
+      "file": "assets/audio/hgss-mart.ogg",
+      "track": "心金魂银 · 友好商店",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20125%20Poke%20Mart.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 125 Poke Mart",
+      "kind": "story",
+      "sha256": "afa26edb60cd2df26962f3edcea67515999938127988493350b9c38850b6607c",
+      "keywords": [
+        "友好商店",
+        "商店货架"
+      ],
+      "loopStart": 30.24494,
+      "loopEnd": 78.94726
+    },
+    "hgss-safari": {
+      "file": "assets/audio/hgss-safari.ogg",
+      "track": "心金魂银 · 狩猎地带",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20233%20Safari%20Zone.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 233 Safari Zone",
+      "kind": "story",
+      "sha256": "5df26bebc16565eeee8c2662d0ec26ddb0c2f76ab81d409f07915f83c8d9cf0f",
+      "keywords": [
+        "狩猎地带",
+        "原野狩猎区"
+      ],
+      "loopStart": 14.01993,
+      "loopEnd": 51.36154
+    },
+    "hgss-victory-road": {
+      "file": "assets/audio/hgss-victory-road.ogg",
+      "track": "心金魂银 · 冠军之路",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20276%20Victory%20Road.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 276 Victory Road",
+      "kind": "story",
+      "sha256": "3ccc641175ee1cd4c8a30c0dda2ce81de2f2355e6b24cd539dd1648f16ad8d2e",
+      "keywords": [
+        "冠军之路",
+        "联盟洞窟"
+      ],
+      "loopStart": 3.72714,
+      "loopEnd": 48.04726
+    },
+    "hgss-forest": {
+      "file": "assets/audio/hgss-forest.ogg",
+      "track": "心金魂银 · 常青森林",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20218%20Viridian%20Forest.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 218 Viridian Forest",
+      "kind": "story",
+      "sha256": "12a8d8541180bb61ae968e14290074db235c7f110c550ead53ef7645d201d5f2",
+      "keywords": [
+        "森林巡查",
+        "林中观测",
+        "常青森林夜行"
+      ],
+      "loopStart": 49.06431,
+      "loopEnd": 97.07918
+    },
+    "hgss-route24": {
+      "file": "assets/audio/hgss-route24.ogg",
+      "track": "心金魂银 · 24号道路",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20210%20Route%2024.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 210 Route 24",
+      "kind": "story",
+      "sha256": "122ff22a3161b7a3dc0b7c3c479823e1073e56d35df01166fcb099090b9780e9",
+      "keywords": [
+        "二十四号道路",
+        "二十五号道路",
+        "24号道路",
+        "25号道路"
+      ],
+      "loopStart": 31.80322,
+      "loopEnd": 63.51029
+    },
+    "hgss-cerulean": {
+      "file": "assets/audio/hgss-cerulean.ogg",
+      "track": "心金魂银 · 华蓝市",
+      "source": "https://enls.eu/prelooped/downloads/HGSS/HGSS%20209%20Cerulean%20City.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=HGSS",
+      "sourceTitle": "HGSS 209 Cerulean City",
+      "kind": "story",
+      "sha256": "f9325918c72000c5c621b9f2bdebb7ed604c4182df962d17fc7e572773c9ddd9",
+      "keywords": [
+        "华蓝市",
+        "华蓝市街道"
+      ],
+      "loopStart": 24.62594,
+      "loopEnd": 54.87433
+    },
+    "frlg-hall-of-fame": {
+      "file": "assets/audio/frlg-hall-of-fame.ogg",
+      "track": "火红叶绿 · 登入名人堂",
+      "source": "https://enls.eu/prelooped/downloads/FRLG/FRLG%2072%20Induction%20Into%20the%20Hall%20of%20Fame.ogg",
+      "sourceAlbum": "https://enls.eu/prelooped/album/?game=FRLG",
+      "sourceTitle": "FRLG 72 Induction Into the Hall of Fame",
+      "kind": "story",
+      "sha256": "80f44ea43c3e39e9cc61124e7aecf7a2b3448141a3d49d9bd836df1c63d56112",
+      "keywords": [
+        "登入名人堂",
+        "联盟夺冠仪式"
+      ],
+      "loopStart": 1.66145,
+      "loopEnd": 28.61524
     }
   },
   "locations": {
     "pallet": "pallet",
     "viridian": "pewter",
     "pewter": "pewter",
-    "cerulean": "fuchsia",
+    "cerulean": "hgss-cerulean",
     "saffron": "pewter",
     "vermilion": "vermilion",
     "lavender": "lavender",
@@ -199,8 +618,8 @@
     "route22": "cerulean-road",
     "route2": "route-1",
     "route4": "cerulean-road",
-    "route24": "cerulean-road",
-    "route25": "cerulean-road",
+    "route24": "hgss-route24",
+    "route25": "hgss-route24",
     "route9": "cerulean-road",
     "route10": "cerulean-road",
     "route12": "fuchsia-road",
@@ -216,8 +635,73 @@
     "power-plant": "pokemon-mansion",
     "cerulean-cave": "rocket-hideout",
     "pokemon-tower": "tower",
-    "safari": "fuchsia-road",
-    "victory-road": "mt-moon"
+    "safari": "hgss-safari",
+    "victory-road": "hgss-victory-road",
+    "sevii-one": "vermilion",
+    "sevii-two": "vermilion",
+    "sevii-three": "vermilion",
+    "sevii-four": "vermilion",
+    "sevii-five": "vermilion",
+    "sevii-six": "vermilion",
+    "sevii-seven": "vermilion",
+    "navel-rock": "rocket-hideout",
+    "birth-island": "vermilion",
+    "treasure-beach": "vermilion",
+    "kindle-road": "vermilion",
+    "ember-spa": "vermilion",
+    "mt-ember": "vermilion",
+    "mt-ember-summit": "vermilion",
+    "ruby-path": "mt-moon",
+    "cape-brink": "vermilion",
+    "bond-bridge": "vermilion",
+    "berry-forest": "vermilion",
+    "dunsparce-tunnel": "mt-moon",
+    "icefall-cave": "mt-moon",
+    "icefall-1f": "mt-moon",
+    "icefall-b1f": "mt-moon",
+    "icefall-back": "mt-moon",
+    "five-meadow": "vermilion",
+    "rocket-warehouse": "vermilion",
+    "memorial-pillar": "vermilion",
+    "water-labyrinth": "vermilion",
+    "resort-gorgeous": "vermilion",
+    "lost-cave": "mt-moon",
+    "water-path": "vermilion",
+    "green-path": "vermilion",
+    "pattern-bush": "vermilion",
+    "outcast-island": "vermilion",
+    "altering-cave": "mt-moon",
+    "ruin-valley": "vermilion",
+    "dotted-hole": "mt-moon",
+    "trainer-tower": "vermilion",
+    "canyon-entrance": "vermilion",
+    "sevault-canyon": "vermilion",
+    "tanoby-key": "mt-moon",
+    "tanoby-ruins": "vermilion",
+    "lost-cave-1": "mt-moon",
+    "lost-cave-2": "mt-moon",
+    "lost-cave-3": "mt-moon",
+    "lost-cave-4": "mt-moon",
+    "lost-cave-5": "mt-moon",
+    "lost-cave-6": "mt-moon",
+    "lost-cave-7": "mt-moon",
+    "lost-cave-8": "mt-moon",
+    "lost-cave-9": "mt-moon",
+    "lost-cave-10": "mt-moon",
+    "lost-cave-11": "mt-moon",
+    "lost-cave-12": "mt-moon",
+    "lost-cave-13": "mt-moon",
+    "lost-cave-14": "mt-moon",
+    "tanoby-monean": "mt-moon",
+    "tanoby-liptoo": "mt-moon",
+    "tanoby-weepth": "mt-moon",
+    "tanoby-dilford": "mt-moon",
+    "tanoby-scufib": "mt-moon",
+    "tanoby-rixy": "mt-moon",
+    "tanoby-viapois": "mt-moon",
+    "orange-daigan": "vermilion",
+    "orange-yuzu": "surfing",
+    "orange-pummelo": "last-road"
   },
   "events": {
     "opening": "oak-lab",
@@ -238,28 +722,33 @@
     "pokemonMansion": "pokemon-mansion",
     "rocketBase": "rocket-hideout",
     "tournament": "last-road",
-    "quietReflection": "camp-epilogue",
+    "quietReflection": "anime-prayer",
     "gameCorner": "game-corner",
     "questBriefing": "quest-guide",
-    "rocketInvestigation": "tense-story",
-    "campRest": "camp-epilogue",
-    "lighthouseMystery": "lighthouse-flute"
+    "rocketInvestigation": "anime-rocket-plan",
+    "campRest": "anime-holiday",
+    "lighthouseMystery": "anime-lighthouse",
+    "mart": "hgss-mart",
+    "safariZone": "hgss-safari",
+    "forestPatrol": "hgss-forest",
+    "hallOfFame": "frlg-hall-of-fame"
   },
   "locationNotes": {
-    "route24": "The pinned FRLG map source assigns MUS_ROUTE24; that specific route cue is absent from the selected 27 local recordings, so cerulean-road is a documented nearby mood fallback.",
-    "route25": "The pinned FRLG map source assigns MUS_ROUTE24; that specific route cue is absent from the selected 27 local recordings, so cerulean-road is a documented nearby mood fallback.",
-    "safari": "The pinned FRLG map source assigns MUS_EVOLUTION; no matching cue is in the selected recordings, so fuchsia-road remains a documented travel-scene fallback.",
+    "route24": "The FireRed map assigns MUS_ROUTE24. This stage uses the HeartGold/SoulSilver recording of the Route 24 theme.",
+    "route25": "The FireRed map assigns MUS_ROUTE24. This stage uses the HeartGold/SoulSilver recording of the Route 24 theme.",
+    "safari": "Uses the HeartGold/SoulSilver Safari Zone arrangement for this game stage. The pinned FireRed map uses MUS_EVOLUTION.",
     "indigo": "The pinned FRLG map source assigns MUS_INDIGO_PLATEAU; no matching cue is in the selected recordings, so last-road remains a documented endgame-mood fallback.",
     "route16": "FRLG assigns MUS_ROUTE3 on the map; the original Cycling cue is retained for the game’s bicycle travel context.",
     "route17": "FRLG assigns MUS_ROUTE3 on the map; the original Cycling cue is retained for the game’s bicycle travel context.",
     "route18": "FRLG assigns MUS_ROUTE3 on the map; the original Cycling cue is retained for the game’s bicycle travel context.",
     "route19": "FRLG assigns MUS_ROUTE3 on the map; the original Surfing cue is retained for the water-travel context.",
     "route20": "FRLG assigns MUS_ROUTE3 on the map; the original Surfing cue is retained for the water-travel context.",
-    "route21": "FRLG assigns MUS_ROUTE3 on the map; the original Surfing cue is retained for the water-travel context."
+    "route21": "FRLG assigns MUS_ROUTE3 on the map; the original Surfing cue is retained for the water-travel context.",
+    "victory-road": "Uses the HeartGold/SoulSilver Victory Road arrangement for this game stage."
   },
   "eventNotes": {
     "rocketBase": "Uses the exact selected FRLG Rocket Hideout track; this aligns with MUS_ROCKET_HIDEOUT.",
     "tournament": "Mood fallback only: the selected 27 tracks do not include the Indigo Plateau cue (MUS_INDIGO_PLATEAU); last-road is used for endgame tension, not claimed as the original tournament theme.",
-    "quietReflection": "Project mood assignment to the original FRLG Epilogue recording, not a cartridge generic camp track."
+    "quietReflection": "Uses the anime instrumental Prayer for reflective conversations; original FRLG tracks remain available."
   }
 }

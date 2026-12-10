@@ -2,8 +2,8 @@
   "format": "dshcard",
   "formatVersion": 1,
   "card": {
-    "version": "1.0.3",
-    "title": "宝可梦·火红叶绿：关都旅程 · 舞台版",
+    "version": "2.0.0",
+    "title": "宝可梦·关都",
     "author": "玩家共创"
   },
   "requires": {
@@ -11,41 +11,18 @@
   },
   "plugins": [
     {
-      "name": "dsh-card-pokemon-frlg-stage",
+      "name": "dsh-card-pokemon-frlg-stage-1877a830a5e055366fcd1364",
       "path": "plugins/pokemon-kanto/",
       "purpose": "同一原生剧场的剧情、战斗与管理；MVU后台结算、先叙事后行动；资源独立存储"
     }
   ],
   "packs": [
     {
-      "path": "assets/kanto-media/",
-      "id": "kanto-media",
-      "format": "dsh-kanto-media-v1",
-      "title": "关都人物、背景、像素与剧情音乐",
-      "credits": [
-        "assets/kanto-media/assets/sources.md"
-      ]
-    },
-    {
-      "path": "assets/kanto-animated-096/",
-      "id": "kanto-animated-096",
-      "format": "dsh-kanto-animated-v1",
-      "title": "关都151正背面普通与闪光动态精灵",
-      "credits": [
-        "assets/kanto-animated-096/source.json",
-        "assets/kanto-animated-096/hd-source.json",
-        "assets/kanto-animated-096/ASSET_NOTICES.md"
-      ]
-    },
-    {
-      "path": "assets/kanto-fx-1027/",
-      "id": "kanto-fx-1027",
-      "format": "dsh-kanto-fx-v1",
-      "title": "原创分层演出材质",
-      "credits": [
-        "assets/kanto-fx-1027/source.json",
-        "assets/kanto-fx-1027/authoring-prompt.md"
-      ]
+      "path": "assets/kanto-native-stage/",
+      "id": "833588b3-1d04-592d-91c0-670e1f19599b",
+      "format": "dsh-asset-pack",
+      "title": "关都舞台素材",
+      "contentHash": "b6276f95b10171a636497eb2e762cd9d9491cf8022562a496b26e5216fd4c4d5"
     }
   ],
   "defaults": {

@@ -1,0 +1,1642 @@
+{
+  "sets": {
+    "76": {
+      "species": 76,
+      "role": "wall",
+      "item": "chestoberry",
+      "moves": [
+        "sandstorm",
+        "rockslide",
+        "earthquake",
+        "rest"
+      ]
+    },
+    "208": {
+      "species": 208,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "roar",
+        "earthquake",
+        "rockslide",
+        "toxic"
+      ]
+    },
+    "213": {
+      "species": 213,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "encore",
+        "toxic",
+        "protect",
+        "rest"
+      ]
+    },
+    "346": {
+      "species": 346,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "recover",
+        "gigadrain",
+        "rockslide",
+        "toxic"
+      ]
+    },
+    "348": {
+      "species": 348,
+      "role": "physical",
+      "item": "hardstone",
+      "moves": [
+        "swordsdance",
+        "rockslide",
+        "brickbreak",
+        "aerialace"
+      ]
+    },
+    "306": {
+      "species": 306,
+      "role": "physical",
+      "item": "metalcoat",
+      "moves": [
+        "irontail",
+        "rockslide",
+        "earthquake",
+        "protect"
+      ]
+    },
+    "227": {
+      "species": 227,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "spikes",
+        "roar",
+        "drillpeck",
+        "rest"
+      ]
+    },
+    "121": {
+      "species": 121,
+      "role": "special",
+      "item": "mysticwater",
+      "moves": [
+        "surf",
+        "thunderbolt",
+        "icebeam",
+        "recover"
+      ]
+    },
+    "186": {
+      "species": 186,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "raindance",
+        "surf",
+        "perishsong",
+        "hypnosis"
+      ]
+    },
+    "230": {
+      "species": 230,
+      "role": "special",
+      "item": "mysticwater",
+      "moves": [
+        "surf",
+        "raindance",
+        "icebeam",
+        "dragonbreath"
+      ]
+    },
+    "272": {
+      "species": 272,
+      "role": "rain",
+      "item": "leftovers",
+      "moves": [
+        "surf",
+        "gigadrain",
+        "icebeam",
+        "fakeout"
+      ]
+    },
+    "119": {
+      "species": 119,
+      "role": "fast",
+      "item": "mysticwater",
+      "moves": [
+        "waterfall",
+        "megahorn",
+        "raindance",
+        "protect"
+      ]
+    },
+    "350": {
+      "species": 350,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "recover",
+        "surf",
+        "icebeam",
+        "toxic"
+      ]
+    },
+    "101": {
+      "species": 101,
+      "role": "fast",
+      "item": "magnet",
+      "moves": [
+        "lightscreen",
+        "thunderwave",
+        "thunderbolt",
+        "explosion"
+      ]
+    },
+    "82": {
+      "species": 82,
+      "role": "special",
+      "item": "magnet",
+      "moves": [
+        "thunderbolt",
+        "metalsound",
+        "thunder",
+        "reflect"
+      ]
+    },
+    "310": {
+      "species": 310,
+      "role": "special",
+      "item": "magnet",
+      "moves": [
+        "thunder",
+        "crunch",
+        "thunderwave",
+        "protect"
+      ]
+    },
+    "26": {
+      "species": 26,
+      "role": "fast",
+      "item": "magnet",
+      "moves": [
+        "thunderbolt",
+        "brickbreak",
+        "quickattack",
+        "thunderwave"
+      ]
+    },
+    "181": {
+      "species": 181,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "lightscreen",
+        "thunder",
+        "firepunch",
+        "thunderwave"
+      ]
+    },
+    "171": {
+      "species": 171,
+      "role": "rain",
+      "item": "mysticwater",
+      "moves": [
+        "surf",
+        "thunder",
+        "confuseray",
+        "protect"
+      ]
+    },
+    "103": {
+      "species": 103,
+      "role": "special",
+      "item": "miracleseed",
+      "moves": [
+        "sunnyday",
+        "solarbeam",
+        "psychic",
+        "sleeppowder"
+      ]
+    },
+    "189": {
+      "species": 189,
+      "role": "fast",
+      "item": "lumberry",
+      "moves": [
+        "sleeppowder",
+        "leechseed",
+        "encore",
+        "gigadrain"
+      ]
+    },
+    "192": {
+      "species": 192,
+      "role": "special",
+      "item": "miracleseed",
+      "moves": [
+        "sunnyday",
+        "solarbeam",
+        "growth",
+        "synthesis"
+      ]
+    },
+    "275": {
+      "species": 275,
+      "role": "physical",
+      "item": "blackglasses",
+      "moves": [
+        "fakeout",
+        "explosion",
+        "solarbeam",
+        "shadowball"
+      ]
+    },
+    "3": {
+      "species": 3,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "leechseed",
+        "sludgebomb",
+        "synthesis",
+        "sleeppowder"
+      ]
+    },
+    "45": {
+      "species": 45,
+      "role": "special",
+      "item": "miracleseed",
+      "moves": [
+        "sunnyday",
+        "solarbeam",
+        "sleeppowder",
+        "moonlight"
+      ]
+    },
+    "169": {
+      "species": 169,
+      "role": "fast",
+      "item": "sharpbeak",
+      "moves": [
+        "taunt",
+        "sludgebomb",
+        "aerialace",
+        "confuseray"
+      ]
+    },
+    "110": {
+      "species": 110,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "willowisp",
+        "sludgebomb",
+        "painsplit",
+        "haze"
+      ]
+    },
+    "89": {
+      "species": 89,
+      "role": "physical",
+      "item": "poisonbarb",
+      "moves": [
+        "sludgebomb",
+        "shadowpunch",
+        "acidarmor",
+        "explosion"
+      ]
+    },
+    "205": {
+      "species": 205,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "spikes",
+        "rapidspin",
+        "earthquake",
+        "explosion"
+      ]
+    },
+    "317": {
+      "species": 317,
+      "role": "wall",
+      "item": "chestoberry",
+      "moves": [
+        "yawn",
+        "sludgebomb",
+        "encore",
+        "rest"
+      ]
+    },
+    "73": {
+      "species": 73,
+      "role": "special",
+      "item": "mysticwater",
+      "moves": [
+        "surf",
+        "barrier",
+        "gigadrain",
+        "icebeam"
+      ]
+    },
+    "122": {
+      "species": 122,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "reflect",
+        "lightscreen",
+        "encore",
+        "psychic"
+      ]
+    },
+    "65": {
+      "species": 65,
+      "role": "special",
+      "item": "twistedspoon",
+      "moves": [
+        "calmmind",
+        "psychic",
+        "firepunch",
+        "recover"
+      ]
+    },
+    "282": {
+      "species": 282,
+      "role": "special",
+      "item": "lumberry",
+      "moves": [
+        "calmmind",
+        "psychic",
+        "thunderbolt",
+        "hypnosis"
+      ]
+    },
+    "203": {
+      "species": 203,
+      "role": "special",
+      "item": "twistedspoon",
+      "moves": [
+        "agility",
+        "batonpass",
+        "psychic",
+        "thunderbolt"
+      ]
+    },
+    "196": {
+      "species": 196,
+      "role": "special",
+      "item": "twistedspoon",
+      "moves": [
+        "psychic",
+        "calmmind",
+        "batonpass",
+        "morningsun"
+      ]
+    },
+    "326": {
+      "species": 326,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "lightscreen",
+        "psychic",
+        "confuseray",
+        "rest"
+      ]
+    },
+    "38": {
+      "species": 38,
+      "role": "special",
+      "item": "charcoal",
+      "moves": [
+        "sunnyday",
+        "flamethrower",
+        "confuseray",
+        "willowisp"
+      ]
+    },
+    "219": {
+      "species": 219,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "yawn",
+        "protect",
+        "flamethrower",
+        "rockslide"
+      ]
+    },
+    "323": {
+      "species": 323,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "earthquake",
+        "rockslide",
+        "eruption",
+        "protect"
+      ]
+    },
+    "229": {
+      "species": 229,
+      "role": "special",
+      "item": "blackglasses",
+      "moves": [
+        "crunch",
+        "flamethrower",
+        "sunnyday",
+        "solarbeam"
+      ]
+    },
+    "257": {
+      "species": 257,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "skyuppercut",
+        "rockslide",
+        "overheat",
+        "quickattack"
+      ]
+    },
+    "59": {
+      "species": 59,
+      "role": "physical",
+      "item": "charcoal",
+      "moves": [
+        "extremespeed",
+        "flamethrower",
+        "roar",
+        "irontail"
+      ]
+    },
+    "51": {
+      "species": 51,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "earthquake",
+        "rockslide",
+        "aerialace",
+        "sludgebomb"
+      ]
+    },
+    "31": {
+      "species": 31,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "earthquake",
+        "icebeam",
+        "toxic",
+        "bodyslam"
+      ]
+    },
+    "232": {
+      "species": 232,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "earthquake",
+        "rapidspin",
+        "rockslide",
+        "roar"
+      ]
+    },
+    "330": {
+      "species": 330,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "earthquake",
+        "dragonbreath",
+        "flamethrower",
+        "protect"
+      ]
+    },
+    "344": {
+      "species": 344,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "reflect",
+        "lightscreen",
+        "earthquake",
+        "rapidspin"
+      ]
+    },
+    "112": {
+      "species": 112,
+      "role": "physical",
+      "item": "hardstone",
+      "moves": [
+        "rockslide",
+        "earthquake",
+        "megahorn",
+        "protect"
+      ]
+    },
+    "91": {
+      "species": 91,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "spikes",
+        "surf",
+        "icebeam",
+        "explosion"
+      ]
+    },
+    "124": {
+      "species": 124,
+      "role": "special",
+      "item": "nevermeltice",
+      "moves": [
+        "lovelykiss",
+        "icebeam",
+        "psychic",
+        "faketears"
+      ]
+    },
+    "221": {
+      "species": 221,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "earthquake",
+        "rockslide",
+        "icebeam",
+        "roar"
+      ]
+    },
+    "365": {
+      "species": 365,
+      "role": "wall",
+      "item": "chestoberry",
+      "moves": [
+        "surf",
+        "icebeam",
+        "encore",
+        "rest"
+      ]
+    },
+    "362": {
+      "species": 362,
+      "role": "special",
+      "item": "nevermeltice",
+      "moves": [
+        "icebeam",
+        "spikes",
+        "crunch",
+        "protect"
+      ]
+    },
+    "131": {
+      "species": 131,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "icebeam",
+        "surf",
+        "bodyslam",
+        "perishsong"
+      ]
+    },
+    "107": {
+      "species": 107,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "agility",
+        "machpunch",
+        "skyuppercut",
+        "rockslide"
+      ]
+    },
+    "106": {
+      "species": 106,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "highjumpkick",
+        "rockslide",
+        "machpunch",
+        "bulkup"
+      ]
+    },
+    "214": {
+      "species": 214,
+      "role": "physical",
+      "item": "lumberry",
+      "moves": [
+        "megahorn",
+        "brickbreak",
+        "rockslide",
+        "swordsdance"
+      ]
+    },
+    "237": {
+      "species": 237,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "machpunch",
+        "rapidspin",
+        "triplekick",
+        "detect"
+      ]
+    },
+    "297": {
+      "species": 297,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "fakeout",
+        "brickbreak",
+        "rockslide",
+        "whirlwind"
+      ]
+    },
+    "68": {
+      "species": 68,
+      "role": "physical",
+      "item": "lumberry",
+      "moves": [
+        "crosschop",
+        "rockslide",
+        "bulkup",
+        "earthquake"
+      ]
+    },
+    "200": {
+      "species": 200,
+      "role": "fast",
+      "item": "leftovers",
+      "moves": [
+        "perishsong",
+        "meanlook",
+        "protect",
+        "confuseray"
+      ]
+    },
+    "354": {
+      "species": 354,
+      "role": "physical",
+      "item": "spelltag",
+      "moves": [
+        "shadowball",
+        "willowisp",
+        "knockoff",
+        "protect"
+      ]
+    },
+    "302": {
+      "species": 302,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "fakeout",
+        "recover",
+        "shadowball",
+        "knockoff"
+      ]
+    },
+    "24": {
+      "species": 24,
+      "role": "physical",
+      "item": "poisonbarb",
+      "moves": [
+        "glare",
+        "sludgebomb",
+        "earthquake",
+        "screech"
+      ]
+    },
+    "94": {
+      "species": 94,
+      "role": "special",
+      "item": "leftovers",
+      "moves": [
+        "hypnosis",
+        "thunderbolt",
+        "gigadrain",
+        "destinybond"
+      ]
+    },
+    "168": {
+      "species": 168,
+      "role": "physical",
+      "item": "silverpowder",
+      "moves": ["spiderweb", "signalbeam", "sludgebomb", "protect"]
+    },
+    "356": {
+      "species": 356,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "willowisp",
+        "nightshade",
+        "painsplit",
+        "protect"
+      ]
+    },
+    "130": {
+      "species": 130,
+      "role": "physical",
+      "item": "lumberry",
+      "moves": [
+        "dragondance",
+        "earthquake",
+        "return",
+        "taunt"
+      ]
+    },
+    "142": {
+      "species": 142,
+      "role": "physical",
+      "item": "hardstone",
+      "moves": [
+        "rockslide",
+        "earthquake",
+        "doubleedge",
+        "aerialace"
+      ]
+    },
+    "334": {
+      "species": 334,
+      "role": "wall",
+      "item": "chestoberry",
+      "moves": [
+        "dragonbreath",
+        "sing",
+        "flamethrower",
+        "rest"
+      ]
+    },
+    "149": {
+      "species": 149,
+      "role": "physical",
+      "item": "lumberry",
+      "moves": [
+        "dragondance",
+        "aerialace",
+        "earthquake",
+        "thunderbolt"
+      ]
+    },
+    "18": {
+      "species": 18,
+      "role": "fast",
+      "item": "sharpbeak",
+      "moves": [
+        "featherdance",
+        "whirlwind",
+        "aerialace",
+        "quickattack"
+      ]
+    },
+    "197": {
+      "species": 197,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "wish",
+        "protect",
+        "toxic",
+        "pursuit"
+      ]
+    },
+    "212": {
+      "species": 212,
+      "role": "physical",
+      "item": "metalcoat",
+      "moves": [
+        "agility",
+        "batonpass",
+        "steelwing",
+        "swordsdance"
+      ]
+    },
+    "376": {
+      "species": 376,
+      "role": "physical",
+      "item": "metalcoat",
+      "moves": [
+        "meteormash",
+        "earthquake",
+        "agility",
+        "explosion"
+      ]
+    },
+    "6": {
+      "species": 6,
+      "role": "special",
+      "item": "charcoal",
+      "moves": [
+        "flamethrower",
+        "dragonclaw",
+        "aerialace",
+        "smokescreen"
+      ]
+    },
+    "9": {
+      "species": 9,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "surf",
+        "icebeam",
+        "rapidspin",
+        "protect"
+      ]
+    },
+    "53": {
+      "species": 53,
+      "role": "fast",
+      "item": "silkscarf",
+      "moves": [
+        "fakeout",
+        "taunt",
+        "return",
+        "shadowball"
+      ]
+    },
+    "20": {
+      "species": 20,
+      "role": "physical",
+      "item": "silkscarf",
+      "moves": [
+        "superfang",
+        "return",
+        "quickattack",
+        "shadowball"
+      ]
+    },
+    "264": {
+      "species": 264,
+      "role": "physical",
+      "item": "silkscarf",
+      "moves": [
+        "bellydrum",
+        "return",
+        "shadowball",
+        "substitute"
+      ]
+    },
+    "335": {
+      "species": 335,
+      "role": "physical",
+      "item": "silkscarf",
+      "moves": [
+        "swordsdance",
+        "return",
+        "shadowball",
+        "quickattack"
+      ]
+    },
+    "22": {
+      "species": 22,
+      "role": "fast",
+      "item": "sharpbeak",
+      "moves": [
+        "drillpeck",
+        "return",
+        "steelwing",
+        "quickattack"
+      ]
+    },
+    "359": {
+      "species": 359,
+      "role": "physical",
+      "item": "blackglasses",
+      "moves": [
+        "swordsdance",
+        "shadowball",
+        "aerialace",
+        "return"
+      ]
+    },
+    "215": {
+      "species": 215,
+      "role": "fast",
+      "item": "nevermeltice",
+      "moves": [
+        "fakeout",
+        "icebeam",
+        "shadowball",
+        "quickattack"
+      ]
+    },
+    "85": {
+      "species": 85,
+      "role": "physical",
+      "item": "sharpbeak",
+      "moves": [
+        "drillpeck",
+        "triattack",
+        "quickattack",
+        "steelwing"
+      ]
+    },
+    "336": {
+      "species": 336,
+      "role": "physical",
+      "item": "poisonbarb",
+      "moves": [
+        "glare",
+        "sludgebomb",
+        "earthquake",
+        "crunch"
+      ]
+    },
+    "115": {
+      "species": 115,
+      "role": "physical",
+      "item": "silkscarf",
+      "moves": [
+        "fakeout",
+        "return",
+        "earthquake",
+        "shadowball"
+      ]
+    },
+    "195": {
+      "species": 195,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "yawn",
+        "earthquake",
+        "surf",
+        "protect"
+      ]
+    },
+    "202": {
+      "species": 202,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "encore",
+        "counter",
+        "mirrorcoat",
+        "safeguard"
+      ]
+    },
+    "97": {
+      "species": 97,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "reflect",
+        "psychic",
+        "hypnosis",
+        "lightscreen"
+      ]
+    },
+    "25": {
+      "species": 25,
+      "role": "fast",
+      "item": "lightball",
+      "moves": [
+        "thunderbolt",
+        "quickattack",
+        "thunderwave",
+        "irontail"
+      ]
+    },
+    "277": {
+      "species": 277,
+      "role": "physical",
+      "item": "sharpbeak",
+      "moves": [
+        "endeavor",
+        "quickattack",
+        "aerialace",
+        "facade"
+      ]
+    },
+    "254": {
+      "species": 254,
+      "role": "special",
+      "item": "miracleseed",
+      "moves": [
+        "leafblade",
+        "pursuit",
+        "dragonclaw",
+        "detect"
+      ]
+    },
+    "153": {
+      "species": 153,
+      "role": "wall",
+      "item": "miracleseed",
+      "moves": [
+        "reflect",
+        "lightscreen",
+        "gigadrain",
+        "synthesis"
+      ]
+    },
+    "214b": {
+      "species": 214,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "brickbreak",
+        "megahorn",
+        "protect",
+        "rockslide"
+      ]
+    },
+    "324": {
+      "species": 324,
+      "role": "wall",
+      "item": "charcoal",
+      "moves": [
+        "sunnyday",
+        "flamethrower",
+        "protect",
+        "bodyslam"
+      ]
+    },
+    "185": {
+      "species": 185,
+      "role": "physical",
+      "item": "hardstone",
+      "moves": [
+        "rockslide",
+        "earthquake",
+        "lowkick",
+        "protect"
+      ]
+    },
+    "226": {
+      "species": 226,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "surf",
+        "confuseray",
+        "icebeam",
+        "protect"
+      ]
+    },
+    "71": {
+      "species": 71,
+      "role": "special",
+      "item": "miracleseed",
+      "moves": [
+        "sunnyday",
+        "solarbeam",
+        "sleeppowder",
+        "sludgebomb"
+      ]
+    },
+    "286": {
+      "species": 286,
+      "role": "physical",
+      "item": "blackbelt",
+      "moves": [
+        "spore",
+        "machpunch",
+        "skyuppercut",
+        "leechseed"
+      ]
+    },
+    "49": {
+      "species": 49,
+      "role": "special",
+      "item": "twistedspoon",
+      "moves": [
+        "sleeppowder",
+        "psychic",
+        "gigadrain",
+        "stunspore"
+      ]
+    },
+    "332": {
+      "species": 332,
+      "role": "physical",
+      "item": "blackglasses",
+      "moves": [
+        "spikes",
+        "needlearm",
+        "feintattack",
+        "leechseed"
+      ]
+    },
+    "198": {
+      "species": 198,
+      "role": "fast",
+      "item": "blackglasses",
+      "moves": [
+        "haze",
+        "taunt",
+        "drillpeck",
+        "pursuit"
+      ]
+    },
+    "327": {
+      "species": 327,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "encore",
+        "hypnosis",
+        "teeterdance",
+        "return"
+      ]
+    },
+    "352": {
+      "species": 352,
+      "role": "wall",
+      "item": "leftovers",
+      "moves": [
+        "substitute",
+        "shadowball",
+        "return",
+        "thunderwave"
+      ]
+    },
+    "207": {
+      "species": 207,
+      "role": "physical",
+      "item": "softsand",
+      "moves": [
+        "swordsdance",
+        "earthquake",
+        "aerialace",
+        "rockslide"
+      ]
+    }
+  },
+  "fights": {
+    "brock": {
+      "title": "岩层剖面",
+      "format": "singles",
+      "event": "sand",
+      "team": [
+        "76",
+        "213",
+        "348",
+        "227",
+        "346",
+        "208"
+      ],
+      "plan": "小刚让隆隆岩打头阵，盔甲鸟把撒菱留给大钢蛇的吼叫。",
+      "counter": "留一位会高速旋转的伙伴；飞行与飘浮也能越过地钉。",
+      "line": "我给每层岩缝都留了出口。你能走回来几次？"
+    },
+    "misty": {
+      "title": "逆流泳道",
+      "format": "singles",
+      "event": "rain",
+      "team": [
+        "186",
+        "121",
+        "171",
+        "272",
+        "350",
+        "230"
+      ],
+      "plan": "蚊香蛙皇用灭亡之歌逼走强化手。刺龙王等雨，海星负责补盲。",
+      "counter": "在第三回合前安排耐水的接替者，也可以用自己的悠游自如。",
+      "line": "那道白线是涨水的位置。别只盯着我的海星，看浮标。"
+    },
+    "lt_surge": {
+      "title": "接地试验",
+      "format": "doubles",
+      "event": "sweep",
+      "team": [
+        "101",
+        "310",
+        "26",
+        "82",
+        "171",
+        "181"
+      ],
+      "plan": "顽皮雷弹架光墙，雷电兽吸引单体电招。电龙在后排等麻痹生效。",
+      "counter": "地震同时威胁两侧。先确认搭档能飞或会守住，再按下去。",
+      "line": "听到继电器响就换线路！你是要打顽皮雷弹，还是先拆我的搭档？"
+    },
+    "erika": {
+      "title": "日晷花圃",
+      "format": "singles",
+      "event": "sun",
+      "team": [
+        "189",
+        "103",
+        "275",
+        "192",
+        "3",
+        "45"
+      ],
+      "plan": "毽子棉用种子逼换。等阳光穿过花架，向日花怪和霸王花才有一回合的日光束。",
+      "counter": "草属性能站在种子里。别让晴天白白留给对面。",
+      "line": "风把两片叶子吹到了一起。我们也试试，两位搭档能不能合上拍子。"
+    },
+    "koga": {
+      "title": "烟道换气",
+      "format": "singles",
+      "event": "sweep",
+      "team": [
+        "205",
+        "169",
+        "317",
+        "73",
+        "110",
+        "89"
+      ],
+      "plan": "佛烈托斯先铺菱，吞食兽用哈欠请你换人。通风口很快会清掉地钉。",
+      "counter": "可让原位伙伴扛一轮，等通风之后再换。毒与钢属性也能接住污泥。",
+      "line": "我教弟子撒菱，也教他们听风。风一变，脚下就不同了。"
+    },
+    "sabrina": {
+      "title": "折镜",
+      "format": "singles",
+      "event": "reset",
+      "team": [
+        "122",
+        "203",
+        "326",
+        "282",
+        "196",
+        "65"
+      ],
+      "plan": "麒麟奇会把速度交给后排。娜姿把胡地留到镜面归零之后。",
+      "counter": "强化会在第四回合一起清空，墙则会留下。可以先破墙，之后再强化。",
+      "line": "你听得到那只铃吗？我希望你在醒来的那一刻，已经做了决定。"
+    },
+    "blaine": {
+      "title": "熔炉试火",
+      "format": "singles",
+      "event": "sun",
+      "team": [
+        "38",
+        "219",
+        "257",
+        "323",
+        "229",
+        "59"
+      ],
+      "plan": "煤气口逐渐升温，熔岩蜗牛用哈欠争取时间。风速狗用神速收掉残血。",
+      "counter": "备一只引火或厚脂肪伙伴；晴天中只靠水招很难压住火势。",
+      "line": "炉门要开了！你敢借我的火，也算答对这道题。"
+    },
+    "giovanni": {
+      "title": "地基沉降",
+      "format": "singles",
+      "event": "sand",
+      "team": [
+        "51",
+        "31",
+        "330",
+        "232",
+        "344",
+        "112"
+      ],
+      "plan": "三地鼠用沙穴截住地面上的薄弱目标。念力土偶架墙，钻角犀兽负责最后一击。",
+      "counter": "先发飞行或飘浮可脱离沙穴。不要把唯一的冰招留给困住的队员。",
+      "line": "看见地板上的裂缝了吗？等你想换人，才看脚下就迟了。"
+    },
+    "lorelei": {
+      "title": "流冰航道",
+      "format": "singles",
+      "event": "hail",
+      "team": [
+        "91",
+        "124",
+        "221",
+        "362",
+        "365",
+        "131"
+      ],
+      "plan": "刺甲贝撒菱，帝牙海狮用再来一次制造换人，拉普拉斯会唱灭亡之歌。",
+      "counter": "冰雹也会磨损你的后排换入者。早早清菱，为倒数时的撤换留路。",
+      "line": "浮冰不会停在原地。把返航的路也算进指令里吧。"
+    },
+    "bruno": {
+      "title": "重整架势",
+      "format": "singles",
+      "event": "reset",
+      "team": [
+        "107",
+        "237",
+        "214",
+        "297",
+        "106",
+        "68"
+      ],
+      "plan": "快拳郎用音速拳抢先探路。赫拉克罗斯和怪力分别打虫、格斗两条进攻线。",
+      "counter": "第四回合前适合打伤害。镜面归零之后，再找机会叠防御。",
+      "line": "听脚步。第四拍，我们谁都不能靠前三拍积下的力气。"
+    },
+    "agatha": {
+      "title": "钟楼第三响",
+      "format": "singles",
+      "event": "bell",
+      "team": [
+        "200",
+        "24",
+        "302",
+        "354",
+        "356",
+        "94"
+      ],
+      "plan": "梦妖会用黑色目光与灭亡之歌封路。耿鬼的催眠要避开钟声。",
+      "counter": "在黑色目光落下前换位。钟声会唤醒场上的双方，后备伙伴听不到。",
+      "line": "老人家的钟还准得很。你得想好，铃响时让谁站在这里。"
+    },
+    "lance": {
+      "title": "云层双翼",
+      "format": "doubles",
+      "event": "rain",
+      "team": [
+        "130",
+        "330",
+        "142",
+        "230",
+        "334",
+        "149"
+      ],
+      "plan": "暴鲤龙与沙漠蜻蜓同场，地震从搭档脚下穿过。刺龙王接雨，快龙断后。",
+      "counter": "把冰招对准沙漠蜻蜓；对手的一侧倒下后，留意补位者是否仍免疫地震。",
+      "line": "两条龙并肩起飞时，地面就空出来了。你会先看哪一边？"
+    },
+    "champion": {
+      "title": "冠军的第二盘",
+      "format": "singles",
+      "event": "reset",
+      "team": [
+        "18",
+        "212",
+        "376",
+        "197",
+        "121",
+        "starter"
+      ],
+      "plan": "比雕先削弱物攻，巨钳螳螂能把强化接给同伴。小茂仍带着当年克制你初始伙伴的那一只。",
+      "counter": "第四回合能把接棒的强化一起抹掉。记住首战的属性，给最后一棒留人。",
+      "line": "出发那天你伸手去拿哪颗球，我可一直记着。它也记着。"
+    },
+    "rival": {
+      "title": "老地方的起跑线",
+      "format": "singles",
+      "event": "relay",
+      "team": [
+        "20",
+        "197",
+        "264",
+        "85",
+        "335",
+        "starter"
+      ],
+      "plan": "拉达的愤怒门牙专削满血；直冲熊需要空当才能腹鼓。小茂把最早的伙伴留在最后。",
+      "counter": "不要在直冲熊面前空过回合。你也可以用先制招式争最后一下。 号响会解除招式封锁。留意原先没法用的强化招式重新开放。",
+      "line": "还是这个路口。上次咱们只有一颗球，这回让其他伙伴也见见你。"
+    },
+    "rival-route22": {
+      "title": "路口抢线",
+      "format": "singles",
+      "event": "sweep",
+      "team": [
+        "22",
+        "215",
+        "332",
+        "207",
+        "359",
+        "starter"
+      ],
+      "plan": "大嘴雀先探路，梦歌仙人铺菱，天蝎会借换人的空当剑舞。",
+      "counter": "等通风再调队，或在天蝎剑舞时逼它换下。",
+      "line": "我后来才发现，在这条路上，肯慢半步的人也有机会抢先。"
+    },
+    "rocket-bridge": {
+      "title": "金珠诱饵",
+      "format": "singles",
+      "event": "ward",
+      "team": [
+        "53",
+        "336",
+        "198",
+        "302",
+        "317",
+        "115"
+      ],
+      "plan": "猫老大用击掌和挑衅封住开局，饭匙蛇的麻痹给袋兽腾出速度。",
+      "counter": "幽灵属性能接击掌。别让首发连续两回合只用变化招。 想用异常就抢前两回合；警戒期间也可以换人抢优势。",
+      "line": "还看那颗金珠？抬头，猫老大已经到你跟前了。"
+    },
+    "silph-showdown": {
+      "title": "楼层交接",
+      "format": "singles",
+      "event": "reset",
+      "team": [
+        "122",
+        "212",
+        "282",
+        "230",
+        "376",
+        "starter"
+      ],
+      "plan": "墙后的巨钳螳螂能接棒，巨金怪也能自己提速。升降台会清空能力变化。",
+      "counter": "墙不随升降台消失。劈瓦与吼叫能从不同方向拆掉配合。",
+      "line": "电梯灯一灭，咱们积下的优势可都要重算。敢一起上楼吗？"
+    },
+    "rocket-moon": {
+      "title": "盲区爆破",
+      "format": "doubles",
+      "event": "sand",
+      "team": [
+        "110",
+        "330",
+        "169",
+        "302",
+        "323",
+        "208"
+      ],
+      "plan": "双弹瓦斯飘在地震上方，勾魂眼可以无伤接大爆炸。两翼各有一组搭档。",
+      "counter": "先逼走免疫的那一侧，群攻就要顾虑自己的伙伴。",
+      "line": "别把两道影子当成一个目标。地上那道，可不是我的瓦斯。"
+    },
+    "ash-cerulean": {
+      "title": "雨线接力",
+      "format": "doubles",
+      "event": "rain",
+      "team": [
+        "25",
+        "186",
+        "277",
+        "153",
+        "272",
+        "9"
+      ],
+      "plan": "皮卡丘给同伴控速，蚊香蛙皇用催眠术争取空档。大王燕以电光一闪收尾。",
+      "counter": "别把地面系暴露在另一侧的水招下；守住一侧，另一侧集中进攻。",
+      "line": "皮卡丘，下雨也不用退！你看它，是不是也在等水花？"
+    },
+    "ash-cinnabar": {
+      "title": "热浪上升",
+      "format": "doubles",
+      "event": "sun",
+      "team": [
+        "324",
+        "277",
+        "25",
+        "214b",
+        "254",
+        "6"
+      ],
+      "plan": "煤炭龟准备晴天，大王燕在上空抢先。蜥蜴王和喷火龙负责后程。",
+      "counter": "留意煤炭龟的守住。双人火力可以集中到没守的那一侧。",
+      "line": "煤炭龟，给老朋友们点个火！这回不用我一个个喊了吧？"
+    },
+    "brock-tunnel": {
+      "title": "隧道支柱",
+      "format": "doubles",
+      "event": "brace",
+      "team": [
+        "185",
+        "330",
+        "213",
+        "306",
+        "142",
+        "208"
+      ],
+      "plan": "树才怪会守住，沙漠蜻蜓能在它身边用地震。大钢蛇不会飘，要重新判断配合。",
+      "counter": "紧盯换人后的属性，利用守住争到下一回合。 支柱合拢后两回合，特攻招式可以绕过反射壁。",
+      "line": "这里窄，只够两只并肩走。一个站稳，另一个才有地方发力。"
+    },
+    "misty-cape": {
+      "title": "海岬潮差",
+      "format": "doubles",
+      "event": "rain",
+      "team": [
+        "226",
+        "195",
+        "121",
+        "272",
+        "119",
+        "230"
+      ],
+      "plan": "巨翅飞鱼看守水面，沼王从下方打地震。雨来后换上刺龙王抢速。",
+      "counter": "先用草招对付沼王，再考虑电招；沼王仍在场时别让它免费换入。",
+      "line": "水面是我的，水底也是。你先盯住哪一边？"
+    },
+    "erika-road": {
+      "title": "树荫另一边",
+      "format": "doubles",
+      "event": "sun",
+      "team": [
+        "189",
+        "275",
+        "71",
+        "286",
+        "192",
+        "45"
+      ],
+      "plan": "毽子棉干扰，狡猾天狗击掌掩护，斗笠菇的蘑菇孢子能拆开两侧节奏。",
+      "counter": "优先处理控场手；日光束蓄力与否会随天气立即变化。",
+      "line": "风把树影吹开了。你瞧，同一片阳光，也能替你的伙伴开花。"
+    },
+    "sabrina-focus": {
+      "title": "清醒试验",
+      "format": "singles",
+      "event": "bell",
+      "team": [
+        "97",
+        "200",
+        "203",
+        "326",
+        "282",
+        "65"
+      ],
+      "plan": "引梦貘人先尝试催眠，第三声铃会叫醒双方。沙奈朵和胡地伺机冥想。",
+      "counter": "可让已经睡着的伙伴留场等铃响，醒来便有机会打断强化。",
+      "line": "听好，第三声铃会把我们一起叫醒。在那之前，你想把这一回合交给谁？"
+    },
+    "apollo": {
+      "title": "撤离倒计时",
+      "format": "singles",
+      "event": "sweep",
+      "team": [
+        "169",
+        "205",
+        "229",
+        "317",
+        "198",
+        "110"
+      ],
+      "plan": "叉字蝠先挑衅，佛烈托斯想在撤离前撒菱。黑鲁加专等火招进场。",
+      "counter": "别急着用火招追佛烈托斯。机关清菱之后，换位的代价会降低。",
+      "line": "货箱在撤，风机不会等人。你想拆的是我的前排，还是撤离路线？"
+    },
+    "athena": {
+      "title": "佯退信号",
+      "format": "singles",
+      "event": "bell",
+      "team": [
+        "53",
+        "49",
+        "275",
+        "350",
+        "215",
+        "24"
+      ],
+      "plan": "猫老大破开第一拍，摩鲁蛾让伙伴沉睡，阿柏怪靠大蛇瞪眼接力。",
+      "counter": "第三回合的铃声只解睡眠，麻痹仍在。准备好接替被麻痹的队员。",
+      "line": "听见铃就以为安全了吗？有些麻烦，醒着也甩不掉。"
+    },
+    "lambda": {
+      "title": "真假替身",
+      "format": "singles",
+      "event": "reset",
+      "team": [
+        "327",
+        "352",
+        "202",
+        "20",
+        "302",
+        "115"
+      ],
+      "plan": "晃晃斑用再来一次抓变化招，果然翁靠踩影留住对手。变隐龙会随打中它的招式改变属性。",
+      "counter": "别把最强直攻白送给反拳或镜面反射。对付变隐龙可轮换属性连续克制。",
+      "line": "再看仔细些。你打中它的那一下，就替它换好了下一种颜色。"
+    },
+    "lance_rocket": {
+      "title": "双线封锁",
+      "format": "doubles",
+      "event": "sweep",
+      "team": [
+        "168",
+        "97",
+        "197",
+        "356",
+        "354",
+        "227"
+      ],
+      "plan": "阿利多斯封住换位，引梦貘人架墙。后排盔甲鸟用吼叫拆散已经强化的阵形。",
+      "counter": "第四回合机关会同时拆双方的墙与菱。可守住等它启动。",
+      "line": "我盯着这里，他盯着你那边。你只有在风机启动时才看得清两道线。"
+    },
+    "rocket_viridian": {
+      "title": "仓库断电",
+      "format": "doubles",
+      "event": "sand",
+      "team": [
+        "53",
+        "207",
+        "31",
+        "344",
+        "323",
+        "112"
+      ],
+      "plan": "猫老大用击掌给天蝎腾出一拍。念力土偶架墙，喷火驼与钻角犀兽接地震。",
+      "counter": "留好守住，先拆免疫地面的搭档；沙暴一样会伤到对面的猫老大。",
+      "line": "仓库里第一声响，一向是拿来让人回头的。看好你的脚下。"
+    }
+  }
+}

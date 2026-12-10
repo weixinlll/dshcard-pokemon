@@ -904,5 +904,1415 @@
     "name": "MEW",
     "eggCycles": 120,
     "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 152,
+    "name": "CHIKORITA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 153,
+    "name": "BAYLEEF",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 154,
+    "name": "MEGANIUM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 155,
+    "name": "CYNDAQUIL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 156,
+    "name": "QUILAVA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 157,
+    "name": "TYPHLOSION",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 158,
+    "name": "TOTODILE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 159,
+    "name": "CROCONAW",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 160,
+    "name": "FERALIGATR",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 161,
+    "name": "SENTRET",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 162,
+    "name": "FURRET",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 163,
+    "name": "HOOTHOOT",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 164,
+    "name": "NOCTOWL",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 165,
+    "name": "LEDYBA",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 166,
+    "name": "LEDIAN",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 167,
+    "name": "SPINARAK",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 168,
+    "name": "ARIADOS",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 169,
+    "name": "CROBAT",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 170,
+    "name": "CHINCHOU",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 171,
+    "name": "LANTURN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 172,
+    "name": "PICHU",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 173,
+    "name": "CLEFFA",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 174,
+    "name": "IGGLYBUFF",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 175,
+    "name": "TOGEPI",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 176,
+    "name": "TOGETIC",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 177,
+    "name": "NATU",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 178,
+    "name": "XATU",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 179,
+    "name": "MAREEP",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 180,
+    "name": "FLAAFFY",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 181,
+    "name": "AMPHAROS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 182,
+    "name": "BELLOSSOM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 183,
+    "name": "MARILL",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 184,
+    "name": "AZUMARILL",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 185,
+    "name": "SUDOWOODO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 186,
+    "name": "POLITOED",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 187,
+    "name": "HOPPIP",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 188,
+    "name": "SKIPLOOM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 189,
+    "name": "JUMPLUFF",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 190,
+    "name": "AIPOM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 191,
+    "name": "SUNKERN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 192,
+    "name": "SUNFLORA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 193,
+    "name": "YANMA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 194,
+    "name": "WOOPER",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 195,
+    "name": "QUAGSIRE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 196,
+    "name": "ESPEON",
+    "eggCycles": 35,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 197,
+    "name": "UMBREON",
+    "eggCycles": 35,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 198,
+    "name": "MURKROW",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 199,
+    "name": "SLOWKING",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 200,
+    "name": "MISDREAVUS",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 201,
+    "name": "UNOWN",
+    "eggCycles": 40,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 202,
+    "name": "WOBBUFFET",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 203,
+    "name": "GIRAFARIG",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 204,
+    "name": "PINECO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 205,
+    "name": "FORRETRESS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 206,
+    "name": "DUNSPARCE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 207,
+    "name": "GLIGAR",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 208,
+    "name": "STEELIX",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 209,
+    "name": "SNUBBULL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 210,
+    "name": "GRANBULL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 211,
+    "name": "QWILFISH",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 212,
+    "name": "SCIZOR",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 213,
+    "name": "SHUCKLE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 214,
+    "name": "HERACROSS",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 215,
+    "name": "SNEASEL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 216,
+    "name": "TEDDIURSA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 217,
+    "name": "URSARING",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 218,
+    "name": "SLUGMA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 219,
+    "name": "MAGCARGO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 220,
+    "name": "SWINUB",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 221,
+    "name": "PILOSWINE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 222,
+    "name": "CORSOLA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 223,
+    "name": "REMORAID",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 224,
+    "name": "OCTILLERY",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 225,
+    "name": "DELIBIRD",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 226,
+    "name": "MANTINE",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 227,
+    "name": "SKARMORY",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 228,
+    "name": "HOUNDOUR",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 229,
+    "name": "HOUNDOOM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 230,
+    "name": "KINGDRA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 231,
+    "name": "PHANPY",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 232,
+    "name": "DONPHAN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 233,
+    "name": "PORYGON2",
+    "eggCycles": 20,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 234,
+    "name": "STANTLER",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 235,
+    "name": "SMEARGLE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 236,
+    "name": "TYROGUE",
+    "eggCycles": 25,
+    "genderRatio": "MON_MALE"
+  },
+  {
+    "id": 237,
+    "name": "HITMONTOP",
+    "eggCycles": 25,
+    "genderRatio": "MON_MALE"
+  },
+  {
+    "id": 238,
+    "name": "SMOOCHUM",
+    "eggCycles": 25,
+    "genderRatio": "MON_FEMALE"
+  },
+  {
+    "id": 239,
+    "name": "ELEKID",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(25)"
+  },
+  {
+    "id": 240,
+    "name": "MAGBY",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(25)"
+  },
+  {
+    "id": 241,
+    "name": "MILTANK",
+    "eggCycles": 20,
+    "genderRatio": "MON_FEMALE"
+  },
+  {
+    "id": 242,
+    "name": "BLISSEY",
+    "eggCycles": 40,
+    "genderRatio": "MON_FEMALE"
+  },
+  {
+    "id": 243,
+    "name": "RAIKOU",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 244,
+    "name": "ENTEI",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 245,
+    "name": "SUICUNE",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 246,
+    "name": "LARVITAR",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 247,
+    "name": "PUPITAR",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 248,
+    "name": "TYRANITAR",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 249,
+    "name": "LUGIA",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 250,
+    "name": "HO_OH",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 251,
+    "name": "CELEBI",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 252,
+    "name": "TREECKO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 253,
+    "name": "GROVYLE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 254,
+    "name": "SCEPTILE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 255,
+    "name": "TORCHIC",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 256,
+    "name": "COMBUSKEN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 257,
+    "name": "BLAZIKEN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 258,
+    "name": "MUDKIP",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 259,
+    "name": "MARSHTOMP",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 260,
+    "name": "SWAMPERT",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 261,
+    "name": "POOCHYENA",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 262,
+    "name": "MIGHTYENA",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 263,
+    "name": "ZIGZAGOON",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 264,
+    "name": "LINOONE",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 265,
+    "name": "WURMPLE",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 266,
+    "name": "SILCOON",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 267,
+    "name": "BEAUTIFLY",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 268,
+    "name": "CASCOON",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 269,
+    "name": "DUSTOX",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 270,
+    "name": "LOTAD",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 271,
+    "name": "LOMBRE",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 272,
+    "name": "LUDICOLO",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 273,
+    "name": "SEEDOT",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 274,
+    "name": "NUZLEAF",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 275,
+    "name": "SHIFTRY",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 276,
+    "name": "TAILLOW",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 277,
+    "name": "SWELLOW",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 278,
+    "name": "WINGULL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 279,
+    "name": "PELIPPER",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 280,
+    "name": "RALTS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 281,
+    "name": "KIRLIA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 282,
+    "name": "GARDEVOIR",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 283,
+    "name": "SURSKIT",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 284,
+    "name": "MASQUERAIN",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 285,
+    "name": "SHROOMISH",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 286,
+    "name": "BRELOOM",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 287,
+    "name": "SLAKOTH",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 288,
+    "name": "VIGOROTH",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 289,
+    "name": "SLAKING",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 290,
+    "name": "NINCADA",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 291,
+    "name": "NINJASK",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 292,
+    "name": "SHEDINJA",
+    "eggCycles": 15,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 293,
+    "name": "WHISMUR",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 294,
+    "name": "LOUDRED",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 295,
+    "name": "EXPLOUD",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 296,
+    "name": "MAKUHITA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(25)"
+  },
+  {
+    "id": 297,
+    "name": "HARIYAMA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(25)"
+  },
+  {
+    "id": 298,
+    "name": "AZURILL",
+    "eggCycles": 10,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 299,
+    "name": "NOSEPASS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 300,
+    "name": "SKITTY",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 301,
+    "name": "DELCATTY",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 302,
+    "name": "SABLEYE",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 303,
+    "name": "MAWILE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 304,
+    "name": "ARON",
+    "eggCycles": 35,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 305,
+    "name": "LAIRON",
+    "eggCycles": 35,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 306,
+    "name": "AGGRON",
+    "eggCycles": 35,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 307,
+    "name": "MEDITITE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 308,
+    "name": "MEDICHAM",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 309,
+    "name": "ELECTRIKE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 310,
+    "name": "MANECTRIC",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 311,
+    "name": "PLUSLE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 312,
+    "name": "MINUN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 313,
+    "name": "VOLBEAT",
+    "eggCycles": 15,
+    "genderRatio": "MON_MALE"
+  },
+  {
+    "id": 314,
+    "name": "ILLUMISE",
+    "eggCycles": 15,
+    "genderRatio": "MON_FEMALE"
+  },
+  {
+    "id": 315,
+    "name": "ROSELIA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 316,
+    "name": "GULPIN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 317,
+    "name": "SWALOT",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 318,
+    "name": "CARVANHA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 319,
+    "name": "SHARPEDO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 320,
+    "name": "WAILMER",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 321,
+    "name": "WAILORD",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 322,
+    "name": "NUMEL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 323,
+    "name": "CAMERUPT",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 324,
+    "name": "TORKOAL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 325,
+    "name": "SPOINK",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 326,
+    "name": "GRUMPIG",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 327,
+    "name": "SPINDA",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 328,
+    "name": "TRAPINCH",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 329,
+    "name": "VIBRAVA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 330,
+    "name": "FLYGON",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 331,
+    "name": "CACNEA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 332,
+    "name": "CACTURNE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 333,
+    "name": "SWABLU",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 334,
+    "name": "ALTARIA",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 335,
+    "name": "ZANGOOSE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 336,
+    "name": "SEVIPER",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 337,
+    "name": "LUNATONE",
+    "eggCycles": 25,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 338,
+    "name": "SOLROCK",
+    "eggCycles": 25,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 339,
+    "name": "BARBOACH",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 340,
+    "name": "WHISCASH",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 341,
+    "name": "CORPHISH",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 342,
+    "name": "CRAWDAUNT",
+    "eggCycles": 15,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 343,
+    "name": "BALTOY",
+    "eggCycles": 20,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 344,
+    "name": "CLAYDOL",
+    "eggCycles": 20,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 345,
+    "name": "LILEEP",
+    "eggCycles": 30,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 346,
+    "name": "CRADILY",
+    "eggCycles": 30,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 347,
+    "name": "ANORITH",
+    "eggCycles": 30,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 348,
+    "name": "ARMALDO",
+    "eggCycles": 30,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 349,
+    "name": "FEEBAS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 350,
+    "name": "MILOTIC",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 351,
+    "name": "CASTFORM",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 352,
+    "name": "KECLEON",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 353,
+    "name": "SHUPPET",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 354,
+    "name": "BANETTE",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 355,
+    "name": "DUSKULL",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 356,
+    "name": "DUSCLOPS",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 357,
+    "name": "TROPIUS",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 358,
+    "name": "CHIMECHO",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 359,
+    "name": "ABSOL",
+    "eggCycles": 25,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 360,
+    "name": "WYNAUT",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 361,
+    "name": "SNORUNT",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 362,
+    "name": "GLALIE",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 363,
+    "name": "SPHEAL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 364,
+    "name": "SEALEO",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 365,
+    "name": "WALREIN",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 366,
+    "name": "CLAMPERL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 367,
+    "name": "HUNTAIL",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 368,
+    "name": "GOREBYSS",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 369,
+    "name": "RELICANTH",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(12.5)"
+  },
+  {
+    "id": 370,
+    "name": "LUVDISC",
+    "eggCycles": 20,
+    "genderRatio": "PERCENT_FEMALE(75)"
+  },
+  {
+    "id": 371,
+    "name": "BAGON",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 372,
+    "name": "SHELGON",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 373,
+    "name": "SALAMENCE",
+    "eggCycles": 40,
+    "genderRatio": "PERCENT_FEMALE(50)"
+  },
+  {
+    "id": 374,
+    "name": "BELDUM",
+    "eggCycles": 40,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 375,
+    "name": "METANG",
+    "eggCycles": 40,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 376,
+    "name": "METAGROSS",
+    "eggCycles": 40,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 377,
+    "name": "REGIROCK",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 378,
+    "name": "REGICE",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 379,
+    "name": "REGISTEEL",
+    "eggCycles": 80,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 380,
+    "name": "LATIAS",
+    "eggCycles": 120,
+    "genderRatio": "MON_FEMALE"
+  },
+  {
+    "id": 381,
+    "name": "LATIOS",
+    "eggCycles": 120,
+    "genderRatio": "MON_MALE"
+  },
+  {
+    "id": 382,
+    "name": "KYOGRE",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 383,
+    "name": "GROUDON",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 384,
+    "name": "RAYQUAZA",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 385,
+    "name": "JIRACHI",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
+  },
+  {
+    "id": 386,
+    "name": "DEOXYS",
+    "eggCycles": 120,
+    "genderRatio": "MON_GENDERLESS"
   }
 ]

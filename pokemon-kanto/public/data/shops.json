@@ -1,13 +1,596 @@
 {
-  "pallet": {"title":"真新镇补给站", "items":[{"id":"potion"},{"id":"pokeball"},{"id":"antidote"}]},
-  "viridian": {"title":"常青市友好商店", "items":[{"id":"potion"},{"id":"pokeball"},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"}]},
-  "pewter": {"title":"尼比市友好商店", "items":[{"id":"potion"},{"id":"pokeball"},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"}]},
-  "cerulean": {"title":"华蓝市友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":1},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"}]},
-  "vermilion": {"title":"枯叶市友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":2},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"}]},
-  "lavender": {"title":"紫苑镇友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":2},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"}]},
-  "celadon": {"title":"玉虹百货", "items":[{"id":"potion"},{"id":"superpotion","badges":2},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"ultraball","badges":6},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"},{"id":"fullheal","badges":4},{"id":"revive","badges":3},{"id":"firestone","badges":3},{"id":"waterstone","badges":3},{"id":"leafstone","badges":3},{"id":"thunderstone","badges":3},{"id":"moonstone","badges":3},{"id":"oranberry","badges":3},{"id":"sitrusberry","badges":4},{"id":"lumberry","badges":4},{"id":"leftovers","badges":6},{"id":"quickclaw","badges":3},{"id":"charcoal","badges":3},{"id":"mysticwater","badges":3},{"id":"miracleseed","badges":3}]},
-  "saffron": {"title":"金黄市友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":3},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"ultraball","badges":6},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"},{"id":"fullheal","badges":4},{"id":"revive","badges":3}]},
-  "fuchsia": {"title":"浅红市友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":3},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"ultraball","badges":6},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"},{"id":"fullheal","badges":4},{"id":"revive","badges":3},{"id":"oranberry","badges":3},{"id":"sitrusberry","badges":4}]},
-  "cinnabar": {"title":"红莲岛友好商店", "items":[{"id":"potion"},{"id":"superpotion","badges":4},{"id":"pokeball"},{"id":"greatball","badges":2},{"id":"ultraball","badges":6},{"id":"antidote"},{"id":"paralyzeheal"},{"id":"awakening"},{"id":"burnheal"},{"id":"iceheal"},{"id":"fullheal","badges":4},{"id":"revive","badges":3},{"id":"oranberry","badges":3},{"id":"sitrusberry","badges":4},{"id":"lumberry","badges":4}]},
-  "indigo": {"title":"石英高原补给商店", "items":[{"id":"superpotion","badges":2},{"id":"greatball","badges":2},{"id":"ultraball","badges":6},{"id":"fullheal","badges":4},{"id":"revive","badges":3},{"id":"sitrusberry","badges":4},{"id":"lumberry","badges":4},{"id":"leftovers","badges":6}]}
+  "pallet": {
+    "title": "真新镇补给站",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "antidote"
+      }
+    ]
+  },
+  "viridian": {
+    "title": "常青市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      }
+    ]
+  },
+  "pewter": {
+    "title": "尼比市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      }
+    ]
+  },
+  "cerulean": {
+    "title": "华蓝市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 1
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      }
+    ]
+  },
+  "vermilion": {
+    "title": "枯叶市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 2
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      }
+    ]
+  },
+  "lavender": {
+    "title": "紫苑镇友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 2
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      }
+    ]
+  },
+  "celadon": {
+    "title": "玉虹百货",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 2
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "ultraball",
+        "badges": 6
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      },
+      {
+        "id": "fullheal",
+        "badges": 4
+      },
+      {
+        "id": "revive",
+        "badges": 3
+      },
+      {
+        "id": "firestone",
+        "badges": 3
+      },
+      {
+        "id": "waterstone",
+        "badges": 3
+      },
+      {
+        "id": "leafstone",
+        "badges": 3
+      },
+      {
+        "id": "thunderstone",
+        "badges": 3
+      },
+      {
+        "id": "moonstone",
+        "badges": 3
+      },
+      {
+        "id": "oranberry",
+        "badges": 3
+      },
+      {
+        "id": "sitrusberry",
+        "badges": 4
+      },
+      {
+        "id": "lumberry",
+        "badges": 4
+      },
+      {
+        "id": "leftovers",
+        "badges": 6
+      },
+      {
+        "id": "quickclaw",
+        "badges": 3
+      },
+      {
+        "id": "charcoal",
+        "badges": 3
+      },
+      {
+        "id": "mysticwater",
+        "badges": 3
+      },
+      {
+        "id": "miracleseed",
+        "badges": 3
+      },
+      {
+        "id": "minthardy",
+        "badges": 8
+      },
+      {
+        "id": "mintlonely",
+        "badges": 8
+      },
+      {
+        "id": "mintbrave",
+        "badges": 8
+      },
+      {
+        "id": "mintadamant",
+        "badges": 8
+      },
+      {
+        "id": "mintnaughty",
+        "badges": 8
+      },
+      {
+        "id": "mintbold",
+        "badges": 8
+      },
+      {
+        "id": "mintdocile",
+        "badges": 8
+      },
+      {
+        "id": "mintrelaxed",
+        "badges": 8
+      },
+      {
+        "id": "mintimpish",
+        "badges": 8
+      },
+      {
+        "id": "mintlax",
+        "badges": 8
+      },
+      {
+        "id": "minttimid",
+        "badges": 8
+      },
+      {
+        "id": "minthasty",
+        "badges": 8
+      },
+      {
+        "id": "mintserious",
+        "badges": 8
+      },
+      {
+        "id": "mintjolly",
+        "badges": 8
+      },
+      {
+        "id": "mintnaive",
+        "badges": 8
+      },
+      {
+        "id": "mintmodest",
+        "badges": 8
+      },
+      {
+        "id": "mintmild",
+        "badges": 8
+      },
+      {
+        "id": "mintquiet",
+        "badges": 8
+      },
+      {
+        "id": "mintbashful",
+        "badges": 8
+      },
+      {
+        "id": "mintrash",
+        "badges": 8
+      },
+      {
+        "id": "mintcalm",
+        "badges": 8
+      },
+      {
+        "id": "mintgentle",
+        "badges": 8
+      },
+      {
+        "id": "mintsassy",
+        "badges": 8
+      },
+      {
+        "id": "mintcareful",
+        "badges": 8
+      },
+      {
+        "id": "mintquirky",
+        "badges": 8
+      },
+      {
+        "id": "traininghp",
+        "badges": 4
+      },
+      {
+        "id": "resetevhp",
+        "badges": 4
+      },
+      {
+        "id": "trainingatk",
+        "badges": 4
+      },
+      {
+        "id": "resetevatk",
+        "badges": 4
+      },
+      {
+        "id": "trainingdef",
+        "badges": 4
+      },
+      {
+        "id": "resetevdef",
+        "badges": 4
+      },
+      {
+        "id": "trainingspa",
+        "badges": 4
+      },
+      {
+        "id": "resetevspa",
+        "badges": 4
+      },
+      {
+        "id": "trainingspd",
+        "badges": 4
+      },
+      {
+        "id": "resetevspd",
+        "badges": 4
+      },
+      {
+        "id": "trainingspe",
+        "badges": 4
+      },
+      {
+        "id": "resetevspe",
+        "badges": 4
+      }
+    ]
+  },
+  "saffron": {
+    "title": "金黄市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 3
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "ultraball",
+        "badges": 6
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      },
+      {
+        "id": "fullheal",
+        "badges": 4
+      },
+      {
+        "id": "revive",
+        "badges": 3
+      }
+    ]
+  },
+  "fuchsia": {
+    "title": "浅红市友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 3
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "ultraball",
+        "badges": 6
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      },
+      {
+        "id": "fullheal",
+        "badges": 4
+      },
+      {
+        "id": "revive",
+        "badges": 3
+      },
+      {
+        "id": "oranberry",
+        "badges": 3
+      },
+      {
+        "id": "sitrusberry",
+        "badges": 4
+      }
+    ]
+  },
+  "cinnabar": {
+    "title": "红莲岛友好商店",
+    "items": [
+      {
+        "id": "potion"
+      },
+      {
+        "id": "superpotion",
+        "badges": 4
+      },
+      {
+        "id": "pokeball"
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "ultraball",
+        "badges": 6
+      },
+      {
+        "id": "antidote"
+      },
+      {
+        "id": "paralyzeheal"
+      },
+      {
+        "id": "awakening"
+      },
+      {
+        "id": "burnheal"
+      },
+      {
+        "id": "iceheal"
+      },
+      {
+        "id": "fullheal",
+        "badges": 4
+      },
+      {
+        "id": "revive",
+        "badges": 3
+      },
+      {
+        "id": "oranberry",
+        "badges": 3
+      },
+      {
+        "id": "sitrusberry",
+        "badges": 4
+      },
+      {
+        "id": "lumberry",
+        "badges": 4
+      }
+    ]
+  },
+  "indigo": {
+    "title": "石英高原补给商店",
+    "items": [
+      {
+        "id": "superpotion",
+        "badges": 2
+      },
+      {
+        "id": "greatball",
+        "badges": 2
+      },
+      {
+        "id": "ultraball",
+        "badges": 6
+      },
+      {
+        "id": "fullheal",
+        "badges": 4
+      },
+      {
+        "id": "revive",
+        "badges": 3
+      },
+      {
+        "id": "sitrusberry",
+        "badges": 4
+      },
+      {
+        "id": "lumberry",
+        "badges": 4
+      },
+      {
+        "id": "leftovers",
+        "badges": 6
+      }
+    ]
+  }
 }

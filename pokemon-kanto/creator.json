@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "routes": {
+    "starter": {
+      "label": "御三家路线",
+      "available": true,
+      "description": "选一位意向伙伴，之后在舞台确认你们的初遇。"
+    },
+    "travel": {
+      "label": "先旅行路线",
+      "available": true,
+      "description": "独自在真新镇开场。等你准备出镇时，再到研究所找第一位伙伴。",
+      "blockedBy": ""
+    },
+    "special": {
+      "label": "特别邂逅路线",
+      "available": true,
+      "description": "在研究所之外结识一位伙伴，带着它从真新镇开始旅程。",
+      "partners": [
+        {"id": 25, "name": "皮卡丘"},
+        {"id": 133, "name": "伊布"},
+        {"id": 58, "name": "卡蒂狗"},
+        {"id": 54, "name": "可达鸭"},
+        {"id": 280, "name": "拉鲁拉丝"}
+      ]
+    }
+  }
+}

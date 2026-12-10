@@ -14,7 +14,8 @@ The cartridge item table is the availability boundary. Gen II items removed befo
 
 - Pokémon Showdown vendored Gen III data and simulator handlers: `vendor/showdown/data/mods/gen3/items.js` and the base item data used by the vendored Dex (version 0.11.11). The source tables are maintained under the Pokémon Showdown MIT license; see `vendor/showdown/LICENSE`.
 - FRLG wild-held item species table: `public/data/frlg-held-items.json`, sourced from pret/pokefirered at pinned commit `ce6406d8c2eaf46d543c8a2606de0c3cb1951982`. This controls wild item drops only; it is not a claim that every supported held item drops in Kanto.
-- Kanto species remain limited to National Pokédex 001–151. Items whose only battle benefit applies to non-Kanto species are still catalogued for native Gen III compatibility but cannot produce that benefit in this Kanto roster.
+- The registered roster covers National Pokédex 001–386. Species-specific held effects now include Soul Dew for Latias/Latios and Deep Sea Tooth/Scale for Clamperl. Their battle effects are tested; availability still follows the existing encounter and event routes. Dragon Scale and Up-Grade are catalogued, but their link-trade evolution flow is not implemented.
+- Six evolution stones use the pinned FRLG evolution table. Sun Stone can evolve Gloom or Sunkern after the actual world has unlocked the National Pokédex. A refused evolution preserves the stone. Incense-dependent breeding uses Sea Incense for Azurill and Lax Incense for Wynaut; these are not held battle bonuses for the baby species.
 
 
 ## FRLG bag use

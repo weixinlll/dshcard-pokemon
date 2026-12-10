@@ -21,7 +21,23 @@ __export(moves_exports, {
   Moves: () => Moves
 });
 module.exports = __toCommonJS(moves_exports);
+const frlgEnvironment = require('../../../../../battle-environment.cjs');
+const { Moves: baseMoves } = require('../../moves.js');
 const Moves = {
+  camouflage: {
+    inherit: true,
+    onHit(target) {
+      const type = frlgEnvironment.types[this.field.frlgTerrain ?? 8];
+      if (target.hasType(type) || !target.setType(type)) return false;
+      this.add('-start', target, 'typechange', type);
+    }
+  },
+  secretpower: {
+    inherit: true,
+    onModifyMove(move) {
+      move.secondaries = [{chance:30,...structuredClone(frlgEnvironment.secondaries[this.field.frlgTerrain ?? 8])}];
+    }
+  },
   absorb: {
     inherit: true,
     pp: 20
@@ -53,7 +69,7 @@ const Moves = {
       pokemon.addVolatile("beatup");
       move.type = "???";
       move.category = "Special";
-      move.allies = pokemon.side.pokemon.filter((ally) => !ally.fainted && !ally.status);
+      move.allies = pokemon.side.pokemon.filter((ally) => ally.hp > 0 && !ally.status);
       move.multihit = move.allies.length;
     },
     condition: {
@@ -64,7 +80,10 @@ const Moves = {
           this.add("-activate", pokemon, "move: Beat Up", "[of] " + move.allies[0].name);
         }
         this.event.modifier = 1;
-        return this.dex.species.get(move.allies.shift().set.species).baseStats.atk;
+        const ally = move.allies.shift();
+        move.frlgBeatUpLevel = ally.level;
+        move.frlgBeatUpAttack = this.dex.species.get(ally.set.species).baseStats.atk;
+        return move.frlgBeatUpAttack;
       },
       onFoeModifySpDPriority: -101,
       onFoeModifySpD(def, pokemon) {
@@ -158,26 +177,21 @@ const Moves = {
   },
   conversion2: {
     inherit: true,
-    onHit(target, source) {
-      if (!target.lastMoveUsed) {
-        return false;
-      }
-      const possibleTypes = [];
-      const lastMoveUsed = target.lastMoveUsed;
-      const attackType = lastMoveUsed.id === "struggle" ? "Normal" : lastMoveUsed.type;
-      for (const typeName of this.dex.types.names()) {
-        const typeCheck = this.dex.types.get(typeName).damageTaken[attackType];
-        if (typeCheck === 2 || typeCheck === 3) {
-          possibleTypes.push(typeName);
-        }
-      }
-      if (!possibleTypes.length) {
-        return false;
-      }
+    onHit(pokemon) {
+      const last = pokemon.frlgLastLanded;
+      if (!last) return false;
+      const attacker = this.getAtSlot(last.sourceSlot);
+      if (attacker?.volatiles.twoturnmove?.move === last.move) return false;
+      const possibleTypes = this.dex.types.names().filter(typeName => {
+        const typeCheck = this.dex.types.get(typeName).damageTaken[last.type];
+        return !pokemon.hasType(typeName) && (typeCheck === 2 || typeCheck === 3);
+      });
+      if (!possibleTypes.length) return false;
       const randomType = this.sample(possibleTypes);
-      if (!source.setType(randomType)) return false;
-      this.add("-start", source, "typechange", randomType);
-    }
+      if (!pokemon.setType(randomType)) return false;
+      this.add("-start", pokemon, "typechange", randomType);
+    },
+    target: "self"
   },
   counter: {
     inherit: true,
@@ -200,7 +214,11 @@ const Moves = {
   },
   covet: {
     inherit: true,
-    flags: { protect: 1, mirror: 1, noassist: 1 }
+    flags: { protect: 1, mirror: 1, noassist: 1 },
+    onAfterHit(target, source, move) {
+      if (this.frlgSinglePlayer && source.side.id === "p2") return;
+      return baseMoves.covet.onAfterHit.call(this, target, source, move);
+    }
   },
   crunch: {
     inherit: true,
@@ -277,6 +295,20 @@ const Moves = {
       }
     }
   },
+  endure: {
+    inherit: true,
+    priority: 3,
+    condition: {
+      inherit: true,
+      onDamage(damage, target, source, effect) {
+        if (effect?.effectType === "Move" && damage >= target.hp) {
+          this.add("-activate", target, "move: Endure");
+          effect.frlgEndured = true;
+          return target.hp - 1;
+        }
+      }
+    }
+  },
   extrasensory: {
     inherit: true,
     flags: { protect: 1, mirror: 1, metronome: 1, minimize: 1 }
@@ -344,8 +376,28 @@ const Moves = {
   },
   furycutter: {
     inherit: true,
-    onHit(target, source) {
+    basePowerCallback(pokemon, target, move) {
+      const chain = pokemon.volatiles.furycutter;
+      const hits = chain?.frlgHits ?? (chain?.multiplier ? 1 + Math.log2(chain.multiplier) : 0);
+      return move.basePower * 2 ** Math.min(4, hits);
+    },
+    onHit: undefined,
+    onAfterMoveSecondarySelf(source) {
       source.addVolatile("furycutter");
+    },
+    onMoveFail(target, source) {
+      source.removeVolatile("furycutter");
+    },
+    condition: {
+      duration: 2,
+      onStart() {
+        this.effectState.frlgHits = 1;
+      },
+      onRestart() {
+        const hits = this.effectState.frlgHits ?? (this.effectState.multiplier ? 1 + Math.log2(this.effectState.multiplier) : 0);
+        this.effectState.frlgHits = Math.min(5, hits + 1);
+        this.effectState.duration = 2;
+      }
     }
   },
   gigadrain: {
@@ -363,6 +415,13 @@ const Moves = {
       for (const pokemon of this.getAllActive()) {
         pokemon.clearBoosts();
       }
+    }
+  },
+  helpinghand: {
+    inherit: true,
+    condition: {
+      inherit: true,
+      onBasePower: void 0
     }
   },
   hiddenpower: {
@@ -449,43 +508,51 @@ const Moves = {
     onTryHit: void 0,
     // no inherit
     onHit(pokemon) {
-      const noMirror = [
-        "assist",
-        "curse",
-        "doomdesire",
-        "focuspunch",
-        "futuresight",
-        "magiccoat",
-        "metronome",
-        "mimic",
-        "mirrormove",
-        "naturepower",
-        "psychup",
-        "roleplay",
-        "sketch",
-        "sleeptalk",
-        "spikes",
-        "spitup",
-        "taunt",
-        "teeterdance",
-        "transform"
-      ];
-      const lastAttackedBy = pokemon.getLastAttackedBy();
-      if (!lastAttackedBy?.source.lastMove || !lastAttackedBy.move) {
-        return false;
-      }
-      if (noMirror.includes(lastAttackedBy.move) || !lastAttackedBy.source.hasMove(lastAttackedBy.move)) {
-        return false;
-      }
-      this.actions.useMove(lastAttackedBy.move, pokemon);
+      const move = pokemon.getFrlgMirrorMove();
+      if (!move) return false;
+      this.actions.useMove(move, pokemon);
     },
     target: "self"
   },
+  payday: {
+    inherit: true,
+    onHit(target, source) {
+      this.add("-fieldactivate", "move: Pay Day");
+      if (this.frlgSinglePlayer && source.side.id === "p1") {
+        const previous = Number.isSafeInteger(this.frlgPayDayMoney) && this.frlgPayDayMoney >= 0 ? this.frlgPayDayMoney : 0;
+        this.frlgPayDayMoney = Math.min(65535, previous + 5 * source.level);
+      }
+    }
+  },
+  reflect: {
+    inherit: true,
+    condition: {
+      inherit: true,
+      onAnyModifyDamagePhase1(damage, source, target, move) {
+        if (target !== source && this.effectState.target.hasAlly(target) && this.getCategory(move) === "Physical" &&
+            !target.getMoveHitData(move).crit && !move.infiltrates) {
+          return target.alliesAndSelf().length > 1 ? 2 * Math.floor(damage / 3) : Math.floor(damage / 2);
+        }
+      }
+    }
+  },
+  lightscreen: {
+    inherit: true,
+    condition: {
+      inherit: true,
+      onAnyModifyDamagePhase1(damage, source, target, move) {
+        if (target !== source && this.effectState.target.hasAlly(target) && this.getCategory(move) === "Special" &&
+            !target.getMoveHitData(move).crit && !move.infiltrates) {
+          return target.alliesAndSelf().length > 1 ? 2 * Math.floor(damage / 3) : Math.floor(damage / 2);
+        }
+      }
+    }
+  },
   naturepower: {
     inherit: true,
-    accuracy: 95,
+    accuracy: true,
     onHit(target) {
-      this.actions.useMove("swift", target);
+      this.actions.useMove(frlgEnvironment.natureMoves[this.field.frlgTerrain ?? 8], target);
     }
   },
   needlearm: {
@@ -538,6 +605,22 @@ const Moves = {
         source.moveUsed(move, pokemon.position);
         if (this.actions.useMove(move, source, { target: pokemon }) && source.getItem().isChoice) {
           source.addVolatile("choicelock");
+        }
+      }
+    }
+  },
+  rage: {
+    inherit: true,
+    condition: {
+      inherit: true,
+      onRestart() {},
+      onBeforeMove: void 0,
+      onBeforeTurn(pokemon) {
+        if (this.queue.willMove(pokemon)?.move.id !== "rage") pokemon.removeVolatile("rage");
+      },
+      onHit(target, source, move) {
+        if (target.hp && !source.isAlly(target) && this.dex.moves.get(move.id).basePower) {
+          this.boost({atk: 1});
         }
       }
     }
@@ -610,6 +693,14 @@ const Moves = {
       return false;
     }
   },
+  spitup: {
+    inherit: true,
+    basePower: 100,
+    basePowerCallback: void 0,
+    willCrit: false,
+    // FRLG consumes the stockpile only after accuracy, including Protect.
+    onAfterMove: void 0
+  },
   stockpile: {
     inherit: true,
     pp: 10,
@@ -637,6 +728,39 @@ const Moves = {
     recoil: [1, 4],
     struggleRecoil: false
   },
+  substitute: {
+    inherit: true,
+    condition: {
+      inherit: true,
+      onTryPrimaryHit(target, source, move) {
+        if (target === source || move.flags["bypasssub"]) return;
+        let damage = this.actions.getDamage(source, target, move);
+        if (!damage && damage !== 0) {
+          this.add("-fail", source);
+          this.attrLastMove("[still]");
+          return null;
+        }
+        damage = Math.min(damage, target.volatiles["substitute"].hp);
+        target.volatiles["substitute"].hp -= damage;
+        source.lastDamage = damage;
+        if (target.volatiles["substitute"].hp <= 0) {
+          target.removeVolatile("substitute");
+          target.addVolatile("substitutebroken");
+          if (target.volatiles["substitutebroken"]) target.volatiles["substitutebroken"].move = move.id;
+        } else {
+          this.add("-activate", target, "Substitute", "[damage]");
+        }
+        if (move.ohko) this.add("-ohko");
+        if (damage) this.actions.applyRecoilDamage(damage, move, source);
+        if (move.drain) {
+          // Cmd_negativedamage uses integer division, with a minimum of 1 HP.
+          this.heal(Math.max(1, Math.floor(damage * move.drain[0] / move.drain[1])), source, target, "drain");
+        }
+        this.runEvent("AfterSubDamage", target, source, move, damage);
+        return this.HIT_SUBSTITUTE;
+      }
+    }
+  },
   surf: {
     inherit: true,
     target: "allAdjacentFoes"
@@ -659,6 +783,13 @@ const Moves = {
   teeterdance: {
     inherit: true,
     flags: { protect: 1, metronome: 1 }
+  },
+  thief: {
+    inherit: true,
+    onAfterHit(target, source, move) {
+      if (this.frlgSinglePlayer && source.side.id === "p2") return;
+      return baseMoves.thief.onAfterHit.call(this, target, source, move);
+    }
   },
   tickle: {
     inherit: true,

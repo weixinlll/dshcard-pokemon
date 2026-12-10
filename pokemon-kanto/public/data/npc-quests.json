@@ -1,22 +1,502 @@
 [
-  {"id":"oak-field-notes","location":"pallet","npcId":"oak","npcName":"大木博士","title":"补全野外观察记录","description":"请在旅途中观察并收服三只野生宝可梦，补充大木博士的野外记录。","objective":{"kind":"caught","target":3},"reward":{"coins":1400,"souvenir":{"id":"oak-field-notes","name":"大木博士的野外观察纪念章"}},"rewardPreview":"1400元与野外观察纪念章（纪念品）"},
-  {"id":"oak-route1-survey","location":"pallet","npcId":"oak","npcName":"大木博士","title":"记录1号道路","description":"沿1号道路走一趟，记录常见宝可梦的栖息环境。","objective":{"kind":"visit","node":"route1","target":1},"reward":{"coins":1000,"items":{"potion":1}},"rewardPreview":"1000元与伤药×1"},
-  {"id":"viridian-poison-study","location":"viridian","npcId":"nurse_joy","npcName":"乔伊小姐","title":"森林状态观察","description":"收服一只毒属性的野生宝可梦，协助中心整理状态照护资料。","objective":{"kind":"catch-type","type":"Poison","target":1},"reward":{"coins":1300,"items":{"antidote":2}},"rewardPreview":"1300元与解毒药×2"},
-  {"id":"viridian-ball-delivery","location":"viridian","npcId":"gentleman","npcName":"绅士","title":"补给精灵球","description":"购买并交付两颗精灵球，送给准备出发的年轻训练家。","objective":{"kind":"deliver","item":"pokeball","target":2},"reward":{"coins":1600,"souvenir":{"id":"viridian-supply-tag","name":"常青市补给标签"}},"rewardPreview":"1600元与补给标签（纪念品）"},
-  {"id":"pewter-rock-specimen","location":"pewter","npcId":"brock","npcName":"小刚","title":"岩石标本记录","description":"收服一只岩石属性的野生宝可梦，完善道馆的观察笔记。","objective":{"kind":"catch-type","type":"Rock","target":1},"reward":{"coins":1600,"items":{"superpotion":1}},"rewardPreview":"1600元与好伤药×1"},
-  {"id":"pewter-mt-moon-map","location":"pewter","npcId":"hiker","npcName":"登山男","title":"月见山路线勘察","description":"亲自探访月见山，确认洞窟通道状况。","objective":{"kind":"visit","node":"mt-moon","target":1},"reward":{"coins":1500,"souvenir":{"id":"mt-moon-map","name":"月见山手绘路线纪念图"}},"rewardPreview":"1500元与路线纪念图（纪念品）"},
-  {"id":"cerulean-water-study","location":"cerulean","npcId":"misty","npcName":"小霞","title":"水边伙伴观察","description":"收服一只水属性的野生宝可梦，记录它适应水道的习性。","objective":{"kind":"catch-type","type":"Water","target":1},"reward":{"coins":2000,"items":{"greatball":1}},"rewardPreview":"2000元与超级球×1"},
-  {"id":"cerulean-visit-route24","location":"cerulean","npcId":"lass","npcName":"迷你裙","title":"北侧道路散步","description":"沿24号道路走到北端，看看这段路上的训练家是否需要帮助。","objective":{"kind":"visit","node":"route24","target":1},"reward":{"coins":1800,"souvenir":{"id":"route24-ribbon","name":"24号道路纪念缎带"}},"rewardPreview":"1800元与道路纪念缎带（纪念品）"},
-  {"id":"vermilion-camp","location":"vermilion","npcId":"sailor","npcName":"水手","title":"港口露营故事","description":"在野外和伙伴露营一次，回来分享旅途中的见闻。","objective":{"kind":"camp","target":1},"reward":{"coins":2300,"items":{"paralyzeheal":1}},"rewardPreview":"2300元与解麻药×1"},
-  {"id":"vermilion-diglett","location":"vermilion","npcId":"hiker","npcName":"登山男","title":"地鼠洞探访","description":"探访地鼠洞，确认通往北侧的道路仍然畅通。","objective":{"kind":"visit","node":"diglett-cave","target":1},"reward":{"coins":2200,"souvenir":{"id":"diglett-cave-map","name":"地鼠洞手绘路线图"}},"rewardPreview":"2200元与手绘路线图（纪念品）"},
-  {"id":"lavender-care","location":"lavender","npcId":"nurse_joy","npcName":"乔伊小姐","title":"旅途照护记录","description":"在旅途中认真照料一位伙伴一次，记录它的状态变化。","objective":{"kind":"care","target":1},"reward":{"coins":2700,"items":{"fullheal":1}},"rewardPreview":"2700元与万灵药×1"},
-  {"id":"lavender-dex","location":"lavender","npcId":"scientist","npcName":"研究员","title":"扩充图鉴样本","description":"比接取时多收服两种不同的野生宝可梦。","objective":{"kind":"dex","target":2},"reward":{"coins":3200,"souvenir":{"id":"lavender-observer-pin","name":"紫苑观察员徽章"}},"rewardPreview":"3200元与观察员徽章（纪念品）"},
-  {"id":"celadon-grass-study","location":"celadon","npcId":"erika","npcName":"莉佳","title":"玉虹庭园观察","description":"收服一只草属性野生宝可梦，观察它与城市绿地的联系。","objective":{"kind":"catch-type","type":"Grass","target":1},"reward":{"coins":2900,"items":{"leafstone":1}},"rewardPreview":"2900元与叶之石×1"},
-  {"id":"celadon-stone-delivery","location":"celadon","npcId":"gentleman","npcName":"绅士","title":"进化石安全送达","description":"从玉虹百货购买一枚火之石并交付给收藏家。","objective":{"kind":"deliver","item":"firestone","target":1},"reward":{"coins":3400,"souvenir":{"id":"celadon-department-token","name":"玉虹百货纪念代币"}},"rewardPreview":"3400元与百货纪念代币（纪念品）"},
-  {"id":"fuchsia-safari","location":"fuchsia","npcId":"koga","npcName":"阿桔","title":"狩猎地带巡查","description":"进入狩猎地带，留意野生宝可梦的活动区域。","objective":{"kind":"visit","node":"safari","target":1},"reward":{"coins":3200,"items":{"ultraball":1}},"rewardPreview":"3200元与高级球×1"},
-  {"id":"fuchsia-catch-three","location":"fuchsia","npcId":"swimmer_f","npcName":"游泳者（女）","title":"收集三种新伙伴记录","description":"比接取时多收服三种不同的野生宝可梦。","objective":{"kind":"dex","target":3},"reward":{"coins":4100,"souvenir":{"id":"fuchsia-field-badge","name":"浅红野外调查纪念章"}},"rewardPreview":"4100元与野外调查纪念章（纪念品）"},
-  {"id":"saffron-bond","location":"saffron","npcId":"sabrina","npcName":"娜姿","title":"默契练习","description":"和一位伙伴建立更深的信任；这段经历会记在共同记忆里。","objective":{"kind":"bond","target":3},"reward":{"coins":3500,"items":{"sitrusberry":1}},"rewardPreview":"3500元与文柚果×1"},
-  {"id":"saffron-badge","location":"saffron","npcId":"scientist","npcName":"研究员","title":"关都徽章巡礼","description":"累计获得两枚道馆徽章，已有的徽章也计入巡礼记录。","objective":{"kind":"badges","target":2},"reward":{"coins":5200,"souvenir":{"id":"kanto-badge-case","name":"关都徽章巡礼纪念册"}},"rewardPreview":"5200元与巡礼纪念册（纪念品）"},
-  {"id":"cinnabar-fire","location":"cinnabar","npcId":"blaine","npcName":"夏伯","title":"火山环境观察","description":"收服一只火属性野生宝可梦，记录它对炎热环境的适应。","objective":{"kind":"catch-type","type":"Fire","target":1},"reward":{"coins":4000,"items":{"burnheal":2}},"rewardPreview":"4000元与灼伤药×2"},
-  {"id":"indigo-champion","location":"indigo","npcId":"lorelei","npcName":"科拿","title":"联盟挑战记录","description":"完成关都联盟挑战并战胜冠军，留下正式的旅程记录。","objective":{"kind":"league","target":5},"reward":{"coins":7500,"souvenir":{"id":"kanto-league-banner","name":"关都联盟完赛纪念旗"}},"rewardPreview":"7500元与联盟完赛纪念旗（纪念品）"}
+  {
+    "id": "oak-field-notes",
+    "location": "pallet",
+    "npcId": "oak",
+    "npcName": "大木博士",
+    "title": "把新伙伴介绍给博士",
+    "description": "背包里已经多了三份相遇的记录。大木博士把观察册往灯边推了推：“回来时，把你想亲手介绍给我的那一位也带来。图鉴记名字，我想听听你们一路遇见了什么。”收服三只伙伴后，回研究所见他。",
+    "objective": {
+      "kind": "caught",
+      "target": 3,
+      "scope": "career"
+    },
+    "reward": {
+      "coins": 1400,
+      "items": {
+        "silkscarf": 1,
+        "trainingvoucher10": 1
+      }
+    },
+    "rewardPreview": "1400元、丝绸围巾×1、训练券+10×1",
+    "flowVersion": 2,
+    "fieldScene": "oak-first-partner",
+    "fieldCompletion": true
+  },
+  {
+    "id": "oak-route1-survey",
+    "location": "route1",
+    "npcId": "oak",
+    "npcName": "大木博士",
+    "title": "先帮眼前这个人",
+    "description": "1号道路的临时路牌歪在泥里，一位新手抱着空球盒来回踱步，球滚进草边，连回程方向也拿不准。大木博士看了一眼路牌，又看向那人：“先替他找回球吧。路可以再认，眼前的人等不了。”完成场景，帮他找回球并核对路牌。",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1000,
+      "items": {
+        "pokeball": 3
+      }
+    },
+    "rewardPreview": "1000元、精灵球×3",
+    "flowVersion": 3,
+    "fieldScene": "oak-route1-return-arrow",
+    "fieldCompletion": true
+  },
+  {
+    "id": "viridian-poison-study",
+    "location": "viridian",
+    "npcId": "nurse_joy",
+    "npcName": "乔伊小姐",
+    "title": "等呼吸慢下来",
+    "description": "乔伊小姐把精神不好的伙伴安置在台边，解毒用品和状态说明摊了一桌。她压住药瓶，先让你贴近观察：“用药之前，替我看看它每一次呼吸是轻了，还是更沉了。”完成场景，陪她确认状态变化。",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1300,
+      "items": {
+        "antidote": 2,
+        "poisonbarb": 1
+      }
+    },
+    "rewardPreview": "1300元、解毒药×2、毒针×1",
+    "flowVersion": 3,
+    "fieldScene": "journey-viridian-poison-study",
+    "fieldCompletion": true
+  },
+  {
+    "id": "viridian-ball-delivery",
+    "location": "viridian",
+    "npcId": "gentleman",
+    "npcName": "绅士",
+    "title": "装进盒子的三颗球",
+    "description": "年轻的训练家把空球盒抱在胸前，拇指反复摩挲盒盖。他认真数完路上的补给，仍抬头问你：“能替我装好三颗球吗？还有，这条路哪里最容易遇见伙伴？”交付三颗精灵球，也听他讲最想遇见谁。",
+    "objective": {
+      "kind": "deliver",
+      "item": "pokeball",
+      "target": 2
+    },
+    "reward": {
+      "coins": 1600,
+      "souvenir": {
+        "id": "viridian-supply-tag",
+        "name": "常青市补给标签"
+      },
+      "items": {
+        "quickclaw": 1
+      }
+    },
+    "rewardPreview": "1600元、先制之爪×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "pewter-rock-specimen",
+    "location": "pewter",
+    "npcId": "brock",
+    "npcName": "小刚",
+    "title": "石头记得什么",
+    "description": "小刚翻开道馆的观察笔记，岩层、纹路和属性反应都留着空白。他用指节叩了叩桌面：“收服一只岩石伙伴带给我吧。纸上的结论，总得有一块真石头作证。”收服一只岩石属性伙伴。",
+    "objective": {
+      "kind": "catch-type",
+      "type": "Rock",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1600,
+      "items": {
+        "superpotion": 1,
+        "hardstone": 1
+      }
+    },
+    "rewardPreview": "并入「brock-stone-practice」，只结算一次",
+    "mergedInto": "brock-stone-practice"
+  },
+  {
+    "id": "pewter-mt-moon-map",
+    "location": "pewter",
+    "npcId": "hiker",
+    "npcName": "登山男",
+    "title": "在月见山画一条线",
+    "description": "阿杏把一张月见山旧路线图压在桌角，几处通道已被碎石改了样。她拿笔沿着山口画线，又停住：“我按旧图走过一次，差点回不来。你替我走一趟，看看哪里还能通。”探访月见山。",
+    "objective": {
+      "kind": "visit",
+      "node": "mt-moon",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1500,
+      "souvenir": {
+        "id": "mt-moon-map",
+        "name": "月见山手绘路线纪念图"
+      },
+      "items": {
+        "moonstone": 1
+      }
+    },
+    "rewardPreview": "1500元、月之石×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "cerulean-water-study",
+    "location": "cerulean",
+    "npcId": "misty",
+    "npcName": "小霞",
+    "title": "顺着水流观察",
+    "description": "小霞在池边铺开记录板，脚尖在湿地边缘点了点：“收服一只水属性伙伴，带它来。属性写在最后一栏就行，我更想看它怎么转身、怎么借水流慢下来。”收服一只水属性伙伴。",
+    "objective": {
+      "kind": "catch-type",
+      "type": "Water",
+      "target": 1
+    },
+    "reward": {
+      "coins": 2000,
+      "items": {
+        "greatball": 1,
+        "mysticwater": 1
+      }
+    },
+    "rewardPreview": "并入「misty-water-memory」，只结算一次",
+    "mergedInto": "misty-water-memory"
+  },
+  {
+    "id": "cerulean-visit-route24",
+    "location": "cerulean",
+    "npcId": "lass",
+    "npcName": "迷你裙",
+    "title": "路尽头有没有人",
+    "description": "24号道路北侧的树影被拉得很长。小霞抱着手臂站在路口，嘴上说只是顺路，眼睛却一直往那边看：“你到尽头替我看看，那边的训练家今天有没有好好吃饭。”探访24号道路。",
+    "objective": {
+      "kind": "visit",
+      "node": "route24",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1800,
+      "souvenir": {
+        "id": "route24-ribbon",
+        "name": "24号道路纪念缎带"
+      },
+      "items": {
+        "silverpowder": 1
+      }
+    },
+    "rewardPreview": "1800元、银粉×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "vermilion-camp",
+    "location": "vermilion",
+    "npcId": "sailor",
+    "npcName": "水手",
+    "title": "开饭以前的故事",
+    "description": "港口的水手把锅从火上挪开，笑着承认上回把盐当成了糖。他多摆出一副碗筷：“坐吧，等这一锅热食的工夫，我还有段海上的故事没讲完。”完成场景，听他讲完再开饭。",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 2300,
+      "items": {
+        "paralyzeheal": 1,
+        "leftovers": 1
+      }
+    },
+    "rewardPreview": "2300元、解麻药×1、吃剩的东西×1",
+    "flowVersion": 3,
+    "fieldScene": "journey-vermilion-camp",
+    "fieldCompletion": true
+  },
+  {
+    "id": "vermilion-diglett",
+    "location": "vermilion",
+    "npcId": "hiker",
+    "npcName": "登山男",
+    "title": "地鼠洞是否畅通",
+    "description": "北侧道路的地鼠洞积着新土。阿橘把侧帽往上抬了抬，露出洞口的阴影：“那条小路我走过许多回。你进去看看，通道还跟以前一样稳当吗？”探访地鼠洞。",
+    "objective": {
+      "kind": "visit",
+      "node": "diglett-cave",
+      "target": 1
+    },
+    "reward": {
+      "coins": 2200,
+      "souvenir": {
+        "id": "diglett-cave-map",
+        "name": "地鼠洞手绘路线图"
+      },
+      "items": {
+        "softsand": 1
+      }
+    },
+    "rewardPreview": "2200元、柔软沙子×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "lavender-care",
+    "location": "lavender",
+    "npcId": "nurse_joy",
+    "npcName": "乔伊小姐",
+    "title": "先让它愿意进来",
+    "description": "宝可梦中心门口，一只伙伴怎么也不肯跨过门槛，却总把头往你这边探。乔伊小姐蹲在旁边，照护记录空着：“它还没准备好。你陪它待一会儿，让它自己决定什么时候进来。”完成场景，先取得它的信任。",
+    "flowVersion": 3,
+    "fieldScene": "lavender-joy-followup",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 2700,
+      "items": {
+        "fullheal": 1,
+        "shellbell": 1
+      }
+    },
+    "rewardPreview": "2700元、万灵药×1、贝壳之铃×1",
+    "fieldCompletion": true
+  },
+  {
+    "id": "lavender-dex",
+    "location": "lavender",
+    "npcId": "scientist",
+    "npcName": "研究员",
+    "title": "让图鉴再多两页",
+    "description": "乔伊小姐把收服记录摊在灯下，指尖停在空白的物种栏：“再接取之后多两种不同的野生伙伴吧。不是为了把格子填满，我想知道你们今天又遇见了谁。”收服两种不同的野生伙伴。",
+    "objective": {
+      "kind": "dex",
+      "target": 2
+    },
+    "reward": {
+      "coins": 3200,
+      "souvenir": {
+        "id": "lavender-observer-pin",
+        "name": "紫苑观察员徽章"
+      },
+      "items": {
+        "spelltag": 1
+      }
+    },
+    "rewardPreview": "3200元、咒符×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "celadon-grass-study",
+    "location": "celadon",
+    "npcId": "erika",
+    "npcName": "莉佳",
+    "title": "花签以外的庭园",
+    "description": "莉佳在庭园的花签间停下，拨开垂落的叶，露出保留落叶的角落和新舒展开的叶：“来访者总看花。替我收服一只草属性伙伴，再选一位同行者，一起看看花以外的地方。”收服一只草属性伙伴。",
+    "objective": {
+      "kind": "catch-type",
+      "type": "Grass",
+      "target": 1
+    },
+    "reward": {
+      "coins": 2900,
+      "items": {
+        "leafstone": 1,
+        "miracleseed": 1
+      }
+    },
+    "rewardPreview": "并入「erika-garden-rest」，只结算一次",
+    "flowVersion": 2,
+    "fieldScene": "erika-garden-margins",
+    "fieldCompletion": true,
+    "mergedInto": "erika-garden-rest"
+  },
+  {
+    "id": "celadon-stone-delivery",
+    "location": "celadon",
+    "npcId": "gentleman",
+    "npcName": "绅士",
+    "title": "包好那枚火之石",
+    "description": "收藏家要的火之石已经摆在玉虹百货货架上，隔着人群仍透出暖色。绅士把空绒布摊在柜台上：“路挤，拿稳些。有人等这份灼热的期待很久了。”从百货带回一枚火之石。",
+    "objective": {
+      "kind": "deliver",
+      "item": "firestone",
+      "target": 1
+    },
+    "reward": {
+      "coins": 3400,
+      "souvenir": {
+        "id": "celadon-department-token",
+        "name": "玉虹百货纪念代币"
+      },
+      "items": {
+        "magnet": 1
+      }
+    },
+    "rewardPreview": "3400元、磁铁×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "fuchsia-safari",
+    "location": "safari",
+    "npcId": "koga",
+    "npcName": "阿桔",
+    "title": "别惊动那片灌木",
+    "description": "看守的地图被野生伙伴拖走，草里只留下一道窄痕。阿桔示意你放轻脚步，目光追着晃动的灌木：“先弄清它把地图藏在哪里。惊散了它们，地图更难找。”完成场景，在 Safari 找回地图。",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 3200,
+      "items": {
+        "ultraball": 1,
+        "focusband": 1
+      }
+    },
+    "rewardPreview": "3200元、高级球×1、气势头带×1",
+    "flowVersion": 3,
+    "fieldScene": "journey-fuchsia-safari",
+    "fieldCompletion": true
+  },
+  {
+    "id": "fuchsia-catch-three",
+    "location": "fuchsia",
+    "npcId": "swimmer_f",
+    "npcName": "游泳者（女）",
+    "title": "三种新的相遇",
+    "description": "阿橘把记录册翻到新的一页， Safari 路线在纸外延伸：“接取之后，再收服三种不同的野生伙伴。我想让这条路留下更完整的记录，也想听听你记住了什么。”收服三种不同的野生伙伴。",
+    "objective": {
+      "kind": "dex",
+      "target": 3
+    },
+    "reward": {
+      "coins": 4100,
+      "souvenir": {
+        "id": "fuchsia-field-badge",
+        "name": "浅红野外调查纪念章"
+      },
+      "items": {
+        "blackglasses": 1
+      }
+    },
+    "rewardPreview": "4100元、黑色眼镜×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "saffron-bond",
+    "location": "saffron",
+    "npcId": "sabrina",
+    "npcName": "娜姿",
+    "title": "发出可以拒绝的邀请",
+    "description": "娜姿坐在道馆门边，手里没有练习用的哨子：“我想练一种不必强迫的邀请。先选定愿意同行的伙伴，再决定留一个停步信号，还是让大家都知道，拒绝也可以被坦然说出口。”通过同行与休整积累三点信赖。",
+    "objective": {
+      "kind": "bond",
+      "target": 3
+    },
+    "reward": {
+      "coins": 3500,
+      "items": {
+        "sitrusberry": 1,
+        "twistedspoon": 1
+      }
+    },
+    "rewardPreview": "并入「sabrina-focus-ledger」，只结算一次",
+    "flowVersion": 2,
+    "fieldScene": "sabrina-unspoken-invitation",
+    "fieldCompletion": true,
+    "mergedInto": "sabrina-focus-ledger"
+  },
+  {
+    "id": "saffron-badge",
+    "location": "saffron",
+    "npcId": "scientist",
+    "npcName": "研究员",
+    "title": "第二枚徽章的分量",
+    "description": "研究员翻开巡礼册，替你留出一枚徽章的位置：“第一枚让你知道能从哪来，第二枚会告诉你走过多少。累计取得两枚道馆徽章，无论先拿到哪一枚，都值得记下。”累计取得两枚道馆徽章。",
+    "objective": {
+      "kind": "badges",
+      "target": 2
+    },
+    "reward": {
+      "coins": 5200,
+      "souvenir": {
+        "id": "kanto-badge-case",
+        "name": "关都徽章巡礼纪念册"
+      },
+      "items": {
+        "kingsrock": 1
+      }
+    },
+    "rewardPreview": "5200元、王者之证×1",
+    "legacyOnly": true
+  },
+  {
+    "id": "cinnabar-fire",
+    "location": "cinnabar",
+    "npcId": "blaine",
+    "npcName": "夏伯",
+    "title": "先看它想吃哪一碗",
+    "description": "夏伯把同样的食物分成温热与放凉两小碗，推到你面前。他没有报出答案，只朝伙伴那边抬了抬下巴：“我猜它有主意。你看它鼻子和爪子往哪边伸，我们就听它的。”完成场景，观察伙伴的选择。",
+    "objective": {
+      "kind": "scene",
+      "target": 1
+    },
+    "reward": {
+      "coins": 4000,
+      "items": {
+        "burnheal": 2,
+        "charcoal": 1
+      }
+    },
+    "rewardPreview": "4000元、灼伤药×2、木炭×1",
+    "flowVersion": 3,
+    "fieldScene": "journey-cinnabar-fire",
+    "fieldCompletion": true
+  },
+  {
+    "id": "indigo-champion",
+    "location": "indigo",
+    "npcId": "lorelei",
+    "npcName": "科拿",
+    "title": "把冠军写在旅途末页",
+    "description": "关都联盟的大门就在前方。科拿把完赛纪念旗展开，冰蓝的旗面映着门内的灯：“赢下冠军，旗上才有你的印记。不是替你写结局，是承认你确实走到了这里。”完成联盟挑战并战胜冠军。",
+    "objective": {
+      "kind": "league",
+      "target": 5
+    },
+    "reward": {
+      "coins": 7500,
+      "souvenir": {
+        "id": "kanto-league-banner",
+        "name": "关都联盟完赛纪念旗"
+      },
+      "items": {
+        "nevermeltice": 1
+      }
+    },
+    "rewardPreview": "并入「league-champion」，只结算一次",
+    "mergedInto": "league-champion"
+  },
+  {
+    "id": "misty-pool-pausing-place",
+    "location": "cerulean",
+    "npcId": "misty",
+    "npcName": "小霞",
+    "title": "水面也留一块空位",
+    "description": "小霞用记录板拍醒池边打盹的念头，可达鸭先一步抬头看她。她转身朝你招手：“带一位伙伴来，我们排一个能开始、也能停下的示范。没有蓝色徽章也能用，别让教学变成只有往前冲。”到华蓝道馆，与伙伴商量如何开始和停下。",
+    "objective": {
+      "kind": "visit",
+      "node": "cerulean",
+      "target": 1
+    },
+    "reward": {
+      "coins": 1800,
+      "items": {
+        "superpotion": 1,
+        "traininghp": 1
+      }
+    },
+    "rewardPreview": "并入「misty-water-memory」，只结算一次",
+    "flowVersion": 1,
+    "fieldScene": "misty-pausing-place",
+    "fieldCompletion": true,
+    "mergedInto": "misty-water-memory"
+  }
 ]

@@ -1,0 +1,1525 @@
+{
+  "version": 1,
+  "scope": "Authored trainer guests. Battle moves retain Gen III behavior; guest native abilities are explicit exceptions. No player acquisition, evolution or wild route.",
+  "source": {
+    "project": "pret/pokeplatinum",
+    "revision": "62bdaacdca6c56a6a396f3e9911e2f922b79bba8",
+    "files": {
+      "res/pokemon/garchomp/data.json": "e08a548e8d3e7d7165e25ce5c162aa3311ed025e5dbab6d5e1aa29a3018e1feb"
+    },
+    "learnsets": {
+      "project": "vendored Pokemon Showdown",
+      "file": "vendor/showdown/data/learnsets.js",
+      "sha256": "af583fa81f63d7c89fb8c91bd85a8962f403afdc7e66453e714190baa27cd793",
+      "acceptedSources": "4L, 4M, 4T and 4E only, including pre-evolution inheritance"
+    }
+  },
+  "species": [
+    {
+      "id": 445,
+      "key": "garchomp",
+      "english": "Garchomp",
+      "name": "烈咬陆鲨",
+      "heightMeters": 1.9,
+      "types": [
+        "Dragon",
+        "Ground"
+      ],
+      "stats": {
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
+      "abilities": [
+        "Sand Veil"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 1,
+        "baseExperience": 218,
+        "effort": {
+          "hp": 0,
+          "atk": 3,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        }
+      },
+      "moves": [
+        "aerialace",
+        "attract",
+        "bodyslam",
+        "brickbreak",
+        "crunch",
+        "cut",
+        "dig",
+        "doubleedge",
+        "doubleteam",
+        "dragonbreath",
+        "dragonclaw",
+        "dragonrage",
+        "earthquake",
+        "endure",
+        "facade",
+        "falseswipe",
+        "fireblast",
+        "flamethrower",
+        "frustration",
+        "furycutter",
+        "headbutt",
+        "hiddenpower",
+        "hyperbeam",
+        "irontail",
+        "metalclaw",
+        "mudshot",
+        "mudslap",
+        "outrage",
+        "protect",
+        "raindance",
+        "rest",
+        "return",
+        "roar",
+        "rockslide",
+        "rocksmash",
+        "rocktomb",
+        "sandattack",
+        "sandstorm",
+        "sandtomb",
+        "scaryface",
+        "secretpower",
+        "slash",
+        "sleeptalk",
+        "snore",
+        "strength",
+        "substitute",
+        "sunnyday",
+        "surf",
+        "swagger",
+        "swift",
+        "swordsdance",
+        "tackle",
+        "takedown",
+        "thrash",
+        "toxic",
+        "twister",
+        "whirlpool"
+      ],
+      "moveSources": {
+        "aerialace": [
+          "4M"
+        ],
+        "attract": [
+          "4M"
+        ],
+        "brickbreak": [
+          "4M"
+        ],
+        "crunch": [
+          "4L48"
+        ],
+        "cut": [
+          "4M"
+        ],
+        "dig": [
+          "4M",
+          "4L40",
+          "4L31"
+        ],
+        "doubleteam": [
+          "4M"
+        ],
+        "dragonclaw": [
+          "4M",
+          "4L33",
+          "4L27"
+        ],
+        "dragonrage": [
+          "4L1",
+          "4L7"
+        ],
+        "earthquake": [
+          "4M"
+        ],
+        "endure": [
+          "4M"
+        ],
+        "facade": [
+          "4M"
+        ],
+        "falseswipe": [
+          "4M"
+        ],
+        "fireblast": [
+          "4M"
+        ],
+        "flamethrower": [
+          "4M"
+        ],
+        "frustration": [
+          "4M"
+        ],
+        "furycutter": [
+          "4T"
+        ],
+        "headbutt": [
+          "4T"
+        ],
+        "hiddenpower": [
+          "4M"
+        ],
+        "hyperbeam": [
+          "4M"
+        ],
+        "irontail": [
+          "4M"
+        ],
+        "mudslap": [
+          "4T"
+        ],
+        "outrage": [
+          "4T",
+          "4E"
+        ],
+        "protect": [
+          "4M"
+        ],
+        "raindance": [
+          "4M"
+        ],
+        "rest": [
+          "4M"
+        ],
+        "return": [
+          "4M"
+        ],
+        "roar": [
+          "4M"
+        ],
+        "rockslide": [
+          "4M"
+        ],
+        "rocksmash": [
+          "4M"
+        ],
+        "rocktomb": [
+          "4M"
+        ],
+        "sandattack": [
+          "4L1",
+          "4L3"
+        ],
+        "sandstorm": [
+          "4M",
+          "4L1",
+          "4L13"
+        ],
+        "sandtomb": [
+          "4L19",
+          "4E"
+        ],
+        "secretpower": [
+          "4M"
+        ],
+        "slash": [
+          "4L28",
+          "4L25"
+        ],
+        "sleeptalk": [
+          "4M"
+        ],
+        "snore": [
+          "4T"
+        ],
+        "strength": [
+          "4M"
+        ],
+        "substitute": [
+          "4M"
+        ],
+        "sunnyday": [
+          "4M"
+        ],
+        "surf": [
+          "4M"
+        ],
+        "swagger": [
+          "4M"
+        ],
+        "swift": [
+          "4T"
+        ],
+        "swordsdance": [
+          "4M"
+        ],
+        "tackle": [
+          "4L1"
+        ],
+        "takedown": [
+          "4L15"
+        ],
+        "toxic": [
+          "4M"
+        ],
+        "twister": [
+          "4T",
+          "4E"
+        ],
+        "whirlpool": [
+          "4M"
+        ],
+        "bodyslam": [
+          "4E"
+        ],
+        "doubleedge": [
+          "4E"
+        ],
+        "dragonbreath": [
+          "4E"
+        ],
+        "metalclaw": [
+          "4E"
+        ],
+        "mudshot": [
+          "4E"
+        ],
+        "scaryface": [
+          "4E"
+        ],
+        "thrash": [
+          "4E"
+        ]
+      },
+      "originGeneration": 4
+    },
+    {
+      "id": 454,
+      "key": "toxicroak",
+      "english": "Toxicroak",
+      "name": "毒骷蛙",
+      "originGeneration": 4,
+      "heightMeters": 1.3,
+      "types": [
+        "Poison",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 83,
+        "atk": 106,
+        "def": 65,
+        "spa": 86,
+        "spd": 65,
+        "spe": 85
+      },
+      "abilities": [
+        "Anticipation"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 0,
+        "baseExperience": 172,
+        "effort": {
+          "hp": 0,
+          "atk": 2,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        }
+      },
+      "moves": [
+        "astonish",
+        "attract",
+        "batonpass",
+        "bounce",
+        "brickbreak",
+        "bulkup",
+        "counter",
+        "crosschop",
+        "dig",
+        "dynamicpunch",
+        "earthquake",
+        "encore",
+        "endure",
+        "facade",
+        "fakeout",
+        "flatter",
+        "headbutt",
+        "helpinghand",
+        "hyperbeam",
+        "icepunch",
+        "icywind",
+        "lowkick",
+        "megakick",
+        "megapunch",
+        "mudslap",
+        "poisonsting",
+        "protect",
+        "raindance",
+        "rest",
+        "revenge",
+        "rockslide",
+        "rocktomb",
+        "screech",
+        "shadowball",
+        "sleeptalk",
+        "sludgebomb",
+        "snore",
+        "substitute",
+        "sunnyday",
+        "swagger",
+        "swordsdance",
+        "taunt",
+        "thief",
+        "thunderpunch",
+        "toxic"
+      ],
+      "moveSources": {
+        "astonish": [
+          "8L1",
+          "8L4"
+        ],
+        "attract": [
+          "8M"
+        ],
+        "batonpass": [
+          "8M"
+        ],
+        "bounce": [
+          "8M"
+        ],
+        "brickbreak": [
+          "8M"
+        ],
+        "bulkup": [
+          "8M"
+        ],
+        "dig": [
+          "8M"
+        ],
+        "earthquake": [
+          "8M"
+        ],
+        "encore": [
+          "8M"
+        ],
+        "endure": [
+          "8M"
+        ],
+        "facade": [
+          "8M"
+        ],
+        "flatter": [
+          "8L12"
+        ],
+        "helpinghand": [
+          "8M"
+        ],
+        "hyperbeam": [
+          "8M"
+        ],
+        "icepunch": [
+          "8M"
+        ],
+        "icywind": [
+          "8M"
+        ],
+        "lowkick": [
+          "8M"
+        ],
+        "megakick": [
+          "8M"
+        ],
+        "megapunch": [
+          "8M"
+        ],
+        "mudslap": [
+          "8L1"
+        ],
+        "poisonsting": [
+          "8L1"
+        ],
+        "protect": [
+          "8M"
+        ],
+        "raindance": [
+          "8M"
+        ],
+        "rest": [
+          "8M"
+        ],
+        "revenge": [
+          "8M",
+          "8L16"
+        ],
+        "rockslide": [
+          "8M"
+        ],
+        "rocktomb": [
+          "8M"
+        ],
+        "screech": [
+          "8M"
+        ],
+        "shadowball": [
+          "8M"
+        ],
+        "sleeptalk": [
+          "8M"
+        ],
+        "sludgebomb": [
+          "8M",
+          "8L48",
+          "8L44"
+        ],
+        "snore": [
+          "8M"
+        ],
+        "substitute": [
+          "8M"
+        ],
+        "sunnyday": [
+          "8M"
+        ],
+        "swagger": [
+          "8L28"
+        ],
+        "swordsdance": [
+          "8M"
+        ],
+        "taunt": [
+          "8M",
+          "8L1",
+          "8L8"
+        ],
+        "thief": [
+          "8M"
+        ],
+        "thunderpunch": [
+          "8M"
+        ],
+        "toxic": [
+          "8L36"
+        ],
+        "counter": [
+          "8E"
+        ],
+        "crosschop": [
+          "8E"
+        ],
+        "dynamicpunch": [
+          "8E"
+        ],
+        "fakeout": [
+          "8E"
+        ],
+        "headbutt": [
+          "8E"
+        ]
+      },
+      "source": {
+        "project": "vendored Pokemon Showdown",
+        "generation": 8,
+        "pokedexSha256": "72838d54a4c835a0413330a103a541daedbdeaad7dbe4ab97d3379aa01dd725e",
+        "learnsetsSha256": "af583fa81f63d7c89fb8c91bd85a8962f403afdc7e66453e714190baa27cd793",
+        "progressionApi": "https://pokeapi.co/api/v2/pokemon/454",
+        "growthRateApi": "https://pokeapi.co/api/v2/pokemon-species/454"
+      },
+      "adaptation": "Trainer-only guest retaining native typing, stats and first native ability. Reviewed Gen VIII learnset filtered to existing Gen III moves. Battle rules and damage categories remain Gen III; no player acquisition/evolution or later signature moves."
+    },
+    {
+      "id": 468,
+      "key": "togekiss",
+      "english": "Togekiss",
+      "name": "波克基斯",
+      "originGeneration": 4,
+      "heightMeters": 1.5,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 85,
+        "atk": 50,
+        "def": 95,
+        "spa": 120,
+        "spd": 115,
+        "spe": 80
+      },
+      "abilities": [
+        "Serene Grace",
+        "Hustle"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 3,
+        "baseExperience": 245,
+        "effort": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 2,
+          "spd": 1,
+          "spe": 0
+        }
+      },
+      "moves": [
+        "aerialace",
+        "aircutter",
+        "ancientpower",
+        "attract",
+        "batonpass",
+        "brickbreak",
+        "charm",
+        "doubleedge",
+        "doubleteam",
+        "dreameater",
+        "encore",
+        "endeavor",
+        "endure",
+        "extrasensory",
+        "extremespeed",
+        "facade",
+        "fireblast",
+        "flamethrower",
+        "flash",
+        "fly",
+        "focuspunch",
+        "followme",
+        "foresight",
+        "frustration",
+        "futuresight",
+        "growl",
+        "headbutt",
+        "healbell",
+        "heatwave",
+        "hiddenpower",
+        "hyperbeam",
+        "lightscreen",
+        "magicalleaf",
+        "magiccoat",
+        "metronome",
+        "mirrormove",
+        "mudslap",
+        "peck",
+        "present",
+        "protect",
+        "psychic",
+        "psychup",
+        "raindance",
+        "reflect",
+        "rest",
+        "return",
+        "rocksmash",
+        "rollout",
+        "safeguard",
+        "secretpower",
+        "shadowball",
+        "shockwave",
+        "signalbeam",
+        "silverwind",
+        "skyattack",
+        "sleeptalk",
+        "snore",
+        "solarbeam",
+        "steelwing",
+        "substitute",
+        "sunnyday",
+        "swagger",
+        "sweetkiss",
+        "swift",
+        "thunderwave",
+        "toxic",
+        "trick",
+        "twister",
+        "uproar",
+        "waterpulse",
+        "wish",
+        "yawn"
+      ],
+      "moveSources": {
+        "aerialace": [
+          "4M"
+        ],
+        "aircutter": [
+          "4T"
+        ],
+        "ancientpower": [
+          "4T",
+          "4L33"
+        ],
+        "attract": [
+          "4M"
+        ],
+        "batonpass": [
+          "4L42"
+        ],
+        "brickbreak": [
+          "4M"
+        ],
+        "charm": [
+          "4L1"
+        ],
+        "doubleedge": [
+          "4L46"
+        ],
+        "doubleteam": [
+          "4M"
+        ],
+        "dreameater": [
+          "4M"
+        ],
+        "encore": [
+          "4L19"
+        ],
+        "endeavor": [
+          "4T"
+        ],
+        "endure": [
+          "4M"
+        ],
+        "extrasensory": [
+          "4E"
+        ],
+        "extremespeed": [
+          "4L1"
+        ],
+        "facade": [
+          "4M"
+        ],
+        "fireblast": [
+          "4M"
+        ],
+        "flamethrower": [
+          "4M"
+        ],
+        "flash": [
+          "4M"
+        ],
+        "fly": [
+          "4M"
+        ],
+        "focuspunch": [
+          "4M"
+        ],
+        "followme": [
+          "4L24"
+        ],
+        "foresight": [
+          "4E"
+        ],
+        "frustration": [
+          "4M"
+        ],
+        "futuresight": [
+          "4E"
+        ],
+        "growl": [
+          "4L1"
+        ],
+        "headbutt": [
+          "4T"
+        ],
+        "healbell": [
+          "4T"
+        ],
+        "heatwave": [
+          "4T"
+        ],
+        "hiddenpower": [
+          "4M"
+        ],
+        "hyperbeam": [
+          "4M"
+        ],
+        "lightscreen": [
+          "4M"
+        ],
+        "magicalleaf": [
+          "4L1"
+        ],
+        "magiccoat": [
+          "4T"
+        ],
+        "metronome": [
+          "4L1",
+          "4L6"
+        ],
+        "mirrormove": [
+          "4E"
+        ],
+        "mudslap": [
+          "4T"
+        ],
+        "peck": [
+          "4E"
+        ],
+        "present": [
+          "4E"
+        ],
+        "protect": [
+          "4M"
+        ],
+        "psychic": [
+          "4M"
+        ],
+        "psychup": [
+          "4M",
+          "4E"
+        ],
+        "raindance": [
+          "4M"
+        ],
+        "reflect": [
+          "4M"
+        ],
+        "rest": [
+          "4M"
+        ],
+        "return": [
+          "4M"
+        ],
+        "rocksmash": [
+          "4M"
+        ],
+        "rollout": [
+          "4T"
+        ],
+        "safeguard": [
+          "4M",
+          "4L37"
+        ],
+        "secretpower": [
+          "4M"
+        ],
+        "shadowball": [
+          "4M"
+        ],
+        "shockwave": [
+          "4M"
+        ],
+        "signalbeam": [
+          "4T"
+        ],
+        "silverwind": [
+          "4M"
+        ],
+        "skyattack": [
+          "4T",
+          "4L1"
+        ],
+        "sleeptalk": [
+          "4M"
+        ],
+        "snore": [
+          "4T"
+        ],
+        "solarbeam": [
+          "4M"
+        ],
+        "steelwing": [
+          "4M"
+        ],
+        "substitute": [
+          "4M",
+          "4E"
+        ],
+        "sunnyday": [
+          "4M"
+        ],
+        "swagger": [
+          "4M"
+        ],
+        "sweetkiss": [
+          "4L1",
+          "4L10"
+        ],
+        "swift": [
+          "4T"
+        ],
+        "thunderwave": [
+          "4M"
+        ],
+        "toxic": [
+          "4M"
+        ],
+        "trick": [
+          "4T"
+        ],
+        "twister": [
+          "4T"
+        ],
+        "uproar": [
+          "4T"
+        ],
+        "waterpulse": [
+          "4M"
+        ],
+        "wish": [
+          "4L28"
+        ],
+        "yawn": [
+          "4L15"
+        ]
+      },
+      "source": {
+        "project": "vendored Pokemon Showdown",
+        "generation": 4
+      },
+      "adaptation": "Trainer-only guest using Gen IV Normal/Flying typing and Gen III battle mechanics and moves."
+    },
+    {
+      "id": 510,
+      "key": "liepard",
+      "english": "Liepard",
+      "name": "酷豹",
+      "originGeneration": 5,
+      "heightMeters": 1.1,
+      "types": [
+        "Dark"
+      ],
+      "stats": {
+        "hp": 64,
+        "atk": 88,
+        "def": 50,
+        "spa": 88,
+        "spd": 50,
+        "spe": 106
+      },
+      "abilities": [
+        "Limber"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 0,
+        "baseExperience": 156,
+        "effort": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 2
+        }
+      },
+      "moves": [
+        "attract",
+        "batonpass",
+        "charm",
+        "covet",
+        "doubleteam",
+        "encore",
+        "endure",
+        "facade",
+        "fakeout",
+        "faketears",
+        "furyswipes",
+        "growl",
+        "hyperbeam",
+        "hypervoice",
+        "irontail",
+        "payday",
+        "protect",
+        "quickattack",
+        "raindance",
+        "rest",
+        "sandattack",
+        "scratch",
+        "screech",
+        "shadowball",
+        "slash",
+        "sleeptalk",
+        "snore",
+        "substitute",
+        "sunnyday",
+        "swift",
+        "taunt",
+        "thief",
+        "thunderwave",
+        "torment",
+        "trick",
+        "yawn"
+      ],
+      "moveSources": {
+        "attract": [
+          "8M"
+        ],
+        "batonpass": [
+          "8M"
+        ],
+        "charm": [
+          "8M"
+        ],
+        "encore": [
+          "8M"
+        ],
+        "endure": [
+          "8M"
+        ],
+        "facade": [
+          "8M"
+        ],
+        "fakeout": [
+          "8L1",
+          "8L5"
+        ],
+        "faketears": [
+          "8M"
+        ],
+        "furyswipes": [
+          "8L12"
+        ],
+        "growl": [
+          "8L1"
+        ],
+        "hyperbeam": [
+          "8M"
+        ],
+        "hypervoice": [
+          "8M"
+        ],
+        "irontail": [
+          "8M"
+        ],
+        "payday": [
+          "8M"
+        ],
+        "protect": [
+          "8M"
+        ],
+        "raindance": [
+          "8M"
+        ],
+        "rest": [
+          "8M"
+        ],
+        "sandattack": [
+          "8L1",
+          "8L4"
+        ],
+        "scratch": [
+          "8L1"
+        ],
+        "screech": [
+          "8M"
+        ],
+        "shadowball": [
+          "8M"
+        ],
+        "sleeptalk": [
+          "8M"
+        ],
+        "snore": [
+          "8M"
+        ],
+        "substitute": [
+          "8M"
+        ],
+        "sunnyday": [
+          "8M"
+        ],
+        "swift": [
+          "8M"
+        ],
+        "taunt": [
+          "8M"
+        ],
+        "thief": [
+          "8M"
+        ],
+        "thunderwave": [
+          "8M"
+        ],
+        "torment": [
+          "8L16"
+        ],
+        "trick": [
+          "8M"
+        ],
+        "covet": [
+          "8E"
+        ],
+        "doubleteam": [
+          "8E"
+        ],
+        "quickattack": [
+          "8E"
+        ],
+        "slash": [
+          "8E"
+        ],
+        "yawn": [
+          "8E"
+        ]
+      },
+      "source": {
+        "project": "vendored Pokemon Showdown",
+        "generation": 8,
+        "pokedexSha256": "72838d54a4c835a0413330a103a541daedbdeaad7dbe4ab97d3379aa01dd725e",
+        "learnsetsSha256": "af583fa81f63d7c89fb8c91bd85a8962f403afdc7e66453e714190baa27cd793",
+        "progressionApi": "https://pokeapi.co/api/v2/pokemon/510",
+        "growthRateApi": "https://pokeapi.co/api/v2/pokemon-species/510"
+      },
+      "adaptation": "Trainer-only guest retaining native typing, stats and first native ability. Reviewed Gen VIII learnset filtered to existing Gen III moves. Battle rules and damage categories remain Gen III; no player acquisition/evolution or later signature moves."
+    },
+    {
+      "id": 560,
+      "key": "scrafty",
+      "english": "Scrafty",
+      "name": "头巾混混",
+      "originGeneration": 5,
+      "heightMeters": 1.1,
+      "types": [
+        "Dark",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 115,
+        "spa": 45,
+        "spd": 115,
+        "spe": 58
+      },
+      "abilities": [
+        "Shed Skin"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 0,
+        "baseExperience": 171,
+        "effort": {
+          "hp": 0,
+          "atk": 0,
+          "def": 1,
+          "spa": 0,
+          "spd": 1,
+          "spe": 0
+        }
+      },
+      "moves": [
+        "amnesia",
+        "attract",
+        "beatup",
+        "brickbreak",
+        "bulkup",
+        "counter",
+        "crunch",
+        "detect",
+        "dig",
+        "dragonclaw",
+        "dragondance",
+        "endure",
+        "facade",
+        "fakeout",
+        "faketears",
+        "firepunch",
+        "focuspunch",
+        "headbutt",
+        "highjumpkick",
+        "hyperbeam",
+        "icepunch",
+        "irondefense",
+        "irontail",
+        "leer",
+        "lowkick",
+        "megakick",
+        "megapunch",
+        "outrage",
+        "protect",
+        "raindance",
+        "rest",
+        "revenge",
+        "rockslide",
+        "rocktomb",
+        "sandattack",
+        "scaryface",
+        "sleeptalk",
+        "sludgebomb",
+        "snore",
+        "substitute",
+        "sunnyday",
+        "swagger",
+        "taunt",
+        "thief",
+        "thunderpunch"
+      ],
+      "moveSources": {
+        "amnesia": [
+          "8M"
+        ],
+        "attract": [
+          "8M"
+        ],
+        "beatup": [
+          "8M",
+          "8L24"
+        ],
+        "brickbreak": [
+          "8M",
+          "8L32"
+        ],
+        "bulkup": [
+          "8M"
+        ],
+        "crunch": [
+          "8M",
+          "8L42",
+          "8L40"
+        ],
+        "dig": [
+          "8M"
+        ],
+        "dragonclaw": [
+          "8M"
+        ],
+        "dragondance": [
+          "8M"
+        ],
+        "endure": [
+          "8M"
+        ],
+        "facade": [
+          "8M",
+          "8L16"
+        ],
+        "faketears": [
+          "8M"
+        ],
+        "firepunch": [
+          "8M"
+        ],
+        "focuspunch": [
+          "8L54",
+          "8L48"
+        ],
+        "headbutt": [
+          "8L1",
+          "8L8"
+        ],
+        "highjumpkick": [
+          "8L48",
+          "8L44"
+        ],
+        "hyperbeam": [
+          "8M"
+        ],
+        "icepunch": [
+          "8M"
+        ],
+        "irondefense": [
+          "8M"
+        ],
+        "irontail": [
+          "8M"
+        ],
+        "leer": [
+          "8L1"
+        ],
+        "lowkick": [
+          "8M",
+          "8L1"
+        ],
+        "megakick": [
+          "8M"
+        ],
+        "megapunch": [
+          "8M"
+        ],
+        "outrage": [
+          "8M"
+        ],
+        "protect": [
+          "8M",
+          "8L20"
+        ],
+        "raindance": [
+          "8M"
+        ],
+        "rest": [
+          "8M"
+        ],
+        "revenge": [
+          "8M"
+        ],
+        "rockslide": [
+          "8M"
+        ],
+        "rocktomb": [
+          "8M"
+        ],
+        "sandattack": [
+          "8L12"
+        ],
+        "scaryface": [
+          "8M",
+          "8L28"
+        ],
+        "sleeptalk": [
+          "8M"
+        ],
+        "sludgebomb": [
+          "8M"
+        ],
+        "snore": [
+          "8M"
+        ],
+        "substitute": [
+          "8M"
+        ],
+        "sunnyday": [
+          "8M"
+        ],
+        "swagger": [
+          "8L36"
+        ],
+        "taunt": [
+          "8M"
+        ],
+        "thief": [
+          "8M"
+        ],
+        "thunderpunch": [
+          "8M"
+        ],
+        "counter": [
+          "8E"
+        ],
+        "detect": [
+          "8E"
+        ],
+        "fakeout": [
+          "8E"
+        ]
+      },
+      "source": {
+        "project": "vendored Pokemon Showdown",
+        "generation": 8,
+        "pokedexSha256": "72838d54a4c835a0413330a103a541daedbdeaad7dbe4ab97d3379aa01dd725e",
+        "learnsetsSha256": "af583fa81f63d7c89fb8c91bd85a8962f403afdc7e66453e714190baa27cd793",
+        "progressionApi": "https://pokeapi.co/api/v2/pokemon/560",
+        "growthRateApi": "https://pokeapi.co/api/v2/pokemon-species/560"
+      },
+      "adaptation": "Trainer-only guest retaining native typing, stats and first native ability. Reviewed Gen VIII learnset filtered to existing Gen III moves. Battle rules and damage categories remain Gen III; no player acquisition/evolution or later signature moves."
+    },
+    {
+      "id": 877,
+      "key": "morpeko",
+      "english": "Morpeko",
+      "name": "莫鲁贝可",
+      "originGeneration": 8,
+      "heightMeters": 0.3,
+      "types": [
+        "Electric",
+        "Dark"
+      ],
+      "stats": {
+        "hp": 58,
+        "atk": 95,
+        "def": 58,
+        "spa": 70,
+        "spd": 58,
+        "spe": 97
+      },
+      "abilities": [
+        "Hunger Switch"
+      ],
+      "trainerOnly": true,
+      "progression": {
+        "growthRate": 0,
+        "baseExperience": 153,
+        "effort": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 2
+        }
+      },
+      "moves": [
+        "agility",
+        "attract",
+        "bite",
+        "brickbreak",
+        "bulletseed",
+        "charge",
+        "crunch",
+        "endure",
+        "facade",
+        "fakeout",
+        "faketears",
+        "flatter",
+        "leer",
+        "outrage",
+        "protect",
+        "quickattack",
+        "rapidspin",
+        "rest",
+        "revenge",
+        "scaryface",
+        "sleeptalk",
+        "snore",
+        "spark",
+        "substitute",
+        "superfang",
+        "swagger",
+        "swift",
+        "tailwhip",
+        "taunt",
+        "thief",
+        "thrash",
+        "thunder",
+        "thunderbolt",
+        "thunderpunch",
+        "thundershock",
+        "thunderwave",
+        "tickle",
+        "torment",
+        "uproar"
+      ],
+      "moveSources": {
+        "agility": [
+          "8M",
+          "8L40"
+        ],
+        "attract": [
+          "8M"
+        ],
+        "bite": [
+          "8L25"
+        ],
+        "brickbreak": [
+          "8M"
+        ],
+        "bulletseed": [
+          "8M",
+          "8L45"
+        ],
+        "charge": [
+          "8E"
+        ],
+        "crunch": [
+          "8M",
+          "8L50"
+        ],
+        "endure": [
+          "8M"
+        ],
+        "facade": [
+          "8M"
+        ],
+        "fakeout": [
+          "8E"
+        ],
+        "faketears": [
+          "8M"
+        ],
+        "flatter": [
+          "8L20"
+        ],
+        "leer": [
+          "8L5"
+        ],
+        "outrage": [
+          "8M"
+        ],
+        "protect": [
+          "8M"
+        ],
+        "quickattack": [
+          "8L15"
+        ],
+        "rapidspin": [
+          "8E"
+        ],
+        "rest": [
+          "8M"
+        ],
+        "revenge": [
+          "8M"
+        ],
+        "scaryface": [
+          "8M"
+        ],
+        "sleeptalk": [
+          "8M"
+        ],
+        "snore": [
+          "8M"
+        ],
+        "spark": [
+          "8L30"
+        ],
+        "substitute": [
+          "8M"
+        ],
+        "superfang": [
+          "8E"
+        ],
+        "swagger": [
+          "8E"
+        ],
+        "swift": [
+          "8M"
+        ],
+        "tailwhip": [
+          "8L1"
+        ],
+        "taunt": [
+          "8M"
+        ],
+        "thief": [
+          "8M"
+        ],
+        "thrash": [
+          "8L60"
+        ],
+        "thunder": [
+          "8M"
+        ],
+        "thunderbolt": [
+          "8M"
+        ],
+        "thunderpunch": [
+          "8M"
+        ],
+        "thundershock": [
+          "8L1"
+        ],
+        "thunderwave": [
+          "8M"
+        ],
+        "tickle": [
+          "8E"
+        ],
+        "torment": [
+          "8L35"
+        ],
+        "uproar": [
+          "8M"
+        ]
+      },
+      "source": {
+        "project": "vendored Pokemon Showdown",
+        "generation": 8,
+        "pokedexSha256": "72838d54a4c835a0413330a103a541daedbdeaad7dbe4ab97d3379aa01dd725e",
+        "learnsetsSha256": "af583fa81f63d7c89fb8c91bd85a8962f403afdc7e66453e714190baa27cd793",
+        "progressionApi": "https://pokeapi.co/api/v2/pokemon/877",
+        "growthRateApi": "https://pokeapi.co/api/v2/pokemon-species/877"
+      },
+      "adaptation": "Trainer-only guest retaining native typing, stats and first native ability. Reviewed Gen VIII learnset filtered to existing Gen III moves. Battle rules and damage categories remain Gen III; no player acquisition/evolution or later signature moves."
+    }
+  ],
+  "appearances": [
+    {
+      "id": 10187,
+      "speciesId": 877,
+      "key": "morpekohangry",
+      "name": "莫鲁贝可（空腹花纹）"
+    }
+  ]
+}

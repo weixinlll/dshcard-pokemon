@@ -1,0 +1,52 @@
+{
+  "445": {
+    "file": "assets/audio/guest-cries/garchomp-445.wav",
+    "sampleRate": 13379,
+    "samples": 12472,
+    "dataOffset": 44,
+    "sha256": "64f4024589f58363180ba0884a0393971636a083a8227be46ea5653e413b7fed",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/b3a9044bb839b5e3152aaa536c7b463a0fcf0140/cries/pokemon/legacy/445.ogg",
+    "sourceSha256": "cb31c166cc194bbc4b6f5ab5f3b74cb23f13b6c6ca655759589d91170c7bb000",
+    "conversion": "OGG Vorbis decoded to float, channels averaged to mono, rounded and clipped to unsigned 8-bit PCM; original sample rate retained; not FRLG ROM audio"
+  },
+  "454": {
+    "file": "assets/audio/guest-cries/454.wav",
+    "sampleRate": 32728,
+    "samples": 54272,
+    "dataOffset": 44,
+    "sha256": "6fdf1e68c9e8e06dba784469faa56b42954c31bc29c72b792455157bf7601097",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/b3a9044bb839b5e3152aaa536c7b463a0fcf0140/cries/pokemon/latest/454.ogg",
+    "sourceSha256": "2051efd1365407487e8443db54d379358749b6e8b25edeefe196d64cea9de658",
+    "conversion": "OGG Vorbis decoded to float64, channels averaged to mono, rounded and clipped to unsigned 8-bit PCM; original sample rate retained; guest audio, not FRLG ROM audio"
+  },
+  "510": {
+    "file": "assets/audio/guest-cries/510.wav",
+    "sampleRate": 32728,
+    "samples": 26624,
+    "dataOffset": 44,
+    "sha256": "4eb4d992ab461bbb9442eebee5b778c9b01672f24a0ac1e4a8a22b0dfae7588c",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/b3a9044bb839b5e3152aaa536c7b463a0fcf0140/cries/pokemon/latest/510.ogg",
+    "sourceSha256": "a1049b4c90ccf9f407deffeec4887e3b48fd020201d1b018e287db6a23d992b4",
+    "conversion": "OGG Vorbis decoded to float64, channels averaged to mono, rounded and clipped to unsigned 8-bit PCM; original sample rate retained; guest audio, not FRLG ROM audio"
+  },
+  "560": {
+    "file": "assets/audio/guest-cries/560.wav",
+    "sampleRate": 32728,
+    "samples": 34816,
+    "dataOffset": 44,
+    "sha256": "194195b34db87967de2b3886cd9a7d08170c697dc0cebf7146d1ff77aec7ee95",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/b3a9044bb839b5e3152aaa536c7b463a0fcf0140/cries/pokemon/latest/560.ogg",
+    "sourceSha256": "2404f0202bf37754ff600627a29954f822e609f2c87cc4293e88b96314382b83",
+    "conversion": "OGG Vorbis decoded to float64, channels averaged to mono, rounded and clipped to unsigned 8-bit PCM; original sample rate retained; guest audio, not FRLG ROM audio"
+  },
+  "877": {
+    "file": "assets/audio/guest-cries/877.wav",
+    "sampleRate": 44100,
+    "samples": 45682,
+    "dataOffset": 44,
+    "sha256": "8e67ccfd4e13972ddcf78a3bd81dc477426fe4b47f03754d3cedf3b1eb87a949",
+    "source": "https://raw.githubusercontent.com/PokeAPI/cries/b3a9044bb839b5e3152aaa536c7b463a0fcf0140/cries/pokemon/latest/877.ogg",
+    "sourceSha256": "2930c96648c5179ef6d69802377a2de9bed9944b5aa14345c4e8b85d7bfe8820",
+    "conversion": "OGG Vorbis decoded to float64, channels averaged to mono, rounded and clipped to unsigned 8-bit PCM; original sample rate retained; guest audio, not FRLG ROM audio"
+  }
+}

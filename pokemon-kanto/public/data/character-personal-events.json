@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "personal-joy-invitation",
+    "title": "下班后的第一阵风",
+    "node": "viridian",
+    "speaker": "乔伊小姐",
+    "portraitId": "nurse_joy",
+    "sceneTag": "pokemon-center",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "roads-that-point-home": [
+          "stone-marker",
+          "open-notes"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "joy-invitation",
+        "node": "viridian",
+        "speaker": "乔伊小姐",
+        "portraitId": "nurse_joy",
+        "sceneTag": "pokemon-center",
+        "journal": "常青市宝可梦中心找值完班的乔伊",
+        "text": "雨刚停，乔伊把柜台的铃交给接班人，又低头解开工作牌的扣子。“今天走到岔口，风穿过树的声音挺好听。你愿意陪我下班以后去听一会儿吗？我有一点私心——不过，你不急着答。”",
+        "stageLines": [
+          {
+            "speaker": "乔伊小姐",
+            "portraitId": "nurse_joy",
+            "emotion": "平静",
+            "text": "雨刚停，乔伊把柜台的铃交给接班人，又低头解开工作牌的扣子。“今天走到岔口，风穿过树的声音挺好听。你愿意陪我下班以后去听一会儿吗？我有一点私心——不过，你不急着答。”"
+          }
+        ],
+        "conversation": {
+          "focus": "乔伊换下制服，把工作牌折进衣袋。她想以普通人的身份走一段，不把你当成需要照料的训练家；那点私心说得很轻，回答仍留给你。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "陪乔伊在休息日出门",
+            "text": "你答应陪她散步。乔伊把工作牌塞好，笑容比刚才轻松：“那说好了，不算出诊，也不用汇报行程。”你们约在常青市南门碰面，她把时间说得很清楚。",
+            "success": true,
+            "intentPhrases": [
+              "陪乔伊在休息日出门"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说，愿意以朋友的身份继续相处。乔伊点点头，把南门的小路说给你听：“下回来，我带你去找那几棵会先被风吹响的树。”",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想再考虑一下。乔伊把工作牌的口袋按平：“好，不催你。”她指了指屋檐外还滴着水的树梢，转而去和接班人交代明天的班。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-joy-answer",
+    "title": "不以病患的身份",
+    "node": "viridian",
+    "speaker": "乔伊小姐",
+    "portraitId": "nurse_joy",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-joy-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "joy-answer",
+        "node": "viridian",
+        "speaker": "乔伊小姐",
+        "portraitId": "nurse_joy",
+        "sceneTag": "downtown",
+        "journal": "在常青市南门和乔伊碰面",
+        "text": "乔伊放慢脚步，几次停在屋檐下听风。“诊室的事，有同事一起想。今天我只想问你——以后休息日，我能以恋人的身份来见你吗？”她把热饮递过来，等你接过，才抬头看你的脸。",
+        "stageLines": [
+          {
+            "speaker": "乔伊小姐",
+            "portraitId": "nurse_joy",
+            "emotion": "微笑",
+            "text": "乔伊放慢脚步，几次停在屋檐下听风。“诊室的事，有同事一起想。今天我只想问你——以后休息日，我能以恋人的身份来见你吗？”她把热饮递过来，等你接过，才抬头看你的脸。"
+          }
+        ],
+        "conversation": {
+          "focus": "乔伊放慢脚步，几次停在屋檐下听风。“诊室的事，有同事一起想。今天我只想问你——以后休息日，我能以恋人的身份来见你吗？”她把热饮递过来，等你接过，才抬头看你的脸。",
+          "questions": [
+            "听见她的心意，你此刻想怎样回答？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。乔伊把另一杯热饮放进你手里，嘴角翘起来：“那下次见面，不用再问我是不是还在值班。”你们约好挑两个人都休息的日子，她在南门的街角叫了你的名字。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和乔伊小姐正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。乔伊笑了笑，把杯盖扣好：“好，散步的约定还算数。”她抬手指向有屋檐的小巷，说下回可以从那里慢慢走回去。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间了解彼此。乔伊点头，没有把话说满：“行，我记住了。”她吸了一口热饮，换个轻松的话题说起雨后空气的味道。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "乔伊小姐，我想接着聊「环城路的第一站」那天说的下次见面。"
+  },
+  {
+    "id": "personal-jenny-invitation",
+    "title": "今天让它自己选路",
+    "node": "vermilion",
+    "speaker": "君莎小姐",
+    "portraitId": "officer_jenny",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "jenny-returned-key"
+      ]
+    },
+    "stages": [
+      {
+        "id": "jenny-invitation",
+        "node": "vermilion",
+        "speaker": "君莎小姐",
+        "portraitId": "officer_jenny",
+        "sceneTag": "downtown",
+        "journal": "去枯叶市口岸找交接巡逻后的君莎",
+        "text": "君莎把钥匙回执压进值勤簿，解开卡蒂狗的工作背带。“今天让它自己选路，我也想把休息日过得不像值班。你愿意和我一起走一趟吗？随便走走，不赶时间。”",
+        "stageLines": [
+          {
+            "speaker": "君莎小姐",
+            "portraitId": "officer_jenny",
+            "emotion": "平静",
+            "text": "君莎把钥匙回执压进值勤簿，解开卡蒂狗的工作背带。“今天让它自己选路，我也想把休息日过得不像值班。你愿意和我一起走一趟吗？随便走走，不赶时间。”"
+          }
+        ],
+        "conversation": {
+          "focus": "君莎合上值勤簿，卡蒂狗在脚边嗅着背带。她把休息日的邀请说得端正，却掩不住一点紧张；愿不愿意陪她，由你决定。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "和君莎约一次休息日的散步",
+            "text": "你答应一起散步。君莎给卡蒂狗看了两条路线，它把鼻尖点在11号道路。她认真记下你有空的时间：“那就这条路。我会在岔口等你。”",
+            "success": true,
+            "intentPhrases": [
+              "和君莎约一次休息日的散步"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。君莎把写着时间的小纸条翻面，画了卡蒂狗常等人的岔口：“下回朋友碰面，这里好认。”她将纸条折好，没有勉强。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。君莎把背带重新搭回肩上：“好，你慢慢想。”她蹲下摸了摸卡蒂狗的脖子，不再盯着你的回答。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-jenny-answer",
+    "title": "它停下来等我们",
+    "node": "route11",
+    "speaker": "君莎小姐",
+    "portraitId": "officer_jenny",
+    "sceneTag": "route",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-jenny-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "jenny-answer",
+        "node": "route11",
+        "speaker": "君莎小姐",
+        "portraitId": "officer_jenny",
+        "sceneTag": "route",
+        "journal": "在11号道路的草边等君莎和卡蒂狗",
+        "text": "卡蒂狗把头探进枯叶堆，君莎蹲在旁边等它。她抬头时，执勤时的严肃收了回去：“这一路走下来，我更想和你约一个休息日的见面。我们可以从交往开始吗？”",
+        "stageLines": [
+          {
+            "speaker": "君莎小姐",
+            "portraitId": "officer_jenny",
+            "emotion": "微笑",
+            "text": "卡蒂狗把头探进枯叶堆，君莎蹲在旁边等它。她抬头时，执勤时的严肃收了回去：“这一路走下来，我更想和你约一个休息日的见面。我们可以从交往开始吗？”"
+          }
+        ],
+        "conversation": {
+          "focus": "卡蒂狗把头探进枯叶堆，君莎蹲在旁边等它。她抬头时，执勤时的严肃收了回去：“这一路走下来，我更想和你约一个休息日的见面。我们可以从交往开始吗？”",
+          "questions": [
+            "君莎把选择交给你：愿意从交往开始，还是先做朋友？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。君莎答应得很快，随后从口袋里拿出两枚卡蒂狗练找物用的布球：“正好，它一直想玩这个。”它把两枚都叼回来，硬要挤到你们中间，她看了看你，笑意没收住。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和君莎小姐正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。君莎把折得方正的野餐垫让出一半：“好，那今天还是朋友一起出来玩。”你们坐在垫子上聊卡蒂狗最近藏起来的球，直到它玩累。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。君莎坐正了一些：“好，我听清楚了。”她把布球抛给卡蒂狗，没让它替你们催答案。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "君莎小姐，我想接着聊「卡蒂狗选的散步路」那天说的下次见面。"
+  },
+  {
+    "id": "personal-erika-invitation",
+    "title": "把椅子留在黄昏",
+    "node": "celadon",
+    "speaker": "莉佳",
+    "portraitId": "erika",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "erika-celadon-last-customer"
+      ]
+    },
+    "stages": [
+      {
+        "id": "erika-invitation",
+        "node": "celadon",
+        "speaker": "莉佳",
+        "portraitId": "erika",
+        "sceneTag": "downtown",
+        "journal": "到玉虹市花店门外找打烊后的莉佳",
+        "text": "打烊以后，莉佳把一簇白天不起眼的花挪到窗下。天光暗下来，花瓣才慢慢张开。“我平时总请客人赶在打烊前来看花。今天想留一把椅子给你——你愿意来赴一次两个人的约吗？”",
+        "stageLines": [
+          {
+            "speaker": "莉佳",
+            "portraitId": "erika",
+            "emotion": "平静",
+            "text": "打烊以后，莉佳把一簇白天不起眼的花挪到窗下。天光暗下来，花瓣才慢慢张开。“我平时总请客人赶在打烊前来看花。今天想留一把椅子给你——你愿意来赴一次两个人的约吗？”"
+          }
+        ],
+        "conversation": {
+          "focus": "莉佳把花移到窗下，留出窗边的藤椅。她平常习惯照顾每一位客人，这次却只为你摆了一把椅子；语气温柔，也把拒绝的余地留了出来。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "接受莉佳窗边的私人邀约",
+            "text": "你接受她的私人邀约。莉佳把小灯留在窗边，将藤椅摆正：“那我等你来。花开得慢，我们也不用赶。”她说这话时，没有替你决定见面的日期。",
+            "success": true,
+            "intentPhrases": [
+              "接受莉佳窗边的私人邀约"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。莉佳把椅子往窗边挪了挪：“好，下回也欢迎朋友来等夜花。”她替你留了一块不会被灯照得太亮的位置。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。莉佳没有追问，只把灯芯拧小：“没关系的。”她继续给花换水，窗边的椅子就留在原处。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-erika-answer",
+    "title": "两只花瓶的日期",
+    "node": "celadon",
+    "speaker": "莉佳",
+    "portraitId": "erika",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-erika-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "erika-answer",
+        "node": "celadon",
+        "speaker": "莉佳",
+        "portraitId": "erika",
+        "sceneTag": "downtown",
+        "journal": "在玉虹花店窗边见莉佳",
+        "text": "莉佳把两枝花分别插进玻璃瓶，让它们各赶各的花期。“你来的日子，我也想期待窗前这个座位。你愿意和我正式交往吗？”她说完，没有急着摆正瓶子，抬头等你回答。",
+        "stageLines": [
+          {
+            "speaker": "莉佳",
+            "portraitId": "erika",
+            "emotion": "微笑",
+            "text": "莉佳把两枝花分别插进玻璃瓶，让它们各赶各的花期。“你来的日子，我也想期待窗前这个座位。你愿意和我正式交往吗？”她说完，没有急着摆正瓶子，抬头等你回答。"
+          }
+        ],
+        "conversation": {
+          "focus": "莉佳把两枝花分别插进玻璃瓶，让它们各赶各的花期。“你来的日子，我也想期待窗前这个座位。你愿意和我正式交往吗？”她说完，没有急着摆正瓶子，抬头等你回答。",
+          "questions": [
+            "听见她的心意，你此刻想怎样回答？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。莉佳轻轻拨正两只玻璃瓶：“那以后，这个座位也给你留着。”关门铃响之前，你们约好下次去看晨花，谁先到，就替对方选一张窗边的椅子。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和莉佳正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。莉佳把一枝花放低，让你坐着也能看见花心：“好，那我们还像朋友那样来。”过了一阵，你们约好再比较另一种花的花期。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。莉佳把手从花瓶边收回来：“好，花有自己的时间，你也有。”她把小灯留在窗边，没有替你解释这份等待。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "莉佳，我想接着聊「花店窗前的空座」那天说的下次见面。"
+  },
+  {
+    "id": "personal-sabrina-invitation",
+    "title": "等亲口说的话",
+    "node": "saffron",
+    "speaker": "娜姿",
+    "portraitId": "sabrina",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "sabrina-saffron-street-lights"
+      ]
+    },
+    "stages": [
+      {
+        "id": "sabrina-invitation",
+        "node": "saffron",
+        "speaker": "娜姿",
+        "portraitId": "sabrina",
+        "sceneTag": "downtown",
+        "journal": "到金黄市路灯下找娜姿",
+        "text": "路灯亮起，娜姿把超能练习牌收回盒子。“我在这家店有张常坐的桌。有时会想，你坐对面时，我能不能只凭你亲口说的话来认识你。找一天一起坐坐？不必带答案来。”",
+        "stageLines": [
+          {
+            "speaker": "娜姿",
+            "portraitId": "sabrina",
+            "emotion": "平静",
+            "text": "路灯亮起，娜姿把超能练习牌收回盒子。“我在这家店有张常坐的桌。有时会想，你坐对面时，我能不能只凭你亲口说的话来认识你。找一天一起坐坐？不必带答案来。”"
+          }
+        ],
+        "conversation": {
+          "focus": "娜姿把牌收进盒子，路灯刚亮。她想试着不依赖直觉，听你亲口说话；邀请直接，却只问你要不要见面，不替你决定关系。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "答应与娜姿去街角小馆见面",
+            "text": "你答应去街角小馆。娜姿只问你几点方便，把两个时段留给你选：“我记下了。”她抬起眼，确认你不是在替她安排行程。",
+            "success": true,
+            "intentPhrases": [
+              "答应与娜姿去街角小馆见面"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。娜姿问你喜欢窗边还是墙边：“下回来聊天，你自己挑。”她把小馆的方向说得简短，没有把这次见面改成试探。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。娜姿把盒子扣好：“可以。”她没有读你的沉默，只让路灯把桌子的位置照亮给你看。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-sabrina-answer",
+    "title": "把留声机等过去",
+    "node": "saffron",
+    "speaker": "娜姿",
+    "portraitId": "sabrina",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-sabrina-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "sabrina-answer",
+        "node": "saffron",
+        "speaker": "娜姿",
+        "portraitId": "sabrina",
+        "sceneTag": "downtown",
+        "journal": "回金黄市街角小馆见娜姿",
+        "text": "街角的留声机卡在同一个音符上，娜姿安静等它走完。“我想和你交往。今天不猜，我会等你亲口回答。你愿意吗？”她把手从唱片边收回，留出等你在桌上开口的位置。",
+        "stageLines": [
+          {
+            "speaker": "娜姿",
+            "portraitId": "sabrina",
+            "emotion": "微笑",
+            "text": "街角的留声机卡在同一个音符上，娜姿安静等它走完。“我想和你交往。今天不猜，我会等你亲口回答。你愿意吗？”她把手从唱片边收回，留出等你在桌上开口的位置。"
+          }
+        ],
+        "conversation": {
+          "focus": "街角的留声机卡在同一个音符上，娜姿安静等它走完。“我想和你交往。今天不猜，我会等你亲口回答。你愿意吗？”她把手从唱片边收回，留出等你在桌上开口的位置。",
+          "questions": [
+            "娜姿在等你的亲口回答，而不是替你先作决定。"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。娜姿等到这句话说完，才把自己那杯茶向桌中央推了一点：“下次，带一张你喜欢的唱片来。”她说得直接，没有替你补上更多约定。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和娜姿正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。娜姿让留声机完整地唱完一首：“好，那下回还是朋友聚在这里。”她问你想听哪张唱片，把选择权留回给你。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。娜姿看着你，没有移开目光，也没有催促：“我知道了。”她换了一张唱片，等音乐起来才说话。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "娜姿，我想接着聊「把约定亲口说出来」那天说的下次见面。"
+  },
+  {
+    "id": "personal-karen-answer",
+    "title": "今晚换一首慢歌",
+    "node": "lavender",
+    "speaker": "梨花",
+    "portraitId": "trainer_karen",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "karen-no-perfect-line": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "karen-answer",
+        "node": "lavender",
+        "speaker": "梨花",
+        "portraitId": "trainer_karen",
+        "sceneTag": "downtown",
+        "journal": "紫苑镇找钟声之后留下的梨花",
+        "text": "梨花靠着紫苑镇的门柱，陪月亮伊布看完一轮钟影。“那晚我没想好怎么开口。今晚想好了。我喜欢和你一起走，也想正式交往。你呢？”",
+        "stageLines": [
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "微笑",
+            "text": "梨花靠着紫苑镇的门柱，陪月亮伊布看完一轮钟影。“那晚我没想好怎么开口。今晚想好了。我喜欢和你一起走，也想正式交往。你呢？”"
+          }
+        ],
+        "conversation": {
+          "focus": "梨花靠着门柱，月亮伊布已经看完一轮钟影。她排练过许多种开口方式，这回只想把自己的心意说清楚；紧张藏在停顿里，不替你回答。",
+          "questions": [
+            "她停在这里等你：你愿意怎样回应这份心意？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。梨花等到下一声钟响，才把耳机递给你一只：“那就说定了。”你们选了一首两个人都想听完的歌，谁也没急着接话。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和梨花正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。梨花笑了一下，把耳机收回：“行，朋友也值得挑一首好歌。”她带你绕开响得太重的石阶，让月亮伊布先走。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。梨花把耳机线绕好：“好，我知道了。”她摸了摸月亮伊布，刚才绷着的肩膀松下来，没有追着要准话。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "梨花，我想接着聊「给夜路挑一首歌」那天说的下次见面。"
+  },
+  {
+    "id": "personal-diantha-invitation",
+    "title": "场记板空着背面",
+    "node": "sevii-five",
+    "speaker": "卡露妮",
+    "portraitId": "trainer_diantha",
+    "sceneTag": "coast",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedOrdinaryQuest": {
+        "id": "diantha-island-rehearsal",
+        "reason": "先在五之岛完成并交付卡露妮的双打排练。"
+      }
+    },
+    "stages": [
+      {
+        "id": "diantha-invitation",
+        "node": "sevii-five",
+        "speaker": "卡露妮",
+        "portraitId": "trainer_diantha",
+        "sceneTag": "coast",
+        "journal": "在五之岛码头找收拾排练本的卡露妮",
+        "text": "卡露妮把一段排练改到最短，翻过场记板，背面还空着。“收工以后，我想自己走一段。你愿意来和我约一次吗？不用带台词，平常那样就好。”她把板子放在膝上，语气轻松，等你回答时却停了停。",
+        "stageLines": [
+          {
+            "speaker": "卡露妮",
+            "portraitId": "trainer_diantha",
+            "emotion": "平静",
+            "text": "卡露妮把一段排练改到最短，翻过场记板，背面还空着。“收工以后，我想自己走一段。你愿意来和我约一次吗？不用带台词，平常那样就好。”她把板子放在膝上，语气轻松，等你回答时却停了停。"
+          }
+        ],
+        "conversation": {
+          "focus": "卡露妮收短排练，把空白的场记板放在膝上。她习惯让每句台词准确，此刻却只想约你见一面；那份松弛里藏着一点认真，也容得下你的拒绝。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "答应卡露妮收工后的私人邀约",
+            "text": "你答应收工后见面。卡露妮在空白处画了一把椅子和一盏灯：“那就这儿，最后一盏灯下。”她补了一句，两个人能互相看清就好，不用特意准备。",
+            "success": true,
+            "intentPhrases": [
+              "答应卡露妮收工后的私人邀约"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。卡露妮把改得最乱的一页夹给你看：“那作为朋友，帮我留哪个停顿？”她笔尖悬在纸上，等你真实的意见。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。卡露妮合上场记板：“好，不用现在决定。”她把纸笔收好，问你要不要一起走到码头，不把这次散步算作邀约。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-diantha-answer",
+    "title": "这次不背台词",
+    "node": "sevii-five",
+    "speaker": "卡露妮",
+    "portraitId": "trainer_diantha",
+    "sceneTag": "coast",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-diantha-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "diantha-answer",
+        "node": "sevii-five",
+        "speaker": "卡露妮",
+        "portraitId": "trainer_diantha",
+        "sceneTag": "coast",
+        "journal": "到五之岛旧排练场见卡露妮",
+        "text": "谢幕灯熄灭，卡露妮从最后一排站起。“演出时我总记得每句台词。今天只想把自己的话说好——我喜欢和你独处，愿意和我交往吗？”她关掉最后一盏灯，只留窗外的一点光，等你回答。",
+        "stageLines": [
+          {
+            "speaker": "卡露妮",
+            "portraitId": "trainer_diantha",
+            "emotion": "微笑",
+            "text": "谢幕灯熄灭，卡露妮从最后一排站起。“演出时我总记得每句台词。今天只想把自己的话说好——我喜欢和你独处，愿意和我交往吗？”她关掉最后一盏灯，只留窗外的一点光，等你回答。"
+          }
+        ],
+        "conversation": {
+          "focus": "谢幕灯熄灭，卡露妮从最后一排站起。“演出时我总记得每句台词。今天只想把自己的话说好——我喜欢和你独处，愿意和我交往吗？”她关掉最后一盏灯，只留窗外的一点光，等你回答。",
+          "questions": [
+            "听见她的心意，你此刻想怎样回答？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。卡露妮点点头，一边折起场记板一边笑：“那这次，我就不给自己的话留备用解释了。”离开排练场时，她问你最喜欢哪部电影，想把下次的晚上留给它。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和卡露妮正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。卡露妮把灯重新打开一点：“好，那刚才那句就当我认真说过了，答案也记下了。”你们聊起翻过去的那页台词，直到码头的小船响了最后一遍铃。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。卡露妮没有替你补台词：“好，慢慢来。”她把场记板夹好，问你要不要趁灯还亮着再坐一会儿。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "卡露妮，我想接着聊「谢幕灯熄灭之后」那天说的下次见面。"
+  },
+  {
+    "id": "personal-acheng-invitation",
+    "title": "两只缺口的碗",
+    "node": "orange-yuzu",
+    "speaker": "巡护员·阿澄",
+    "portraitId": "ranger-acheng",
+    "sceneTag": "coast",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "orange-acheng-a-boat-after-patrol": [
+          "check-the-rope",
+          "watch-the-channel"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "acheng-invitation",
+        "node": "orange-yuzu",
+        "speaker": "巡护员·阿澄",
+        "portraitId": "ranger-acheng",
+        "sceneTag": "coast",
+        "journal": "在柚子岛找挂好巡护图的阿澄",
+        "text": "阿澄从巡护图后拿出两只缺口的陶碗。“这只装汤顺手，这只捧着暖手。我想私下和你喝碗汤，你愿意把傍晚留给我们吗？”她把碗放在桌上，手指还贴着缺口，像在等你挑选。",
+        "stageLines": [
+          {
+            "speaker": "巡护员·阿澄",
+            "portraitId": "ranger-acheng",
+            "emotion": "平静",
+            "text": "阿澄从巡护图后拿出两只缺口的陶碗。“这只装汤顺手，这只捧着暖手。我想私下和你喝碗汤，你愿意把傍晚留给我们吗？”她把碗放在桌上，手指还贴着缺口，像在等你挑选。"
+          }
+        ],
+        "conversation": {
+          "focus": "阿澄从巡护图后取出两只陶碗，把缺口朝向你。她说话轻声，却难得主动邀约；愿不愿意一起喝汤，她把碗放下，选择留给你。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "和阿澄约下傍晚的两只碗",
+            "text": "你约下傍晚一起喝汤。阿澄把两只碗推到你面前：“挑一只吧。”她记下风会从哪个方向来，说会替你留个背风的位置。",
+            "success": true,
+            "intentPhrases": [
+              "和阿澄约下傍晚的两只碗"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。阿澄照样把一只碗推过来：“朋友来了，也有一碗。”她问下回你愿不愿带点自己爱吃的东西，声音轻，却没有勉强。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。阿澄把碗收回桌边：“好，不着急。”她低头重新铺好巡护图，没有催你碰那只碗。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-acheng-answer",
+    "title": "沿岸慢慢走回去",
+    "node": "orange-yuzu",
+    "speaker": "巡护员·阿澄",
+    "portraitId": "ranger-acheng",
+    "sceneTag": "coast",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-acheng-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "acheng-answer",
+        "node": "orange-yuzu",
+        "speaker": "巡护员·阿澄",
+        "portraitId": "ranger-acheng",
+        "sceneTag": "coast",
+        "journal": "回柚子岛海岸找收好船的阿澄",
+        "text": "船绳挂在木桩上，阿澄收好碗勺，指了指沿岸的小路。“往常我拖着空船，才走这么慢。以后想和你慢慢走。愿意试试交往吗？”她说完有点不好意思，低头把绳头多绕了一圈。",
+        "stageLines": [
+          {
+            "speaker": "巡护员·阿澄",
+            "portraitId": "ranger-acheng",
+            "emotion": "微笑",
+            "text": "船绳挂在木桩上，阿澄收好碗勺，指了指沿岸的小路。“往常我拖着空船，才走这么慢。以后想和你慢慢走。愿意试试交往吗？”她说完有点不好意思，低头把绳头多绕了一圈。"
+          }
+        ],
+        "conversation": {
+          "focus": "船绳挂在木桩上，阿澄收好碗勺，指了指沿岸的小路。“往常我拖着空船，才走这么慢。以后想和你慢慢走。愿意试试交往吗？”她说完有点不好意思，低头把绳头多绕了一圈。",
+          "questions": [
+            "听见她的心意，你此刻想怎样回答？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意。阿澄伸手问你愿不愿意一起提着篮子：“那……我们走慢一点。”你们绕完岸上的路，才想起这一次谁也没提巡护表。她把篮子换到另一只手，没催你接话。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和巡护员·阿澄正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。阿澄点点头，把两只碗放进篮里：“好，那就还是朋友一起走。”她指给你看一条岸上的近路，说以后可以少踩几步湿沙。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。阿澄把绳头绕紧：“好，我知道。”她拎起篮子走在你身旁，直到岔路才轻声问你要不要先回去。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "巡护员·阿澄，我想接着聊「岸上那条慢路」那天说的下次见面。"
+  },
+  {
+    "id": "personal-ariana-invitation",
+    "title": "圆桌不摆文件",
+    "node": "saffron",
+    "speaker": "雅典娜",
+    "portraitId": "trainer_ariana",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "ariana-returned-copy"
+      ]
+    },
+    "stages": [
+      {
+        "id": "ariana-invitation",
+        "node": "saffron",
+        "speaker": "雅典娜",
+        "portraitId": "trainer_ariana",
+        "sceneTag": "downtown",
+        "journal": "去金黄市街角找离开西尔佛后的雅典娜",
+        "text": "雅典娜把旧复印件上的字迹回想了一遍，连雨晕开的几处都记得。她在圆桌边坐下：“该给的解释，我会照常去给。今晚不谈这个。我想留一点时间和你相处，你愿意再来吗？”",
+        "stageLines": [
+          {
+            "speaker": "雅典娜",
+            "portraitId": "trainer_ariana",
+            "emotion": "平静",
+            "text": "雅典娜把旧复印件上的字迹回想了一遍，连雨晕开的几处都记得。她在圆桌边坐下：“该给的解释，我会照常去给。今晚不谈这个。我想留一点时间和你相处，你愿意再来吗？”"
+          }
+        ],
+        "conversation": {
+          "focus": "雅典娜把复印件的事说清，却没有借它换一次见面。她习惯把条件和安排说明白，这次只说想与你相处；是否再来，等你回答。",
+          "questions": [
+            "听见这句话，你想怎样回应？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "接受雅典娜在圆桌旁的私人邀约",
+            "text": "你接受圆桌旁的私人邀约。雅典娜当面记下约定的时间：“我会坐在能看见街灯的位置。”她合上笔帽，补了一句，计划有变可以提前告诉她，不必勉强。",
+            "success": true,
+            "intentPhrases": [
+              "接受雅典娜在圆桌旁的私人邀约"
+            ],
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "双方希望私下多相处，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我愿意以朋友身份继续相处",
+            "text": "你说愿意以朋友身份继续相处。雅典娜轻敲了两下圆桌：“好，那这个位置留给朋友。”她没有再重复今晚的邀请，只把灯下的空位指给你看。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意以朋友身份继续相处"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "让我考虑一下",
+            "text": "你说想考虑一下。雅典娜把笔帽扣好：“可以。”她起身收好文件，没有把这份迟疑算作拒绝，也没有追着讨答案。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "让我考虑一下"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true
+  },
+  {
+    "id": "personal-ariana-answer",
+    "title": "把条件和顾虑说完",
+    "node": "saffron",
+    "speaker": "雅典娜",
+    "portraitId": "trainer_ariana",
+    "sceneTag": "downtown",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEventChoices": {
+        "personal-ariana-invitation": [
+          "return-interest"
+        ]
+      }
+    },
+    "stages": [
+      {
+        "id": "ariana-answer",
+        "node": "saffron",
+        "speaker": "雅典娜",
+        "portraitId": "trainer_ariana",
+        "sceneTag": "downtown",
+        "journal": "在金黄市商街圆桌边见雅典娜",
+        "text": "雅典娜把自己惯坐的位置让给你挑。“这回不谈协议。我想与你交往，也想听你把条件和顾虑说完。你愿意吗？”她将公文包放到脚边，没有替你预设答案。",
+        "stageLines": [
+          {
+            "speaker": "雅典娜",
+            "portraitId": "trainer_ariana",
+            "emotion": "微笑",
+            "text": "雅典娜把自己惯坐的位置让给你挑。“这回不谈协议。我想与你交往，也想听你把条件和顾虑说完。你愿意吗？”她将公文包放到脚边，没有替你预设答案。"
+          }
+        ],
+        "conversation": {
+          "focus": "雅典娜把自己惯坐的位置让给你挑。“这回不谈协议。我想与你交往，也想听你把条件和顾虑说完。你愿意吗？”她将公文包放到脚边，没有替你预设答案。",
+          "questions": [
+            "听见她的心意，你此刻想怎样回答？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "我愿意和你正式交往",
+            "text": "你说愿意，也把自己的顾虑说得清楚。雅典娜听完，把公文包挪到脚边：“那我也说明白，我不一定能每次都准时。”她顿了顿，问你回家通常走哪条街，愿不愿意一起绕远一点。",
+            "success": true,
+            "intentPhrases": [
+              "我愿意和你正式交往",
+              "我愿意和雅典娜正式交往"
+            ],
+            "relationship": {
+              "stage": "dating",
+              "label": "双方已经亲口确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "我希望我们继续做朋友",
+            "text": "你说希望继续做朋友。雅典娜听完了你的话，点头：“好，我记住了。”她照旧收好答应补交的说明，圆桌没有收起，下回还能谈彼此想谈的新事。",
+            "success": true,
+            "intentPhrases": [
+              "我希望我们继续做朋友"
+            ],
+            "relationship": {
+              "stage": "friends",
+              "label": "双方约定以朋友身份继续相处。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "我想再用一点时间了解彼此",
+            "text": "你说想再用一点时间。雅典娜没有催你补齐条件：“好，什么时候想清楚，再告诉我。”她替你倒了水，把接下来的时间留给此刻的谈话。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "我想再用一点时间了解彼此"
+            ]
+          }
+        ]
+      }
+    ],
+    "authoredChoices": true,
+    "completionTalkLabel": "再聊聊约好的下次见面",
+    "followupPrompt": "雅典娜，我想接着聊「圆桌旁的第二把椅子」那天说的下次见面。"
+  }
+]

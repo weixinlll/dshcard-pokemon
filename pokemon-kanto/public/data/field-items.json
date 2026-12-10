@@ -437,5 +437,741 @@
     "outside": {
       "revive": 1
     }
+  },
+  {
+    "id": "moomoomilk",
+    "name": "哞哞鲜奶",
+    "price": 500,
+    "category": "medicine",
+    "description": "第三世代：恢复100点HP。此处只补实际效果，不添加商店或掉落。",
+    "target": true,
+    "actionKey": "item moomoomilk",
+    "battle": {
+      "heal": 100
+    },
+    "outside": {
+      "heal": 100
+    }
+  },
+  {
+    "id": "lavacookie",
+    "name": "釜炎仙贝",
+    "price": 200,
+    "category": "medicine",
+    "description": "第三世代：治愈主要异常状态；战斗中也可治愈混乱。",
+    "target": true,
+    "actionKey": "item lavacookie",
+    "battle": {
+      "status": [
+        "brn",
+        "frz",
+        "par",
+        "psn",
+        "tox",
+        "slp"
+      ]
+    },
+    "outside": {
+      "status": [
+        "brn",
+        "frz",
+        "par",
+        "psn",
+        "tox",
+        "slp"
+      ]
+    }
+  },
+  {
+    "id": "cleansetag",
+    "name": "洁净之符",
+    "price": 200,
+    "category": "held",
+    "description": "首位伙伴携带时，当地野外观察的普通遭遇率乘2/3；不影响垂钓与固定遭遇。"
+  },
+  {
+    "id": "repel",
+    "name": "除虫喷雾",
+    "price": 350,
+    "category": "field",
+    "description": "在100步内阻止低于首位可战斗伙伴等级的普通遭遇；逐格移动每格计一步，主动野外观察/探索计一次，宏观旅行不冒充实际步行。",
+    "target": false,
+    "actionKey": "field-use-item",
+    "outside": {
+      "field": true,
+      "steps": 100
+    }
+  },
+  {
+    "id": "superrepel",
+    "name": "白银喷雾",
+    "price": 500,
+    "category": "field",
+    "description": "在200步内阻止低于首位可战斗伙伴等级的普通遭遇；逐格移动每格计一步，主动野外观察/探索计一次，宏观旅行不冒充实际步行。",
+    "target": false,
+    "actionKey": "field-use-item",
+    "outside": {
+      "field": true,
+      "steps": 200
+    }
+  },
+  {
+    "id": "maxrepel",
+    "name": "黄金喷雾",
+    "price": 700,
+    "category": "field",
+    "description": "在250步内阻止低于首位可战斗伙伴等级的普通遭遇；逐格移动每格计一步，主动野外观察/探索计一次，宏观旅行不冒充实际步行。",
+    "target": false,
+    "actionKey": "field-use-item",
+    "outside": {
+      "field": true,
+      "steps": 250
+    }
+  },
+  {
+    "id": "blackflute",
+    "name": "黑色玻璃哨",
+    "price": 400,
+    "category": "field",
+    "description": "可重复使用；当地野外观察的普通遭遇率减半，切换地点后结束。",
+    "target": false,
+    "reusable": true,
+    "outside": {
+      "field": true
+    }
+  },
+  {
+    "id": "whiteflute",
+    "name": "白色玻璃哨",
+    "price": 500,
+    "category": "field",
+    "description": "可重复使用；当地野外观察的普通遭遇率提高一半，切换地点后结束。",
+    "target": false,
+    "reusable": true,
+    "outside": {
+      "field": true
+    }
+  },
+  {
+    "id": "escaperope",
+    "name": "离洞绳",
+    "price": 550,
+    "category": "field",
+    "description": "在支持逃离的洞窟中返回真实记录的上一个外部入口；没有入口记录时不会消耗。",
+    "target": false,
+    "outside": {
+      "field": true
+    }
+  },
+  {
+    "id": "goldbottlecap",
+    "name": "金色王冠",
+    "price": 50000,
+    "category": "medicine",
+    "description": "六项能力按个体值31进行极限训练；原始个体值保留用于培育和觉醒力量。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "hyperTraining": true
+    },
+    "image": "assets/items/training/goldbottlecap.svg"
+  },
+  {
+    "id": "minthardy",
+    "name": "勤奋薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按勤奋性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Hardy"
+    },
+    "image": "assets/items/training/minthardy.svg"
+  },
+  {
+    "id": "mintlonely",
+    "name": "怕寂寞薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按怕寂寞性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Lonely"
+    },
+    "image": "assets/items/training/mintlonely.svg"
+  },
+  {
+    "id": "mintbrave",
+    "name": "勇敢薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按勇敢性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Brave"
+    },
+    "image": "assets/items/training/mintbrave.svg"
+  },
+  {
+    "id": "mintadamant",
+    "name": "固执薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按固执性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Adamant"
+    },
+    "image": "assets/items/training/mintadamant.svg"
+  },
+  {
+    "id": "mintnaughty",
+    "name": "顽皮薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按顽皮性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Naughty"
+    },
+    "image": "assets/items/training/mintnaughty.svg"
+  },
+  {
+    "id": "mintbold",
+    "name": "大胆薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按大胆性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Bold"
+    },
+    "image": "assets/items/training/mintbold.svg"
+  },
+  {
+    "id": "mintdocile",
+    "name": "坦率薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按坦率性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Docile"
+    },
+    "image": "assets/items/training/mintdocile.svg"
+  },
+  {
+    "id": "mintrelaxed",
+    "name": "悠闲薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按悠闲性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Relaxed"
+    },
+    "image": "assets/items/training/mintrelaxed.svg"
+  },
+  {
+    "id": "mintimpish",
+    "name": "淘气薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按淘气性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Impish"
+    },
+    "image": "assets/items/training/mintimpish.svg"
+  },
+  {
+    "id": "mintlax",
+    "name": "乐天薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按乐天性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Lax"
+    },
+    "image": "assets/items/training/mintlax.svg"
+  },
+  {
+    "id": "minttimid",
+    "name": "胆小薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按胆小性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Timid"
+    },
+    "image": "assets/items/training/minttimid.svg"
+  },
+  {
+    "id": "minthasty",
+    "name": "急躁薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按急躁性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Hasty"
+    },
+    "image": "assets/items/training/minthasty.svg"
+  },
+  {
+    "id": "mintserious",
+    "name": "认真薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按认真性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Serious"
+    },
+    "image": "assets/items/training/mintserious.svg"
+  },
+  {
+    "id": "mintjolly",
+    "name": "爽朗薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按爽朗性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Jolly"
+    },
+    "image": "assets/items/training/mintjolly.svg"
+  },
+  {
+    "id": "mintnaive",
+    "name": "天真薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按天真性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Naive"
+    },
+    "image": "assets/items/training/mintnaive.svg"
+  },
+  {
+    "id": "mintmodest",
+    "name": "内敛薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按内敛性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Modest"
+    },
+    "image": "assets/items/training/mintmodest.svg"
+  },
+  {
+    "id": "mintmild",
+    "name": "慢吞吞薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按慢吞吞性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Mild"
+    },
+    "image": "assets/items/training/mintmild.svg"
+  },
+  {
+    "id": "mintquiet",
+    "name": "冷静薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按冷静性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Quiet"
+    },
+    "image": "assets/items/training/mintquiet.svg"
+  },
+  {
+    "id": "mintbashful",
+    "name": "害羞薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按害羞性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Bashful"
+    },
+    "image": "assets/items/training/mintbashful.svg"
+  },
+  {
+    "id": "mintrash",
+    "name": "马虎薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按马虎性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Rash"
+    },
+    "image": "assets/items/training/mintrash.svg"
+  },
+  {
+    "id": "mintcalm",
+    "name": "温和薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按温和性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Calm"
+    },
+    "image": "assets/items/training/mintcalm.svg"
+  },
+  {
+    "id": "mintgentle",
+    "name": "温顺薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按温顺性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Gentle"
+    },
+    "image": "assets/items/training/mintgentle.svg"
+  },
+  {
+    "id": "mintsassy",
+    "name": "自大薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按自大性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Sassy"
+    },
+    "image": "assets/items/training/mintsassy.svg"
+  },
+  {
+    "id": "mintcareful",
+    "name": "慎重薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按慎重性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Careful"
+    },
+    "image": "assets/items/training/mintcareful.svg"
+  },
+  {
+    "id": "mintquirky",
+    "name": "浮躁薄荷",
+    "price": 20000,
+    "category": "medicine",
+    "description": "能力修正改按浮躁性格计算；原始性格与性格值保留。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "mintNature": "Quirky"
+    },
+    "image": "assets/items/training/mintquirky.svg"
+  },
+  {
+    "id": "traininghp",
+    "name": "HP训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "hp"
+    },
+    "image": "assets/items/training/traininghp.png"
+  },
+  {
+    "id": "resetevhp",
+    "name": "HP调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "hp"
+    },
+    "image": "assets/items/training/resetevhp.svg"
+  },
+  {
+    "id": "trainingatk",
+    "name": "攻击训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "atk"
+    },
+    "image": "assets/items/training/trainingatk.svg"
+  },
+  {
+    "id": "resetevatk",
+    "name": "攻击调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "atk"
+    },
+    "image": "assets/items/training/resetevatk.svg"
+  },
+  {
+    "id": "trainingdef",
+    "name": "防御训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "def"
+    },
+    "image": "assets/items/training/trainingdef.svg"
+  },
+  {
+    "id": "resetevdef",
+    "name": "防御调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "def"
+    },
+    "image": "assets/items/training/resetevdef.svg"
+  },
+  {
+    "id": "trainingspa",
+    "name": "特攻训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "spa"
+    },
+    "image": "assets/items/training/trainingspa.svg"
+  },
+  {
+    "id": "resetevspa",
+    "name": "特攻调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "spa"
+    },
+    "image": "assets/items/training/resetevspa.svg"
+  },
+  {
+    "id": "trainingspd",
+    "name": "特防训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "spd"
+    },
+    "image": "assets/items/training/trainingspd.svg"
+  },
+  {
+    "id": "resetevspd",
+    "name": "特防调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "spd"
+    },
+    "image": "assets/items/training/resetevspd.svg"
+  },
+  {
+    "id": "trainingspe",
+    "name": "速度训练羽",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值增加10，单项最多252，总计最多510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingEv": "spe"
+    },
+    "image": "assets/items/training/trainingspe.svg"
+  },
+  {
+    "id": "resetevspe",
+    "name": "速度调整果",
+    "price": 3000,
+    "category": "medicine",
+    "description": "对应努力值降低10，最低为0。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "resetEv": "spe"
+    },
+    "image": "assets/items/training/resetevspe.svg"
+  },
+  {
+    "id": "mintvoucher",
+    "name": "自选性格薄荷券",
+    "price": 20000,
+    "category": "medicine",
+    "description": "兑换一枚自选性格薄荷；先看能力修正，取消不消耗。",
+    "target": false,
+    "battle": null,
+    "outside": {
+      "mintVoucher": true
+    },
+    "image": "assets/items/frlg-source/leaf-stone.png"
+  },
+  {
+    "id": "trainingvoucher10",
+    "name": "训练券+10",
+    "price": 300,
+    "category": "medicine",
+    "description": "选择伙伴和一项能力，增加最多10努力值；单项252、总量510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingVoucher": 10
+    },
+    "image": "assets/items/frlg-source/hp-up.png"
+  },
+  {
+    "id": "trainingvoucher20",
+    "name": "训练券+20",
+    "price": 750,
+    "category": "medicine",
+    "description": "选择伙伴和一项能力，增加最多20努力值；单项252、总量510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingVoucher": 20
+    },
+    "image": "assets/items/frlg-source/protein.png"
+  },
+  {
+    "id": "evtransfervoucher",
+    "name": "训练调整券",
+    "price": 600,
+    "category": "medicine",
+    "description": "将一项努力值一次转入另一项，最多252点。预览显示实际转移量，合计保持不变。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "transferEv": 252
+    },
+    "image": "assets/items/frlg-source/pp-up.png"
+  },
+  {
+    "id": "silverbottlecap",
+    "name": "银色王冠",
+    "price": 15000,
+    "category": "medicine",
+    "description": "选择一项能力按个体值31进行极限训练；保留原始个体值，已达标不消耗。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "hyperTrainingStat": true
+    },
+    "image": "assets/items/frlg-source/metal-coat.png"
+  },
+  {
+    "id": "ivpolish",
+    "name": "潜能砂砾",
+    "price": 900,
+    "category": "medicine",
+    "description": "任选一项原始个体值提高3，最高31。会改变该项遗传值与可能的觉醒力量。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "raiseIv": 3
+    },
+    "image": "assets/items/frlg-source/metal-coat.png"
+  },
+  {
+    "id": "ivpearl",
+    "name": "潜能珍珠",
+    "price": 3500,
+    "category": "medicine",
+    "description": "任选一项原始个体值提高10，最高31。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "raiseIv": 10
+    },
+    "image": "assets/items/frlg-source/metal-coat.png"
+  },
+  {
+    "id": "trainingvoucher64",
+    "name": "强化训练券",
+    "price": 2800,
+    "category": "medicine",
+    "description": "任选一项努力值增加最多64点，单项上限252，总量上限510。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "trainingVoucher": 64
+    },
+    "image": "assets/items/frlg-source/protein.png"
+  },
+  {
+    "id": "evresetkit",
+    "name": "洗点套装",
+    "price": 300,
+    "category": "medicine",
+    "description": "一次清空所选一项或全部努力值。确认前会列出每项变化。",
+    "target": true,
+    "battle": null,
+    "outside": {
+      "clearEvs": true
+    },
+    "image": "assets/items/frlg-source/pp-up.png"
   }
 ]

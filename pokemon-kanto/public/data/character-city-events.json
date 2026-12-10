@@ -1,0 +1,606 @@
+[
+  {
+    "id": "marnie-after-the-crowd",
+    "title": "人声之外的谢谢",
+    "followupLabel": "回应玛俐沿街走走的提议（可选）",
+    "node": "fuchsia",
+    "sceneTag": "downtown",
+    "speaker": "玛俐",
+    "portraitId": "trainer_marnie",
+    "requires": {
+      "deliveredCharacterDuel": {
+        "questId": "marnie-fuchsia-quiet-call",
+        "label": "玛俐的伙伴对战"
+      }
+    },
+    "conversation": {
+      "focus": "玛俐刚想认真道谢，莫鲁贝可已经伸爪讨零食。她看着它，话只说到一半。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "street-invitation",
+        "text": "闭园的人群渐渐散开，玛俐刚要认真道谢，莫鲁贝可已经伸爪讨零食。她看着它，把剩下的话又咽回半句。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "walk-together",
+            "label": "和她分一点零食，再一起走到路口",
+            "intentPhrases": [
+              "陪玛俐沿浅红市街角走一小段"
+            ],
+            "success": true,
+            "text": "你们分好零食，莫鲁贝可终于肯等玛俐把谢谢说完。走到路口时，她还记得给你留了一份。",
+            "items": {
+              "oranberry": 2
+            }
+          },
+          {
+            "id": "say-goodbye",
+            "label": "谢过玛俐，这次各自休息",
+            "intentPhrases": [
+              "谢过玛俐，这次各自休息"
+            ],
+            "success": true,
+            "text": "你说想先照顾伙伴，玛俐点头：“嗯，刚才辛苦它们了。下回见。”你们在街口道别，没有一起走那段小路。"
+          },
+          {
+            "id": "another-time",
+            "label": "把沿街走走留到下次决定",
+            "intentPhrases": [
+              "把沿街走走留到下次决定"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想下次再决定。玛俐把零食袋收好：“那就下次。别为了答应我赶时间。”这次还没有一起散步。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "erika-celadon-last-customer",
+    "title": "打烊后的一盏小灯",
+    "node": "celadon",
+    "sceneTag": "downtown",
+    "speaker": "莉佳",
+    "portraitId": "erika",
+    "requires": {
+      "badges": 4
+    },
+    "conversation": {
+      "focus": "莉佳想买的点心卖完了，路边小摊还亮着灯。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "half-open-door",
+        "text": "莉佳想买的点心卖完了，门边的灯也暗了一半。路边小摊还亮着，把两种点心的香气一起送到街上。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "leave-a-gap",
+            "label": "推荐路边小摊的点心",
+            "intentPhrases": [
+              "推荐路边小摊的点心"
+            ],
+            "success": true,
+            "text": "你们各自点好一份，坐在街边尝了第一口。",
+            "nextStage": "served-customer"
+          },
+          {
+            "id": "guide-to-center",
+            "label": "和她一起试一份没吃过的点心",
+            "intentPhrases": [
+              "和她一起试一份没吃过的点心"
+            ],
+            "success": true,
+            "text": "你们各自点好一份，坐在街边尝了第一口。",
+            "nextStage": "showed-the-way"
+          }
+        ]
+      },
+      {
+        "id": "served-customer",
+        "text": "莉佳咬了一口现烤点心，先把最脆的一角仔细尝完：“本来只想吃甜的，没想到咸口的也不错。”",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "finish-evening",
+            "label": "吃完点心，向莉佳道别",
+            "intentPhrases": [
+              "帮莉佳把走路草带离门口，再各自休息"
+            ],
+            "success": true,
+            "text": "你们吃完各自的点心。莉佳把画着小花的纸签递给你：“下次经过，我也试试自己点一份。”她记得今天一起尝过的小摊。"
+          }
+        ]
+      },
+      {
+        "id": "showed-the-way",
+        "text": "莉佳咬了一口现烤点心，先把最脆的一角仔细尝完：“本来只想吃甜的，没想到咸口的也不错。”",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "finish-evening",
+            "label": "吃完点心，向莉佳道别",
+            "intentPhrases": [
+              "帮莉佳把走路草带离门口，再各自休息"
+            ],
+            "success": true,
+            "text": "你们吃完各自的点心。莉佳把画着小花的纸签递给你：“下次经过，我也试试自己点一份。”她记得今天一起尝过的小摊。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sabrina-saffron-street-lights",
+    "title": "不必猜的口味",
+    "node": "saffron",
+    "sceneTag": "downtown",
+    "speaker": "娜姿",
+    "portraitId": "sabrina",
+    "requires": {
+      "badges": 6
+    },
+    "conversation": {
+      "focus": "娜姿想猜你的饮料口味，摊主已经把两个杯子摆上台。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "ask-out-loud",
+        "text": "街口的风铃还没响，娜姿已经望着两个杯子出神。她想猜你的口味，摊主却先把杯子摆好，等你说出答案。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "say-how-you-feel",
+            "label": "告诉娜姿：我喜欢树果汁",
+            "intentPhrases": [
+              "我喜欢树果汁",
+              "告诉娜姿喜欢树果汁"
+            ],
+            "success": true,
+            "text": "你告诉娜姿自己喜欢树果汁。她看了看刚猜好的柠檬水，认真向摊主改口：“这次算我猜错。你说出来，比我猜更准。”",
+            "nextStage": "rest-at-wall"
+          },
+          {
+            "id": "talk-about-city",
+            "label": "问娜姿想喝什么，自己选白水",
+            "intentPhrases": [
+              "我选白水",
+              "问娜姿想喝什么"
+            ],
+            "success": true,
+            "text": "你给自己选了白水，再问娜姿。她停了一下：“我想喝温热的树果茶。不必和我选一样的。”她付了自己猜错的那杯，没把它硬递给你。",
+            "nextStage": "listen-to-the-bell"
+          }
+        ]
+      },
+      {
+        "id": "rest-at-wall",
+        "text": "娜姿猜错后认真付了钱，再说出自己喜欢的口味。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "say-goodnight",
+            "label": "喝完道别，听一声街口的风铃",
+            "intentPhrases": [
+              "向娜姿道晚安，按自己的节奏继续旅程"
+            ],
+            "success": true,
+            "text": "你们喝完各自选的饮料。娜姿把小风铃递给你，自己也拨了一下铃舌：“下次想喝什么，直接告诉我就好。”"
+          }
+        ]
+      },
+      {
+        "id": "listen-to-the-bell",
+        "text": "娜姿猜错后认真付了钱，再说出自己喜欢的口味。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "say-goodnight",
+            "label": "喝完道别，听一声街口的风铃",
+            "intentPhrases": [
+              "向娜姿道晚安，按自己的节奏继续旅程"
+            ],
+            "success": true,
+            "text": "你们喝完各自选的饮料。娜姿把小风铃递给你，自己也拨了一下铃舌：“下次想喝什么，直接告诉我就好。”"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "misty-cerulean-bridge-ripples",
+    "title": "桥边那圈水纹",
+    "node": "cerulean",
+    "sceneTag": "downtown",
+    "speaker": "小霞",
+    "portraitId": "misty",
+    "requires": {
+      "badges": 2
+    },
+    "conversation": {
+      "focus": "华蓝市桥边收训练用具的小插曲。小霞熟悉水流，也会被可达鸭弄得又急又想笑；水面观察和岸边细节各有用处。沿真实选择继续，少年角色只写日常同行与友情。",
+      "beats": [
+        "小霞刚数完桶里的浮标，便发现少了红色那枚。可达鸭站在桥边，目光一直跟着水里的圆圈转。"
+      ],
+      "revisit": "依据actualBranch回忆玩家是顺水纹找到细带，还是先指出可达鸭脚下；最后才有桥边短歇，不重演失物或凭空添加奖励。",
+      "pacing": "用水声、湿鞋和可达鸭的动作接话；两到四句后留玩家回应，不再派发收集或登记任务。"
+    },
+    "stages": [
+      {
+        "id": "one-float-short",
+        "text": "华蓝桥下收训练用具时，小霞被可达鸭溅了一身水。她熟悉水流，却拿这只莽撞伙伴没办法；岸边的脚印也留下了另一条线索。",
+        "stageLines": [
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "neutral",
+            "outfitKey": "pose-bridge",
+            "text": "别急着下水。要是只是被桥柱挡住，从岸上就够得到。你先看哪边？"
+          }
+        ],
+        "choices": [
+          {
+            "id": "follow-ripples",
+            "label": "先沿水纹看浮标停在哪根桥柱旁",
+            "intentPhrases": [
+              "先沿水纹看浮标停在哪根桥柱旁"
+            ],
+            "success": true,
+            "nextStage": "followed-ripples",
+            "text": "你沿水纹看见红浮标在桥柱旁打转。小霞顺着细带回头，才发现另一端正压在可达鸭的脚下。她蹲下去抬起那只蹼足，可达鸭又把头凑过来看，差点碰掉她手里的桶。"
+          },
+          {
+            "id": "look-at-strap",
+            "label": "先请小霞看看可达鸭脚边的细带",
+            "intentPhrases": [
+              "先请小霞看看可达鸭脚边的细带"
+            ],
+            "success": true,
+            "nextStage": "released-strap",
+            "text": "你指了指可达鸭脚边的细带。小霞让它抬起一只脚，它认真抬起了另一只。你们换到另一边，终于松开细带，把还在水里打转的红浮标拉回岸边。"
+          }
+        ]
+      },
+      {
+        "id": "followed-ripples",
+        "text": "你沿水纹看见红浮标在桥柱旁打转。小霞顺着细带回头，才发现另一端正压在可达鸭的脚下。她蹲下去抬起那只蹼足，可达鸭又把头凑过来看，差点碰掉她手里的桶。",
+        "stageLines": [
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "joy",
+            "outfitKey": "pose-bridge",
+            "text": "这家伙平常连自己的脚都不看，今天倒把最后一件用具看得牢牢的。好啦，桶给我——不许再坐上去！"
+          }
+        ],
+        "choices": [
+          {
+            "id": "pack-the-bucket",
+            "label": "把浮标放回桶里，陪小霞在华蓝桥边歇一会儿",
+            "intentPhrases": [
+              "把浮标放回桶里，陪小霞在华蓝桥边歇一会儿"
+            ],
+            "success": true,
+            "text": "你沿水纹看见红浮标在桥柱旁打转。小霞顺着细带回头，才发现另一端正压在可达鸭的脚下。她蹲下去抬起那只蹼足，可达鸭又把头凑过来看，差点碰掉她手里的桶。你把红浮标放回桶里。小霞坐在桥边，把湿鞋尖朝外晃了晃：“道馆里总有人盯着计时器。出了门，才发现水根本不按我们喊的拍子走。”可达鸭终于坐下，这次坐在了桶旁。小霞看了它一眼，忍不住先笑起来。你们等鞋上的水滴得差不多，才各自收拾好东西。"
+          }
+        ]
+      },
+      {
+        "id": "released-strap",
+        "text": "你指了指可达鸭脚边的细带。小霞让它抬起一只脚，它认真抬起了另一只。你们换到另一边，终于松开细带，把还在水里打转的红浮标拉回岸边。",
+        "stageLines": [
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "embarrassed",
+            "outfitKey": "pose-bridge",
+            "text": "我光顾着看水里，居然漏了它脚下。谢啦。好啦，桶给我——不许再坐上去！"
+          }
+        ],
+        "choices": [
+          {
+            "id": "pack-the-bucket",
+            "label": "把浮标放回桶里，陪小霞在华蓝桥边歇一会儿",
+            "intentPhrases": [
+              "把浮标放回桶里，陪小霞在华蓝桥边歇一会儿"
+            ],
+            "success": true,
+            "text": "你指了指可达鸭脚边的细带。小霞让它抬起一只脚，它认真抬起了另一只。你们换到另一边，终于松开细带，把还在水里打转的红浮标拉回岸边。你把红浮标放回桶里。小霞坐在桥边，把湿鞋尖朝外晃了晃：“道馆里总有人盯着计时器。出了门，才发现水根本不按我们喊的拍子走。”可达鸭终于坐下，这次坐在了桶旁。小霞看了它一眼，忍不住先笑起来。你们等鞋上的水滴得差不多，才各自收拾好东西。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karen-at-the-town-gate",
+    "title": "钟声以后的路",
+    "node": "lavender",
+    "sceneTag": "downtown",
+    "speaker": "梨花",
+    "portraitId": "trainer_karen",
+    "requires": {
+      "deliveredCharacterDuel": {
+        "questId": "karen-lavender-favorite-partner",
+        "label": "梨花的伙伴对战"
+      }
+    },
+    "conversation": {
+      "focus": "成年梨花已经交付真实对战，现由玩家决定是否同行。她的强势不替玩家决定去留，月亮伊布沿用现有素材。",
+      "beats": [
+        "钟声散去，梨花等伙伴休息好才提起镇口那段路。"
+      ],
+      "revisit": "只按actualBranch回忆同行或道别；胜利与同行均不自动成为暧昧。",
+      "pacing": "两句短对白后给选择，不加跑腿或奖励。"
+    },
+    "stages": [
+      {
+        "id": "after-the-bell",
+        "text": "钟声从镇口落下，梨花交出了真实对战，却没有立刻离开。她站在门边等你决定：一起走一段，还是各自休息。",
+        "stageLines": [
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "平静",
+            "text": "刚才你说的那种应对，我会记得。现在不谈比赛，也有空听你说两句。"
+          },
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "平静",
+            "text": "镇口这段路，还想一起走吗？要先休息就直说。"
+          }
+        ],
+        "choices": [
+          {
+            "id": "walk-and-talk",
+            "label": "陪梨花沿紫苑镇口走一段",
+            "intentPhrases": [
+              "陪梨花沿紫苑镇口走一段"
+            ],
+            "success": true,
+            "text": "你和梨花沿镇口慢慢走。月亮伊布在前面停下等，她也跟着放慢脚步。你问她平时怎样决定出发的方向，她说先看伙伴的状态，再看自己有没有真的想去。到了岔口，她没有催着道别：“和你说话，倒不用一直替下一句找个漂亮的落点。”",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你与梨花在赛后实际同行并交谈，彼此更熟悉；尚未表达恋爱好感。"
+            }
+          },
+          {
+            "id": "say-goodbye",
+            "label": "向梨花道别先回去照顾伙伴",
+            "intentPhrases": [
+              "向梨花道别先回去照顾伙伴"
+            ],
+            "success": true,
+            "text": "你说今天想先回去照顾伙伴。梨花点头：“去吧，别让它们等你。”你们在镇口道别，没有一起走那段路。"
+          },
+          {
+            "id": "another-time",
+            "label": "把和梨花沿镇口走走留到下次决定",
+            "intentPhrases": [
+              "把和梨花沿镇口走走留到下次决定"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想下次再决定。梨花没有催促，把月亮伊布叫回身边。今天还没有一起沿镇口走过。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nessa-orange-two-in-the-tide",
+    "title": "潮声里的双打约定",
+    "node": "orange-yuzu",
+    "sceneTag": "coast",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "requires": {
+      "fieldClaim": {
+        "id": "orange-relay-award",
+        "reason": "先完成三座岛的联络赛，并与海岚交换航行记录。"
+      }
+    },
+    "conversation": {
+      "focus": "露璃娜来柚子岛体验两群岛联络航线，想用双打试试四位熟悉的旅行伙伴。先听玩家要看怎样的开局，实际约定后才开放对战。不是橘子联盟道馆战，不改枯叶市的约会与关系。",
+      "pacing": "先接住玩家的话，再给实际选择。战斗与同行都不自动确认亲密关系。"
+    },
+    "stages": [
+      {
+        "id": "choose-the-pair",
+        "text": "露璃娜来体验两群岛联络航线，想用双打试试四位熟悉的旅行伙伴。先听你想看怎样的开局；等约定真正成立，再让对战开始。",
+        "stageLines": [
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "emotion": "认真",
+            "text": "海岚说你把两边的航线跑通了。我也想亲自走一趟。今天不拍摄，来试试双打？"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "emotion": "认真",
+            "text": "你可以先看美纳斯守住、电灯怪求雨；也可以让宝石海星和猎斑鱼先用高速星星、冰冻之风压住两边。先说好，我会照着开场。"
+          }
+        ],
+        "choices": [
+          {
+            "id": "steady",
+            "label": "和露璃娜约定守住与求雨开场",
+            "intentPhrases": [
+              "和露璃娜约定守住与求雨开场"
+            ],
+            "success": true,
+            "text": "你选择先看两位伙伴怎样站稳。露璃娜把美纳斯叫到电灯怪左边：“好，第一拍我不急着进攻。等你准备好两位伙伴，再来场边找我。”约定已记下，双打还没有开始。"
+          },
+          {
+            "id": "tempo",
+            "label": "和露璃娜约定高速星星与冰冻之风开场",
+            "intentPhrases": [
+              "和露璃娜约定高速星星与冰冻之风开场"
+            ],
+            "success": true,
+            "text": "你想先接住两边同时压来的招式。露璃娜让宝石海星与猎斑鱼站到前面：“好，开场就让它们一起动。你也给自己的搭档留好位置。”约定已记下，双打还没有开始。"
+          },
+          {
+            "id": "another-time",
+            "label": "把潮汐双打留到下次决定",
+            "intentPhrases": [
+              "把潮汐双打留到下次决定"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想先在岛上歇一歇。露璃娜将伙伴叫回身边：“那就慢慢来。准备好了，我们再选开场。”没有约定开局，也没有开始比赛。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nessa-orange-after-the-tide",
+    "title": "浮标留下的脚印",
+    "node": "orange-yuzu",
+    "sceneTag": "coast",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "requires": {
+      "fieldClear": {
+        "id": "orange:nessa-pairs",
+        "reason": "先在柚子岛真正赢下露璃娜的潮汐双打。"
+      },
+      "completedEvents": [
+        "nessa-orange-two-in-the-tide"
+      ]
+    },
+    "conversation": {
+      "focus": "只承接真实获胜与已选开局。露璃娜愿意一起收浮标，也接受玩家先去照顾伙伴。这里的同行只是短暂相处，不推进也不改写枯叶市已经选定的朋友、暧昧或交往关系。",
+      "pacing": "先接住玩家的话，再给实际选择。战斗与同行都不自动确认亲密关系。"
+    },
+    "stages": [
+      {
+        "id": "bring-in-the-buoys",
+        "text": "比赛结束后，露璃娜愿意陪你把浮标收回，也接受你决定先照顾伙伴。她站在湿润的沙地上，把这次相遇留在旅途里，不替先前的约定改写含义。",
+        "stageLines": [
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "emotion": "关心",
+            "text": "你想先去照顾伙伴，还是陪我把浮标收回来？慢慢走一小段就好。"
+          }
+        ],
+        "choices": [
+          {
+            "id": "walk-the-shore",
+            "label": "陪露璃娜收回浅滩的浮标",
+            "intentPhrases": [
+              "陪露璃娜收回浅滩的浮标"
+            ],
+            "success": true,
+            "text": "你先安顿好伙伴，再陪露璃娜把浮标一个个拉回岸上。她提着最后一卷绳，脚步慢下来：“双打的时候要同时留意两个位置。走路倒可以慢一点，看看旁边的人。”你们在休息处道别。她在绳结上多绕了一圈，抬头向你挥了挥手。"
+          },
+          {
+            "id": "care-for-partners",
+            "label": "与露璃娜在浅滩道别",
+            "intentPhrases": [
+              "与露璃娜在浅滩道别"
+            ],
+            "success": true,
+            "text": "你向她道别，先去照顾刚刚出战的伙伴。露璃娜把毛巾递到你手边：“去吧，今天它们也很认真。”她自己收好了浮标，你们没有一起走那段浅滩。"
+          },
+          {
+            "id": "another-time",
+            "label": "把收浮标的邀请留到下次决定",
+            "intentPhrases": [
+              "把收浮标的邀请留到下次决定"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想等伙伴缓过来再决定。露璃娜把绳头放在岸上：“没关系，先顾好它们。”你们尚未同行。"
+          }
+        ]
+      }
+    ],
+    "memorySources": {
+      "events": [
+        "nessa-orange-two-in-the-tide"
+      ]
+    },
+    "canonicalIds": [
+      "nessa"
+    ],
+    "eventEchoes": {
+      "nessa-orange-two-in-the-tide": {
+        "steady": "刚才美纳斯先守住，电灯怪再求雨，你选的是给两边留一点余地。",
+        "tempo": "刚才宝石海星与猎斑鱼一起抢开场，你选的是先把两边都顾到。"
+      }
+    },
+    "memoryBoundary": "只回忆本次实际约定的开场与真实胜场，不补写另一套开局，不把战胜或收浮标写成确认交往。"
+  },
+  {
+    "id": "orange-acheng-a-boat-after-patrol",
+    "title": "巡护图边的热汤",
+    "node": "orange-yuzu",
+    "sceneTag": "coast",
+    "speaker": "巡护员·阿澄",
+    "portraitId": "ranger-acheng",
+    "requires": {
+      "fieldClear": {
+        "id": "orange:reef",
+        "reason": "先在柚子岛实际赢下阿澄的海岸联络赛。"
+      }
+    },
+    "canonicalIds": [
+      "ranger-acheng",
+      "trainer-achao"
+    ],
+    "conversation": {
+      "focus": "阿澄下班还想再看一次巡护图，面摊的热汤已经端上来了。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "one-more-look",
+        "text": "阿澄下班后仍盯着巡护图，面摊的热汤已经端到面前。蒸汽遮住一行小字，她只好暂时把问题留在明天。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "check-the-rope",
+            "label": "帮她检查眼前的系船绳，再去吃面",
+            "intentPhrases": [
+              "陪阿澄沿系绳查看浮标"
+            ],
+            "success": true,
+            "text": "你们就近看好船边，收起巡护图坐到面摊。阿澄喝了一口热汤，终于不再惦记跨岛跑一趟。"
+          },
+          {
+            "id": "watch-the-channel",
+            "label": "把图收好，请她先吃一口热面",
+            "intentPhrases": [
+              "陪阿澄在岸边观察水道"
+            ],
+            "success": true,
+            "text": "你们就近看好船边，收起巡护图坐到面摊。阿澄喝了一口热汤，终于不再惦记跨岛跑一趟。"
+          },
+          {
+            "id": "another-time",
+            "label": "把阿澄的巡岸邀请留到下次决定",
+            "intentPhrases": [
+              "把阿澄的巡岸邀请留到下次决定"
+            ],
+            "success": false,
+            "text": "你说想先照顾伙伴。阿澄把图卷回去：“那你先忙。我在岸上，不急着下水。”你们还没有一起巡岸。",
+            "defer": true
+          }
+        ]
+      }
+    ]
+  }
+]

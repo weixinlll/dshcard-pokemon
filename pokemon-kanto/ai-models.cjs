@@ -1,9 +1,11 @@
 'use strict';
 function sameModel(a,b){return !!a&&!!b&&a.provider===b.provider&&a.model===b.model;}
 async function modelOptions(T,gameId){
- const groups=typeof T.taskModels==='function'?await T.taskModels({gameId}):[];
- const current=typeof T.backgroundModel==='function'?await T.backgroundModel({gameId}):null;
- return {available:typeof T.taskModels==='function',groups:(Array.isArray(groups)?groups:[]).map(g=>({provider:g.provider,providerName:g.providerName||g.provider,models:(g.models||[]).map(m=>({id:m.id,name:m.name||m.id}))})),current};
+ const available=typeof T.taskModels==='function';
+ const listing=available?await T.taskModels({gameId}):null;
+ const groups=listing?.catalog??listing??[];
+ const current=Array.isArray(listing)&&typeof T.backgroundModel==='function'?await T.backgroundModel({gameId}):listing?.background??null;
+ return {available,groups:groups.map(g=>({provider:g.provider,providerName:g.providerName||g.provider,models:(g.models||[]).map(m=>({id:m.id,name:m.name||m.id}))})),current};
 }
 async function validateModel(T,gameId,value){
  if(value===null)return null;

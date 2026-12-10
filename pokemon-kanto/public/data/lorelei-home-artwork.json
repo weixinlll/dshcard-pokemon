@@ -1,0 +1,21 @@
+{
+  "id": "original-lorelei-home",
+  "name": "四之岛 · 科拿家的归还册",
+  "sceneType": "indoor",
+  "sceneTags": [
+    "lorelei-home"
+  ],
+  "scenePriority": 40,
+  "locations": [],
+  "image": "assets/backgrounds/original/lorelei-home-dusk-v1.png",
+  "width": 1672,
+  "height": 941,
+  "sha256": "c3643be030a942549b87afcd74fb64aa2477f199a581de563c3917300b6c6ea4",
+  "generated": true,
+  "source": "Project-original illustration generated with OpenAI image generation, 2026-11-04",
+  "note": "七岛委托的原创室内演绎。桌上归还册、铅笔、门边矮柜与中央通道对应现场动作；不是原版地图或官方设定图。",
+  "prompt": "Use case: illustration-story. Asset type: a brand-new original wide 16:9 visual-novel game background, opaque canvas, for a Pokémon-inspired Kanto and Sevii Islands fan story. Primary request: Lorelei's quiet family house on Four Island at coastal dusk, the specific setting of a homecoming story where an old return ledger is reopened and someone can rewrite a companion's name. Draw only the environment, no people, creatures, silhouettes, dialogue, captions, lettering, numbers, UI, icons, logos, borders or watermark. Style: carefully hand-painted late-1990s anime adventure background, restrained cel-like architecture, textured gouache light, crisp readable shapes, polished game production art; a real inhabited modest island house, not a generic luxurious fantasy room and not a top-down map or a collage. Eye-height wide camera from inside the room. Warm wood floor and pale sun-worn walls; a window on the back left shows blue sea, distant island hills and fading peach sky, a thin curtain catches the last light. A small worktable along the left wall holds one open blank ledger, a capped fountain pen, a sharpened pencil and one closed plain cardboard box. On the right is a half-open wooden front door opening toward a cool blue coastal evening, with a low cabinet next to it, bare and reachable. Small orderly domestic shelves and a warm desk lamp make the room personal and calm. The unfilled book pages are clearly blank; do not draw fake writing. Composition for live 2D actors: the middle 55 percent is an uncluttered standing area on the wood floor, rear furniture stays behind actor height, no big foreground furniture or props that would cut across standing actors. Leave a simple low-detail lower quarter for an overlaid dialogue box, but do not draw that box. Lighting should make warm indoor amber and cool sea-blue dusk coexist naturally; gentle finite shadows, no lens flare, no heavy bloom, no glowing magic, no animated-effect streaks. This is an original story atmosphere, not an exact recreation of any retail map or anime frame. High visual clarity at desktop and phone size. One coherent single full-bleed scene.\n",
+  "tool": "image_gen.imagegen",
+  "editedAfterGeneration": false,
+  "usage": "sevii-ice-home only; not the Four Island outdoor map"
+}

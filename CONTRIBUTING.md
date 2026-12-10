@@ -21,10 +21,10 @@
 
 ## 常用位置
 
-入口及宿主接口：`pokemon-kanto/index.mjs`、`client.js`；结算：`settlement-provider.cjs`、`mvu.cjs`；引擎：`engine.cjs` 与固定 `vendor/showdown`；剧情：`story-*.cjs`；成长：`growth-mechanics.cjs`、`party.cjs`；前端：`public/app.js`、`public/style.css`、`public/cosmetic-fx.js`；回归：`test/`。
+入口及宿主接口：`pokemon-kanto/index.mjs`、`client.js`；结算：`settlement-provider.cjs`、`mvu.cjs`；引擎：`engine.cjs` 与固定 `vendor/showdown`；剧情：`story-*.cjs`；成长：`growth-mechanics.cjs`、`party.cjs`；前端：`client.js`、`ui-resources.cjs`、`y328-panel.css`；回归：`test/`。
 
 ## 大文件和发布
 
 媒体通过固定 Release 下载。新媒体先在 Issue 中说明授权与体积，再以资源包／发行附件更新，不把几百 MiB 二进制塞进 Git 历史。角色卡用 `python scripts/build_card.py` 构建；正式发布前需要本体导入、旧局迁移和舞台交互验收。
 
-只有本地存在旧版引擎基线并设置 `KANTO_ENGINE_BASELINE` 时，旧版本性能对比才运行；其他环境明确跳过。不要为消除 skip 写假基线。
+Y3.27 的文学内容结构基线见 `pokemon-kanto/test/fixtures/`。性能改动可附同一设备、初始状态和操作路径下的测量。

@@ -289,7 +289,8 @@
     "y": 44,
     "links": [
       "cerulean",
-      "saffron"
+      "saffron",
+      "route6"
     ],
     "kind": "route",
     "encounters": [
@@ -307,7 +308,8 @@
     "y": 65,
     "links": [
       "saffron",
-      "vermilion"
+      "vermilion",
+      "route5"
     ],
     "kind": "route",
     "encounters": [
@@ -325,7 +327,8 @@
     "y": 53,
     "links": [
       "celadon",
-      "saffron"
+      "saffron",
+      "route8"
     ],
     "kind": "route",
     "encounters": [
@@ -343,7 +346,8 @@
     "y": 55,
     "links": [
       "lavender",
-      "saffron"
+      "saffron",
+      "route7"
     ],
     "kind": "route",
     "encounters": [
@@ -905,5 +909,892 @@
     ],
     "level": 50,
     "requiresBadges": 8
+  },
+  {
+    "id": "navel-rock",
+    "name": "肚脐岩",
+    "x": 22,
+    "y": 86,
+    "links": [],
+    "kind": "special",
+    "encounters": []
+  },
+  {
+    "id": "birth-island",
+    "name": "诞生岛",
+    "x": 65,
+    "y": 94,
+    "links": [],
+    "kind": "special",
+    "encounters": []
+  },
+  {
+    "id": "sevii-one",
+    "name": "一之岛",
+    "x": 29,
+    "y": 80,
+    "links": [
+      "treasure-beach",
+      "kindle-road",
+      "orange-daigan"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_ONE_ISLAND"
+  },
+  {
+    "id": "treasure-beach",
+    "name": "宝藏海滩",
+    "x": 29,
+    "y": 84,
+    "links": [
+      "sevii-one"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_ONE_ISLAND_TREASURE_BEACH"
+  },
+  {
+    "id": "kindle-road",
+    "name": "火照山道",
+    "x": 29,
+    "y": 88,
+    "links": [
+      "sevii-one",
+      "ember-spa",
+      "mt-ember"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_ONE_ISLAND_KINDLE_ROAD"
+  },
+  {
+    "id": "ember-spa",
+    "name": "温泉洞窟",
+    "x": 29,
+    "y": 92,
+    "links": [
+      "kindle-road"
+    ],
+    "kind": "interior",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA"
+  },
+  {
+    "id": "mt-ember",
+    "name": "灯火山",
+    "x": 29,
+    "y": 80,
+    "links": [
+      "kindle-road",
+      "mt-ember-summit",
+      "ruby-path"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_MT_EMBER_EXTERIOR"
+  },
+  {
+    "id": "mt-ember-summit",
+    "name": "灯火山山顶",
+    "x": 29,
+    "y": 84,
+    "links": [
+      "mt-ember"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_MT_EMBER_SUMMIT"
+  },
+  {
+    "id": "ruby-path",
+    "name": "灯火山红宝石洞窟",
+    "x": 29,
+    "y": 88,
+    "links": [
+      "mt-ember"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 1,
+    "sourceMap": "MAP_MT_EMBER_RUBY_PATH_B5F"
+  },
+  {
+    "id": "sevii-two",
+    "name": "二之岛",
+    "x": 38,
+    "y": 92,
+    "links": [
+      "cape-brink"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 2,
+    "sourceMap": "MAP_TWO_ISLAND"
+  },
+  {
+    "id": "cape-brink",
+    "name": "极限海岬",
+    "x": 38,
+    "y": 80,
+    "links": [
+      "sevii-two"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 2,
+    "sourceMap": "MAP_TWO_ISLAND_CAPE_BRINK"
+  },
+  {
+    "id": "sevii-three",
+    "name": "三之岛",
+    "x": 47,
+    "y": 84,
+    "links": [
+      "bond-bridge",
+      "dunsparce-tunnel"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 3,
+    "sourceMap": "MAP_THREE_ISLAND"
+  },
+  {
+    "id": "bond-bridge",
+    "name": "桥间空地",
+    "x": 47,
+    "y": 88,
+    "links": [
+      "sevii-three",
+      "berry-forest"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 3,
+    "sourceMap": "MAP_THREE_ISLAND_BOND_BRIDGE"
+  },
+  {
+    "id": "berry-forest",
+    "name": "树果森林",
+    "x": 47,
+    "y": 92,
+    "links": [
+      "bond-bridge"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 3,
+    "sourceMap": "MAP_THREE_ISLAND_BERRY_FOREST"
+  },
+  {
+    "id": "dunsparce-tunnel",
+    "name": "土龙洞窟",
+    "x": 47,
+    "y": 80,
+    "links": [
+      "sevii-three"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 3,
+    "sourceMap": "MAP_THREE_ISLAND_DUNSPARCE_TUNNEL"
+  },
+  {
+    "id": "sevii-four",
+    "name": "四之岛",
+    "x": 56,
+    "y": 84,
+    "links": [
+      "icefall-cave"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 4,
+    "sourceMap": "MAP_FOUR_ISLAND"
+  },
+  {
+    "id": "icefall-cave",
+    "name": "冻瀑洞窟入口",
+    "x": 56,
+    "y": 88,
+    "links": [
+      "sevii-four",
+      "icefall-1f",
+      "icefall-back"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 4,
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE"
+  },
+  {
+    "id": "icefall-1f",
+    "name": "冻瀑洞窟一层",
+    "x": 56,
+    "y": 92,
+    "links": [
+      "icefall-cave",
+      "icefall-b1f"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 4,
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F"
+  },
+  {
+    "id": "icefall-b1f",
+    "name": "冻瀑洞窟地下层",
+    "x": 56,
+    "y": 80,
+    "links": [
+      "icefall-1f"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 4,
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F"
+  },
+  {
+    "id": "icefall-back",
+    "name": "冻瀑洞窟深处",
+    "x": 56,
+    "y": 84,
+    "links": [
+      "icefall-cave"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 4,
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK"
+  },
+  {
+    "id": "sevii-five",
+    "name": "五之岛",
+    "x": 65,
+    "y": 88,
+    "links": [
+      "five-meadow",
+      "water-labyrinth"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND"
+  },
+  {
+    "id": "five-meadow",
+    "name": "五之岛空地",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "sevii-five",
+      "rocket-warehouse",
+      "memorial-pillar"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_MEADOW"
+  },
+  {
+    "id": "rocket-warehouse",
+    "name": "火箭队仓库",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "five-meadow"
+    ],
+    "kind": "interior",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE"
+  },
+  {
+    "id": "memorial-pillar",
+    "name": "回忆之塔",
+    "x": 65,
+    "y": 84,
+    "links": [
+      "five-meadow"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR"
+  },
+  {
+    "id": "water-labyrinth",
+    "name": "水上迷宫",
+    "x": 65,
+    "y": 88,
+    "links": [
+      "sevii-five",
+      "resort-gorgeous"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_WATER_LABYRINTH"
+  },
+  {
+    "id": "resort-gorgeous",
+    "name": "高品度假区",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "water-labyrinth",
+      "lost-cave"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_RESORT_GORGEOUS"
+  },
+  {
+    "id": "lost-cave",
+    "name": "迷失洞窟入口",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "resort-gorgeous",
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ENTRANCE"
+  },
+  {
+    "id": "sevii-six",
+    "name": "六之岛",
+    "x": 74,
+    "y": 84,
+    "links": [
+      "water-path"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND"
+  },
+  {
+    "id": "water-path",
+    "name": "水之散步道",
+    "x": 74,
+    "y": 88,
+    "links": [
+      "sevii-six",
+      "green-path",
+      "ruin-valley"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_WATER_PATH"
+  },
+  {
+    "id": "green-path",
+    "name": "绿之散步道",
+    "x": 74,
+    "y": 92,
+    "links": [
+      "water-path",
+      "pattern-bush",
+      "outcast-island"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_GREEN_PATH"
+  },
+  {
+    "id": "pattern-bush",
+    "name": "记号树林",
+    "x": 74,
+    "y": 80,
+    "links": [
+      "green-path"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_PATTERN_BUSH"
+  },
+  {
+    "id": "outcast-island",
+    "name": "外岛",
+    "x": 74,
+    "y": 84,
+    "links": [
+      "green-path",
+      "altering-cave"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_OUTCAST_ISLAND"
+  },
+  {
+    "id": "altering-cave",
+    "name": "变化洞窟",
+    "x": 74,
+    "y": 88,
+    "links": [
+      "outcast-island"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_ALTERING_CAVE"
+  },
+  {
+    "id": "ruin-valley",
+    "name": "遗迹山谷",
+    "x": 74,
+    "y": 92,
+    "links": [
+      "water-path",
+      "dotted-hole"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_RUIN_VALLEY"
+  },
+  {
+    "id": "dotted-hole",
+    "name": "点之穴",
+    "x": 74,
+    "y": 80,
+    "links": [
+      "ruin-valley"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 6,
+    "sourceMap": "MAP_SIX_ISLAND_DOTTED_HOLE_1F"
+  },
+  {
+    "id": "sevii-seven",
+    "name": "七之岛",
+    "x": 83,
+    "y": 84,
+    "links": [
+      "trainer-tower",
+      "canyon-entrance"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND"
+  },
+  {
+    "id": "trainer-tower",
+    "name": "训练家之塔外",
+    "x": 83,
+    "y": 88,
+    "links": [
+      "sevii-seven"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TRAINER_TOWER"
+  },
+  {
+    "id": "canyon-entrance",
+    "name": "溪谷入口",
+    "x": 83,
+    "y": 92,
+    "links": [
+      "sevii-seven",
+      "sevault-canyon"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE"
+  },
+  {
+    "id": "sevault-canyon",
+    "name": "七宝溪谷",
+    "x": 83,
+    "y": 80,
+    "links": [
+      "canyon-entrance",
+      "tanoby-key",
+      "tanoby-ruins"
+    ],
+    "kind": "route",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON"
+  },
+  {
+    "id": "tanoby-key",
+    "name": "阿斯卡纳的钥匙",
+    "x": 83,
+    "y": 84,
+    "links": [
+      "sevault-canyon"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY"
+  },
+  {
+    "id": "tanoby-ruins",
+    "name": "阿斯卡纳遗迹",
+    "x": 83,
+    "y": 88,
+    "links": [
+      "sevault-canyon",
+      "tanoby-monean",
+      "tanoby-liptoo",
+      "tanoby-weepth",
+      "tanoby-dilford",
+      "tanoby-scufib",
+      "tanoby-rixy",
+      "tanoby-viapois"
+    ],
+    "kind": "coast",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS"
+  },
+  {
+    "id": "lost-cave-1",
+    "name": "迷失洞窟·第1室",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "lost-cave",
+      "lost-cave-2",
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1"
+  },
+  {
+    "id": "lost-cave-2",
+    "name": "迷失洞窟·第2室",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "lost-cave-3",
+      "lost-cave-1",
+      "lost-cave-11"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2"
+  },
+  {
+    "id": "lost-cave-3",
+    "name": "迷失洞窟·第3室",
+    "x": 65,
+    "y": 84,
+    "links": [
+      "lost-cave-1",
+      "lost-cave-4"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3"
+  },
+  {
+    "id": "lost-cave-4",
+    "name": "迷失洞窟·第4室",
+    "x": 65,
+    "y": 88,
+    "links": [
+      "lost-cave-12",
+      "lost-cave-1",
+      "lost-cave-5"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4"
+  },
+  {
+    "id": "lost-cave-5",
+    "name": "迷失洞窟·第5室",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "lost-cave-1",
+      "lost-cave-6"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5"
+  },
+  {
+    "id": "lost-cave-6",
+    "name": "迷失洞窟·第6室",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "lost-cave-1",
+      "lost-cave-13",
+      "lost-cave-7"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6"
+  },
+  {
+    "id": "lost-cave-7",
+    "name": "迷失洞窟·第7室",
+    "x": 65,
+    "y": 84,
+    "links": [
+      "lost-cave-1",
+      "lost-cave-8"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7"
+  },
+  {
+    "id": "lost-cave-8",
+    "name": "迷失洞窟·第8室",
+    "x": 65,
+    "y": 88,
+    "links": [
+      "lost-cave-1",
+      "lost-cave-9",
+      "lost-cave-14"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8"
+  },
+  {
+    "id": "lost-cave-9",
+    "name": "迷失洞窟·第9室",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "lost-cave-10",
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9"
+  },
+  {
+    "id": "lost-cave-10",
+    "name": "迷失洞窟·第10室",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10"
+  },
+  {
+    "id": "lost-cave-11",
+    "name": "迷失洞窟·第11室",
+    "x": 65,
+    "y": 84,
+    "links": [
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11"
+  },
+  {
+    "id": "lost-cave-12",
+    "name": "迷失洞窟·第12室",
+    "x": 65,
+    "y": 88,
+    "links": [
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12"
+  },
+  {
+    "id": "lost-cave-13",
+    "name": "迷失洞窟·第13室",
+    "x": 65,
+    "y": 92,
+    "links": [
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13"
+  },
+  {
+    "id": "lost-cave-14",
+    "name": "迷失洞窟·第14室",
+    "x": 65,
+    "y": 80,
+    "links": [
+      "lost-cave-1"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 5,
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14"
+  },
+  {
+    "id": "tanoby-monean",
+    "name": "遗迹·Monean石室",
+    "x": 83,
+    "y": 84,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER"
+  },
+  {
+    "id": "tanoby-liptoo",
+    "name": "遗迹·Liptoo石室",
+    "x": 83,
+    "y": 88,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER"
+  },
+  {
+    "id": "tanoby-weepth",
+    "name": "遗迹·Weepth石室",
+    "x": 83,
+    "y": 92,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_WEEPTH_CHAMBER"
+  },
+  {
+    "id": "tanoby-dilford",
+    "name": "遗迹·Dilford石室",
+    "x": 83,
+    "y": 80,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER"
+  },
+  {
+    "id": "tanoby-scufib",
+    "name": "遗迹·Scufib石室",
+    "x": 83,
+    "y": 84,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_SCUFIB_CHAMBER"
+  },
+  {
+    "id": "tanoby-rixy",
+    "name": "遗迹·Rixy石室",
+    "x": 83,
+    "y": 88,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_RIXY_CHAMBER"
+  },
+  {
+    "id": "tanoby-viapois",
+    "name": "遗迹·Viapois石室",
+    "x": 83,
+    "y": 92,
+    "links": [
+      "tanoby-ruins"
+    ],
+    "kind": "cave",
+    "encounters": [],
+    "seviiIsland": 7,
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER"
+  },
+  {
+    "id": "orange-daigan",
+    "name": "岱柑岛港口",
+    "x": 20,
+    "y": 65,
+    "links": [
+      "sevii-one",
+      "orange-yuzu"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "level": 0,
+    "region": "orange"
+  },
+  {
+    "id": "orange-yuzu",
+    "name": "柚子岛海岸",
+    "x": 48,
+    "y": 45,
+    "links": [
+      "orange-daigan",
+      "orange-pummelo"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "level": 0,
+    "region": "orange"
+  },
+  {
+    "id": "orange-pummelo",
+    "name": "榴柑岛会场",
+    "x": 76,
+    "y": 25,
+    "links": [
+      "orange-yuzu"
+    ],
+    "kind": "island",
+    "encounters": [],
+    "level": 0,
+    "region": "orange"
   }
 ]

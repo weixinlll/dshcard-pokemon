@@ -1,0 +1,389 @@
+[
+  {
+    "id": "ash-between-commands",
+    "location": "viridian",
+    "npcId": "ash",
+    "npcName": "小智",
+    "title": "先听伙伴的节奏",
+    "description": "小智在常青市想练第一声口令：皮卡丘用叫声降低攻击，或用摇尾巴降低防御。选好出战方式，真正打赢后再把心得交给他。",
+    "duel": {
+      "trainer": "小智",
+      "badges": 0,
+      "baseLevel": 8,
+      "team": [
+        25,
+        17
+      ],
+      "theme": "trainer",
+      "openings": {
+        "watch": {
+          "move": "growl",
+          "moves": [
+            "growl",
+            "protect"
+          ]
+        },
+        "signal": {
+          "move": "tailwhip",
+          "moves": [
+            "tailwhip",
+            "protect"
+          ]
+        }
+      },
+      "character": "小智急着回应伙伴的求胜心，也愿意承认自己喊得太快。输赢都先看向皮卡丘，复盘围绕本场选择和真实发生的招式。"
+    },
+    "reward": {
+      "coins": 1800,
+      "items": {
+        "trainingvoucher10": 1
+      }
+    },
+    "rewardPreview": "训练券+10×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "ash-between-commands-preparation"
+  },
+  {
+    "id": "jessie-two-spotlights",
+    "location": "celadon",
+    "npcId": "trainer-jessie",
+    "npcName": "武藏",
+    "title": "两盏灯下的双打",
+    "description": "武藏和小次郎在玉虹市排一场双打。阿柏怪用溶解液或守住开场，双弹瓦斯等待大爆炸时机；选好伙伴，让这出戏真正演到最后。",
+    "duel": {
+      "trainer": "武藏与小次郎",
+      "badges": 3,
+      "baseLevel": 28,
+      "team": [
+        24,
+        110,
+        202,
+        71
+      ],
+      "theme": "rocket",
+      "openings": {
+        "lead": {
+          "moves": [
+            "acid",
+            "protect"
+          ]
+        },
+        "alternate": {
+          "moves": [
+            "protect",
+            "explosion"
+          ]
+        }
+      },
+      "character": "武藏爱面子又护短，小次郎会指出伙伴被她抢掉的指令。双方是自愿排演赛，不能据此宣布火箭队改邪归正。",
+      "doubles": true
+    },
+    "reward": {
+      "coins": 3500,
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "jessie-two-spotlights-preparation"
+  },
+  {
+    "id": "red-seventh-island-pause",
+    "location": "sevii-seven",
+    "npcId": "red",
+    "npcName": "赤红",
+    "title": "七岛的空拍",
+    "description": "赤红在七之岛邀你进行六对六单打。他沉默地摆好六枚精灵球，等你决定怎样面对这场较量，也等你在战斗中重新判断。",
+    "duel": {
+      "trainer": "赤红",
+      "badges": 8,
+      "baseLevel": 70,
+      "team": [
+        25,
+        143,
+        131,
+        3,
+        6,
+        9
+      ],
+      "theme": "trainer",
+      "character": "赤红话少，靠停顿、看向伙伴和简短确认表达重视。他不长篇教训玩家，败北也承认对手的判断。",
+      "shortTeamSize": 3
+    },
+    "reward": {
+      "coins": 12000,
+      "items": {
+        "silverbottlecap": 1
+      }
+    },
+    "rewardPreview": "银色王冠×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "red-seventh-island-pause-preparation"
+  },
+  {
+    "id": "nessa-harbor-afterglow",
+    "location": "vermilion",
+    "npcId": "nessa",
+    "npcName": "露璃娜",
+    "title": "港边的余晖",
+    "description": "露璃娜在枯叶市港边安排了一场由自己做主的单打。让宝石海星抢先，或请美纳斯稳住局面；赢下之后，落日闲谈由你决定。",
+    "duel": {
+      "trainer": "露璃娜",
+      "badges": 4,
+      "baseLevel": 38,
+      "team": [
+        350,
+        121,
+        367,
+        171
+      ],
+      "theme": "water",
+      "openings": {
+        "tempo": {
+          "lead": 121
+        }
+      },
+      "character": "成年露璃娜在镜头前利落自信，私下会为怎样被记住而犹豫。她可以邀请成年主角赛后一起看落日，拒绝也坦然接受；没有约定和实际回访不能写成约会已发生。"
+    },
+    "reward": {
+      "coins": 5000,
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "nessa-harbor-afterglow-preparation"
+  },
+  {
+    "id": "cynthia-sevii-reading",
+    "location": "sevii-seven",
+    "npcId": "cynthia",
+    "npcName": "竹兰",
+    "title": "遗迹里的判断",
+    "description": "竹兰在七之岛遗迹旁用单打比对判断。念力土偶的反射壁与美纳斯的冰冻光束，都是她留给你的开场题。",
+    "duel": {
+      "trainer": "竹兰",
+      "badges": 8,
+      "baseLevel": 72,
+      "team": [
+        350,
+        315,
+        344,
+        445
+      ],
+      "openings": {
+        "history": {
+          "lead": 344,
+          "move": "reflect"
+        },
+        "direct": {
+          "move": "icebeam"
+        }
+      },
+      "theme": "trainer",
+      "character": "成年竹兰温和从容而战斗认真，喜欢追问判断依据，会用轻松打趣化解冠军头衔带来的距离。她可以向成年主角表达含蓄好感，关系进展需要真实选择与回访。此次带着旅行伙伴与烈咬陆鲨来访，不宣称是完整神奥冠军队；烈咬陆鲨沿用本作第三世代招式与属性规则。",
+      "shortTeamSize": 3
+    },
+    "reward": {
+      "coins": 15000,
+      "items": {
+        "silverbottlecap": 1
+      }
+    },
+    "rewardPreview": "银色王冠×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "cynthia-sevii-reading-preparation"
+  },
+  {
+    "id": "diantha-island-rehearsal",
+    "location": "sevii-five",
+    "npcId": "trainer_diantha",
+    "npcName": "卡露妮",
+    "title": "把排练带上场",
+    "description": "卡露妮在五之岛把一段排练变成双打。照稿用反射壁与冲浪，或留出空拍观察战况；带好两位伙伴，完成这场没有观众的演出。",
+    "duel": {
+      "trainer": "卡露妮",
+      "badges": 7,
+      "baseLevel": 62,
+      "team": [
+        282,
+        350
+      ],
+      "theme": "trainer",
+      "doubles": true,
+      "openings": {
+        "keep-script": {
+          "moves": [
+            "reflect",
+            "surf"
+          ]
+        }
+      },
+      "character": "卡露妮是演员，也是认真倾听搭档的训练家。沙奈朵参考官方搭档；美纳斯是本作原创的双打旅行伙伴，不宣称官方完整阵容。她不会把排练中的选择说成对战里一定发生的行动。"
+    },
+    "reward": {
+      "coins": 9000,
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "diantha-island-rehearsal-preparation"
+  },
+  {
+    "id": "route1-youngster-first-call",
+    "location": "route1",
+    "npcId": "trainer-amei",
+    "npcName": "短裤少女·阿枚",
+    "title": "第一声口令",
+    "description": "阿枚想在1号道路草边给妹妹示范怎样发口令。决定小拉达的开场招式，选一位伙伴，赢下单打后再把经验说给她听。",
+    "duel": {
+      "trainer": "短裤少女·阿枚",
+      "badges": 0,
+      "baseLevel": 3,
+      "team": [
+        19
+      ],
+      "theme": "trainer",
+      "openings": {
+        "name-first": {
+          "move": "tackle"
+        },
+        "wait-first": {
+          "move": "tailwhip"
+        }
+      },
+      "character": "想教妹妹第一次指挥，又怕自己在她面前喊错。会留意小拉达在看哪里，输赢都愿意把练习时真正听见的口令记下来。"
+    },
+    "reward": {
+      "coins": 1000,
+      "items": {
+        "pokeball": 3,
+        "trainingvoucher10": 1
+      }
+    },
+    "rewardPreview": "精灵球×3、训练券+10×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "route1-youngster-first-call-preparation"
+  },
+  {
+    "id": "marnie-fuchsia-quiet-call",
+    "location": "fuchsia",
+    "npcId": "trainer_marnie",
+    "npcName": "玛俐",
+    "title": "喧闹里的口令",
+    "description": "浅红市闭园后，玛俐想在人群中把口令说清。请莫鲁贝可用电光先攻，或让酷豹击掌奇袭；赛后是否沿街走走，由你决定。",
+    "duel": {
+      "trainer": "玛俐",
+      "badges": 5,
+      "baseLevel": 40,
+      "team": [
+        877,
+        510,
+        560,
+        454
+      ],
+      "theme": "trainer",
+      "openings": {
+        "spark": {
+          "lead": 877,
+          "move": "spark"
+        },
+        "disrupt": {
+          "lead": 510,
+          "move": "fakeout"
+        }
+      },
+      "character": "玛俐作为少年训练家来访，话不多，关心家乡与伙伴，练习赛认真。莫鲁贝可、酷豹、头巾混混、毒骷蛙参考她的伙伴，使用本作已有第三世代招式规则；这是旅行练习阵容，不宣称完整原作队伍，未接入长毛巨魔、极巨化或气场轮。关系为同行与信任，不写暧昧或恋爱。"
+    },
+    "reward": {
+      "coins": 4000,
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "marnie-fuchsia-quiet-call-preparation"
+  },
+  {
+    "id": "karen-lavender-favorite-partner",
+    "location": "lavender",
+    "npcId": "trainer_karen",
+    "npcName": "梨花",
+    "title": "认真对待偏爱",
+    "description": "梨花在紫苑镇邀你单打，月亮伊布用奇异之光，黑鲁加用放晴回应。先选好首发，赢下之后，她想知道你愿不愿意再一起走一段。",
+    "duel": {
+      "trainer": "梨花",
+      "badges": 5,
+      "baseLevel": 42,
+      "team": [
+        197,
+        229,
+        198,
+        94,
+        45
+      ],
+      "theme": "trainer",
+      "openings": {
+        "steady": {
+          "lead": 197,
+          "move": "confuseray"
+        },
+        "sunshine": {
+          "lead": 229,
+          "move": "sunnyday"
+        }
+      },
+      "character": "成年城都四天王梨花来访。月亮伊布、黑鲁加、黑暗鸦、耿鬼、霸王花参考她在金银及其重制版使用过的伙伴，沿本作第三世代规则构成旅行练习队；不宣称完整官方难度复刻。她喜欢有主见的伙伴，也在意训练是否让它们有能力回应，不把使用喜欢的精灵当作轻视对手的借口。成年主角与她的好感必须由明确的赛后回应推进，胜利不等于暧昧。"
+    },
+    "reward": {
+      "coins": 5500,
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "objective": {
+      "kind": "character-duel",
+      "target": 1
+    },
+    "flowVersion": 1,
+    "fieldScene": "karen-lavender-favorite-partner-preparation"
+  }
+]

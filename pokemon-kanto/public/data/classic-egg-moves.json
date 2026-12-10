@@ -31,7 +31,7 @@
   ],
   "16": [
     "pursuit",
-    "faintattack",
+    "feintattack",
     "foresight",
     "steelwing",
     "aircutter"
@@ -47,7 +47,7 @@
     "swagger"
   ],
   "21": [
-    "faintattack",
+    "feintattack",
     "falseswipe",
     "scaryface",
     "quickattack",
@@ -91,7 +91,7 @@
     "beatup"
   ],
   "37": [
-    "faintattack",
+    "feintattack",
     "hypnosis",
     "flail",
     "spite",
@@ -103,7 +103,7 @@
   "41": [
     "quickattack",
     "pursuit",
-    "faintattack",
+    "feintattack",
     "gust",
     "whirlwind",
     "curse"
@@ -133,7 +133,7 @@
     "signalbeam"
   ],
   "50": [
-    "faintattack",
+    "feintattack",
     "screech",
     "ancientpower",
     "pursuit",
@@ -167,7 +167,7 @@
     "reversal",
     "beatup",
     "revenge",
-    "smellingsalt"
+    "smellingsalts"
   ],
   "58": [
     "bodyslam",
@@ -200,7 +200,7 @@
     "meditate",
     "rollingkick",
     "encore",
-    "smellingsalt",
+    "smellingsalts",
     "counter",
     "rockslide"
   ],
@@ -257,7 +257,7 @@
     "quickattack",
     "supersonic",
     "haze",
-    "faintattack",
+    "feintattack",
     "flail",
     "endeavor"
   ],
@@ -343,7 +343,7 @@
     "magnitude",
     "bodyslam",
     "curse",
-    "smellingsalt",
+    "smellingsalts",
     "sleeptalk",
     "snore",
     "substitute"
@@ -430,7 +430,7 @@
     "furyattack",
     "flail",
     "falseswipe",
-    "faintattack"
+    "feintattack"
   ],
   "131": [
     "foresight",
@@ -491,5 +491,815 @@
     "supersonic",
     "dragonbreath",
     "dragondance"
+  ],
+  "152": [
+    "vinewhip",
+    "leechseed",
+    "counter",
+    "ancientpower",
+    "flail",
+    "naturepower",
+    "ingrain",
+    "grasswhistle"
+  ],
+  "155": [
+    "furyswipes",
+    "quickattack",
+    "reversal",
+    "thrash",
+    "foresight",
+    "covet",
+    "howl",
+    "crushclaw"
+  ],
+  "158": [
+    "crunch",
+    "thrash",
+    "hydropump",
+    "ancientpower",
+    "rockslide",
+    "mudsport",
+    "watersport",
+    "dragonclaw"
+  ],
+  "161": [
+    "doubleedge",
+    "pursuit",
+    "slash",
+    "focusenergy",
+    "reversal",
+    "substitute",
+    "trick",
+    "assist"
+  ],
+  "163": [
+    "mirrormove",
+    "supersonic",
+    "feintattack",
+    "wingattack",
+    "whirlwind",
+    "skyattack",
+    "featherdance"
+  ],
+  "165": [
+    "psybeam",
+    "bide",
+    "silverwind"
+  ],
+  "167": [
+    "psybeam",
+    "disable",
+    "sonicboom",
+    "batonpass",
+    "pursuit",
+    "signalbeam"
+  ],
+  "170": [
+    "flail",
+    "screech",
+    "amnesia"
+  ],
+  "172": [
+    "reversal",
+    "bide",
+    "present",
+    "encore",
+    "doubleslap",
+    "wish",
+    "charge"
+  ],
+  "173": [
+    "present",
+    "metronome",
+    "amnesia",
+    "bellydrum",
+    "splash",
+    "mimic",
+    "wish",
+    "substitute"
+  ],
+  "174": [
+    "perishsong",
+    "present",
+    "feintattack",
+    "wish",
+    "faketears"
+  ],
+  "175": [
+    "present",
+    "mirrormove",
+    "peck",
+    "foresight",
+    "futuresight",
+    "substitute",
+    "psychup"
+  ],
+  "177": [
+    "haze",
+    "drillpeck",
+    "quickattack",
+    "feintattack",
+    "steelwing",
+    "psychup",
+    "featherdance",
+    "refresh"
+  ],
+  "179": [
+    "takedown",
+    "bodyslam",
+    "safeguard",
+    "screech",
+    "reflect",
+    "odorsleuth",
+    "charge"
+  ],
+  "183": [
+    "lightscreen",
+    "present",
+    "amnesia",
+    "futuresight",
+    "bellydrum",
+    "perishsong",
+    "supersonic",
+    "substitute"
+  ],
+  "185": [
+    "selfdestruct"
+  ],
+  "187": [
+    "confusion",
+    "encore",
+    "doubleedge",
+    "reflect",
+    "amnesia",
+    "helpinghand",
+    "psychup"
+  ],
+  "190": [
+    "counter",
+    "screech",
+    "pursuit",
+    "agility",
+    "spite",
+    "slam",
+    "doubleslap",
+    "beatup"
+  ],
+  "191": [
+    "grasswhistle",
+    "encore",
+    "leechseed",
+    "naturepower",
+    "curse",
+    "helpinghand"
+  ],
+  "193": [
+    "whirlwind",
+    "reversal",
+    "leechlife",
+    "signalbeam",
+    "silverwind"
+  ],
+  "194": [
+    "bodyslam",
+    "ancientpower",
+    "safeguard",
+    "curse",
+    "mudsport",
+    "stockpile",
+    "swallow",
+    "spitup"
+  ],
+  "198": [
+    "whirlwind",
+    "drillpeck",
+    "mirrormove",
+    "wingattack",
+    "skyattack",
+    "confuseray",
+    "featherdance",
+    "perishsong"
+  ],
+  "200": [
+    "screech",
+    "destinybond",
+    "psychup",
+    "imprison"
+  ],
+  "203": [
+    "takedown",
+    "amnesia",
+    "foresight",
+    "futuresight",
+    "beatup",
+    "psychup",
+    "wish",
+    "magiccoat"
+  ],
+  "204": [
+    "reflect",
+    "pinmissile",
+    "flail",
+    "swift",
+    "counter",
+    "sandtomb"
+  ],
+  "206": [
+    "bide",
+    "ancientpower",
+    "rockslide",
+    "bite",
+    "headbutt",
+    "astonish",
+    "curse"
+  ],
+  "207": [
+    "metalclaw",
+    "wingattack",
+    "razorwind",
+    "counter",
+    "sandtomb"
+  ],
+  "209": [
+    "metronome",
+    "feintattack",
+    "reflect",
+    "present",
+    "crunch",
+    "healbell",
+    "snore",
+    "smellingsalts"
+  ],
+  "211": [
+    "flail",
+    "haze",
+    "bubblebeam",
+    "supersonic",
+    "astonish"
+  ],
+  "213": [
+    "sweetscent"
+  ],
+  "214": [
+    "harden",
+    "bide",
+    "flail",
+    "falseswipe"
+  ],
+  "215": [
+    "counter",
+    "spite",
+    "foresight",
+    "reflect",
+    "bite",
+    "crushclaw",
+    "fakeout"
+  ],
+  "216": [
+    "crunch",
+    "takedown",
+    "seismictoss",
+    "counter",
+    "metalclaw",
+    "faketears",
+    "yawn",
+    "sleeptalk"
+  ],
+  "218": [
+    "acidarmor",
+    "heatwave"
+  ],
+  "220": [
+    "takedown",
+    "bite",
+    "bodyslam",
+    "rockslide",
+    "ancientpower",
+    "mudshot",
+    "iciclespear",
+    "doubleedge"
+  ],
+  "222": [
+    "rockslide",
+    "screech",
+    "mist",
+    "amnesia",
+    "barrier",
+    "ingrain",
+    "confuseray",
+    "iciclespear"
+  ],
+  "223": [
+    "aurorabeam",
+    "octazooka",
+    "supersonic",
+    "haze",
+    "screech",
+    "thunderwave",
+    "rockblast"
+  ],
+  "225": [
+    "aurorabeam",
+    "quickattack",
+    "futuresight",
+    "splash",
+    "rapidspin",
+    "iceball"
+  ],
+  "226": [
+    "twister",
+    "hydropump",
+    "haze",
+    "slam",
+    "mudsport",
+    "rockslide"
+  ],
+  "227": [
+    "drillpeck",
+    "pursuit",
+    "whirlwind",
+    "skyattack",
+    "curse"
+  ],
+  "228": [
+    "firespin",
+    "rage",
+    "pursuit",
+    "counter",
+    "spite",
+    "reversal",
+    "beatup",
+    "willowisp"
+  ],
+  "231": [
+    "focusenergy",
+    "bodyslam",
+    "ancientpower",
+    "snore",
+    "counter",
+    "fissure"
+  ],
+  "234": [
+    "spite",
+    "disable",
+    "bite",
+    "swagger",
+    "psychup",
+    "extrasensory"
+  ],
+  "236": [
+    "rapidspin",
+    "highjumpkick",
+    "machpunch",
+    "mindreader",
+    "helpinghand"
+  ],
+  "238": [
+    "meditate",
+    "psychup",
+    "fakeout",
+    "wish",
+    "icepunch"
+  ],
+  "239": [
+    "karatechop",
+    "barrier",
+    "rollingkick",
+    "meditate",
+    "crosschop",
+    "firepunch",
+    "icepunch"
+  ],
+  "240": [
+    "karatechop",
+    "megapunch",
+    "barrier",
+    "screech",
+    "crosschop",
+    "thunderpunch"
+  ],
+  "241": [
+    "present",
+    "reversal",
+    "seismictoss",
+    "endure",
+    "psychup",
+    "curse",
+    "helpinghand",
+    "sleeptalk"
+  ],
+  "246": [
+    "pursuit",
+    "stomp",
+    "outrage",
+    "focusenergy",
+    "ancientpower",
+    "dragondance",
+    "curse"
+  ],
+  "252": [
+    "crunch",
+    "mudsport",
+    "endeavor",
+    "leechseed",
+    "dragonbreath",
+    "crushclaw"
+  ],
+  "255": [
+    "counter",
+    "reversal",
+    "endure",
+    "swagger",
+    "rockslide",
+    "smellingsalts"
+  ],
+  "258": [
+    "refresh",
+    "uproar",
+    "curse",
+    "stomp",
+    "iceball",
+    "mirrorcoat"
+  ],
+  "261": [
+    "astonish",
+    "poisonfang",
+    "covet",
+    "leer",
+    "yawn"
+  ],
+  "263": [
+    "charm",
+    "pursuit",
+    "substitute",
+    "tickle",
+    "trick"
+  ],
+  "270": [
+    "synthesis",
+    "razorleaf",
+    "sweetscent",
+    "leechseed",
+    "flail",
+    "watergun"
+  ],
+  "273": [
+    "leechseed",
+    "amnesia",
+    "quickattack",
+    "razorwind",
+    "takedown",
+    "falseswipe"
+  ],
+  "290": [
+    "endure",
+    "feintattack",
+    "gust",
+    "silverwind"
+  ],
+  "276": [
+    "pursuit",
+    "supersonic",
+    "refresh",
+    "mirrormove",
+    "rage",
+    "skyattack"
+  ],
+  "285": [
+    "faketears",
+    "swagger",
+    "charm",
+    "falseswipe",
+    "helpinghand"
+  ],
+  "327": [
+    "encore",
+    "rockslide",
+    "assist",
+    "disable",
+    "batonpass",
+    "wish",
+    "trick",
+    "smellingsalts"
+  ],
+  "278": [
+    "mist",
+    "twister",
+    "agility",
+    "gust",
+    "watersport"
+  ],
+  "283": [
+    "foresight",
+    "mudshot",
+    "psybeam",
+    "hydropump",
+    "mindreader"
+  ],
+  "320": [
+    "doubleedge",
+    "thrash",
+    "swagger",
+    "snore",
+    "sleeptalk",
+    "curse",
+    "fissure",
+    "tickle"
+  ],
+  "300": [
+    "helpinghand",
+    "psychup",
+    "uproar",
+    "faketears",
+    "wish",
+    "batonpass",
+    "substitute",
+    "tickle"
+  ],
+  "352": [
+    "disable",
+    "magiccoat",
+    "trick"
+  ],
+  "299": [
+    "magnitude",
+    "rollout",
+    "explosion"
+  ],
+  "324": [
+    "eruption",
+    "endure",
+    "sleeptalk",
+    "yawn"
+  ],
+  "302": [
+    "psychup",
+    "recover",
+    "moonlight"
+  ],
+  "339": [
+    "thrash",
+    "whirlpool",
+    "spark"
+  ],
+  "370": [
+    "splash",
+    "supersonic",
+    "watersport",
+    "mudsport"
+  ],
+  "341": [
+    "mudsport",
+    "endeavor",
+    "bodyslam",
+    "ancientpower"
+  ],
+  "349": [
+    "mirrorcoat",
+    "dragonbreath",
+    "mudsport",
+    "hypnosis",
+    "lightscreen",
+    "confuseray"
+  ],
+  "318": [
+    "hydropump",
+    "doubleedge",
+    "thrash"
+  ],
+  "328": [
+    "focusenergy",
+    "quickattack",
+    "gust"
+  ],
+  "296": [
+    "feintattack",
+    "detect",
+    "foresight",
+    "helpinghand",
+    "crosschop",
+    "revenge",
+    "dynamicpunch",
+    "counter"
+  ],
+  "309": [
+    "crunch",
+    "headbutt",
+    "uproar",
+    "curse",
+    "swift"
+  ],
+  "322": [
+    "howl",
+    "scaryface",
+    "bodyslam",
+    "rollout",
+    "defensecurl",
+    "stomp"
+  ],
+  "363": [
+    "watersport",
+    "stockpile",
+    "swallow",
+    "spitup",
+    "yawn",
+    "rockslide",
+    "curse",
+    "fissure"
+  ],
+  "331": [
+    "grasswhistle",
+    "acid",
+    "teeterdance",
+    "dynamicpunch",
+    "counter"
+  ],
+  "361": [
+    "block",
+    "spikes"
+  ],
+  "298": [
+    "encore",
+    "sing",
+    "refresh",
+    "slam",
+    "tickle"
+  ],
+  "325": [
+    "futuresight",
+    "extrasensory",
+    "substitute",
+    "trick"
+  ],
+  "311": [
+    "substitute",
+    "wish"
+  ],
+  "312": [
+    "substitute",
+    "wish"
+  ],
+  "303": [
+    "swordsdance",
+    "falseswipe",
+    "poisonfang",
+    "psychup",
+    "ancientpower",
+    "tickle"
+  ],
+  "307": [
+    "firepunch",
+    "thunderpunch",
+    "icepunch",
+    "foresight",
+    "fakeout",
+    "batonpass",
+    "dynamicpunch"
+  ],
+  "333": [
+    "agility",
+    "haze",
+    "pursuit",
+    "rage"
+  ],
+  "355": [
+    "imprison",
+    "destinybond",
+    "painsplit",
+    "grudge",
+    "memento",
+    "feintattack"
+  ],
+  "315": [
+    "spikes",
+    "synthesis",
+    "pinmissile",
+    "cottonspore"
+  ],
+  "287": [
+    "pursuit",
+    "slash",
+    "bodyslam",
+    "snore",
+    "crushclaw",
+    "curse",
+    "sleeptalk"
+  ],
+  "316": [
+    "dreameater",
+    "acidarmor",
+    "smog",
+    "painsplit"
+  ],
+  "357": [
+    "headbutt",
+    "slam",
+    "razorwind",
+    "leechseed",
+    "naturepower"
+  ],
+  "293": [
+    "takedown",
+    "snore",
+    "swagger",
+    "extrasensory",
+    "smellingsalts"
+  ],
+  "366": [
+    "refresh",
+    "mudsport",
+    "bodyslam",
+    "supersonic",
+    "barrier",
+    "confuseray"
+  ],
+  "359": [
+    "batonpass",
+    "feintattack",
+    "doubleedge",
+    "magiccoat",
+    "curse",
+    "substitute"
+  ],
+  "353": [
+    "disable",
+    "destinybond",
+    "foresight",
+    "astonish",
+    "imprison"
+  ],
+  "336": [
+    "stockpile",
+    "swallow",
+    "spitup",
+    "bodyslam"
+  ],
+  "335": [
+    "flail",
+    "doublekick",
+    "razorwind",
+    "counter",
+    "roar",
+    "curse"
+  ],
+  "369": [
+    "magnitude",
+    "skullbash",
+    "watersport",
+    "amnesia",
+    "sleeptalk",
+    "rockslide"
+  ],
+  "304": [
+    "endeavor",
+    "bodyslam",
+    "stomp",
+    "smellingsalts"
+  ],
+  "351": [
+    "futuresight",
+    "psychup"
+  ],
+  "313": [
+    "batonpass",
+    "silverwind",
+    "trick"
+  ],
+  "314": [
+    "batonpass",
+    "silverwind",
+    "growth"
+  ],
+  "345": [
+    "barrier",
+    "recover",
+    "mirrorcoat",
+    "rockslide"
+  ],
+  "347": [
+    "rapidspin",
+    "knockoff",
+    "swordsdance",
+    "rockslide"
+  ],
+  "280": [
+    "disable",
+    "willowisp",
+    "meanlook",
+    "memento",
+    "destinybond"
+  ],
+  "371": [
+    "hydropump",
+    "thrash",
+    "dragonrage",
+    "twister",
+    "dragondance"
+  ],
+  "358": [
+    "disable",
+    "curse",
+    "hypnosis",
+    "dreameater"
   ]
 }

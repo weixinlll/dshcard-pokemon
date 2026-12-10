@@ -856,7 +856,7 @@
     "image": "assets/backgrounds/original/oak-lab-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "e9f10180adda001d05d71fffec81fcea33ba150a37922b08cc3d75444fac93a7",
+    "sha256": "5eeb49de09ea8fd45fbc5dbc5941a577751469a80255001f5c64b7991619cb2c",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方画面或GBA逐像素地图。"
@@ -871,7 +871,7 @@
     "image": "assets/backgrounds/original/pokemon-center-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "b0f0efaa46ef904ed29377e1cc4dc31bb9b32ad67d486f8df592dbb61914c681",
+    "sha256": "245a51a401c0ed7bbdd2b58cea2baf9fa2476494f0c991bf5c0065198348962b",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方画面或GBA逐像素地图。"
@@ -886,7 +886,7 @@
     "image": "assets/backgrounds/original/mart-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "2ff83971edf08b56bef9776f99348d8ac85094e29571000e9c087814dde9bb26",
+    "sha256": "7853e293a160ad7834eee9b6452a43c4f75af48ce2fb2948fd655962edc2360e",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方画面或GBA逐像素地图。"
@@ -901,7 +901,7 @@
     "image": "assets/backgrounds/original/ss-anne-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "945960ec4812993724dd088ecf0ec19fc5cf0dca494b4f1953155f7c2e2e531f",
+    "sha256": "947ddac6727df2d313ed7cef6bb90952d263545d122bc944c9ab11e2713bdc65",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方画面或GBA逐像素地图。"
@@ -916,10 +916,26 @@
     "image": "assets/backgrounds/original/rock-gym-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "d221f10396768d492f1867a2441618a8a69254d0432b7fe5994cd7fd13bfc030",
+    "sha256": "33e037d10d895b401c7545e2ac22aedbf8cc01b94d0603f2111a5350c02eb85d",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方画面或GBA逐像素地图。"
+  },
+  {
+    "id": "original-cerulean-pool",
+    "name": "华蓝道馆 · 浅水训练池",
+    "sceneType": "stadium",
+    "sceneTags": [
+      "gym:cerulean"
+    ],
+    "scenePriority": 30,
+    "image": "assets/backgrounds/original/cerulean-pool-v1.png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3052eab6f1d96cc29592d9108d301f2ca4145e4513df9609088cdddebe9a7caf",
+    "generated": true,
+    "source": "Project-original illustration generated with OpenAI image generation, 2026-11-03",
+    "generationPrompt": "Create a clean landscape background plate for an anime creature-trainer visual novel, 16:9 wide. Empty indoor aquatic training gym in a small coastal Japanese town, seen at eye level from the dry poolside deck with a level horizon. Broad pale limestone deck in the foreground, a shallow turquoise pool behind the character standing area, broad pale tiled steps clearly visible descending into the shallow water on the middle right, a small far-side stainless ladder and a ripple line. Large high windows and blue steel roof trusses, soft sunbeams and restrained caustics. Hand-painted 2D animated-series background with clear silhouettes and teal, slate, pale sand, white color harmony. The lower-middle third across the width should be a visually calm level dry deck to composite human and small creature sprites. No people, creatures, silhouettes, sprites, text, numbers, logos, HUD, floor diagrams, or top-down view. No borders. Cinematic game background illustration, believable side-level perspective."
   },
   {
     "id": "original-department-store",
@@ -932,7 +948,7 @@
     "image": "assets/backgrounds/original/department-store-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "954dbce78a29c3f5d71413fd812e9571ed950080345568310b513451de23903d",
+    "sha256": "415952173928598b2919dd32c5b57b78d00d79600c4d40c87721298f6101cd8a",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方截图或逐格地图。"
@@ -948,7 +964,7 @@
     "image": "assets/backgrounds/original/safari-zone-v1.png",
     "width": 1672,
     "height": 941,
-    "sha256": "157af114fdadee25f3f20bb88ab5b0e14662b827237cd8028ea1104b9b0f06b8",
+    "sha256": "8131e12531cad5ce969bbac76813518ae03fa69e791ced3a882c6ee64be27de8",
     "generated": true,
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；不是官方截图或逐格地图。"
@@ -1003,5 +1019,1452 @@
     "source": "Project-original illustration generated with OpenAI image generation, 2026-10-25",
     "note": "本项目原创场景演绎；非官方画面，非像素画。",
     "scenePriority": 20
+  },
+  {
+    "id": "external-harbor-overlook",
+    "name": "海港灯塔远眺",
+    "image": "assets/backgrounds/online/harbor.png",
+    "locations": [],
+    "sceneTags": [
+      "harbor-overlook"
+    ],
+    "scenePriority": 50,
+    "source": "https://opengameart.org/content/port-hayalang-on-a-sunny-day",
+    "externalSource": {
+      "author": "p0ss",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "993e77eb4fa03116756bc376fcd04be025fe8f74880f1d86f85b17fce7b0faca",
+      "width": 1994,
+      "height": 818
+    },
+    "keywords": [
+      "枯叶港远眺",
+      "海岸灯塔远景",
+      "海港灯塔远眺"
+    ],
+    "note": "海港观景的氛围图。"
+  },
+  {
+    "id": "external-valley-illustration",
+    "name": "史前河谷插画",
+    "image": "assets/backgrounds/online/landscape.png",
+    "locations": [],
+    "sceneTags": [
+      "valley-illustration"
+    ],
+    "scenePriority": 50,
+    "source": "https://opengameart.org/content/landscape",
+    "externalSource": {
+      "author": "PepperRacoon",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "ece204df706a6d650c2cf01b27e50c12000a8780bc877d9a0161f2d768edeae5",
+      "width": 800,
+      "height": 500
+    },
+    "keywords": [
+      "史前河谷插画",
+      "生态手绘展板"
+    ],
+    "note": "用作虚构生态记录或展板插画；图中的蛋不代表当前遭遇或奖励。"
+  },
+  {
+    "id": "stage-grass-day",
+    "image": "assets/backgrounds/illustrated/forest.png",
+    "sceneTags": [
+      "stage-grass"
+    ],
+    "scenePriority": 10,
+    "name": "林间空地",
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s080_010_Forest/s080_010_Forest_512_512.png",
+    "sourcePath": "UI/Background/s080_010_Forest/s080_010_Forest_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "234f0525bdb9a7aac3683068dbd39d5cd59396c765bdf37066c4bdbac372c2e3",
+    "note": "Masters EX forest environment; a wooded-route analogue, not a Viridian Forest recreation."
+  },
+  {
+    "id": "stage-cave-day",
+    "image": "assets/backgrounds/illustrated/cave.png",
+    "sceneTags": [
+      "stage-cave"
+    ],
+    "scenePriority": 10,
+    "name": "洞窟空地",
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s110_010_Cave/s110_010_Cave_512_512.png",
+    "sourcePath": "UI/Background/s110_010_Cave/s110_010_Cave_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "07baa6316c9c5c290c2dc102fa5117592503c651dc86059a42e7e17bb6a610fd",
+    "note": "Masters EX cave environment; a cave analogue, not a Cerulean Cave map."
+  },
+  {
+    "id": "stage-coast-day",
+    "image": "assets/backgrounds/illustrated/coast.png",
+    "sceneTags": [
+      "stage-water"
+    ],
+    "scenePriority": 10,
+    "name": "水边空地",
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s130_010_Coast/s130_010_Coast_512_512.png",
+    "sourcePath": "UI/Background/s130_010_Coast/s130_010_Coast_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "29bd13c15fb6b2a4877081d625ea4b182789fe3b780ebfb465423c19522e5a89",
+    "note": "Masters EX coast environment; a coastal-scene analogue, not a Seafoam Islands or Cinnabar recreation."
+  },
+  {
+    "id": "league-entrance",
+    "name": "联盟会场入口",
+    "image": "assets/backgrounds/league/league-entrance.png",
+    "locations": [],
+    "sceneTags": [
+      "tournament-lobby"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/QuestList/Map/image/world_01/s040_200_Arena_01_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/QuestList/Map/image/world_01/s040_200_Arena_01_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "cb038d771e4fdc05af5a95325d4c5f98c3f80ee9d36ad72a7646b49b0dc6cdfc",
+    "keywords": [
+      "石英大会入口",
+      "石英大会报到",
+      "大会检录",
+      "联盟入口"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/QuestList/Map/image/world_01/s040_200_Arena_01_512_512.png",
+      "sha256": "cb038d771e4fdc05af5a95325d4c5f98c3f80ee9d36ad72a7646b49b0dc6cdfc",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-grass-court",
+    "name": "联赛草地场",
+    "image": "assets/backgrounds/league/league-grass-court.png",
+    "locations": [],
+    "sceneTags": [
+      "gym:celadon",
+      "tournament:grass"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_402_SubArena/s045_402_SubArena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s045_402_SubArena/s045_402_SubArena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "5052546c592c666fa79f4ee29bb853ce8f9c5d4f6ff580bf2b0e0a41f89b8ce3",
+    "keywords": [
+      "玉虹道馆内部",
+      "石英大会草地场"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_402_SubArena/s045_402_SubArena_512_512.png",
+      "sha256": "5052546c592c666fa79f4ee29bb853ce8f9c5d4f6ff580bf2b0e0a41f89b8ce3",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-stone-court",
+    "name": "联赛石板场",
+    "image": "assets/backgrounds/league/league-stone-court.png",
+    "locations": [],
+    "sceneTags": [
+      "elite:bruno",
+      "tournament:rock"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_403_SubArena/s045_403_SubArena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s045_403_SubArena/s045_403_SubArena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "3abbda9425bda125473e98b12ab81c66e6fc0f0e358575dd42d2daeefab338f4",
+    "keywords": [
+      "希巴的对战场地",
+      "四天王希巴",
+      "石英大会岩石场"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_403_SubArena/s045_403_SubArena_512_512.png",
+      "sha256": "3abbda9425bda125473e98b12ab81c66e6fc0f0e358575dd42d2daeefab338f4",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-ice-court",
+    "name": "联赛冰池场",
+    "image": "assets/backgrounds/league/league-ice-court.png",
+    "locations": [],
+    "sceneTags": [
+      "elite:lorelei"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_405_SubArena/s045_405_SubArena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s045_405_SubArena/s045_405_SubArena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "ca5d7d6cc04a51168bbb33b4f64f0de7c34576575a34561619d5160af5a1c6fe",
+    "keywords": [
+      "科拿的对战场地",
+      "四天王科拿",
+      "联盟冰面场地"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s045_405_SubArena/s045_405_SubArena_512_512.png",
+      "sha256": "ca5d7d6cc04a51168bbb33b4f64f0de7c34576575a34561619d5160af5a1c6fe",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-metal-court",
+    "name": "室内金属练习场",
+    "image": "assets/backgrounds/league/league-metal-court.png",
+    "locations": [],
+    "sceneTags": [
+      "gym:vermilion",
+      "tournament:qualifier"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s048_404_SubArena/s048_404_SubArena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s048_404_SubArena/s048_404_SubArena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "a80933644f1602c3585c23317210e779077d06132dd55dc1ab6803199ef10c8c",
+    "keywords": [
+      "枯叶道馆内部",
+      "石英大会预选场"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s048_404_SubArena/s048_404_SubArena_512_512.png",
+      "sha256": "a80933644f1602c3585c23317210e779077d06132dd55dc1ab6803199ef10c8c",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-shadow-hall",
+    "name": "暗色对战大厅",
+    "image": "assets/backgrounds/league/league-shadow-hall.png",
+    "locations": [],
+    "sceneTags": [
+      "elite:agatha",
+      "gym:saffron"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s303_220_Villa_halloween/s303_220_Villa_halloween_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s303_220_Villa_halloween/s303_220_Villa_halloween_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "45c4d82500353a864ed9f92161b6521c6a2b892d107be787b9b8d3fc17f6cd33",
+    "keywords": [
+      "菊子的对战大厅",
+      "四天王菊子",
+      "金黄道馆内部"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s303_220_Villa_halloween/s303_220_Villa_halloween_512_512.png",
+      "sha256": "45c4d82500353a864ed9f92161b6521c6a2b892d107be787b9b8d3fc17f6cd33",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-dragon-hall",
+    "name": "联盟高厅",
+    "image": "assets/backgrounds/league/league-dragon-hall.png",
+    "locations": [],
+    "sceneTags": [
+      "elite:lance"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s304_220_Villa_royal/s304_220_Villa_royal_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s304_220_Villa_royal/s304_220_Villa_royal_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "4f7d6327b765a1b9f412d8894a720ce5b085b08ffed104c87b23981208810cab",
+    "keywords": [
+      "阿渡的对战大厅",
+      "四天王阿渡"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s304_220_Villa_royal/s304_220_Villa_royal_512_512.png",
+      "sha256": "4f7d6327b765a1b9f412d8894a720ce5b085b08ffed104c87b23981208810cab",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-main-court",
+    "name": "联盟主赛场",
+    "image": "assets/backgrounds/league/league-main-court.png",
+    "locations": [],
+    "sceneTags": [
+      "tournament:main",
+      "tournament:semi"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s040_200_Arena/s040_200_Arena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s040_200_Arena/s040_200_Arena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "95b5502ff93f82e10125e85415582001c6aadc505f3f2c4897b572f51ccdd7ea",
+    "keywords": [
+      "石英大会八强",
+      "石英大会半决赛",
+      "联盟主赛场"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s040_200_Arena/s040_200_Arena_512_512.png",
+      "sha256": "95b5502ff93f82e10125e85415582001c6aadc505f3f2c4897b572f51ccdd7ea",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "league-final-court",
+    "name": "联盟决赛场",
+    "image": "assets/backgrounds/league/league-final-court.png",
+    "locations": [],
+    "sceneTags": [
+      "tournament:final",
+      "elite:champion"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s040_300_Arena/s040_300_Arena_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s040_300_Arena/s040_300_Arena_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "5db0ee48f9d645c8ea62c5196e446fb165566295908018422303d7b9f52bd07a",
+    "keywords": [
+      "石英大会决赛",
+      "冠军小茂",
+      "冠军决胜场"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s040_300_Arena/s040_300_Arena_512_512.png",
+      "sha256": "5db0ee48f9d645c8ea62c5196e446fb165566295908018422303d7b9f52bd07a",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "rocket-loading-bay",
+    "name": "货运交接仓库",
+    "image": "assets/backgrounds/league/rocket-loading-bay.png",
+    "locations": [],
+    "sceneTags": [
+      "rocket-warehouse"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s310_010_Backyard/s310_010_Backyard_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s310_010_Backyard/s310_010_Backyard_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "1f2372df948991d0824bd1464999ba1048509192be82f6a524ea74b4474870db",
+    "keywords": [
+      "火箭队交接仓库",
+      "常青旧仓库",
+      "货运交接点"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s310_010_Backyard/s310_010_Backyard_512_512.png",
+      "sha256": "1f2372df948991d0824bd1464999ba1048509192be82f6a524ea74b4474870db",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "rocket-service-corridor",
+    "name": "维修通道与货梯",
+    "image": "assets/backgrounds/league/rocket-service-corridor.png",
+    "locations": [],
+    "sceneTags": [
+      "rocket-service-corridor"
+    ],
+    "scenePriority": 40,
+    "source": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s310_211_Backyard/s310_211_Backyard_512_512.png",
+    "sourceRepository": "MaNeRz/Pokemon-Masters-EX-Asset-Library",
+    "sourceCommit": "ba912f25a69c5aa99fe813b6e7a7338eb239b4de",
+    "sourcePath": "UI/Background/s310_211_Backyard/s310_211_Backyard_512_512.png",
+    "width": 512,
+    "height": 512,
+    "sha256": "a91ed8eaea72e103e30e4903b8375bf4e21d5a6d2fccb356b86411e085272a2e",
+    "keywords": [
+      "西尔佛维修通道",
+      "西尔佛货梯",
+      "西尔佛避难层"
+    ],
+    "note": "Pokémon Masters EX environment used as a stage atmosphere analogue. This is not an exact reproduction of a Kanto Gym, Elite Four room or Indigo Plateau. Underlying game art belongs to its original rights holders.",
+    "externalSource": {
+      "url": "https://media.githubusercontent.com/media/MaNeRz/Pokemon-Masters-EX-Asset-Library/ba912f25a69c5aa99fe813b6e7a7338eb239b4de/UI/Background/s310_211_Backyard/s310_211_Backyard_512_512.png",
+      "sha256": "a91ed8eaea72e103e30e4903b8375bf4e21d5a6d2fccb356b86411e085272a2e",
+      "author": "Pokémon Masters EX original artists; community asset index MaNeRz",
+      "license": "Pokémon Masters EX extracted game artwork; original rights retained",
+      "sourcePage": "https://github.com/MaNeRz/Pokemon-Masters-EX-Asset-Library"
+    }
+  },
+  {
+    "id": "map-sevii-one",
+    "name": "一之岛",
+    "image": "assets/backgrounds/sevii/sevii-one.png",
+    "locations": [
+      "sevii-one"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/OneIsland",
+    "width": 384,
+    "height": 320,
+    "sha256": "24227c095b3b830dc59cbbdb5853d1988fd8dac749fe4b696b0915d65b36abfc",
+    "sourceMap": "MAP_ONE_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-treasure-beach",
+    "name": "宝藏海滩",
+    "image": "assets/backgrounds/sevii/treasure-beach.png",
+    "locations": [
+      "treasure-beach"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/OneIsland_TreasureBeach",
+    "width": 384,
+    "height": 640,
+    "sha256": "ea1629799971a74070970bb5ce676ffd3309f221475b45f291a24cab9fa8fe9b",
+    "sourceMap": "MAP_ONE_ISLAND_TREASURE_BEACH",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-kindle-road",
+    "name": "火照山道",
+    "image": "assets/backgrounds/sevii/kindle-road.png",
+    "locations": [
+      "kindle-road"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/OneIsland_KindleRoad",
+    "width": 384,
+    "height": 2240,
+    "sha256": "d6e20beab6b81e0f09b3905db2ad7f7bc52aaa11ed33b221aed1da2cadd12471",
+    "sourceMap": "MAP_ONE_ISLAND_KINDLE_ROAD",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-ember-spa",
+    "name": "温泉洞窟",
+    "image": "assets/backgrounds/sevii/ember-spa.png",
+    "locations": [
+      "ember-spa"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/OneIsland_KindleRoad_EmberSpa",
+    "width": 432,
+    "height": 624,
+    "sha256": "068e4227d2aeef4acbf8707b7aefb0e8174b8ed21b0645ec4c92befa793f5fe2",
+    "sourceMap": "MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-mt-ember",
+    "name": "灯火山",
+    "image": "assets/backgrounds/sevii/mt-ember.png",
+    "locations": [
+      "mt-ember"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/MtEmber_Exterior",
+    "width": 912,
+    "height": 864,
+    "sha256": "11ce5d0fc05b654a9d04565632f221bd5742ce30152f1548e6ca62e8424b9d26",
+    "sourceMap": "MAP_MT_EMBER_EXTERIOR",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-mt-ember-summit",
+    "name": "灯火山山顶",
+    "image": "assets/backgrounds/sevii/mt-ember-summit.png",
+    "locations": [
+      "mt-ember-summit"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/MtEmber_Summit",
+    "width": 304,
+    "height": 352,
+    "sha256": "28c36f95829a8966f622eeceb4f3c2884a5579d1ff59ec17c258ab14075b2708",
+    "sourceMap": "MAP_MT_EMBER_SUMMIT",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-ruby-path",
+    "name": "灯火山红宝石洞窟",
+    "image": "assets/backgrounds/sevii/ruby-path.png",
+    "locations": [
+      "ruby-path"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/MtEmber_RubyPath_B5F",
+    "width": 256,
+    "height": 240,
+    "sha256": "a37266bc8d4857e4fdc1a57d7bcf20c8bc390588bb30ed42306770b04f99406c",
+    "sourceMap": "MAP_MT_EMBER_RUBY_PATH_B5F",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-two",
+    "name": "二之岛",
+    "image": "assets/backgrounds/sevii/sevii-two.png",
+    "locations": [
+      "sevii-two"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/TwoIsland",
+    "width": 768,
+    "height": 320,
+    "sha256": "d168ef81a8088b11dea93bf7b98f4fcdc794f094ac51c6dfa61fee06c51d2940",
+    "sourceMap": "MAP_TWO_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-cape-brink",
+    "name": "极限海岬",
+    "image": "assets/backgrounds/sevii/cape-brink.png",
+    "locations": [
+      "cape-brink"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/TwoIsland_CapeBrink",
+    "width": 384,
+    "height": 640,
+    "sha256": "e3acea842264742e327cd37ebf77f839316672c68033762599e46c25ea488971",
+    "sourceMap": "MAP_TWO_ISLAND_CAPE_BRINK",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-three",
+    "name": "三之岛",
+    "image": "assets/backgrounds/sevii/sevii-three.png",
+    "locations": [
+      "sevii-three"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/ThreeIsland",
+    "width": 384,
+    "height": 640,
+    "sha256": "d820b377f6d5132c2fda77696ee11397932c5613b875f0baaf4db754ac908805",
+    "sourceMap": "MAP_THREE_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-bond-bridge",
+    "name": "桥间空地",
+    "image": "assets/backgrounds/sevii/bond-bridge.png",
+    "locations": [
+      "bond-bridge"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/ThreeIsland_BondBridge",
+    "width": 1536,
+    "height": 320,
+    "sha256": "de270087179a10d4480099c179e5100171bfce47d0ba1db47358e185fb23534d",
+    "sourceMap": "MAP_THREE_ISLAND_BOND_BRIDGE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-berry-forest",
+    "name": "树果森林",
+    "image": "assets/backgrounds/sevii/berry-forest.png",
+    "locations": [
+      "berry-forest"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/ThreeIsland_BerryForest",
+    "width": 912,
+    "height": 752,
+    "sha256": "4dafaf93e18af5a9fc2978e728e057ab7042df594e4dc833c42852ab81bcfff4",
+    "sourceMap": "MAP_THREE_ISLAND_BERRY_FOREST",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-dunsparce-tunnel",
+    "name": "土龙洞窟",
+    "image": "assets/backgrounds/sevii/dunsparce-tunnel.png",
+    "locations": [
+      "dunsparce-tunnel"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/ThreeIsland_DunsparceTunnel",
+    "width": 480,
+    "height": 112,
+    "sha256": "6dbc84c64030a3c621e82e425657b2d208781c6fbb01ffe3491bb952361c08a9",
+    "sourceMap": "MAP_THREE_ISLAND_DUNSPARCE_TUNNEL",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-four",
+    "name": "四之岛",
+    "image": "assets/backgrounds/sevii/sevii-four.png",
+    "locations": [
+      "sevii-four"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FourIsland",
+    "width": 768,
+    "height": 640,
+    "sha256": "36f11db478ed52fd2ce490174acef5c1b1e06d3e58e7a49ff48f5a09b02a4b6d",
+    "sourceMap": "MAP_FOUR_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-icefall-cave",
+    "name": "冻瀑洞窟入口",
+    "image": "assets/backgrounds/sevii/icefall-cave.png",
+    "locations": [
+      "icefall-cave"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FourIsland_IcefallCave_Entrance",
+    "width": 480,
+    "height": 576,
+    "sha256": "5d2b3f36350b3e35b5553c6363ab7f328ac957a9e6c3beb745a1784cf41f20b2",
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-icefall-1f",
+    "name": "冻瀑洞窟一层",
+    "image": "assets/backgrounds/sevii/icefall-1f.png",
+    "locations": [
+      "icefall-1f"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FourIsland_IcefallCave_1F",
+    "width": 320,
+    "height": 320,
+    "sha256": "0d4dddc9ed94f9734240a6e197de2832d31a44ee36abea9e1de1181e25c7c172",
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_1F",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-icefall-b1f",
+    "name": "冻瀑洞窟地下层",
+    "image": "assets/backgrounds/sevii/icefall-b1f.png",
+    "locations": [
+      "icefall-b1f"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FourIsland_IcefallCave_B1F",
+    "width": 384,
+    "height": 320,
+    "sha256": "063696be534a3bb9e36dd41fe1b1545d42af7ce151fefaff1badb903d63d8900",
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-icefall-back",
+    "name": "冻瀑洞窟深处",
+    "image": "assets/backgrounds/sevii/icefall-back.png",
+    "locations": [
+      "icefall-back"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FourIsland_IcefallCave_Back",
+    "width": 400,
+    "height": 416,
+    "sha256": "e0ad30194cb740154a26b71ad028dd9c58e0471a31346ff19a7a8b6f6280b920",
+    "sourceMap": "MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-five",
+    "name": "五之岛",
+    "image": "assets/backgrounds/sevii/sevii-five.png",
+    "locations": [
+      "sevii-five"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland",
+    "width": 384,
+    "height": 320,
+    "sha256": "2093a392d7f75a7443e5846c8b6257483b3bee2a51cb3ce06aa0de8b9683f798",
+    "sourceMap": "MAP_FIVE_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-five-meadow",
+    "name": "五之岛空地",
+    "image": "assets/backgrounds/sevii/five-meadow.png",
+    "locations": [
+      "five-meadow"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_Meadow",
+    "width": 384,
+    "height": 640,
+    "sha256": "ca14e4dca1eb0ed21160551a44b8607aaaffe2caa49c5ddd2bb6e103cbea5e93",
+    "sourceMap": "MAP_FIVE_ISLAND_MEADOW",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-rocket-warehouse",
+    "name": "火箭队仓库",
+    "image": "assets/backgrounds/sevii/rocket-warehouse.png",
+    "locations": [
+      "rocket-warehouse"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_RocketWarehouse",
+    "width": 464,
+    "height": 432,
+    "sha256": "c502539416fa8357796f1b664959629e3e7d99826310a8503fdaf2d8c6b57401",
+    "sourceMap": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-memorial-pillar",
+    "name": "回忆之塔",
+    "image": "assets/backgrounds/sevii/memorial-pillar.png",
+    "locations": [
+      "memorial-pillar"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_MemorialPillar",
+    "width": 384,
+    "height": 960,
+    "sha256": "3f71b28aa4585c2fc6e2abd772b8a7a503f959727420bd975af0494272c9dbdb",
+    "sourceMap": "MAP_FIVE_ISLAND_MEMORIAL_PILLAR",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-water-labyrinth",
+    "name": "水上迷宫",
+    "image": "assets/backgrounds/sevii/water-labyrinth.png",
+    "locations": [
+      "water-labyrinth"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_WaterLabyrinth",
+    "width": 1152,
+    "height": 320,
+    "sha256": "996ea20bae7b992b05473a0159c43e5f332ad4d9cda58fafba7a1719f191cc91",
+    "sourceMap": "MAP_FIVE_ISLAND_WATER_LABYRINTH",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-resort-gorgeous",
+    "name": "高品度假区",
+    "image": "assets/backgrounds/sevii/resort-gorgeous.png",
+    "locations": [
+      "resort-gorgeous"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_ResortGorgeous",
+    "width": 1152,
+    "height": 320,
+    "sha256": "99abdb5a467dbda2c55bd0b3128f7dbd770d447c0d9ca97e625b43fb4eb2ad06",
+    "sourceMap": "MAP_FIVE_ISLAND_RESORT_GORGEOUS",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave",
+    "name": "迷失洞窟入口",
+    "image": "assets/backgrounds/sevii/lost-cave.png",
+    "locations": [
+      "lost-cave"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Entrance",
+    "width": 176,
+    "height": 176,
+    "sha256": "a2cc422ff341663d0c3729b01f0657a542e9add741f65cbc9831904280234f98",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ENTRANCE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-six",
+    "name": "六之岛",
+    "image": "assets/backgrounds/sevii/sevii-six.png",
+    "locations": [
+      "sevii-six"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland",
+    "width": 384,
+    "height": 480,
+    "sha256": "80ebe9589d280e8e67d8e0e19c3b647de5712b97c8ba306a5c5b8021e6291e6b",
+    "sourceMap": "MAP_SIX_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-water-path",
+    "name": "水之散步道",
+    "image": "assets/backgrounds/sevii/water-path.png",
+    "locations": [
+      "water-path"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_WaterPath",
+    "width": 384,
+    "height": 1600,
+    "sha256": "da3a181d852119d2ff6893edab9f172717dd8d7c5ed3b611b77b1813d16ed256",
+    "sourceMap": "MAP_SIX_ISLAND_WATER_PATH",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-green-path",
+    "name": "绿之散步道",
+    "image": "assets/backgrounds/sevii/green-path.png",
+    "locations": [
+      "green-path"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_GreenPath",
+    "width": 1152,
+    "height": 320,
+    "sha256": "6f7edaa9f4941072e1752a98b51f40992bd3fa894585e038394938b6c0899340",
+    "sourceMap": "MAP_SIX_ISLAND_GREEN_PATH",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-pattern-bush",
+    "name": "记号树林",
+    "image": "assets/backgrounds/sevii/pattern-bush.png",
+    "locations": [
+      "pattern-bush"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_PatternBush",
+    "width": 960,
+    "height": 512,
+    "sha256": "7e1a56eeebda450da8bd79ab0395f012224c3cc262e96d73ecb0e21aef8cf539",
+    "sourceMap": "MAP_SIX_ISLAND_PATTERN_BUSH",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-outcast-island",
+    "name": "外岛",
+    "image": "assets/backgrounds/sevii/outcast-island.png",
+    "locations": [
+      "outcast-island"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_OutcastIsland",
+    "width": 384,
+    "height": 1280,
+    "sha256": "e176d0f29a24ceaa8ed8fb4afba6f09f989f9653758f444e897c3fc142439bd6",
+    "sourceMap": "MAP_SIX_ISLAND_OUTCAST_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-altering-cave",
+    "name": "变化洞窟",
+    "image": "assets/backgrounds/sevii/altering-cave.png",
+    "locations": [
+      "altering-cave"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_AlteringCave",
+    "width": 512,
+    "height": 384,
+    "sha256": "79f5bf8a5548ea2a5d96b3fc57b9712e5a88232b3c4b1c003daf938ef5de42ec",
+    "sourceMap": "MAP_SIX_ISLAND_ALTERING_CAVE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-ruin-valley",
+    "name": "遗迹山谷",
+    "image": "assets/backgrounds/sevii/ruin-valley.png",
+    "locations": [
+      "ruin-valley"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_RuinValley",
+    "width": 768,
+    "height": 640,
+    "sha256": "b5fa82f0df8899002e27d0b64cb8adbd6d263e31ea1d931dc0f5228f5e72a5a6",
+    "sourceMap": "MAP_SIX_ISLAND_RUIN_VALLEY",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-dotted-hole",
+    "name": "点之穴",
+    "image": "assets/backgrounds/sevii/dotted-hole.png",
+    "locations": [
+      "dotted-hole"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SixIsland_DottedHole_1F",
+    "width": 256,
+    "height": 176,
+    "sha256": "abe0d523cb3ff2333ea79124fb8fbedb4f8893d8cfda52e76ace0d1dfb113aa9",
+    "sourceMap": "MAP_SIX_ISLAND_DOTTED_HOLE_1F",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevii-seven",
+    "name": "七之岛",
+    "image": "assets/backgrounds/sevii/sevii-seven.png",
+    "locations": [
+      "sevii-seven"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland",
+    "width": 384,
+    "height": 320,
+    "sha256": "863ebf76d350bf55a366027fffd9fd0cb08f544292d551d37d97870c90a9bbc9",
+    "sourceMap": "MAP_SEVEN_ISLAND",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-trainer-tower",
+    "name": "训练家之塔外",
+    "image": "assets/backgrounds/sevii/trainer-tower.png",
+    "locations": [
+      "trainer-tower"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TrainerTower",
+    "width": 1920,
+    "height": 640,
+    "sha256": "46318973ec9b16ed71f8fe1daa3f85e81ff136d2bf5451ff954ecff77460819c",
+    "sourceMap": "MAP_SEVEN_ISLAND_TRAINER_TOWER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-canyon-entrance",
+    "name": "溪谷入口",
+    "image": "assets/backgrounds/sevii/canyon-entrance.png",
+    "locations": [
+      "canyon-entrance"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_SevaultCanyon_Entrance",
+    "width": 384,
+    "height": 640,
+    "sha256": "02d40f55ea2b0bb7fac96b5e25839f508daf9ad3b2585b9d3c012c876fe023df",
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-sevault-canyon",
+    "name": "七宝溪谷",
+    "image": "assets/backgrounds/sevii/sevault-canyon.png",
+    "locations": [
+      "sevault-canyon"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_SevaultCanyon",
+    "width": 384,
+    "height": 1280,
+    "sha256": "35d7f8f5a5878e1758b8886d7984221ddba1a57ec763a605589e67659340d251",
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-key",
+    "name": "阿斯卡纳的钥匙",
+    "image": "assets/backgrounds/sevii/tanoby-key.png",
+    "locations": [
+      "tanoby-key"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_SevaultCanyon_TanobyKey",
+    "width": 240,
+    "height": 256,
+    "sha256": "bdf04e867b78c6426ece40a2eae61213505a8cf61005ff2e98ec287a84724f2f",
+    "sourceMap": "MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-ruins",
+    "name": "阿斯卡纳遗迹",
+    "image": "assets/backgrounds/sevii/tanoby-ruins.png",
+    "locations": [
+      "tanoby-ruins"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins",
+    "width": 2304,
+    "height": 320,
+    "sha256": "74c76218a562ed9d62962b2a7228ea11680a04404b8abf66f6bd14da62a915fe",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-1",
+    "name": "迷失洞窟·第1室",
+    "image": "assets/backgrounds/sevii/lost-cave-1.png",
+    "locations": [
+      "lost-cave-1"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room1",
+    "width": 176,
+    "height": 176,
+    "sha256": "73ab56a984146b05a9ce59b8a371d0c0ea30304049a291bdc82803f1ac8cc49d",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM1",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-2",
+    "name": "迷失洞窟·第2室",
+    "image": "assets/backgrounds/sevii/lost-cave-2.png",
+    "locations": [
+      "lost-cave-2"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room2",
+    "width": 176,
+    "height": 176,
+    "sha256": "e2534287043ea4b14158e5d478336b7872bc5aa28ccf5bfb53b1718ec32d3b17",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM2",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-3",
+    "name": "迷失洞窟·第3室",
+    "image": "assets/backgrounds/sevii/lost-cave-3.png",
+    "locations": [
+      "lost-cave-3"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room3",
+    "width": 176,
+    "height": 176,
+    "sha256": "734a433f50fa6d2378eaa76e321f5976752976e0d102d52c1e6e35e42b718b33",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM3",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-4",
+    "name": "迷失洞窟·第4室",
+    "image": "assets/backgrounds/sevii/lost-cave-4.png",
+    "locations": [
+      "lost-cave-4"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room4",
+    "width": 176,
+    "height": 176,
+    "sha256": "e2e17886dc00ce206f3e1c121ba95f578909a9fb882c2827e5afb587968fe1e6",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM4",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-5",
+    "name": "迷失洞窟·第5室",
+    "image": "assets/backgrounds/sevii/lost-cave-5.png",
+    "locations": [
+      "lost-cave-5"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room5",
+    "width": 176,
+    "height": 176,
+    "sha256": "68718706bc4a702f48772ff8663593b98e81a730229ed3d22fad60af4e5cf493",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM5",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-6",
+    "name": "迷失洞窟·第6室",
+    "image": "assets/backgrounds/sevii/lost-cave-6.png",
+    "locations": [
+      "lost-cave-6"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room6",
+    "width": 176,
+    "height": 176,
+    "sha256": "f325a5c7fa4d7367b32fef3bd331661ce2917eacea33342b3519fd9e7d24035f",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM6",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-7",
+    "name": "迷失洞窟·第7室",
+    "image": "assets/backgrounds/sevii/lost-cave-7.png",
+    "locations": [
+      "lost-cave-7"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room7",
+    "width": 176,
+    "height": 176,
+    "sha256": "e5185bc9d62c26d9dcc6b5b8ba3147bca42c884b36d063646870696370d0127d",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM7",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-8",
+    "name": "迷失洞窟·第8室",
+    "image": "assets/backgrounds/sevii/lost-cave-8.png",
+    "locations": [
+      "lost-cave-8"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room8",
+    "width": 176,
+    "height": 176,
+    "sha256": "a912426cdf949ff10f9bd1a596c24ab7e2b2b8afb333bddcc9d4d2228a12ea43",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM8",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-9",
+    "name": "迷失洞窟·第9室",
+    "image": "assets/backgrounds/sevii/lost-cave-9.png",
+    "locations": [
+      "lost-cave-9"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room9",
+    "width": 176,
+    "height": 176,
+    "sha256": "4cf06f6b4c05857683edc68a6df9ab8d20583a6b2271bcf27b9ff9579e373e81",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM9",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-10",
+    "name": "迷失洞窟·第10室",
+    "image": "assets/backgrounds/sevii/lost-cave-10.png",
+    "locations": [
+      "lost-cave-10"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room10",
+    "width": 176,
+    "height": 176,
+    "sha256": "9393112cb9708fb605c6f7aa0840b0634030a62b774e22dbcfb890cbcabf5a8d",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM10",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-11",
+    "name": "迷失洞窟·第11室",
+    "image": "assets/backgrounds/sevii/lost-cave-11.png",
+    "locations": [
+      "lost-cave-11"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room11",
+    "width": 176,
+    "height": 176,
+    "sha256": "047a0d36396dab25ed139031202ee8fee8b279b97abc8e8478334c97ccebfd3d",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM11",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-12",
+    "name": "迷失洞窟·第12室",
+    "image": "assets/backgrounds/sevii/lost-cave-12.png",
+    "locations": [
+      "lost-cave-12"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room12",
+    "width": 176,
+    "height": 176,
+    "sha256": "4d29d265aa2b65839fc09731cbb47b0449da05f365c0656e6b284eab2dfdb28b",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM12",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-13",
+    "name": "迷失洞窟·第13室",
+    "image": "assets/backgrounds/sevii/lost-cave-13.png",
+    "locations": [
+      "lost-cave-13"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room13",
+    "width": 176,
+    "height": 176,
+    "sha256": "1163fd32e9b11cff1002e504d689bb15594d685fc9c680a7560d4199e3c44546",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM13",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-lost-cave-14",
+    "name": "迷失洞窟·第14室",
+    "image": "assets/backgrounds/sevii/lost-cave-14.png",
+    "locations": [
+      "lost-cave-14"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/FiveIsland_LostCave_Room14",
+    "width": 176,
+    "height": 176,
+    "sha256": "ba74d8e1c188d0b9aaabe14247390a4a3ea878fb102acc96b8584cacd4d5a6d9",
+    "sourceMap": "MAP_FIVE_ISLAND_LOST_CAVE_ROOM14",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-monean",
+    "name": "遗迹·Monean石室",
+    "image": "assets/backgrounds/sevii/tanoby-monean.png",
+    "locations": [
+      "tanoby-monean"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_MoneanChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "fc3ca0b2cb1fd1aa08922a6eef9c4862a3fb84d611df70a7d9dd50441e63d10b",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-liptoo",
+    "name": "遗迹·Liptoo石室",
+    "image": "assets/backgrounds/sevii/tanoby-liptoo.png",
+    "locations": [
+      "tanoby-liptoo"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_LiptooChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "340e380cc229cdbbd032504c9953cf7edaee0cbf3ea52ef455f23707ce8f1aa0",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-weepth",
+    "name": "遗迹·Weepth石室",
+    "image": "assets/backgrounds/sevii/tanoby-weepth.png",
+    "locations": [
+      "tanoby-weepth"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_WeepthChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "83dede687c612764e19aa97ddc06ade650e84d9e1b0082fdb94cf8cde89bbb4c",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_WEEPTH_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-dilford",
+    "name": "遗迹·Dilford石室",
+    "image": "assets/backgrounds/sevii/tanoby-dilford.png",
+    "locations": [
+      "tanoby-dilford"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_DilfordChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "f61452bd456e02fe2a16c271611307385fbc69ed04549fb334063b7436e53cf6",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-scufib",
+    "name": "遗迹·Scufib石室",
+    "image": "assets/backgrounds/sevii/tanoby-scufib.png",
+    "locations": [
+      "tanoby-scufib"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_ScufibChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "80077be1617eecb2d6823f0a84cd97db6ce250bcd2a81d77e407706cfe7aa7d8",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_SCUFIB_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-rixy",
+    "name": "遗迹·Rixy石室",
+    "image": "assets/backgrounds/sevii/tanoby-rixy.png",
+    "locations": [
+      "tanoby-rixy"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_RixyChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "f430978b87c6e77e826624675a41a2f0ced3b6ac9db1800079f3698ca28ef8d5",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_RIXY_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-tanoby-viapois",
+    "name": "遗迹·Viapois石室",
+    "image": "assets/backgrounds/sevii/tanoby-viapois.png",
+    "locations": [
+      "tanoby-viapois"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/SevenIsland_TanobyRuins_ViapoisChamber",
+    "width": 368,
+    "height": 272,
+    "sha256": "fb5d41329262c50ee883480349b65316acd9b5e2a30434867021ddd667566c74",
+    "sourceMap": "MAP_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-navel-rock",
+    "name": "肚脐岩",
+    "image": "assets/backgrounds/sevii/navel-rock.png",
+    "locations": [
+      "navel-rock"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/NavelRock_Exterior",
+    "width": 320,
+    "height": 368,
+    "sha256": "15b18a40f17b279ebdd21c3055368d3bd912ae7a09fdc23d216bc0ff5442626e",
+    "sourceMap": "MAP_NAVEL_ROCK_EXTERIOR",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "map-birth-island",
+    "name": "诞生岛",
+    "image": "assets/backgrounds/sevii/birth-island.png",
+    "locations": [
+      "birth-island"
+    ],
+    "source": "https://github.com/pret/pokefirered/tree/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/maps/BirthIsland_Exterior",
+    "width": 480,
+    "height": 480,
+    "sha256": "da2ee5757692ab4c2701667cb769db889f94fd2097a2275824c433497a2064d3",
+    "sourceMap": "MAP_BIRTH_ISLAND_EXTERIOR",
+    "note": "Original static map tiles and palettes. NPCs and animated tiles are handled separately."
+  },
+  {
+    "id": "original-lorelei-home",
+    "name": "四之岛 · 科拿家的归还册",
+    "sceneType": "indoor",
+    "sceneTags": [
+      "lorelei-home"
+    ],
+    "scenePriority": 40,
+    "locations": [],
+    "image": "assets/backgrounds/original/lorelei-home-dusk-v1.png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c3643be030a942549b87afcd74fb64aa2477f199a581de563c3917300b6c6ea4",
+    "generated": true,
+    "source": "Project-original illustration generated with OpenAI image generation, 2026-11-04",
+    "note": "七岛委托的原创室内演绎。桌上归还册、铅笔、门边矮柜与中央通道对应现场动作；不是原版地图或官方设定图。"
+  },
+  {
+    "id": "stage-island-orange-daigan",
+    "name": "岱柑岛港口",
+    "image": "assets/backgrounds/original/islands/orange-daigan-v1.png",
+    "sceneTags": [
+      "vermilion-breakwater"
+    ],
+    "locations": [
+      "orange-daigan"
+    ],
+    "keywords": [
+      "岱柑岛港口",
+      "码头留着一盏灯",
+      "岱柑岛码头"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d95ab20c9130c10dcdf3379c2dbb0be217f141cb0d9f99f85739f44177327f23"
+  },
+  {
+    "id": "stage-island-orange-yuzu",
+    "name": "柚子岛海岸",
+    "image": "assets/backgrounds/original/islands/orange-yuzu-v1.png",
+    "locations": [
+      "orange-yuzu"
+    ],
+    "keywords": [
+      "柚子岛海岸",
+      "潮汐双打",
+      "巡护图边的那只碗",
+      "柚子岛礁岸"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "77a14552e46842c6556ab571743766ef7a61b2999793009e7d96f022f64c8974"
+  },
+  {
+    "id": "stage-island-orange-pummelo",
+    "name": "榴柑岛会场",
+    "image": "assets/backgrounds/original/islands/orange-pummelo-v1.png",
+    "locations": [
+      "orange-pummelo"
+    ],
+    "keywords": [
+      "榴柑岛会场",
+      "榴柑岛联络赛",
+      "榴柑岛码头"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "9dfa3cfd9e87f9fedb883df5fabd2beb1b0dc19d645c9726997daa4ab0947f1d"
+  },
+  {
+    "id": "stage-island-navel-rock",
+    "name": "肚脐岩外侧泊位",
+    "image": "assets/backgrounds/original/islands/navel-rock-v1.png",
+    "locations": [
+      "navel-rock"
+    ],
+    "keywords": [
+      "肚脐岩外侧泊位",
+      "肚脐岩",
+      "谁来保证归航"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "f239ebf2399771423bb9f7c0fcb988ed5dd20ebbad4f04363a363f6d1a56be07"
+  },
+  {
+    "id": "stage-island-birth-island",
+    "name": "诞生岛三角石空地",
+    "image": "assets/backgrounds/original/islands/birth-island-v1.png",
+    "locations": [
+      "birth-island"
+    ],
+    "keywords": [
+      "诞生岛三角石空地",
+      "诞生岛",
+      "没有收件人的回信"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7b9040b24406429b8d0e5f15d0898105299838182548a06e4764a3609dcc87a7"
+  },
+  {
+    "id": "stage-island-berry-forest",
+    "name": "树果森林雨后岔路",
+    "image": "assets/backgrounds/original/islands/berry-forest-v1.png",
+    "locations": [
+      "berry-forest"
+    ],
+    "keywords": [
+      "树果森林雨后岔路",
+      "树果森林",
+      "明天要走的路",
+      "留给后来人的路"
+    ],
+    "note": "原创剧场背景。场地演出采用此视角，地形判定沿用地点数据。",
+    "islandTheater": true,
+    "generated": true,
+    "width": 1774,
+    "height": 887,
+    "sha256": "d568bd1acbea00cc177b69db22271748c2d17d2f70b114f59e73e8563c2df3f7"
+  },
+  {
+    "id": "game-corner",
+    "name": "玉虹游戏厅",
+    "sceneType": "indoor",
+    "sceneTags": [
+      "game-corner"
+    ],
+    "locations": [],
+    "image": "assets/backgrounds/original/game-corner-v1.webp",
+    "width": 1586,
+    "height": 992,
+    "sha256": "f999b1c5b2ebff46d000d406ff6d02643ff5683a8294efe5ba82409ab3cbff7a",
+    "generated": true,
+    "source": "本项目原创舞台背景，本地 Codex LB / gpt-image-2"
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "mom": {"name":"妈妈","number":"真新-0001","node":"pallet","greeting":"我在家，窗还开着。你有空就打来聊聊，走累了记得歇一会儿。","tip":"还在镇里时，可以到路边看看。先站远一点，有些宝可梦会自己走近。","meet":"你回真新镇时来家里坐坐。我把桌上的东西腾一腾，给你留个位置。","portrait":"contact-portraits/mom.webp"},
+  "oak": {"name":"大木博士","number":"真新-0002","node":"pallet","greeting":"喂？我刚在整理手记。你今天观察到了什么？","tip":"野外观察时通常可以先等对方靠近。野生伙伴愿意同行以后，旅程手册也能记录你们研习的招式。","meet":"研究所的门开着。回到真新镇，可以来和我聊聊你的观察。","portrait":"contact-portraits/oak.webp"},
+  "blue": {"name":"小茂","number":"真新-0003","node":"pallet","greeting":"终于打过来了？我在收东西。说吧，你又有什么新发现？","tip":"我会先看对手怎么开局。只会硬打的队伍，碰上会换人的对手就容易吃亏。","meet":"下次在真新镇碰到，跟我说说你去了哪儿。要不要交手，到时候你决定。","portrait":"contact-portraits/blue.webp"},
+  "joy": {"name":"乔伊小姐","number":"常青-0010","node":"viridian","greeting":"这里是常青市宝可梦中心。你和同行伙伴都还好吗？","tip":"到城镇后可以先检查队伍状态。中心也会恢复招式次数，适合练完新招后过来。","meet":"常青市宝可梦中心一直有人值班。你到了可以进来坐会儿。","portrait":"contact-portraits/joy.webp"},
+  "brock": {"name":"小刚","number":"尼比-0011","node":"pewter","greeting":"是我，刚结束一轮练习。你旅途上遇到什么难题了？","tip":"面对岩石宝可梦，可以试着从属性配合入手，也可以先考虑怎么稳住场面。","meet":"我会在尼比市道馆。可以先聊训练，何时挑战由你决定。","portrait":"contact-portraits/brock.webp"},
+  "bill": {"name":"正辉","number":"正辉-0012","node":"route25","greeting":"这通来得正好，我刚关掉实验台。你在北边一带吗？","tip":"从华蓝市向北走，经过桥后再沿道路向东。沿路可以先问问桥上的人。","meet":"到二十五号道路那边再联系我，我一般待在屋里。","portrait":"contact-portraits/bill.webp"},
+  "surge": {"name":"马志士","number":"枯叶-0013","node":"vermilion","greeting":"收到了！我这边刚做完检查。你的小队配合得怎样？","tip":"别只盯着威力。一次合适的换人，有时比贸然吃下属性克制更划算。","meet":"到枯叶市就来道馆附近看看，我常在这里。","portrait":"contact-portraits/surge.webp"},
+  "erika": {"name":"莉佳","number":"玉虹-0014","node":"celadon","greeting":"你好呀，我刚给温室里的叶子擦了水。你的旅途今天顺利吗？","tip":"天气和场地可以替队伍创造机会。先观察对面的行动，再决定要不要花一回合准备。","meet":"来玉虹市时可以到道馆附近走走，傍晚的花开得很好。","portrait":"contact-portraits/erika.webp"},
+  "fuji": {"name":"富士老人","number":"紫苑-0015","node":"lavender","greeting":"慢慢说，我在听。你一路走过来，还好吧？","tip":"紫苑镇有人照顾失去同伴的宝可梦。想帮忙的话，先听听他们正担心什么。","meet":"到紫苑镇时可以问居民去志愿者之家的路。屋里通常有热茶。","portrait":"contact-portraits/fuji.webp"},
+  "koga": {"name":"阿桔","number":"浅红-0016","node":"fuchsia","greeting":"你的声音我听见了。走路慢些，先看清脚下。","tip":"持续异常会影响整场战斗，安排替换和解除状态的时机与你出招一样重要。","meet":"浅红市道馆可以找到我。到时先看看场地，再谈切磋。","portrait":"contact-portraits/koga.webp"},
+  "blaine": {"name":"夏伯","number":"红莲-0017","node":"cinnabar","greeting":"喂，听得见吗？我这里有点热，刚把窗打开。","tip":"遇到烈日或雨天，你可以用自己的天气招式争回主动。","meet":"登上红莲岛之后来道馆看看，我有两道题想问你。","portrait":"contact-portraits/blaine.webp"},
+  "lance": {"name":"阿渡","number":"石英-0018","node":"indigo","greeting":"我是阿渡。刚结束巡查，有什么事尽管说。","tip":"耐心看完首发留下的线索。越到后面，保存一只状态良好的替补越重要。","meet":"我在石英高原活动。到那里可以先熟悉会场，再决定下一段行程。"},
+  "misty": {"node":"cerulean","videoScene":"gym:cerulean","tip":"华蓝市北边适合散步。对战中，速度被压制时可以用先制招式或者换人。","meet":"我在华蓝市。训练结束后可以在道馆附近聊一聊。"},
+  "sabrina": {"node":"saffron","tip":"先看对手反复使用哪种招式。它的习惯会告诉你什么时候可以进场。","meet":"到了金黄市再联系我，我会在道馆附近。"},
+  "lorelei": {"node":"indigo","tip":"冰系并非只能打伤害。找个安全回合开墙，再让真正需要保护的伙伴进场。","meet":"下次去石英高原，见面再慢慢聊。"},
+  "nessa": {"tip":"雨天会影响伤害，但队伍能不能吃到这个优势，要看谁能安全上场。","meet":"我现在不在关都，先通过手机联系吧。"},
+  "iris": {"tip":"先判断对手是在拖回合还是在准备进攻，再决定要不要抢先行动。","meet":"我还在外地。等我到了关都再给你消息。"},
+  "cynthia": {"tip":"你在路上看到的遗迹和痕迹可以先记下来，回头再查百科。","meet":"我最近在外地查资料。你先发消息，我有空会回。"}
+}

@@ -7,7 +7,11 @@ const {Battle} = require('./vendor/showdown/sim/battle.js');
 const {Dex: BaseDex, toID} = require('./vendor/showdown/sim/dex.js');
 const {resolveCapture, resolveRun} = require('./capture-escape-rules.cjs');
 const Dex = BaseDex.mod('gen3');
-const npcOvercap=require('./npc-overcap.cjs');
+const workshop=require('./workshop.cjs');
+const guestSpecies = require('./gen3-guest-species.cjs');
+const growth = require('./growth-mechanics.cjs');
+const battleEnvironment=require('./battle-environment.cjs');
+const {getBattleRules, selectBattleTeam, battleTeamProblem} = require('./battle-rules.cjs');
 const {DIFFICULTIES, getEnemyChoiceCandidates, getEnemyDecisionSummary, chooseEnemyChoice} = require('./opponent-ai.cjs');
 const localePath = path.join(__dirname, 'public/data/locales.json');
 const locale = fs.existsSync(localePath) ? JSON.parse(fs.readFileSync(localePath, 'utf8').replace(/^\uFEFF/, '')) : {};
@@ -18,7 +22,8 @@ const fieldItems = fs.existsSync(fieldItemPath) ? JSON.parse(fs.readFileSync(fie
 const specialBalls=JSON.parse(fs.readFileSync(path.join(__dirname,'public/data/special-balls.json'),'utf8'));
 const items = [...new Map([...baseItems, ...fieldItems,...specialBalls].map(item => [item.id, item])).values()];
 const itemById = Object.fromEntries(items.map(item => [item.id, item]));
-// In FRLG ITEM3_STATUS_ALL includes confusion as well as non-volatile status.
+// FIXME: fullheal confusion behavior at pret commit ce6406d8 is still unverified;
+// preserve current behavior until party_menu.c can be compared line by line.
 const confusionCureItems = new Set(['fullheal', 'fullrestore', 'healpowder', 'lavacookie']);
 const canCureConfusion = (target, itemId) => confusionCureItems.has(itemId) && Boolean(target.volatiles?.confusion);
 const presets = {
@@ -32,19 +37,9 @@ const presets = {
   143: ['bodyslam', 'shadowball', 'rest', 'sleeptalk'],
   149: ['dragonclaw', 'wingattack', 'thunderbolt', 'earthquake'],
   150: ['psychic', 'icebeam', 'recover', 'calmmind'],
+  445: ['dragonclaw', 'earthquake', 'crunch', 'swordsdance'],
 };
 
-function learnset(species) {
-  const moves = new Set();
-  for (let s = species; s?.exists; s = s.prevo ? Dex.species.get(s.prevo) : null) {
-    const learn = Dex.species.getLearnsetData(s.id).learnset || {};
-    for (const [id, sources] of Object.entries(learn)) {
-      // Gen 1/2 cannot transfer into Gen 3; accept only an actual Gen 3 source.
-      if (sources.some(source => source.startsWith('3')) && Dex.moves.get(id).gen <= 3) moves.add(id);
-    }
-  }
-  return [...moves];
-}
 function defaults(species, legal) {
   const chosen = (presets[species.num] || []).filter(id => legal.includes(id));
   const score = id => {
@@ -52,7 +47,7 @@ function defaults(species, legal) {
     return (m.basePower || (m.damage ? 65 : 0)) * (species.types.includes(m.type) ? 1.5 : 1) *
       (m.accuracy === true ? 1 : m.accuracy / 100) - (m.recharge ? 30 : 0) - (m.selfdestruct ? 200 : 0);
   };
-  const ordered = legal.slice().sort((a, b) => score(b) - score(a));
+  const ordered = legal.map(id => ({id,score:score(id)})).sort((a,b)=>b.score-a.score).map(row=>row.id);
   for (const id of ordered) {
     if (chosen.length >= 3) break;
     if (chosen.includes(id)) continue;
@@ -66,29 +61,35 @@ function defaults(species, legal) {
   return chosen;
 }
 
-const species = Dex.species.all().filter(s => s.num >= 1 && s.num <= 151 && !s.forme).sort((a, b) => a.num - b.num).map(s => {
-  const moves = learnset(s);
-  return {id: s.num, key: s.id, english: s.name, name: locale.species?.[s.num] || s.name,
-    types: s.types, stats: s.baseStats, abilities: Object.values(s.abilities), moves,
-    defaultMoves: defaults(s, moves)};
-});
-const byId = new Map(species.map(s => [s.id, s]));
-// Keep Kanto learnsets scoped to the original dex while exposing the entire
-// numbered Gen III move catalogue for called moves such as Metronome and Mimic.
+const seviiWorld=require('./public/data/frlg-sevii-world.json');
+const seviiNames=seviiWorld.names;
 const gen3MoveIds = new Set(Dex.moves.all()
   .filter(move => move.exists && move.gen <= 3 && move.num >= 1 && move.num <= 354)
   .map(move => move.id));
-const allMoves = new Set([...species.flatMap(s => s.moves), ...gen3MoveIds, 'struggle']);
+const species = Dex.species.all().filter(s => s.num===386?s.forme==='Attack':!s.forme&&s.num>=1&&(s.num<=386||guestSpecies.byId.has(s.num))).sort((a, b) => a.num - b.num).map(s => {
+  const guest = guestSpecies.byId.get(s.num);
+  const moves = [...growth.legalMoves(s.num)].filter(id => gen3MoveIds.has(id));
+  return {id: s.num, key: s.id, english: s.name, name: guest?.name || locale.species?.[s.num] || seviiNames[s.num] || s.name,
+    heightMeters:s.heightm, types: s.types, stats: guest?.stats || s.baseStats, abilities: guest?.abilities || Object.values(s.abilities), moves,
+    defaultMoves: defaults(s, moves), ...(guest ? {trainerOnly:true,originGeneration:guest.originGeneration || 4,ruleAdapter:'gen3-trainer-guest'} : {})};
+});
+const byId = new Map(species.map(s => [s.id, s]));
+const allMoves = new Set([...gen3MoveIds, 'struggle']);
 const moves = Object.fromEntries([...allMoves].map(id => {
   const m = Dex.moves.get(id);
   return [id, {id, english: m.name, name: locale.moves?.[id] || m.name,
     type: m.type, power: m.basePower, accuracy: m.accuracy, pp: m.pp,
     category: m.category, description: locale.descriptions?.[id] || m.shortDesc,
+    ...(m.ohko?{damageRule:'ohko'}:m.damage||m.damageCallback?{damageRule:m.damage||'variable'}:{}),
     priority: m.priority, number: m.num, generation: m.gen, target: m.target,
     multihit: m.multihit ?? null, flags: {...m.flags}, contact: Boolean(m.flags?.contact)}];
 }));
 const catalog = {species, moves, items, types: locale.types || {}, abilityNames: locale.abilities || {}, natureNames: locale.natures || {},
   generation: 3, version: '0.1.0', rules: '第三世代单打；队伍等级、个体值、努力值、性格、特性、招式与PP均以当前MVU为准。'};
+catalog.evolutionStonesBySpecies={};
+for(const [id,rows]of Object.entries(require('./public/data/frlg-evolutions.json').evolutions))for(const row of rows){
+ if(row.method==='EVO_ITEM')(catalog.evolutionStonesBySpecies[row.param] ||= []).push(Number(id));
+}
 
 // First Kanto gym teams. All Pokémon share the selected challenge level.
 const gyms = [
@@ -99,14 +100,19 @@ const gyms = [
 ];
 catalog.gyms = gyms;
 
-function normalizeTeam(input, level, {minimum = 1} = {}) {
+function normalizeTeam(input, level, {minimum = 1,custom=false} = {}) {
   if (!Array.isArray(input) || input.length < minimum || input.length > 6) throw Error(`队伍必须有 ${minimum}—6 只宝可梦。`);
   return input.map(entry => {
     const s = byId.get(entry?.id);
-    if (!s) throw Error('仅支持关都图鉴 001—151。');
+    if (!s) throw Error('该宝可梦不在当前旅程图鉴中。');
     const selected = entry.moves === undefined ? s.defaultMoves : entry.moves;
     if (!Array.isArray(selected) || selected.length < 1 || selected.length > 4 || new Set(selected).size !== selected.length) throw Error('每只宝可梦需要 1—4 个不同的招式。');
-    if (selected.some(id => !s.moves.includes(id))) throw Error(`${s.name}不能在第三世代学会所选招式。`);
+    const customMoves=new Map((custom?entry.customMoves||[]:[]).map(spec=>{
+      const move=workshop.verified(spec,Dex);
+      if(move.kind!=='move')throw Error('自创招式资料无效。');
+      return [move.id,move];
+    }));
+    if (selected.some(id => !customMoves.has(id)&&!growth.canKnowMove(s.id, id))) throw Error(`${s.name}不能在火红叶绿学会所选招式。`);
     const monLevel = entry.level ?? level;
     if (!Number.isInteger(monLevel) || monLevel < 1 || monLevel > 100) throw Error('精灵等级须为1—100。');
     const ivs = entry.ivs || {hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31};
@@ -117,38 +123,111 @@ function normalizeTeam(input, level, {minimum = 1} = {}) {
     }
     if (Object.values(evs).reduce((a, b) => a + b, 0) > 510) throw Error('努力值总和不能超过510。');
     if (entry.ability && !s.abilities.includes(entry.ability)) throw Error('第三世代不支持该特性。');
+    const customAbility=custom&&entry.customAbility?workshop.verified(entry.customAbility,Dex):null;
+    if(customAbility&&customAbility.kind!=='ability')throw Error('自创特性资料无效。');
     if (entry.nature && !Dex.natures.get(entry.nature).exists) throw Error('无效性格。');
     const heldItem = toID(entry.item);
     // The bundled Gen 3 item dex omits these FRLG items; Lucky Egg and Amulet
     // Coin are handled by this adapter, while wild loot is retained as an ID.
-    const adapterItems = new Set(['smokeball','luckyegg','amuletcoin','nugget','tinymushroom','bigmushroom','soothebell','everstone']);
+    const adapterItems = new Set(['smokeball','luckyegg','amuletcoin','nugget','stardust','tinymushroom','bigmushroom','soothebell','everstone','cleansetag','redscarf','bluescarf','pinkscarf','greenscarf','yellowscarf']);
     if (heldItem && !adapterItems.has(heldItem) && (!Dex.items.get(heldItem).exists || Dex.items.get(heldItem).gen > 3)) throw Error('携带道具不属于第三世代。');
     const bondTrust=entry.bondTrust===undefined?0:entry.bondTrust;
     if(!Number.isInteger(bondTrust)||bondTrust<0||bondTrust>100)throw Error('羁绊信赖须为0—100整数。');
     if(entry.bondBattleEffects!==undefined&&typeof entry.bondBattleEffects!=='boolean')throw Error('羁绊战斗效果标记须为布尔值。');
     return {species: s.english, name: entry.name || s.name, moves: selected,
-      ability: entry.ability || s.abilities[0], level: monLevel,
+      ability: customAbility?workshop.abilityId(customAbility):entry.ability || s.abilities[0], level: monLevel,
+      ...(customMoves.size||customAbility?{frlgWorkshop:[...customMoves.values(),...(customAbility?[customAbility]:[])]}:{}),
       nature: entry.nature || 'Serious', happiness: entry.happiness ?? 255, evs, ivs,
       item:heldItem,shiny:entry.shiny===true,
       bondTrust,bondBattleEffects:entry.bondBattleEffects===true,
       slotId: entry.uid || '', mvuState: entry.state || null};
   });
 }
-function visibleEvents(log) {
-  const events = [];
-  for (let i = 0; i < log.length; i++) {
-    if (log[i].startsWith('|split|')) { if (log[i + 1]) events.push(log[i + 1]); i += 2; continue; }
-    if (log[i] !== '|' && !log[i].startsWith('|t:|') && !log[i].startsWith('|debug|')) events.push(log[i]);
+const sourceMoveFacts = new WeakMap();
+const flailPowerByHp = [[1,200],[4,150],[9,100],[16,80],[32,40],[48,20]];
+function commitWithSourceMoveFacts(battle, commit) {
+  const ownAddMove = Object.getOwnPropertyDescriptor(battle, 'addMove');
+  const addMove = battle.addMove;
+  const ownGetDamage = Object.getOwnPropertyDescriptor(battle.actions, 'getDamage');
+  const getDamage = battle.actions.getDamage;
+  let rage;
+  battle.addMove = function (...args) {
+    if (args[0] === 'move') {
+      const move = toID(args[2]), pokemon = args[1];
+      rage = null;
+      let facts;
+      if (move === 'weatherball') facts = {weather: this.field.effectiveWeather()};
+      else if (move === 'magnitude' && this.activeMove?.id === 'magnitude') {
+        facts = {power: this.activeMove.basePower, magnitude: this.activeMove.magnitude};
+      } else if (move === 'flail' || move === 'reversal') {
+        const ratio = Math.floor(pokemon.hp * 48 / pokemon.maxhp);
+        facts = {power: flailPowerByHp.find(([limit]) => ratio <= limit)[1]};
+      } else if (move === 'rage') {
+        facts = {};
+        rage = {pokemon, facts};
+      }
+      else if (move === 'furycutter') {
+        const chain = pokemon.volatiles.furycutter;
+        const hits = chain?.frlgHits ?? (chain?.multiplier ? 1 + Math.log2(chain.multiplier) : 0);
+        facts = {combo: Math.min(5, hits + 1), power: 10 * 2 ** Math.min(4, hits)};
+      } else if (move === 'rollout' || move === 'iceball') {
+        const chain = pokemon.volatiles[move];
+        facts = {combo: Math.min(5, (chain?.hitCount || 0) + 1),
+          power: 30 * 2 ** ((chain?.contactHitCount || 0) + Number(Boolean(pokemon.volatiles.defensecurl)))};
+      } else if (move === 'seismictoss') facts = {damage: pokemon.level};
+      else if (move === 'waterspout') {
+        let power=Math.max(1,Math.floor(150*pokemon.hp/pokemon.maxhp));
+        if(pokemon.hasAbility('torrent')&&pokemon.hp*3<=pokemon.maxhp)power=Math.floor(power*150/100);
+        facts = {hp:pokemon.hp,maxhp:pokemon.maxhp,power};
+      }
+      else if (move === 'secretpower'||move === 'camouflage') facts = {terrain:this.field.frlgTerrain??8};
+      else if (['growl','roar','howl','hypervoice'].includes(move)) facts = {
+        crySpecies:pokemon.baseSpecies.num,cryDisplaySpecies:pokemon.species.num,
+      };
+      if (facts) {
+        let entries = sourceMoveFacts.get(this);
+        if (!entries) sourceMoveFacts.set(this, entries = new Map());
+        entries.set(this.log.length, facts);
+      }
+    }
+    return addMove.apply(this, args);
+  };
+  battle.actions.getDamage = function (...args) {
+    const damage = getDamage.apply(this, args);
+    if (rage && args[0] === rage.pokemon && args[2]?.id === 'rage' && Number.isFinite(damage)) {
+      rage.facts.damage = damage;
+    }
+    return damage;
+  };
+  try { return commit(); }
+  finally {
+    if (ownAddMove) Object.defineProperty(battle, 'addMove', ownAddMove);
+    else delete battle.addMove;
+    if (ownGetDamage) Object.defineProperty(battle.actions, 'getDamage', ownGetDamage);
+    else delete battle.actions.getDamage;
   }
-  return events;
+}
+function visibleEvents(battle, cursor) {
+  const events = [], moveAnimation = {};
+  const factsByLogIndex = sourceMoveFacts.get(battle);
+  for (let i = Number.isInteger(cursor) ? cursor : 0; i < battle.log.length; i++) {
+    const line = battle.log[i];
+    if (line.startsWith('|split|')) { if (battle.log[i + 1]) events.push(battle.log[i + 1]); i += 2; continue; }
+    if (line === '|' || line.startsWith('|t:|') || line.startsWith('|debug|')) continue;
+    if (factsByLogIndex?.has(i)) moveAnimation[events.length] = factsByLogIndex.get(i);
+    events.push(line);
+  }
+  sourceMoveFacts.delete(battle);
+  return {events, moveAnimation};
 }
 function actor(p) {
   return {id: p.baseSpecies.num, name: p.name, shiny:!!p.set.shiny, hp: p.hp, maxhp: p.maxhp,
-    status: p.status, heldItem: p.item || '', active: p.isActive, fainted: p.fainted, level: p.level,
+    status: p.status, friendship:p.happiness, heldItem: p.item || '', active: p.isActive, fainted: p.fainted, level: p.level,
     types: p.getTypes(), boosts: {...p.boosts}, abilityId:p.ability, ability: locale.abilities?.[p.ability] || p.getAbility().name,
     volatiles:Object.keys(p.volatiles||{}),
-    appearanceId: p.species.num, uid: p.set.slotId || '', bondTrust:p.set.bondTrust||0,bondBattleEffects:p.set.bondBattleEffects===true,
-    stats: {...p.storedStats},...(p.set.npcOvercap?{overcap:{...p.set.npcOvercap}}:{}),moves:p.baseMoveSlots.map(move=>({id:move.id,pp:move.pp,maxpp:move.maxpp}))};
+    ...(Number.isInteger(p.volatiles?.stockpile?.layers)?{stockpileLayers:p.volatiles.stockpile.layers}:{}),
+    appearanceId: p.species.id==='morpekohangry'?10187:p.species.num, uid: p.set.slotId || '', bondTrust:p.set.bondTrust||0,bondBattleEffects:p.set.bondBattleEffects===true,
+    stats: {...p.storedStats},...(p.set.npcOvercap?{overcap:{...p.set.npcOvercap}}:{}),moves:p.baseMoveSlots.map(move=>({...workshop.moveRow(p.battle.dex,move.id),id:move.id,pp:move.pp,maxpp:move.maxpp}))};
 }
 function markParticipation(record) {
   record.participationByFoe ||= {};
@@ -183,18 +262,19 @@ function markParticipation(record) {
   }
 }
 function plannedTrainerItem(record){
-  if(record){record.opponentBag ||= {};record.trainerItemUses ||= 0;}
-  if(!record||record.mode==='wild'||record.trainerItemUses>=(record.itemPolicy?.maxUses??Number.MAX_SAFE_INTEGER))return null;
+  if(!record||record.mode==='wild'||(record.trainerItemUses||0)>=(record.itemPolicy?.maxUses??Number.MAX_SAFE_INTEGER))return null;
+  const limit = getBattleRules(record.battleRules).itemLimit;
+  if (limit !== null && (record.trainerItemUses || 0) >= limit) return null;
   const side=record.battle.p2,request=side.activeRequest;if(!request||request.wait||request.forceSwitch&&(Array.isArray(request.forceSwitch)?request.forceSwitch.some(Boolean):true))return null;
-  const allowed=new Set(record.itemPolicy?.allowed||Object.keys(record.opponentBag||{}));
+  const bag=record.opponentBag||{},allowed=new Set(record.itemPolicy?.allowed||Object.keys(bag));
   const candidates=side.active.map((mon,actorSlot)=>({mon,actorSlot})).filter(x=>x.mon&&x.mon.hp>0&&!x.mon.fainted);
   if(!candidates.length)return null;
-  const choose=(id,target,reason)=>allowed.has(id)&&(record.opponentBag[id]||0)>0?{itemId:id,itemName:itemById[id].name,targetSlot:side.pokemon.indexOf(target)+1,targetUid:target.set?.slotId||'',actorSlot:candidates[0].actorSlot,reason,priority:6}:null;
+  const choose=(id,target,reason)=>allowed.has(id)&&(bag[id]||0)>0?{itemId:id,itemName:itemById[id].name,targetSlot:side.pokemon.indexOf(target)+1,targetUid:target.set?.slotId||'',actorSlot:candidates[0].actorSlot,reason,priority:6}:null;
   for(const {mon} of candidates){
     const damaged=mon.maxhp-mon.hp,status=mon.status,confused=Boolean(mon.volatiles?.confusion);
     if((status||confused)&&damaged>0){const full=choose('fullrestore',mon,'heal-and-cure');if(full)return full;}
     if(status||confused){const cure=choose('fullheal',mon,'cure-status');if(cure)return cure;const full=choose('fullrestore',mon,'cure-status');if(full)return full;}
-    if(damaged>0){for(const id of ['fullrestore','maxpotion','hyperpotion','superpotion','potion']){const effect=itemById[id]?.battle;const threshold=['fullrestore','maxpotion'].includes(id)?Math.ceil(mon.maxhp*.5):Math.min(effect?.heal||0,Math.max(1,Math.floor(mon.maxhp*.16)));if(effect?.heal&&record.opponentBag[id]>0&&allowed.has(id)&&damaged>=threshold)return choose(id,mon,'heal');}}
+    if(damaged>0){for(const id of ['fullrestore','maxpotion','hyperpotion','superpotion','potion']){const effect=itemById[id]?.battle;const threshold=['fullrestore','maxpotion'].includes(id)?Math.ceil(mon.maxhp*.5):Math.min(effect?.heal||0,Math.max(1,Math.floor(mon.maxhp*.16)));if(effect?.heal&&bag[id]>0&&allowed.has(id)&&damaged>=threshold)return choose(id,mon,'heal');}}
   }
   for(const {mon} of candidates){
     const offense=mon.storedStats.atk>=mon.storedStats.spa?'atk':'spa';
@@ -217,7 +297,20 @@ function performTrainerItem(record,plan){
   else return false;
   record.opponentBag[plan.itemId]--;record.trainerItemUses++;return true;
 }
+function assertPlayerItemAvailable(record) {
+  const {itemLimit} = getBattleRules(record.battleRules);
+  if (itemLimit === 0) throw Error('本场采用禁用背包规则，请选择招式或换人。');
+  if (itemLimit !== null && (record.playerItemUses || 0) >= itemLimit) throw Error('本场已用过一件背包道具，请选择招式或换人。');
+}
+
+function notePlayerItemUse(record) {
+  if (getBattleRules(record.battleRules).itemLimit !== null) {
+    record.playerItemUses = (record.playerItemUses || 0) + 1;
+  }
+}
+
 function preparePlayerBattleItem(record,command,actorSlot){
+  assertPlayerItemAvailable(record);
   const match=/^item ([a-z]+)(?: (\d+))?(?: ([1-4]))?$/.exec(command);
   if(!match)throw Error('双打药品指令格式无效。');
   const [,itemId,targetSlotText,moveSlotText]=match,item=itemById[itemId],effect=item?.battle;
@@ -275,6 +368,7 @@ function applyPlayerBattleItem(record,plan){
   if(effect.status?.includes(target.status))target.cureStatus();
   if(canCureConfusion(target,itemId))target.removeVolatile('confusion');
   if(effect.friendship){const value=target.happiness;target.happiness=Math.max(0,Math.min(255,value+effect.friendship[value<100?0:value<200?1:2]));}
+  notePlayerItemUse(record);
 }
 function queueDoublePlayerChoice(side,commands,itemSlot){
   side.clearChoice();
@@ -313,6 +407,18 @@ function commitEnemyTurnWithTrainerItem(battle, choice, actorSlot){
   battle.commitChoices();
   return true;
 }
+
+function scriptedOpening(record) {
+  const {battle, openingMove} = record;
+  if (!openingMove || battle.turn !== 1) return null;
+  const moves = Array.isArray(openingMove) ? openingMove : [openingMove];
+  const active = battle.p2.activeRequest?.active;
+  if (active?.length !== moves.length) return null;
+  const slots = moves.map((id, index) => active[index]?.moves.findIndex(move =>
+    move.id === id && !move.disabled && move.pp > 0 &&
+    (moves.length === 1 || !battle.actions.targetTypeChoices(move.target))));
+  return slots.every(slot => slot >= 0) ? slots.map(slot => `move ${slot + 1}`).join(', ') : null;
+}
 class KantoGame {
   constructor() { this.battles = new Map(); }
   start(input = {}) {
@@ -325,37 +431,62 @@ class KantoGame {
     if(doubleBattle&&mode==='wild')throw Error('野生遭遇保持单打，不能开启双打。');
     const difficulty = input.difficulty ?? 'normal';
     if (!DIFFICULTIES.includes(difficulty)) throw Error('未知对手决策难度。');
-    const team = normalizeTeam(input.team, level,{minimum:doubleBattle?2:1});
+    const minimum = doubleBattle ? 2 : 1;
+    const rule = getBattleRules(mode === 'wild' ? 'standard' : input.battleRules);
+    const rosterOptions = {
+      typeOf: mon => Dex.species.get(mon.species).types,
+      isReady: mon => (mon.mvuState?.hp ?? 1) > 0
+    };
+    const rosterRule = rule.teamLimit || rule.monotype;
+    const team = selectBattleTeam(normalizeTeam(input.team, level, {minimum: rosterRule ? 1 : minimum,custom:input.mvuWorkshop===true}), rule, rosterOptions);
+    const teamProblem = battleTeamProblem(rule, team.length, minimum);
+    if (teamProblem) throw Error(teamProblem);
     const gym = input.gym ?? 0;
     if (mode === 'gym' && (!Number.isInteger(gym) || gym < 0 || gym > 7)) throw Error('请选择关都的八座道馆之一。');
     const seed = input.seed;
+    if(input.battleTerrain!==undefined&&!battleEnvironment.valid(input.battleTerrain))throw Error('战斗地点的地形无效。');
     if (seed !== undefined && (!Array.isArray(seed) || seed.length !== 4 || seed.some(n => !Number.isInteger(n) || n < 0 || n > 65535))) throw Error('战斗种子必须是四个 0—65535 整数。');
-    const b = new Battle({formatid: doubleBattle?'gen3doublescustomgame':'gen3customgame', ...(seed ? {seed} : {})});
+    const specs=[...new Map(team.flatMap(mon=>mon.frlgWorkshop||[]).map(spec=>[spec.id,spec])).values()];
+    const b = new Battle({formatid: doubleBattle?'gen3doublescustomgame':'gen3customgame', ...(seed ? {seed} : {}),
+      ...(specs.length?{frlgDex:dex=>workshop.battleDex(dex,specs)}:{})});
+    if(specs.length)b.frlgWorkshop=specs;
+    b.frlgSinglePlayer = true;
+    b.field.frlgTerrain=input.battleTerrain??8;
     let opponent;
     try {
       const ids = mode === 'gym' ? gyms[gym].ids : mode === 'wild' ? [b.random(1, 152)] :
         Array.from({length: team.length}, () => b.random(1, 152));
       opponent = normalizeTeam(input.opponent || ids.map(id => ({id})), level,{minimum:doubleBattle?2:1});
+      if (rule.teamLimit) {
+        opponent = selectBattleTeam(opponent, rule, rosterOptions);
+        if (opponent.length < minimum) throw Error(`对手不足${minimum}只可出战的宝可梦。`);
+      }
       if (mode === 'wild' && opponent.length !== 1) throw Error('野生战斗只能有一只对手。');
+      if (mode === 'wild' && guestSpecies.species.some(guest => opponent[0].species === guest.english)) throw Error('这些客串伙伴目前只参加训练家对战。');
       b.setPlayer('p1', {name: '训练家', team});
       b.setPlayer('p2', {name: mode === 'gym' ? gyms[gym].name : mode === 'wild' ? '野生宝可梦' : '对手', team: opponent});
       for (const side of b.sides) for (const p of side.pokemon) {
         // Cartridge defaults use zero PP Ups. Persisted MVU PP is authoritative.
         for (let i = 0; i < p.moveSlots.length; i++) {
           const slot = p.moveSlots[i], saved = p.set.mvuState?.moves?.find(m => m.id === slot.id);
-          const maxpp = saved?.maxpp ?? Dex.moves.get(slot.id).pp;
+          const maxpp = saved?.maxpp ?? b.dex.moves.get(slot.id).pp;
           slot.maxpp = maxpp; slot.pp = saved?.pp ?? maxpp;
           p.baseMoveSlots[i].maxpp = maxpp; p.baseMoveSlots[i].pp = slot.pp;
           p.ppUps[i] = saved?.ppUps || 0;
         }
         if (p.set.mvuState) {
           const saved = p.set.mvuState;
-          p.hp = saved.hp;
+          if(saved.trainedStats){
+            const stats=saved.trainedStats;
+            p.maxhp=stats.hp;p.baseMaxhp=stats.hp;
+            for(const key of ['atk','def','spa','spd','spe']){p.storedStats[key]=stats[key];p.baseStoredStats[key]=stats[key];}
+            p.speed=stats.spe;
+          }
+          if(Number.isFinite(saved.hp))p.hp = Math.max(0,Math.min(p.maxhp,saved.hp));
           if (!p.hp) { p.fainted = true; side.pokemonLeft--; }
           if (saved.status && p.hp) { p.setStatus(saved.status); if (saved.statusState) Object.assign(p.statusState, saved.statusState); }
         }
       }
-      if(difficulty==='hell'&&mode!=='wild')for(const pokemon of b.p2.pokemon)npcOvercap.apply(pokemon);
       b.makeRequest('move');
     } catch (error) { b.destroy(); throw error; }
     if (input.bag && (Object.keys(input.bag).some(id => !itemById[id]) || Object.values(input.bag).some(count => !Number.isInteger(count) || count < 0 || count > 999))) {
@@ -370,7 +501,8 @@ class KantoGame {
     const bondBattleEffects=input.bondBattleEffects===true;
     for(const pokemon of b.p1.pokemon){pokemon.set.bondBattleEffects=bondBattleEffects;}
     for(const pokemon of b.p2.pokemon){pokemon.set.bondBattleEffects=false;pokemon.set.bondTrust=0;}
-    const record = {id: randomUUID(), battle: b, mode, gym, doubleBattle, bag, opponentBag:{...trainerItems},itemPolicy,trainerItemUses:0, difficulty, bondBattleEffects, aiFallbackCount: 0, lastOpponentDecision: null, cursor: 0, attempts: 0, participationByFoe: {}, livingByFoeAtDefeat: {}, heldItemsByFoeAtDefeat:{}};
+    const battleRules = rule.id;
+    const record = {id: randomUUID(), battle: b, mode, gym, doubleBattle, bag, opponentBag:{...trainerItems},itemPolicy,trainerItemUses:0, battleRules, playerItemUses:0, difficulty, aiDecisions:input.aiDecisions??difficulty==='ai', aiDialogueEnabled:mode!=='wild'&&(input.aiDialogueEnabled??difficulty==='ai'), bondBattleEffects, arenaEvent:input.arenaEvent, openingMove: input.openingMove, aiFallbackCount: 0, lastOpponentDecision: null, cursor: 0, attempts: 0, participationByFoe: {}, livingByFoeAtDefeat: {}, heldItemsByFoeAtDefeat:{}};
     markParticipation(record);
     // Bound memory even after repeated setup changes.
     if (this.battles.size >= 16) {
@@ -383,35 +515,41 @@ class KantoGame {
   enemyChoiceCandidates(battleId, {playerInput = ''} = {}) {
     const record = this.battles.get(battleId);
     if (!record) throw Error('对战已过期，请重新开始。');
-    const options = getEnemyChoiceCandidates(record.battle);
+    const opening = scriptedOpening(record);
+    if (opening && !playerInput) return {difficulty: record.difficulty, options: []};
+    const options = opening ? [opening] : getEnemyChoiceCandidates(record.battle, {modelTargets: record.aiDecisions??record.difficulty==='ai'});
     return {difficulty: record.difficulty, options,
       plannedTrainerItem:plannedTrainerItem(record),
-      summary: getEnemyDecisionSummary(record.battle, {difficulty: record.difficulty, playerInput, candidates: options})};
+      summary: getEnemyDecisionSummary(record.battle, {difficulty: (record.aiDecisions??record.difficulty==='ai')?'ai':record.difficulty, playerInput, candidates: options})};
   }
   snapshot(record) {
     const b = record.battle, r = b.p1.activeRequest || {};
-    const events = visibleEvents(b.log.slice(record.cursor)); record.cursor = b.log.length;
+    const {events, moveAnimation} = visibleEvents(b, record.cursor); record.cursor = b.log.length;
     const activeCommands=b.p1.active.map((pokemon,actorSlot)=>{
       const entry=r.active?.[actorSlot]||{},force=Array.isArray(r.forceSwitch)?!!r.forceSwitch[actorSlot]:!!r.forceSwitch;
-      const moveRows=(entry?.moves||[]).map((move,slot)=>{
+      const fainted=!pokemon||pokemon.fainted||pokemon.hp<=0;
+      const moveRows=(fainted?[]:entry?.moves||[]).map((move,slot)=>{
         const targets=[];
         if(b.activePerHalf>1&&b.actions.targetTypeChoices(move.target))for(const target of [...b.p1.active,...b.p2.active])if(target&&!target.fainted){const loc=pokemon.getLocOf(target);if(b.validTargetLoc(loc,pokemon,move.target))targets.push({loc,side:target.side===b.p1?'ally':'foe',uid:target.set?.slotId||'',name:target.name});}
-        return {...moves[toID(move.id||move.move)],...move,slot:slot+1,targets};
+        return {...moves[toID(move.id||move.move)],...workshop.moveRow(b.dex,toID(move.id||move.move)),...move,slot:slot+1,targets};
       });
-      return {actorSlot,uid:pokemon?.set?.slotId||'',name:pokemon?.name||'',forceSwitch:force,trapped:!!entry?.trapped,moves:moveRows};
+      return {actorSlot,uid:pokemon?.set?.slotId||'',name:pokemon?.name||'',fainted,forceSwitch:force,trapped:!!entry?.trapped,moves:moveRows};
     });
     const forceSwitchSlots=Array.isArray(r.forceSwitch)?r.forceSwitch.map(Boolean):b.p1.active.map((_,i)=>i===0&&!!r.forceSwitch);
+    const rule = getBattleRules(record.battleRules);
+    const remainingItems = rule.itemLimit === null ? null : Math.max(0, rule.itemLimit - (record.playerItemUses || 0));
     return {id: record.id, turn: b.turn, ended: b.ended, winner: b.winner || '', mode: record.mode, gym: record.gym,
-      difficulty: record.difficulty, doubleBattle:record.doubleBattle,aiFallbackCount: record.aiFallbackCount, lastOpponentDecision: record.lastOpponentDecision,
+      ...(rule.id !== 'standard' ? {rules: {...rule, remainingItems, playerItemUses: record.playerItemUses || 0, opponentItemUses: record.trainerItemUses || 0}} : {}),
+      arenaEvent:require('./league-rematches.cjs').events[record.arenaEvent],difficulty: record.difficulty,aiDecisions:record.aiDecisions??record.difficulty==='ai',aiDialogueEnabled:record.aiDialogueEnabled??(record.mode!=='wild'&&record.difficulty==='ai'), doubleBattle:record.doubleBattle,aiFallbackCount: record.aiFallbackCount, lastOpponentDecision: record.lastOpponentDecision,
       bondBattleEffects:record.bondBattleEffects, pendingBattleLearning:[...(record.pendingBattleLearning||[])],
       bondEffect:record.battle.lastBondEffect?{...record.battle.lastBondEffect}:null,
-      weather: b.field.weather, bag: {...record.bag, ball: record.bag.pokeball || 0},opponentBag:{...record.opponentBag},trainerItemUses:record.trainerItemUses,plannedTrainerItem:plannedTrainerItem(record), caught: record.caught || null,
-      battleItems:items.filter(item=>item.battle&&!item.battle.capture&&!item.battle.escape&&(record.bag[item.id]||0)>0).map(item=>({id:item.id,name:item.name,count:record.bag[item.id],heal:item.battle.heal||0,revive:item.battle.revive||0,pp:item.battle.pp??null,allMoves:item.battle.allMoves===true,status:item.battle.status||[]})),
+      weather: b.field.weather, battleTerrain:b.field.frlgTerrain??8, ...(Object.keys(moveAnimation).length ? {moveAnimation} : {}), bag: {...record.bag, ball: record.bag.pokeball || 0},opponentBag:{...record.opponentBag},trainerItemUses:record.trainerItemUses,plannedTrainerItem:plannedTrainerItem(record), caught: record.caught || null,
+      battleItems:remainingItems === 0 ? [] : items.filter(item=>item.battle&&!item.battle.capture&&!item.battle.escape&&(record.bag[item.id]||0)>0).map(item=>({id:item.id,name:item.name,count:record.bag[item.id],heal:item.battle.heal||0,revive:item.battle.revive||0,pp:item.battle.pp??null,allMoves:item.battle.allMoves===true,status:item.battle.status||[]})),
       escaped: !!record.escaped, attempts: record.attempts,
       sides: b.sides.map(side => ({name: side.name, conditions:Object.keys(side.sideConditions||{}),activeUIDs:side.active.map(mon=>mon?.set?.slotId||''), team: side.pokemon.map(actor)})),
       request: {forceSwitch: record.doubleBattle?forceSwitchSlots:!!r.forceSwitch,forceSwitchSlots, wait: !!r.wait,
         trapped: !!r.active?.[0]?.trapped,activeCommands,
-        moves: (r.active?.[0]?.moves || []).map(m => ({...moves[toID(m.id || m.move)], ...m, name: locale.moves?.[toID(m.id || m.move)] || m.move})),
+        moves: activeCommands[0]?.moves.map(m=>({...m,name:locale.moves?.[toID(m.id||m.move)]||m.name||m.move}))||[],
         switches: b.p1.pokemon.map((p, i) => ({slot: i + 1, ...actor(p)}))}, events};
   }
   consumeTurn(record, context = {}) {
@@ -426,11 +564,14 @@ class KantoGame {
     // Includes an enemy replacement after a KO. Stop as soon as the player must choose.
     for (let i = 0; i < 12 && !b.ended; i++) {
       if (!b.p1.isChoiceDone()) break;
-      let selected, autoItem=plannedTrainerItem(record);
-      if(autoItem&&performTrainerItem(record,autoItem)){
+      const opening = scriptedOpening(record);
+      let selected, autoItem=opening ? null : plannedTrainerItem(record);
+      if (opening) {
+        selected={choice:opening,source:'story-opening',fallbackReason:''};
+      } else if(autoItem&&performTrainerItem(record,autoItem)){
         const local=chooseEnemyChoice(b,{difficulty:'expert',playerInput,rng:()=>b.random(1_000_000)/1_000_000});
         selected={choice:local.choice||'pass',source:b.p2.active.length===1?'trainer-item':'trainer-item+local',fallbackReason:''};
-      } else selected = chooseEnemyChoice(b, {difficulty: record.difficulty, enemyChoice: offeredChoice, playerInput,
+      } else selected = chooseEnemyChoice(b, {difficulty: (record.aiDecisions??record.difficulty==='ai')?'ai':record.difficulty==='ai'?'hard':record.difficulty, enemyChoice: offeredChoice, playerInput,
         rng: () => b.random(1_000_000) / 1_000_000});
       offeredChoice = undefined;
       const choice = selected.choice;
@@ -440,15 +581,26 @@ class KantoGame {
         record.aiFallbackCount++;
         b.add('message', `AI对手模型决策不可用：${selected.fallbackReason}`);
       }
-      if(autoItem&&selected.source.startsWith('trainer-item')){
-        if(!commitEnemyTurnWithTrainerItem(b,choice,autoItem.actorSlot))throw Error('对手道具后的指令无效，请重新开始对战。');
-      } else if (!b.choose('p2', choice)) throw Error('对手指令无效，请重新开始对战。');
+      const trainerItem = autoItem && selected.source.startsWith('trainer-item');
+      const committed = commitWithSourceMoveFacts(b, () => trainerItem ? commitEnemyTurnWithTrainerItem(b, choice, autoItem.actorSlot) : b.choose('p2', choice));
+      if (!committed) throw Error(trainerItem ? '对手道具后的指令无效，请重新开始对战。' : '对手指令无效，请重新开始对战。');
     }
   }
   act(input = {}) {
+    return this.snapshot(this.resolveAction(input));
+  }
+  resolveAction(input = {}) {
     const record = this.battles.get(input.battleId);
     if (!record) throw Error('对战已过期，请重新开始。');
+    const turn=record.battle.turn;
+    this.playAction(record,input);
+    if(record.arenaEvent && record.battle.turn!==turn) require('./league-rematches.cjs').trigger(record.battle,record.arenaEvent);
+    return record;
+  }
+  playAction(record,input) {
     const b = record.battle;
+    // Old saved single-player battles predate this rule marker.
+    b.frlgSinglePlayer = true;
     if (b.ended) throw Error('对战已经结束。');
     if (record.pendingBattleLearning?.length) throw Error('请先处理战斗中待学的招式。');
     const choice = input.choice;
@@ -469,12 +621,13 @@ class KantoGame {
         b.p1.clearChoice();
         applyPlayerBattleItem(record,plan);
         if(!queueDoublePlayerChoice(b.p1,commands,itemSlot)){b.p1.clearChoice();throw Error('药品处理后双打指令无效，请重新选择行动。');}
-        markParticipation(record);this.advanceEnemy(record,input);markParticipation(record);return this.snapshot(record);
+        markParticipation(record);this.advanceEnemy(record,input);markParticipation(record);return record;
       }
     }
     const p = b.p1.active[0], target = b.p2.active[0];
     if (choice.startsWith('item ')) {
       if (forced) throw Error('倒下时必须先替换宝可梦。');
+      assertPlayerItemAvailable(record);
       const [, itemId, slotText, moveSlotText] = choice.match(/^item ([a-z]+)(?: ([1-6]))?(?: ([1-4]))?$/) || [];
       const item = itemById[itemId], slot = slotText ? Number(slotText) : b.p1.pokemon.indexOf(p) + 1;
       const targetMon = b.p1.pokemon[slot - 1];
@@ -552,6 +705,7 @@ class KantoGame {
         if(effect.status?.includes(targetMon.status))targetMon.cureStatus();
         if(canCureConfusion(targetMon,itemId))targetMon.removeVolatile('confusion');
         if(effect.friendship){const value=targetMon.happiness;targetMon.happiness=Math.max(0,Math.min(255,value+effect.friendship[value<100?0:value<200?1:2]));}
+        notePlayerItemUse(record);
         this.consumeTurn(record, input);
       }
     } else if (choice.startsWith('capture')) {
@@ -562,8 +716,13 @@ class KantoGame {
       if (!record.bag[ballId]) throw Error(`${ball.name}已经用完。`);
       const rate = locale.catchRates?.[target.baseSpecies.num];
       if (!Number.isInteger(rate) || rate < 1 || rate > 255) throw Error('当前野生宝可梦缺少有效的第三世代捕获率。');
+      if (ballId === 'diveball') {
+        if (!input.battleContext || !Object.hasOwn(input.battleContext, 'underwater') || typeof input.battleContext.underwater !== 'boolean') {
+          throw Error('潜水球需要可靠的水下场景上下文。');
+        }
+      }
       record.bag[ballId]--;
-      const result = resolveCapture({catchRate: rate, maxHp: target.maxhp, hp: target.hp, status: target.status, ballId,context:{types:target.getTypes(),level:target.level,alreadyCaught:(record.caughtSpecies||[]).includes(target.baseSpecies.num),turns:Math.max(0,b.turn-1),underwater:false}}, () => b.random(65536));
+      const result = resolveCapture({catchRate: rate, maxHp: target.maxhp, hp: target.hp, status: target.status, ballId,context:{types:target.getTypes(),level:target.level,alreadyCaught:(record.caughtSpecies||[]).includes(target.baseSpecies.num),turns:Math.max(0,b.turn-1),...(input.battleContext?.underwater===undefined?{}:{underwater:input.battleContext.underwater})}}, () => b.random(65536));
       b.add('capture', target.name, result.shakes);
       if (result.success) {
         record.caught = {id: target.baseSpecies.num, name: target.name, ball: ballId,
@@ -593,7 +752,7 @@ class KantoGame {
       this.advanceEnemy(record, input);
     }
     markParticipation(record);
-    return this.snapshot(record);
+    return record;
   }
 }
 module.exports = {KantoGame, catalog, Dex, Battle};

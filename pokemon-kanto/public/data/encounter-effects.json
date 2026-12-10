@@ -1,0 +1,842 @@
+[
+  {
+    "id": "journey-encounter-articuno",
+    "name": "冰羽回环",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-articuno",
+      "cosmeticSlot": "entry",
+      "family": "ice",
+      "form": "wing-arcs",
+      "geometry": "wing-arcs",
+      "rarity": "传说",
+      "colors": [
+        "#9bd6f1",
+        "#f5ffff",
+        "#558fac"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 820,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-articuno-last-rope"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-zapdos",
+    "name": "电光轨迹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-zapdos",
+      "cosmeticSlot": "entry",
+      "family": "electric",
+      "form": "pulse-rings",
+      "geometry": "pulse-rings",
+      "rarity": "传说",
+      "colors": [
+        "#ffe04e",
+        "#fff7bb",
+        "#e7841e"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 821,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-zapdos-open-circuit"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-moltres",
+    "name": "归途余烬",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-moltres",
+      "cosmeticSlot": "entry",
+      "family": "fire",
+      "form": "ribbon-loop",
+      "geometry": "ribbon-loop",
+      "rarity": "传说",
+      "colors": [
+        "#ff6a27",
+        "#ffe16a",
+        "#b52721"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 822,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-moltres-fire-to-bring-home"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-mewtwo",
+    "name": "精神波纹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-mewtwo",
+      "cosmeticSlot": "entry",
+      "family": "ghost",
+      "form": "pulse-rings",
+      "geometry": "pulse-rings",
+      "rarity": "传说",
+      "colors": [
+        "#b992ed",
+        "#f5e6ff",
+        "#624a92"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 823,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-mewtwo-an-unasked-question"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-lugia",
+    "name": "深海涟漪",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-lugia",
+      "cosmeticSlot": "entry",
+      "family": "water",
+      "form": "ripple",
+      "geometry": "ripple",
+      "rarity": "传说",
+      "colors": [
+        "#43bfe8",
+        "#b9f4ff",
+        "#2257b3"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 824,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-lugia-a-safe-return"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-ho-oh",
+    "name": "晨光虹羽",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-ho-oh",
+      "cosmeticSlot": "entry",
+      "family": "starlight",
+      "form": "wing-arcs",
+      "geometry": "wing-arcs",
+      "rarity": "传说",
+      "colors": [
+        "#ffd55c",
+        "#fffdf0",
+        "#b87b19"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 825,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-ho-oh-colors-to-keep"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-raikou",
+    "name": "金色雷痕",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-raikou",
+      "cosmeticSlot": "entry",
+      "family": "electric",
+      "form": "ground-glyph",
+      "geometry": "ground-glyph",
+      "rarity": "传说",
+      "colors": [
+        "#ffe04e",
+        "#fff7bb",
+        "#e7841e"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 826,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-raikou-silent-signal"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-entei",
+    "name": "山脊暖焰",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-entei",
+      "cosmeticSlot": "entry",
+      "family": "fire",
+      "form": "petal-vortex",
+      "geometry": "petal-vortex",
+      "rarity": "传说",
+      "colors": [
+        "#ff6a27",
+        "#ffe16a",
+        "#b52721"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 827,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-entei-blanket-watch"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-suicune",
+    "name": "澄清水纹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-suicune",
+      "cosmeticSlot": "entry",
+      "family": "water",
+      "form": "ripple",
+      "geometry": "ripple",
+      "rarity": "传说",
+      "colors": [
+        "#43bfe8",
+        "#b9f4ff",
+        "#2257b3"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 828,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-suicune-two-water-marks"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-regirock",
+    "name": "通路岩纹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-regirock",
+      "cosmeticSlot": "entry",
+      "family": "dust",
+      "form": "ground-glyph",
+      "geometry": "ground-glyph",
+      "rarity": "传说",
+      "colors": [
+        "#d1ac77",
+        "#f7dfa8",
+        "#76513a"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 829,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-regirock-the-unmarked-stone"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-regice",
+    "name": "晶冰回声",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-regice",
+      "cosmeticSlot": "entry",
+      "family": "ice",
+      "form": "pulse-rings",
+      "geometry": "pulse-rings",
+      "rarity": "传说",
+      "colors": [
+        "#9bd6f1",
+        "#f5ffff",
+        "#558fac"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 830,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-regice-below-the-chalk-line"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-registeel",
+    "name": "第八声环纹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-registeel",
+      "cosmeticSlot": "entry",
+      "family": "dust",
+      "form": "pulse-rings",
+      "geometry": "pulse-rings",
+      "rarity": "传说",
+      "colors": [
+        "#d1ac77",
+        "#f7dfa8",
+        "#76513a"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 831,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-registeel-the-eighth-sound"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-latias",
+    "name": "灯影红羽",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-latias",
+      "cosmeticSlot": "entry",
+      "family": "fire",
+      "form": "wing-arcs",
+      "geometry": "wing-arcs",
+      "rarity": "传说",
+      "colors": [
+        "#ff6a27",
+        "#ffe16a",
+        "#b52721"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 832,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-latias-the-return-lantern"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-latios",
+    "name": "蓝影羽迹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-latios",
+      "cosmeticSlot": "entry",
+      "family": "water",
+      "form": "wing-arcs",
+      "geometry": "wing-arcs",
+      "rarity": "传说",
+      "colors": [
+        "#43bfe8",
+        "#b9f4ff",
+        "#2257b3"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 833,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-latios-the-blue-map"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-kyogre",
+    "name": "海潮雨幕",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-kyogre",
+      "cosmeticSlot": "entry",
+      "family": "water",
+      "form": "wavefront",
+      "geometry": "wavefront",
+      "rarity": "传说",
+      "colors": [
+        "#43bfe8",
+        "#b9f4ff",
+        "#2257b3"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 834,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-kyogre-below-the-tide-mark"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-groudon",
+    "name": "井下熔光",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-groudon",
+      "cosmeticSlot": "entry",
+      "family": "fire",
+      "form": "ground-glyph",
+      "geometry": "ground-glyph",
+      "rarity": "传说",
+      "colors": [
+        "#ff6a27",
+        "#ffe16a",
+        "#b52721"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 835,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-groudon-the-names-under-the-well"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-rayquaza",
+    "name": "云裂长风",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-rayquaza",
+      "cosmeticSlot": "entry",
+      "family": "leaf",
+      "form": "ribbon-loop",
+      "geometry": "ribbon-loop",
+      "rarity": "传说",
+      "colors": [
+        "#82f4ba",
+        "#e9ffdd",
+        "#43bfae"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 836,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "legendary-rayquaza-the-stopped-wind"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-mew",
+    "name": "石子笑脸",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-mew",
+      "cosmeticSlot": "entry",
+      "family": "starlight",
+      "form": "constellation",
+      "geometry": "constellation",
+      "rarity": "传说",
+      "colors": [
+        "#ffd55c",
+        "#fffdf0",
+        "#b87b19"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 837,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "mythical-mew-unfinished-page"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-celebi",
+    "name": "小路新叶",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-celebi",
+      "cosmeticSlot": "entry",
+      "family": "leaf",
+      "form": "petal-orbit",
+      "geometry": "petal-orbit",
+      "rarity": "传说",
+      "colors": [
+        "#82f4ba",
+        "#e9ffdd",
+        "#43bfae"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 838,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "mythical-celebi-tomorrows-path"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-jirachi",
+    "name": "纸星愿光",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-jirachi",
+      "cosmeticSlot": "entry",
+      "family": "starlight",
+      "form": "constellation",
+      "geometry": "constellation",
+      "rarity": "传说",
+      "colors": [
+        "#ffd55c",
+        "#fffdf0",
+        "#b87b19"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 839,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "mythical-jirachi-ungranted-wishes"
+    },
+    "cost": {
+      "money": 0
+    }
+  },
+  {
+    "id": "journey-encounter-deoxys",
+    "name": "轨道光纹",
+    "slot": "entry",
+    "slotName": "登场",
+    "slotChoices": [
+      "aura",
+      "entry",
+      "move",
+      "outcome"
+    ],
+    "rarity": "传说",
+    "description": "这次真实相遇的纪念，可在舞台外观里选择播放时机。",
+    "effect": {
+      "particleId": "journey-encounter-deoxys",
+      "cosmeticSlot": "entry",
+      "family": "ghost",
+      "form": "helix",
+      "geometry": "helix",
+      "rarity": "传说",
+      "colors": [
+        "#b992ed",
+        "#f5e6ff",
+        "#624a92"
+      ],
+      "particleCount": 18,
+      "layers": 2,
+      "scale": 1,
+      "speed": 1,
+      "seed": 840,
+      "layer": "auto"
+    },
+    "unlock": {
+      "kind": "mythic",
+      "id": "mythical-deoxys-return-address"
+    },
+    "cost": {
+      "money": 0
+    }
+  }
+]

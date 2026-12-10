@@ -21,7 +21,9 @@ function specialBallMultiplier(ballId, context = {}) {
     const types = (context.types || []).map(type => type.toLowerCase());
     return types.includes('water') || types.includes('bug') ? 30 : 10;
   }
-  case 'diveball': return context.underwater === true ? 35 : 10;
+  case 'diveball':
+    if (typeof context.underwater !== 'boolean') throw new TypeError('潜水球需要可靠的水下场景标记。');
+    return context.underwater ? 35 : 10;
   case 'nestball': {
     const level = context.level ?? 100;
     return level < 40 ? Math.max(10, 40 - level) : 10;

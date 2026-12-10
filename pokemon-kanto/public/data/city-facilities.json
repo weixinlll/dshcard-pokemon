@@ -100,13 +100,14 @@
           "name": "玉虹游戏厅",
           "kind": "game-corner",
           "description": "领取代币盒、购买代币并兑换奖品与奖品精灵。",
-          "primaryAction": "facility-coin-case"
+          "primaryAction": "facility-coin-case",
+          "sceneTag": "game-corner"
         },
         {
           "id": "department-store",
           "name": "玉虹百货大厦",
           "kind": "department-store",
-          "description": "按楼层选购补给、进化石与战斗用品；顶楼有自动贩卖机和饮料兑换。此处提供楼层服务，不模拟整栋建筑地图。",
+          "description": "各层供应补给、进化石与战斗用品。3F 可以学招，顶楼有饮料贩卖机和兑换。",
           "primaryAction": "facility-department-floor",
           "sceneTag": "department-store"
         },
@@ -345,8 +346,8 @@
       },
       {
         "id": "3F",
-        "name": "3F 游戏柜台",
-        "description": "游戏话题与招式教学柜台；当前未模拟教学服务。"
+        "name": "3F 招式教学",
+        "description": "挑一位伙伴学习双倍奉还。导师只授课一次。"
       },
       {
         "id": "4F",
@@ -365,7 +366,9 @@
       }
     ],
     "activeFloors": [
+      "1F",
       "2F",
+      "3F",
       "4F",
       "5F",
       "rooftop"

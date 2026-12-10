@@ -1,6 +1,7 @@
 'use strict';
 
 const {catalog} = require('./engine.cjs');
+const {getBattleRules} = require('./battle-rules.cjs');
 
 const STAT_NAMES = Object.freeze({hp: 'HP', atk: '攻击', def: '防御', spa: '特攻', spd: '特防', spe: '速度'});
 const STATUS_NAMES = Object.freeze({brn: '烧伤', psn: '中毒', tox: '剧毒', par: '麻痹', slp: '睡眠', frz: '冰冻'});
@@ -84,14 +85,52 @@ function highlightText(line) {
 
 function makeHighlights(record) {
   const battle = battleOf(record), log = Array.isArray(battle?.log) ? battle.log : [];
-  const highlights = [];
-  for (const entry of visibleLog(log)) {
-    const text = highlightText(entry.line);
-    if (!text) continue;
-    highlights.push({id: `event-${entry.index}`, text});
-    if (highlights.length >= 12) break;
+  const moments = [];
+  let turn = 0;
+  for (const {index,line} of visibleLog(log)) {
+    const type = line.split('|',3)[1];
+    if (type === 'turn') { turn = Number(line.slice(6)) || turn; continue; }
+    const text = highlightText(line);
+    if (text) moments.push({id:'event-'+index, turn, type, text:(turn?'第'+turn+'回合 · ':'')+text});
   }
-  return highlights;
+  // Preserve the opening, recent turning points and the actual finish in chronological order.
+  const selected = new Set(moments.length<=12?moments:moments.slice(0,1));
+  for(const row of moments.filter(row=>row.type!=='move').slice(-5))selected.add(row);
+  for(const row of moments.slice(-6))selected.add(row);
+  return moments.filter(row=>selected.has(row)).map(({id,text})=>({id,text}));
+}
+
+function duelMoments(battle) {
+  const moments = new Map();
+  let turn = 0;
+  for (const {line} of visibleLog(battle.log || [])) {
+    const [, type, actor, name] = line.split('|', 5);
+    if (type === 'turn') {
+      turn = Number(actor) || 0;
+      continue;
+    }
+    if (type !== 'move' || !turn || !/^p[12][a-z]: /u.test(actor || '')) continue;
+    const move = moveByName.get(norm(name));
+    if (!move) continue;
+    const side = actor[1] === '1' ? 'player' : 'opponent';
+    const slot = side === 'opponent' && battle.gameType === 'doubles' ? actor.slice(0,3) : side;
+    if (side === 'opponent' && moments.has(slot)) continue;
+    moments.set(slot, {side, turn, actor: showActor(actor), move: move.name});
+  }
+  const player=moments.get('player');
+  return [...(player?[player]:[]), ...[...moments.values()].filter(moment=>moment.side==='opponent')];
+}
+
+function recentBattleMoves(battle) {
+  const moves = [];
+  for (const {line} of visibleLog(battle.log.slice(-48)).reverse()) {
+    if (line.startsWith('|turn|') && moves.length) break;
+    if (!line.startsWith('|move|')) continue;
+    const [, , actor, name] = line.split('|', 5);
+    const move = moveByName.get(norm(name));
+    if (move) moves.push({side: actor.startsWith('p1') ? 'player' : 'opponent', actor: showActor(actor), move: move.name});
+  }
+  return moves.reverse();
 }
 
 function addRewardFacts(facts, after, before, record) {
@@ -117,6 +156,7 @@ function addRewardFacts(facts, after, before, record) {
       if (gained !== null && gained >= 0) facts.push(`经验奖励：${name} +${gained}${levelFact}。`);
     }
     if (numeric(reward.金币) !== null) facts.push(`金币奖励：${numeric(reward.金币)}。`);
+    if (numeric(reward.连战奖金) > 0) facts.push(`其中山路连战通关奖为${numeric(reward.连战奖金)}金币。`);
     const items = Array.isArray(reward.物品) ? reward.物品 : [];
     if (!items.length) facts.push('道具奖励：无。');
     for (const item of items) {
@@ -183,7 +223,8 @@ function addCaptureFacts(facts, before, after, record) {
   const captured = current.filter(mon => (mon?.收服来源 === 'wild' || String(mon?.uid || '').startsWith('caught-')) && (!before || !oldIds.has(mon.uid)));
   if (record?.caught && !captured.some(mon => mon.图鉴编号 === record.caught.id)) {
     const name = speciesName(record.caught.id, record.caught.name);
-    const mon = current.find(item => item?.图鉴编号 === record.caught.id && String(item.uid || '').startsWith('caught-'));
+    const identities=[record.caughtUid,record.caught.snapshot?.uid,record.id?`caught-${record.id}`:null].filter(Boolean);
+    const mon = current.find(item => identities.includes(item?.uid)&&item?.图鉴编号 === record.caught.id);
     facts.push(`本次收服：${name}${mon ? (worldOf(after)?.队伍?.includes(mon) ? '，加入队伍' : '，加入电脑') : ''}。`);
     return;
   }
@@ -224,14 +265,20 @@ function createBattleReport(beforeWorld, afterWorld, record) {
   const headline = resultHeadline(result, battle, record);
   const facts = [];
   if (Number.isFinite(Number(battle?.turn))) facts.push(`实际战斗回合：${Number(battle.turn)}。`);
+  const rule = getBattleRules(record?.battleRules);
+  if (rule.itemLimit !== null) {
+    facts.push(`本场采用「${rule.label}」。我方使用背包道具 ${record.playerItemUses || 0} 件，对手使用 ${record.trainerItemUses || 0} 件。`);
+  } else if (rule.teamLimit || rule.monotype) {
+    facts.push(`本场采用「${rule.label}」。我方出战 ${battle?.p1?.pokemon?.length || 0} 只，对手出战 ${battle?.p2?.pokemon?.length || 0} 只。`);
+  }
   addRewardFacts(facts, afterWorld, beforeWorld, record);
   addProgressFacts(facts, before, after);
   addCaptureFacts(facts, before, afterWorld, record);
   if (!before) addCurrentPartyFact(facts, afterWorld);
   const highlights = makeHighlights(record);
   const report = {battleId: String(record?.id || record?.battleId || ''), result, headline, facts, highlights, text: ''};
-  report.text = formatBattleReport(report, highlights.slice(0, 4).map(item => item.id));
+  report.text = formatBattleReport(report, [...highlights.slice(0,1), ...highlights.slice(-3)].map(item => item.id));
   return report;
 }
 
-module.exports = {createBattleReport, formatBattleReport};
+module.exports = {createBattleReport, formatBattleReport, duelMoments, recentBattleMoves};

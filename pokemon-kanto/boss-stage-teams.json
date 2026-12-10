@@ -1,0 +1,3448 @@
+{
+  "version": 1,
+  "reinforcements": {
+    "lorelei": {
+      "extreme": [
+        {"speciesId": 91, "level": 56, "moves": ["spikes", "surf", "icebeam", "protect"]}
+      ]
+    },
+    "bruno": {
+      "extreme": [
+        {"speciesId": 214, "level": 56, "moves": ["megahorn", "brickbreak", "rockslide", "bulkup"]}
+      ]
+    },
+    "agatha": {
+      "extreme": [
+        {"speciesId": 200, "level": 57, "moves": ["perishsong", "meanlook", "protect", "painsplit"]}
+      ]
+    },
+    "lance": {
+      "extreme": [
+        {"speciesId": 230, "level": 60, "moves": ["raindance", "surf", "icebeam", "dragonbreath"]}
+      ]
+    },
+    "apollo": {
+      "enhanced": [
+        {"speciesId": 49, "level": 30, "moves": ["sleeppowder", "stunspore", "psychic", "batonpass"]}
+      ],
+      "extreme": [
+        {"speciesId": 49, "level": 31, "moves": ["sleeppowder", "stunspore", "psychic", "batonpass"]},
+        {"speciesId": 336, "level": 31, "moves": ["sludgebomb", "crunch", "haze", "flamethrower"]},
+        {"speciesId": 346, "level": 32, "moves": ["toxic", "ingrain", "gigadrain", "ancientpower"]}
+      ]
+    },
+    "athena": {
+      "enhanced": [
+        {"speciesId": 198, "level": 37, "moves": ["pursuit", "taunt", "aerialace", "protect"]}
+      ],
+      "extreme": [
+        {"speciesId": 198, "level": 38, "moves": ["pursuit", "taunt", "aerialace", "protect"]},
+        {"speciesId": 55, "level": 38, "moves": ["surf", "disable", "psychic", "lightscreen"]},
+        {"speciesId": 31, "level": 39, "moves": ["earthquake", "roar", "icebeam", "protect"]}
+      ]
+    },
+    "lance_rocket": {
+      "enhanced": [
+        {"speciesId": 82, "level": 42, "moves": ["thunderbolt", "thunderwave", "reflect", "hiddenpower"]}
+      ],
+      "extreme": [
+        {"speciesId": 197, "level": 42, "moves": ["meanlook", "toxic", "protect", "batonpass"]},
+        {"speciesId": 82, "level": 43, "moves": ["thunderbolt", "thunderwave", "reflect", "hiddenpower"]},
+        {"speciesId": 354, "level": 44, "moves": ["shadowball", "knockoff", "willowisp", "protect"]}
+      ]
+    },
+    "lambda": {
+      "enhanced": [
+        {"speciesId": 233, "level": 47, "moves": ["recover", "thunderwave", "icebeam", "triattack"]}
+      ],
+      "extreme": [
+        {"speciesId": 132, "level": 47, "moves": ["transform"]},
+        {"speciesId": 202, "level": 48, "moves": ["counter", "mirrorcoat", "encore", "safeguard"]},
+        {"speciesId": 233, "level": 49, "moves": ["recover", "thunderwave", "icebeam", "triattack"]}
+      ]
+    }
+  },
+  "bosses": {
+    "brock": {
+      "original": [
+        {
+          "speciesId": 74,
+          "level": 12,
+          "moves": [
+            "tackle",
+            "defensecurl",
+            "rockthrow",
+            "mudsport"
+          ]
+        },
+        {
+          "speciesId": 95,
+          "level": 14,
+          "moves": [
+            "rockthrow",
+            "bind",
+            "screech",
+            "tackle"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 74,
+          "level": 13,
+          "moves": [
+            "tackle",
+            "defensecurl",
+            "rockthrow",
+            "mudsport"
+          ]
+        },
+        {
+          "speciesId": 304,
+          "level": 14,
+          "moves": [
+            "mudslap",
+            "headbutt",
+            "harden",
+            "metalclaw"
+          ]
+        },
+        {
+          "speciesId": 95,
+          "level": 15,
+          "moves": [
+            "rockthrow",
+            "bind",
+            "screech",
+            "tackle"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 74,
+          "level": 14,
+          "moves": [
+            "tackle",
+            "defensecurl",
+            "rockthrow",
+            "mudsport"
+          ]
+        },
+        {
+          "speciesId": 213,
+          "level": 15,
+          "moves": [
+            "rollout",
+            "withdraw",
+            "encore",
+            "wrap"
+          ]
+        },
+        {
+          "speciesId": 95,
+          "level": 16,
+          "moves": [
+            "rockthrow",
+            "bind",
+            "screech",
+            "tackle"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 76,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "protect",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 95,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 142,
+          "level": 68,
+          "moves": [
+            "rockslide",
+            "aerialace",
+            "earthquake",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 141,
+          "level": 68,
+          "moves": [
+            "surf",
+            "rockslide",
+            "brickbreak",
+            "swordsdance"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        }
+      ]
+    },
+    "misty": {
+      "original": [
+        {
+          "speciesId": 120,
+          "level": 18,
+          "moves": [
+            "waterpulse",
+            "recover",
+            "rapidspin",
+            "swift"
+          ]
+        },
+        {
+          "speciesId": 121,
+          "level": 21,
+          "moves": [
+            "waterpulse",
+            "swift",
+            "recover",
+            "confuseray"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 54,
+          "level": 19,
+          "moves": [
+            "waterpulse",
+            "confusion",
+            "disable",
+            "scratch"
+          ]
+        },
+        {
+          "speciesId": 194,
+          "level": 20,
+          "moves": [
+            "watergun",
+            "mudshot",
+            "yawn",
+            "slam"
+          ]
+        },
+        {
+          "speciesId": 121,
+          "level": 22,
+          "moves": [
+            "waterpulse",
+            "thunder",
+            "swift",
+            "recover"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 54,
+          "level": 20,
+          "moves": [
+            "waterpulse",
+            "confusion",
+            "disable",
+            "scratch"
+          ]
+        },
+        {
+          "speciesId": 271,
+          "level": 21,
+          "moves": [
+            "watergun",
+            "absorb",
+            "fakeout",
+            "naturepower"
+          ]
+        },
+        {
+          "speciesId": 121,
+          "level": 23,
+          "moves": [
+            "waterpulse",
+            "thunder",
+            "swift",
+            "recover"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 121,
+          "level": 68,
+          "moves": [
+            "surf",
+            "thunder",
+            "icebeam",
+            "recover"
+          ]
+        },
+        {
+          "speciesId": 55,
+          "level": 68,
+          "moves": [
+            "raindance",
+            "waterpulse",
+            "icebeam",
+            "disable"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        },
+        {
+          "speciesId": 134,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "wish",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 80,
+          "level": 68,
+          "moves": [
+            "surf",
+            "psychic",
+            "icebeam",
+            "yawn"
+          ]
+        },
+        {
+          "speciesId": 9,
+          "level": 70,
+          "moves": [
+            "surf",
+            "icebeam",
+            "bite",
+            "protect"
+          ]
+        }
+      ]
+    },
+    "lt_surge": {
+      "original": [
+        {
+          "speciesId": 100,
+          "level": 21,
+          "moves": [
+            "spark",
+            "sonicboom",
+            "screech",
+            "tackle"
+          ]
+        },
+        {
+          "speciesId": 25,
+          "level": 18,
+          "moves": [
+            "thundershock",
+            "quickattack",
+            "thunderwave",
+            "growl"
+          ]
+        },
+        {
+          "speciesId": 26,
+          "level": 24,
+          "moves": [
+            "shockwave",
+            "quickattack",
+            "thunderwave",
+            "tailwhip"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 100,
+          "level": 23,
+          "moves": [
+            "spark",
+            "sonicboom",
+            "screech",
+            "tackle"
+          ]
+        },
+        {
+          "speciesId": 180,
+          "level": 24,
+          "moves": [
+            "thunderwave",
+            "thundershock",
+            "lightscreen",
+            "tackle"
+          ]
+        },
+        {
+          "speciesId": 26,
+          "level": 25,
+          "moves": [
+            "shockwave",
+            "quickattack",
+            "thunderwave",
+            "tailwhip"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 100,
+          "level": 24,
+          "moves": [
+            "spark",
+            "sonicboom",
+            "screech",
+            "tackle"
+          ]
+        },
+        {
+          "speciesId": 309,
+          "level": 25,
+          "moves": [
+            "spark",
+            "howl",
+            "quickattack",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 26,
+          "level": 26,
+          "moves": [
+            "shockwave",
+            "quickattack",
+            "thunderwave",
+            "tailwhip"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 101,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "thunderwave",
+            "lightscreen",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 82,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "thunderwave",
+            "reflect",
+            "sonicboom"
+          ]
+        },
+        {
+          "speciesId": 125,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "icepunch",
+            "brickbreak",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 135,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "thunderwave",
+            "bite",
+            "doublekick"
+          ]
+        },
+        {
+          "speciesId": 26,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "quickattack",
+            "thunderwave",
+            "irontail"
+          ]
+        },
+        {
+          "speciesId": 25,
+          "level": 70,
+          "moves": [
+            "thunderbolt",
+            "quickattack",
+            "thunderwave",
+            "brickbreak"
+          ],
+          "heldItem": "lightball"
+        }
+      ]
+    },
+    "erika": {
+      "original": [
+        {
+          "speciesId": 71,
+          "level": 29,
+          "moves": [
+            "sunnyday",
+            "solarbeam",
+            "sludgebomb",
+            "sleeppowder"
+          ]
+        },
+        {
+          "speciesId": 114,
+          "level": 24,
+          "moves": [
+            "gigadrain",
+            "sleeppowder",
+            "growth",
+            "bind"
+          ]
+        },
+        {
+          "speciesId": 45,
+          "level": 29,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "moonlight"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 114,
+          "level": 28,
+          "moves": [
+            "gigadrain",
+            "sleeppowder",
+            "growth",
+            "bind"
+          ]
+        },
+        {
+          "speciesId": 71,
+          "level": 29,
+          "moves": [
+            "sunnyday",
+            "solarbeam",
+            "sludgebomb",
+            "sleeppowder"
+          ]
+        },
+        {
+          "speciesId": 45,
+          "level": 30,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "moonlight"
+          ]
+        },
+        {
+          "speciesId": 188,
+          "level": 28,
+          "moves": [
+            "leechseed",
+            "sleeppowder",
+            "gigadrain",
+            "synthesis"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 114,
+          "level": 29,
+          "moves": [
+            "gigadrain",
+            "sleeppowder",
+            "growth",
+            "bind"
+          ]
+        },
+        {
+          "speciesId": 71,
+          "level": 30,
+          "moves": [
+            "sunnyday",
+            "solarbeam",
+            "sludgebomb",
+            "sleeppowder"
+          ]
+        },
+        {
+          "speciesId": 45,
+          "level": 31,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "moonlight"
+          ]
+        },
+        {
+          "speciesId": 274,
+          "level": 29,
+          "moves": [
+            "fakeout",
+            "naturepower",
+            "growth",
+            "gigadrain"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 114,
+          "level": 68,
+          "moves": [
+            "gigadrain",
+            "sleeppowder",
+            "growth",
+            "bind"
+          ]
+        },
+        {
+          "speciesId": 71,
+          "level": 68,
+          "moves": [
+            "sunnyday",
+            "solarbeam",
+            "sludgebomb",
+            "sleeppowder"
+          ]
+        },
+        {
+          "speciesId": 45,
+          "level": 68,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "moonlight"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        },
+        {
+          "speciesId": 47,
+          "level": 68,
+          "moves": [
+            "spore",
+            "slash",
+            "gigadrain",
+            "sludgebomb"
+          ]
+        },
+        {
+          "speciesId": 3,
+          "level": 70,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "leechseed"
+          ]
+        }
+      ]
+    },
+    "koga": {
+      "original": [
+        {
+          "speciesId": 109,
+          "level": 37,
+          "moves": [
+            "sludgebomb",
+            "smokescreen",
+            "toxic",
+            "flamethrower"
+          ]
+        },
+        {
+          "speciesId": 168,
+          "level": 39,
+          "moves": [
+            "spiderweb",
+            "sludgebomb",
+            "nightshade",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 109,
+          "level": 37,
+          "moves": [
+            "sludgebomb",
+            "smokescreen",
+            "toxic",
+            "flamethrower"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 43,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 109,
+          "level": 39,
+          "moves": [
+            "sludgebomb",
+            "smokescreen",
+            "toxic",
+            "flamethrower"
+          ]
+        },
+        {
+          "speciesId": 168,
+          "level": 40,
+          "moves": [
+            "spiderweb",
+            "sludgebomb",
+            "nightshade",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 41,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 44,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 109,
+          "level": 40,
+          "moves": [
+            "sludgebomb",
+            "smokescreen",
+            "toxic",
+            "flamethrower"
+          ]
+        },
+        {
+          "speciesId": 317,
+          "level": 41,
+          "moves": [
+            "yawn",
+            "sludgebomb",
+            "encore",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 42,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 45,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 110,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 49,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "silverwind",
+            "sleeppowder",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 68,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 24,
+          "level": 68,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        }
+      ]
+    },
+    "sabrina": {
+      "original": [
+        {
+          "speciesId": 64,
+          "level": 38,
+          "moves": [
+            "psychic",
+            "reflect",
+            "recover",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 282,
+          "level": 37,
+          "moves": [
+            "calmmind",
+            "psychic",
+            "thunderbolt",
+            "hypnosis"
+          ]
+        },
+        {
+          "speciesId": 49,
+          "level": 38,
+          "moves": [
+            "psychic",
+            "silverwind",
+            "sleeppowder",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 65,
+          "level": 43,
+          "moves": [
+            "psychic",
+            "calmmind",
+            "recover",
+            "firepunch"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 64,
+          "level": 39,
+          "moves": [
+            "psychic",
+            "reflect",
+            "recover",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 122,
+          "level": 40,
+          "moves": [
+            "psychic",
+            "lightscreen",
+            "encore",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 203,
+          "level": 40,
+          "moves": [
+            "agility",
+            "batonpass",
+            "psychic",
+            "thunderbolt"
+          ]
+        },
+        {
+          "speciesId": 65,
+          "level": 44,
+          "moves": [
+            "psychic",
+            "calmmind",
+            "recover",
+            "firepunch"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 64,
+          "level": 40,
+          "moves": [
+            "psychic",
+            "reflect",
+            "recover",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 122,
+          "level": 41,
+          "moves": [
+            "psychic",
+            "lightscreen",
+            "encore",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 282,
+          "level": 41,
+          "moves": [
+            "calmmind",
+            "psychic",
+            "thunderbolt",
+            "hypnosis"
+          ]
+        },
+        {
+          "speciesId": 65,
+          "level": 45,
+          "moves": [
+            "psychic",
+            "calmmind",
+            "recover",
+            "firepunch"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 65,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "calmmind",
+            "recover",
+            "firepunch"
+          ]
+        },
+        {
+          "speciesId": 122,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "lightscreen",
+            "encore",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 80,
+          "level": 68,
+          "moves": [
+            "surf",
+            "psychic",
+            "icebeam",
+            "yawn"
+          ]
+        },
+        {
+          "speciesId": 124,
+          "level": 68,
+          "moves": [
+            "icebeam",
+            "psychic",
+            "lovelykiss",
+            "faketears"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 70,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        }
+      ]
+    },
+    "blaine": {
+      "original": [
+        {
+          "speciesId": 58,
+          "level": 42,
+          "moves": [
+            "flamethrower",
+            "bite",
+            "sunnyday",
+            "dig"
+          ]
+        },
+        {
+          "speciesId": 219,
+          "level": 40,
+          "moves": [
+            "yawn",
+            "protect",
+            "flamethrower",
+            "rockslide"
+          ]
+        },
+        {
+          "speciesId": 78,
+          "level": 42,
+          "moves": [
+            "flamethrower",
+            "stomp",
+            "sunnyday",
+            "solarbeam"
+          ]
+        },
+        {
+          "speciesId": 59,
+          "level": 47,
+          "moves": [
+            "flamethrower",
+            "extremespeed",
+            "bite",
+            "sunnyday"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 38,
+          "level": 44,
+          "moves": [
+            "sunnyday",
+            "flamethrower",
+            "confuseray",
+            "willowisp"
+          ]
+        },
+        {
+          "speciesId": 126,
+          "level": 45,
+          "moves": [
+            "flamethrower",
+            "thunderpunch",
+            "sunnyday",
+            "smokescreen"
+          ]
+        },
+        {
+          "speciesId": 219,
+          "level": 46,
+          "moves": [
+            "yawn",
+            "protect",
+            "flamethrower",
+            "rockslide"
+          ]
+        },
+        {
+          "speciesId": 59,
+          "level": 48,
+          "moves": [
+            "flamethrower",
+            "extremespeed",
+            "bite",
+            "sunnyday"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 38,
+          "level": 45,
+          "moves": [
+            "sunnyday",
+            "flamethrower",
+            "confuseray",
+            "willowisp"
+          ]
+        },
+        {
+          "speciesId": 126,
+          "level": 46,
+          "moves": [
+            "flamethrower",
+            "thunderpunch",
+            "sunnyday",
+            "smokescreen"
+          ]
+        },
+        {
+          "speciesId": 323,
+          "level": 47,
+          "moves": [
+            "earthquake",
+            "eruption",
+            "rockslide",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 59,
+          "level": 49,
+          "moves": [
+            "flamethrower",
+            "extremespeed",
+            "bite",
+            "sunnyday"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 38,
+          "level": 68,
+          "moves": [
+            "sunnyday",
+            "flamethrower",
+            "confuseray",
+            "willowisp"
+          ]
+        },
+        {
+          "speciesId": 126,
+          "level": 68,
+          "moves": [
+            "flamethrower",
+            "thunderpunch",
+            "sunnyday",
+            "smokescreen"
+          ]
+        },
+        {
+          "speciesId": 78,
+          "level": 68,
+          "moves": [
+            "flamethrower",
+            "stomp",
+            "sunnyday",
+            "solarbeam"
+          ]
+        },
+        {
+          "speciesId": 59,
+          "level": 68,
+          "moves": [
+            "flamethrower",
+            "extremespeed",
+            "bite",
+            "sunnyday"
+          ]
+        },
+        {
+          "speciesId": 136,
+          "level": 68,
+          "moves": [
+            "flamethrower",
+            "shadowball",
+            "quickattack",
+            "sunnyday"
+          ]
+        },
+        {
+          "speciesId": 6,
+          "level": 70,
+          "moves": [
+            "flamethrower",
+            "aerialace",
+            "dragonclaw",
+            "slash"
+          ]
+        }
+      ]
+    },
+    "giovanni": {
+      "original": [
+        {
+          "speciesId": 111,
+          "level": 45,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "scaryface",
+            "stomp"
+          ]
+        },
+        {
+          "speciesId": 330,
+          "level": 42,
+          "moves": [
+            "earthquake",
+            "dragonbreath",
+            "flamethrower",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 44,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 45,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 50,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 53,
+          "level": 46,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 232,
+          "level": 45,
+          "moves": [
+            "earthquake",
+            "rapidspin",
+            "rockslide",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 47,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 48,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 51,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 53,
+          "level": 47,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 330,
+          "level": 46,
+          "moves": [
+            "earthquake",
+            "dragonbreath",
+            "flamethrower",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 48,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 49,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 52,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 53,
+          "level": 68,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 51,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "slash",
+            "sandattack"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 105,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "swordsdance",
+            "doubleedge"
+          ]
+        }
+      ]
+    },
+    "lorelei": {
+      "original": [
+        {
+          "speciesId": 87,
+          "level": 52,
+          "moves": [
+            "surf",
+            "icebeam",
+            "rest",
+            "encore"
+          ]
+        },
+        {
+          "speciesId": 365,
+          "level": 51,
+          "moves": [
+            "surf",
+            "icebeam",
+            "encore",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 221,
+          "level": 52,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "icebeam",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 124,
+          "level": 54,
+          "moves": [
+            "icebeam",
+            "psychic",
+            "lovelykiss",
+            "faketears"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 54,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 87,
+          "level": 53,
+          "moves": [
+            "surf",
+            "icebeam",
+            "rest",
+            "encore"
+          ]
+        },
+        {
+          "speciesId": 221,
+          "level": 53,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "icebeam",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 80,
+          "level": 54,
+          "moves": [
+            "surf",
+            "psychic",
+            "icebeam",
+            "yawn"
+          ]
+        },
+        {
+          "speciesId": 124,
+          "level": 55,
+          "moves": [
+            "icebeam",
+            "psychic",
+            "lovelykiss",
+            "faketears"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 56,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 87,
+          "level": 54,
+          "moves": [
+            "surf",
+            "icebeam",
+            "rest",
+            "encore"
+          ]
+        },
+        {
+          "speciesId": 365,
+          "level": 54,
+          "moves": [
+            "surf",
+            "icebeam",
+            "encore",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 80,
+          "level": 55,
+          "moves": [
+            "surf",
+            "psychic",
+            "icebeam",
+            "yawn"
+          ]
+        },
+        {
+          "speciesId": 124,
+          "level": 56,
+          "moves": [
+            "icebeam",
+            "psychic",
+            "lovelykiss",
+            "faketears"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 57,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 87,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "rest",
+            "encore"
+          ]
+        },
+        {
+          "speciesId": 91,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "spikes",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 80,
+          "level": 68,
+          "moves": [
+            "surf",
+            "psychic",
+            "icebeam",
+            "yawn"
+          ]
+        },
+        {
+          "speciesId": 124,
+          "level": 68,
+          "moves": [
+            "icebeam",
+            "psychic",
+            "lovelykiss",
+            "faketears"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        },
+        {
+          "speciesId": 9,
+          "level": 70,
+          "moves": [
+            "surf",
+            "icebeam",
+            "bite",
+            "protect"
+          ]
+        }
+      ]
+    },
+    "bruno": {
+      "original": [
+        {
+          "speciesId": 95,
+          "level": 51,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 214,
+          "level": 53,
+          "moves": [
+            "megahorn",
+            "brickbreak",
+            "rockslide",
+            "swordsdance"
+          ]
+        },
+        {
+          "speciesId": 297,
+          "level": 53,
+          "moves": [
+            "fakeout",
+            "brickbreak",
+            "rockslide",
+            "whirlwind"
+          ]
+        },
+        {
+          "speciesId": 95,
+          "level": 54,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 68,
+          "level": 56,
+          "moves": [
+            "crosschop",
+            "rockslide",
+            "earthquake",
+            "bulkup"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 95,
+          "level": 53,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 214,
+          "level": 54,
+          "moves": [
+            "megahorn",
+            "brickbreak",
+            "rockslide",
+            "swordsdance"
+          ]
+        },
+        {
+          "speciesId": 106,
+          "level": 54,
+          "moves": [
+            "brickbreak",
+            "rockslide",
+            "earthquake",
+            "meditate"
+          ]
+        },
+        {
+          "speciesId": 62,
+          "level": 55,
+          "moves": [
+            "surf",
+            "brickbreak",
+            "icebeam",
+            "bulkup"
+          ]
+        },
+        {
+          "speciesId": 68,
+          "level": 57,
+          "moves": [
+            "crosschop",
+            "rockslide",
+            "earthquake",
+            "bulkup"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 95,
+          "level": 54,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 297,
+          "level": 55,
+          "moves": [
+            "fakeout",
+            "brickbreak",
+            "rockslide",
+            "whirlwind"
+          ]
+        },
+        {
+          "speciesId": 106,
+          "level": 55,
+          "moves": [
+            "brickbreak",
+            "rockslide",
+            "earthquake",
+            "meditate"
+          ]
+        },
+        {
+          "speciesId": 62,
+          "level": 56,
+          "moves": [
+            "surf",
+            "brickbreak",
+            "icebeam",
+            "bulkup"
+          ]
+        },
+        {
+          "speciesId": 68,
+          "level": 58,
+          "moves": [
+            "crosschop",
+            "rockslide",
+            "earthquake",
+            "bulkup"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 95,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "screech",
+            "roar"
+          ]
+        },
+        {
+          "speciesId": 107,
+          "level": 68,
+          "moves": [
+            "skyuppercut",
+            "machpunch",
+            "rockslide",
+            "bulkup"
+          ]
+        },
+        {
+          "speciesId": 106,
+          "level": 68,
+          "moves": [
+            "brickbreak",
+            "rockslide",
+            "earthquake",
+            "meditate"
+          ]
+        },
+        {
+          "speciesId": 62,
+          "level": 68,
+          "moves": [
+            "surf",
+            "brickbreak",
+            "icebeam",
+            "bulkup"
+          ]
+        },
+        {
+          "speciesId": 68,
+          "level": 68,
+          "moves": [
+            "crosschop",
+            "rockslide",
+            "earthquake",
+            "bulkup"
+          ]
+        },
+        {
+          "speciesId": 57,
+          "level": 70,
+          "moves": [
+            "crosschop",
+            "rockslide",
+            "earthquake",
+            "bulkup"
+          ]
+        }
+      ]
+    },
+    "agatha": {
+      "original": [
+        {
+          "speciesId": 94,
+          "level": 54,
+          "moves": [
+            "hypnosis",
+            "dreameater",
+            "thunderbolt",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 354,
+          "level": 54,
+          "moves": [
+            "shadowball",
+            "willowisp",
+            "knockoff",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 200,
+          "level": 53,
+          "moves": [
+            "perishsong",
+            "meanlook",
+            "protect",
+            "confuseray"
+          ]
+        },
+        {
+          "speciesId": 24,
+          "level": 56,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 58,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "destinybond"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 94,
+          "level": 55,
+          "moves": [
+            "hypnosis",
+            "dreameater",
+            "thunderbolt",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 55,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 200,
+          "level": 55,
+          "moves": [
+            "perishsong",
+            "meanlook",
+            "protect",
+            "confuseray"
+          ]
+        },
+        {
+          "speciesId": 24,
+          "level": 57,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 59,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "destinybond"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 94,
+          "level": 56,
+          "moves": [
+            "hypnosis",
+            "dreameater",
+            "thunderbolt",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 56,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 354,
+          "level": 56,
+          "moves": [
+            "shadowball",
+            "willowisp",
+            "knockoff",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 24,
+          "level": 58,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 60,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "destinybond"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 94,
+          "level": 68,
+          "moves": [
+            "hypnosis",
+            "dreameater",
+            "thunderbolt",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 68,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 93,
+          "level": 68,
+          "moves": [
+            "hypnosis",
+            "psychic",
+            "thunderbolt",
+            "confuseray"
+          ]
+        },
+        {
+          "speciesId": 24,
+          "level": 68,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 49,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "silverwind",
+            "sleeppowder",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 70,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "destinybond"
+          ]
+        }
+      ]
+    },
+    "lance": {
+      "original": [
+        {
+          "speciesId": 130,
+          "level": 56,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 230,
+          "level": 54,
+          "moves": [
+            "surf",
+            "raindance",
+            "icebeam",
+            "dragonbreath"
+          ]
+        },
+        {
+          "speciesId": 334,
+          "level": 54,
+          "moves": [
+            "dragonbreath",
+            "sing",
+            "flamethrower",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 142,
+          "level": 58,
+          "moves": [
+            "rockslide",
+            "aerialace",
+            "earthquake",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 149,
+          "level": 60,
+          "moves": [
+            "dragonclaw",
+            "wingattack",
+            "earthquake",
+            "thunderwave"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 130,
+          "level": 57,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 148,
+          "level": 56,
+          "moves": [
+            "dragonbreath",
+            "thunderwave",
+            "surf",
+            "icebeam"
+          ]
+        },
+        {
+          "speciesId": 230,
+          "level": 57,
+          "moves": [
+            "surf",
+            "raindance",
+            "icebeam",
+            "dragonbreath"
+          ]
+        },
+        {
+          "speciesId": 142,
+          "level": 59,
+          "moves": [
+            "rockslide",
+            "aerialace",
+            "earthquake",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 149,
+          "level": 61,
+          "moves": [
+            "dragonclaw",
+            "wingattack",
+            "earthquake",
+            "thunderwave"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 130,
+          "level": 58,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 148,
+          "level": 57,
+          "moves": [
+            "dragonbreath",
+            "thunderwave",
+            "surf",
+            "icebeam"
+          ]
+        },
+        {
+          "speciesId": 334,
+          "level": 58,
+          "moves": [
+            "dragonbreath",
+            "sing",
+            "flamethrower",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 142,
+          "level": 60,
+          "moves": [
+            "rockslide",
+            "aerialace",
+            "earthquake",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 149,
+          "level": 62,
+          "moves": [
+            "dragonclaw",
+            "wingattack",
+            "earthquake",
+            "thunderwave"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 130,
+          "level": 68,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 148,
+          "level": 68,
+          "moves": [
+            "dragonbreath",
+            "thunderwave",
+            "surf",
+            "icebeam"
+          ]
+        },
+        {
+          "speciesId": 142,
+          "level": 68,
+          "moves": [
+            "rockslide",
+            "aerialace",
+            "earthquake",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 149,
+          "level": 68,
+          "moves": [
+            "dragonclaw",
+            "wingattack",
+            "earthquake",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 131,
+          "level": 68,
+          "moves": [
+            "surf",
+            "icebeam",
+            "thunderbolt",
+            "sing"
+          ]
+        },
+        {
+          "speciesId": 149,
+          "level": 70,
+          "moves": [
+            "dragonclaw",
+            "wingattack",
+            "earthquake",
+            "thunderwave"
+          ]
+        }
+      ]
+    },
+    "champion": {
+      "original": [
+        {
+          "speciesId": 18,
+          "level": 59,
+          "moves": [
+            "aerialace",
+            "quickattack",
+            "steelwing",
+            "agility"
+          ]
+        },
+        {
+          "speciesId": 376,
+          "level": 57,
+          "moves": [
+            "meteormash",
+            "earthquake",
+            "agility",
+            "explosion"
+          ]
+        },
+        {
+          "speciesId": 212,
+          "level": 59,
+          "moves": [
+            "agility",
+            "batonpass",
+            "steelwing",
+            "swordsdance"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 59,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        },
+        {
+          "speciesId": 130,
+          "level": 61,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 6,
+          "level": 63,
+          "moves": [
+            "flamethrower",
+            "aerialace",
+            "dragonclaw",
+            "slash"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 18,
+          "level": 60,
+          "moves": [
+            "aerialace",
+            "quickattack",
+            "steelwing",
+            "agility"
+          ]
+        },
+        {
+          "speciesId": 212,
+          "level": 59,
+          "moves": [
+            "agility",
+            "batonpass",
+            "steelwing",
+            "swordsdance"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 60,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 60,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        },
+        {
+          "speciesId": 130,
+          "level": 62,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 6,
+          "level": 64,
+          "moves": [
+            "flamethrower",
+            "aerialace",
+            "dragonclaw",
+            "slash"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 18,
+          "level": 61,
+          "moves": [
+            "aerialace",
+            "quickattack",
+            "steelwing",
+            "agility"
+          ]
+        },
+        {
+          "speciesId": 376,
+          "level": 60,
+          "moves": [
+            "meteormash",
+            "earthquake",
+            "agility",
+            "explosion"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 61,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 61,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        },
+        {
+          "speciesId": 130,
+          "level": 63,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 6,
+          "level": 65,
+          "moves": [
+            "flamethrower",
+            "aerialace",
+            "dragonclaw",
+            "slash"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 18,
+          "level": 68,
+          "moves": [
+            "aerialace",
+            "quickattack",
+            "steelwing",
+            "agility"
+          ]
+        },
+        {
+          "speciesId": 65,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "calmmind",
+            "recover",
+            "firepunch"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 103,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "gigadrain",
+            "sleeppowder",
+            "reflect"
+          ]
+        },
+        {
+          "speciesId": 130,
+          "level": 68,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        },
+        {
+          "speciesId": 6,
+          "level": 70,
+          "moves": [
+            "flamethrower",
+            "aerialace",
+            "dragonclaw",
+            "slash"
+          ]
+        }
+      ]
+    },
+    "apollo": {
+      "original": [
+        {
+          "speciesId": 24,
+          "level": 28,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 109,
+          "level": 30,
+          "moves": [
+            "sludgebomb",
+            "smokescreen",
+            "toxic",
+            "flamethrower"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 31,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 24,
+          "level": 29,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 198,
+          "level": 30,
+          "moves": [
+            "haze",
+            "taunt",
+            "drillpeck",
+            "pursuit"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 31,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 24,
+          "level": 30,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 317,
+          "level": 31,
+          "moves": [
+            "yawn",
+            "sludgebomb",
+            "encore",
+            "rest"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 32,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 24,
+          "level": 68,
+          "moves": [
+            "glare",
+            "sludgebomb",
+            "bite",
+            "earthquake"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        },
+        {
+          "speciesId": 42,
+          "level": 68,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 49,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "silverwind",
+            "sleeppowder",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 70,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "hypnosis"
+          ]
+        }
+      ]
+    },
+    "athena": {
+      "original": [
+        {
+          "speciesId": 53,
+          "level": 34,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 44,
+          "level": 35,
+          "moves": [
+            "sleeppowder",
+            "gigadrain",
+            "sludgebomb",
+            "moonlight"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 38,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 53,
+          "level": 35,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 189,
+          "level": 36,
+          "moves": [
+            "sleeppowder",
+            "leechseed",
+            "encore",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 38,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 53,
+          "level": 36,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 315,
+          "level": 37,
+          "moves": [
+            "leechseed",
+            "gigadrain",
+            "toxic",
+            "synthesis"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 39,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 53,
+          "level": 68,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 45,
+          "level": 68,
+          "moves": [
+            "gigadrain",
+            "sludgebomb",
+            "sleeppowder",
+            "moonlight"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "hypnosis"
+          ]
+        },
+        {
+          "speciesId": 49,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "silverwind",
+            "sleeppowder",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        }
+      ]
+    },
+    "lance_rocket": {
+      "original": [
+        {
+          "speciesId": 168,
+          "level": 39,
+          "moves": [
+            "spiderweb",
+            "signalbeam",
+            "nightshade",
+            "toxic"
+          ]
+        },
+        {
+          "speciesId": 262,
+          "level": 41,
+          "moves": [
+            "crunch",
+            "taunt",
+            "roar",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 42,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 168,
+          "level": 40,
+          "moves": [
+            "spiderweb",
+            "sludgebomb",
+            "signalbeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 197,
+          "level": 41,
+          "moves": [
+            "wish",
+            "protect",
+            "toxic",
+            "pursuit"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 43,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 168,
+          "level": 41,
+          "moves": [
+            "spiderweb",
+            "sludgebomb",
+            "signalbeam",
+            "gigadrain"
+          ]
+        },
+        {
+          "speciesId": 302,
+          "level": 42,
+          "moves": [
+            "fakeout",
+            "recover",
+            "shadowball",
+            "knockoff"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 44,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 42,
+          "level": 68,
+          "moves": [
+            "wingattack",
+            "sludgebomb",
+            "confuseray",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 110,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "willowisp",
+            "flamethrower",
+            "haze"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "hypnosis"
+          ]
+        },
+        {
+          "speciesId": 82,
+          "level": 68,
+          "moves": [
+            "thunderbolt",
+            "thunderwave",
+            "reflect",
+            "sonicboom"
+          ]
+        },
+        {
+          "speciesId": 130,
+          "level": 70,
+          "moves": [
+            "surf",
+            "earthquake",
+            "return",
+            "dragondance"
+          ]
+        }
+      ]
+    },
+    "lambda": {
+      "original": [
+        {
+          "speciesId": 20,
+          "level": 44,
+          "moves": [
+            "superfang",
+            "hyperfang",
+            "quickattack",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 46,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 115,
+          "level": 47,
+          "moves": [
+            "fakeout",
+            "return",
+            "earthquake",
+            "shadowball"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 20,
+          "level": 45,
+          "moves": [
+            "superfang",
+            "hyperfang",
+            "quickattack",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 202,
+          "level": 46,
+          "moves": [
+            "encore",
+            "counter",
+            "mirrorcoat",
+            "safeguard"
+          ]
+        },
+        {
+          "speciesId": 115,
+          "level": 48,
+          "moves": [
+            "fakeout",
+            "return",
+            "earthquake",
+            "shadowball"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 20,
+          "level": 46,
+          "moves": [
+            "superfang",
+            "hyperfang",
+            "quickattack",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 352,
+          "level": 47,
+          "moves": [
+            "substitute",
+            "shadowball",
+            "return",
+            "thunderwave"
+          ]
+        },
+        {
+          "speciesId": 115,
+          "level": 49,
+          "moves": [
+            "fakeout",
+            "return",
+            "earthquake",
+            "shadowball"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 20,
+          "level": 68,
+          "moves": [
+            "superfang",
+            "hyperfang",
+            "quickattack",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 89,
+          "level": 68,
+          "moves": [
+            "sludgebomb",
+            "flamethrower",
+            "protect",
+            "curse"
+          ]
+        },
+        {
+          "speciesId": 115,
+          "level": 68,
+          "moves": [
+            "fakeout",
+            "return",
+            "earthquake",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 97,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "hypnosis",
+            "reflect",
+            "shadowball"
+          ]
+        },
+        {
+          "speciesId": 94,
+          "level": 68,
+          "moves": [
+            "psychic",
+            "thunderbolt",
+            "gigadrain",
+            "hypnosis"
+          ]
+        },
+        {
+          "speciesId": 53,
+          "level": 70,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        }
+      ]
+    },
+    "rocket_viridian": {
+      "original": [
+        {
+          "speciesId": 53,
+          "level": 48,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 111,
+          "level": 50,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "scaryface",
+            "stomp"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 51,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        }
+      ],
+      "enhanced": [
+        {
+          "speciesId": 53,
+          "level": 49,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 50,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 207,
+          "level": 51,
+          "moves": [
+            "swordsdance",
+            "earthquake",
+            "aerialace",
+            "rockslide"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 52,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        }
+      ],
+      "extreme": [
+        {
+          "speciesId": 53,
+          "level": 50,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 51,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 344,
+          "level": 52,
+          "moves": [
+            "reflect",
+            "lightscreen",
+            "earthquake",
+            "rapidspin"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 53,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        }
+      ],
+      "rematch": [
+        {
+          "speciesId": 53,
+          "level": 68,
+          "moves": [
+            "fakeout",
+            "slash",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "speciesId": 51,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "slash",
+            "sandattack"
+          ]
+        },
+        {
+          "speciesId": 31,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "icebeam",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 34,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "sludgebomb",
+            "thunderbolt",
+            "megahorn"
+          ]
+        },
+        {
+          "speciesId": 112,
+          "level": 68,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "megahorn",
+            "protect"
+          ]
+        },
+        {
+          "speciesId": 105,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "rockslide",
+            "swordsdance",
+            "doubleedge"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "version": 2,
+  "scenes": [
+    {
+      "id": "meadow-day",
+      "name": "晴日草地",
+      "image": "battle-scenes/meadow-day.png",
+      "platform": "battle-scenes/base-grass.png"
+    },
+    {
+      "id": "meadow-evening",
+      "name": "暮色草地",
+      "image": "battle-scenes/meadow-evening.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "meadow-night",
+      "name": "月夜草地",
+      "image": "battle-scenes/meadow-night.png",
+      "platform": "battle-scenes/base-night.png"
+    },
+    {
+      "id": "forest-path",
+      "name": "常青林间",
+      "image": "battle-scenes/forest-path.png",
+      "platform": "battle-scenes/base-forest.png"
+    },
+    {
+      "id": "forest-clearing",
+      "name": "森林深处",
+      "image": "battle-scenes/forest-clearing.png",
+      "platform": "battle-scenes/base-forest.png"
+    },
+    {
+      "id": "forest-night",
+      "name": "月夜森林",
+      "image": "battle-scenes/forest-night.png",
+      "platform": "battle-scenes/base-night.png"
+    },
+    {
+      "id": "mountain-trail",
+      "name": "岩山山道",
+      "image": "battle-scenes/mountain-trail.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "canyon",
+      "name": "七岛峡谷",
+      "image": "battle-scenes/canyon.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "bridge",
+      "name": "华蓝木桥",
+      "image": "battle-scenes/bridge.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "riverside",
+      "name": "河岸浅滩",
+      "image": "battle-scenes/riverside.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "city-plaza",
+      "name": "城镇广场",
+      "image": "battle-scenes/city-plaza.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "lab-courtyard",
+      "name": "研究所庭院",
+      "image": "battle-scenes/lab-courtyard.png",
+      "platform": "battle-scenes/base-grass.png"
+    },
+    {
+      "id": "research-lab",
+      "name": "大木研究所",
+      "image": "battle-scenes/research-lab.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "lunar-cave",
+      "name": "月见山",
+      "image": "battle-scenes/lunar-cave.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "rock-tunnel",
+      "name": "岩山隧道",
+      "image": "battle-scenes/rock-tunnel.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "diglett-tunnel",
+      "name": "地鼠洞穴",
+      "image": "battle-scenes/diglett-tunnel.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "ice-cavern",
+      "name": "双子岛冰洞",
+      "image": "battle-scenes/ice-cavern.png",
+      "platform": "battle-scenes/base-ice.png"
+    },
+    {
+      "id": "victory-cavern",
+      "name": "冠军之路",
+      "image": "battle-scenes/victory-cavern.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "cerulean-cavern",
+      "name": "华蓝洞窟",
+      "image": "battle-scenes/cerulean-cavern.png",
+      "platform": "battle-scenes/base-ice.png"
+    },
+    {
+      "id": "haunted-tower",
+      "name": "宝可梦塔",
+      "image": "battle-scenes/haunted-tower.png",
+      "platform": "battle-scenes/base-night.png"
+    },
+    {
+      "id": "power-plant",
+      "name": "无人发电厂",
+      "image": "battle-scenes/power-plant.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "rocket-hideout",
+      "name": "火箭队基地",
+      "image": "battle-scenes/rocket-hideout.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "silph-office",
+      "name": "西尔佛公司",
+      "image": "battle-scenes/silph-office.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "mansion",
+      "name": "宝可梦大宅",
+      "image": "battle-scenes/mansion.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "ship-deck",
+      "name": "游轮甲板",
+      "image": "battle-scenes/ship-deck.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "rock-gym",
+      "name": "岩系道馆",
+      "image": "battle-scenes/rock-gym.png",
+      "platform": "battle-scenes/base-stone.png"
+    },
+    {
+      "id": "water-gym",
+      "name": "水系道馆",
+      "image": "battle-scenes/water-gym.png",
+      "platform": "battle-scenes/base-water.png"
+    },
+    {
+      "id": "electric-gym",
+      "name": "电系道馆",
+      "image": "battle-scenes/electric-gym.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "grass-gym",
+      "name": "草系道馆",
+      "image": "battle-scenes/grass-gym.png",
+      "platform": "battle-scenes/base-forest.png"
+    },
+    {
+      "id": "poison-gym",
+      "name": "毒系道馆",
+      "image": "battle-scenes/poison-gym.png",
+      "platform": "battle-scenes/base-night.png"
+    },
+    {
+      "id": "psychic-gym",
+      "name": "超能力道馆",
+      "image": "battle-scenes/psychic-gym.png",
+      "platform": "battle-scenes/base-night.png"
+    },
+    {
+      "id": "fire-gym",
+      "name": "火系道馆",
+      "image": "battle-scenes/fire-gym.png",
+      "platform": "battle-scenes/base-fire.png"
+    },
+    {
+      "id": "league-arena",
+      "name": "石英大会",
+      "image": "battle-scenes/league-arena.png",
+      "platform": "battle-scenes/base-indoor.png"
+    },
+    {
+      "id": "beach",
+      "name": "海岛沙滩",
+      "image": "battle-scenes/beach.png",
+      "platform": "battle-scenes/base-sand.png"
+    },
+    {
+      "id": "open-sea",
+      "name": "海上航路",
+      "image": "battle-scenes/open-sea.png",
+      "ground": {
+        "surface": "water"
+      },
+      "platform": "battle-scenes/base-water.png"
+    },
+    {
+      "id": "volcanic-island",
+      "name": "火山山腰",
+      "image": "battle-scenes/volcanic-island.png",
+      "platform": "battle-scenes/base-fire.png"
+    },
+    {
+      "id": "tropical-ruins",
+      "name": "岛屿遗迹",
+      "image": "battle-scenes/tropical-ruins.png",
+      "platform": "battle-scenes/base-forest.png"
+    }
+  ]
+}

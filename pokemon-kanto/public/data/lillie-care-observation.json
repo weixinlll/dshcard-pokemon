@@ -1,0 +1,139 @@
+[
+  {
+    "id": "pallet-lillie-care-notes",
+    "title": "照护观察笔记",
+    "node": "pallet",
+    "requires": {
+      "rivalDefeated": true
+    },
+    "sceneTag": "oak-lab",
+    "speaker": "莉莉艾",
+    "portraitId": "trainer_lillie",
+    "completionTalkLabel": "问莉莉艾接下来怎么照顾它",
+    "followupPrompt": "莉莉艾，笔记已经交给研究员了。接下来我们能为它做些什么？",
+    "conversation": {
+      "focus": "莉莉艾端着太大的食盆，胆小的伙伴一直不肯靠近。桌旁有一只小碟。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "choose-care",
+        "text": "莉莉艾端着太大的食盆，胆小的伙伴一直不肯靠近。桌旁有一只小碟。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "quiet-place",
+            "label": "换成小碟，盛一点食物",
+            "intentPhrases": [
+              "换成小碟，盛一点食物"
+            ],
+            "success": true,
+            "nextStage": "share-notes",
+            "text": "你和莉莉艾把小碟放低后退开，那只伙伴终于吃了第一口。"
+          },
+          {
+            "id": "observe-water",
+            "label": "先示范把食物放好，再退开",
+            "intentPhrases": [
+              "先示范把食物放好，再退开"
+            ],
+            "success": true,
+            "nextStage": "share-notes",
+            "text": "你和莉莉艾把小碟放低后退开，那只伙伴终于吃了第一口。"
+          }
+        ]
+      },
+      {
+        "id": "share-notes",
+        "text": "莉莉艾松了口气，大木正好从门外回来。",
+        "conversation": {
+          "playerPrompt": "莉莉艾，这页还有哪些地方没观察到？交给研究员前，我们把空白说明一下吧。",
+          "focus": "玩家已实际选择一种照护方式。以currentScene和history核对究竟准备了安静处，还是记录了饮水与活动；另一项不能写成也做过。莉莉艾现在考虑怎样把这份记录讲清楚，不再要求玩家重选照护方式。",
+          "beats": [
+            "她可以念出已经写下的一项观察，请玩家核对是否准确。",
+            "玩家若问空白处，她解释哪些还没看到，而不是自行补成病因或痊愈结论。",
+            "分享笔记前先问玩家还有没有要改的表达，之后交还现有分享操作。"
+          ],
+          "questions": [
+            "这句话准确吗，还是你想换一种说法？",
+            "有什么是我们应该说明还不知道的，而不是猜着填上去？"
+          ],
+          "revisit": "只承接实际分享的那份笔记及所选照护方式，不补做另一条路线，也不把分享笔记当作宝可梦已经康复。",
+          "pacing": "一轮只谈记录中的一处具体表达，先接住玩家的问题，再让玩家决定是否分享；不重演接待或照护选择。"
+        },
+        "variants": [
+          {
+            "afterChoice": {
+              "eventId": "pallet-lillie-care-notes",
+              "stageId": "choose-care",
+              "choiceId": "quiet-place"
+            },
+            "text": "再次查看时，安静角落仍留着进出的空隙。莉莉艾准备把休息处的位置告诉研究员。",
+            "stageLines": [
+              {
+                "speaker": "莉莉艾",
+                "portraitId": "trainer_lillie",
+                "emotion": "害羞",
+                "text": "想到要当面讲这份笔记，我还有一点紧张。我们先把已经看清的那一项说清楚。"
+              },
+              {
+                "speaker": "莉莉艾",
+                "portraitId": "trainer_lillie",
+                "emotion": "坚定",
+                "text": "我们留出了可以自己进出的地方。我会把位置写清楚，也请研究员继续观察它愿不愿意使用。"
+              }
+            ],
+            "choices": [
+              {
+                "id": "share-with-researcher",
+                "text": "你和莉莉艾把安静休息处的位置与留出的通道告诉研究员。她在笔记旁写下：让它自己决定何时过去；以后再看看它的选择。"
+              }
+            ]
+          },
+          {
+            "afterChoice": {
+              "eventId": "pallet-lillie-care-notes",
+              "stageId": "choose-care",
+              "choiceId": "observe-water"
+            },
+            "text": "莉莉艾翻开饮水与活动的观察记录，空白处仍然留着。她准备把看到的部分分享给研究员。",
+            "stageLines": [
+              {
+                "speaker": "莉莉艾",
+                "portraitId": "trainer_lillie",
+                "emotion": "害羞",
+                "text": "想到要当面讲这份笔记，我还有一点紧张。我们先把已经看清的那一项说清楚。"
+              },
+              {
+                "speaker": "莉莉艾",
+                "portraitId": "trainer_lillie",
+                "emotion": "坚定",
+                "text": "这里是我们看到的饮水和活动，没看到的地方我留了空。研究员之后可以接着记录。",
+                "outfitKey": "pose-care-notebook"
+              }
+            ],
+            "choices": [
+              {
+                "id": "share-with-researcher",
+                "text": "你和莉莉艾把饮水与活动的观察记录交给研究员，并说明空白处还没有观察到。她留下一页新纸，方便以后继续记录。"
+              }
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "id": "share-with-researcher",
+            "label": "把空了的小碟收起来",
+            "success": true,
+            "text": "你收起小碟，大木夸的是你们刚才耐心换小碟的办法。莉莉艾记住这一次，准备下回自己试。",
+            "items": {
+              "potion": 2
+            }
+          }
+        ],
+        "stageLines": []
+      }
+    ]
+  }
+]

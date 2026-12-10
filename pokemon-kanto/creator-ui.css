@@ -1,0 +1,17 @@
+.kanto-y328-creator form {display:grid;gap:9px}
+.kanto-y328-creator label {font-weight:600}
+.kanto-y328-creator .kanto-y328-creator-details label {margin-block:8px}
+.kanto-y328-creator input,.kanto-y328-creator textarea,.kanto-y328-creator select {font-weight:400}
+.kanto-opening-form fieldset {display:grid;gap:8px;min-width:0;margin:0;border:1px solid #d2d2d5;border-radius:4px;padding:8px 12px 12px}
+.kanto-opening-form legend {font-weight:650;padding-inline:5px}
+.kanto-opening-options,.kanto-opening-actions {display:flex;flex-wrap:wrap;gap:6px}
+.kanto-opening-options button[aria-pressed=true] {background:#202329;color:#fff;box-shadow:inset 0 -3px #a5251d}
+.kanto-opening-search {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kanto-opening-form .kanto-opening-draft {min-height:230px}
+.kanto-opening-actions {justify-content:flex-end}
+.kanto-y328-creator :is(form)>button {justify-self:start}
+@media(min-width:561px) {
+  .kanto-y328-creator :is(form) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kanto-y328-creator :is(form)>* {grid-column:1 / -1}
+  .kanto-y328-creator :is(form)>label:has(:is([name=name],[name=gender],[name=partnerId],[name=nickname])) {grid-column:auto}
+}

@@ -129,6 +129,7 @@ function view(inputWorld, {storyTurn = inputWorld?.地图?.轮次, type} = {}) {
     .filter(species => !type || !modifiers.fieldRadar.typeFilter || species.types.includes(type));
   const terminalUnlocked = modifiers.trainingTerminal.unlocked;
   const recallUnlocked = terminalUnlocked && (modifiers.trainingTerminal.archive || modifiers.trainingTerminal.memoryRecall);
+  const terminalMachines = terminalUnlocked ? machineView(world) : [];
   const terminalMoves = terminalUnlocked ? world.队伍.map(mon => ({
     uid: mon.uid, speciesId: mon.图鉴编号, name: mon.昵称, level: mon.等级,
     canRecall: recallUnlocked, moves: currentLevelMoves(mon),
@@ -143,12 +144,12 @@ function view(inputWorld, {storyTurn = inputWorld?.地图?.轮次, type} = {}) {
   const actions = [];
   if (camp.enabled) actions.push({ id: 'gadget-camp-rest', label: camp.plus ? '营地充分休整' : '营地基础休整', enabled: true, payload: {} });
   if (recallUnlocked) for (const mon of terminalMoves) for (const move of mon.moves) actions.push({ id: 'gadget-recall', label: `回忆${move.name}（${mon.name}）`, enabled: true, payload: { uid: mon.uid, move: move.id } });
-  if (terminalUnlocked) for (const machine of machineView(world)) for (const learner of machine.learners.filter(item => !item.knowsMove)) actions.push({ id: 'gadget-machine', label: `研修${machine.moveName}（${learner.name}）`, enabled: true, payload: { uid: learner.uid, item: machine.id } });
+  for (const machine of terminalMachines) for (const learner of machine.learners.filter(item => !item.knowsMove)) actions.push({ id: 'gadget-machine', label: `研修${machine.moveName}（${learner.name}）`, enabled: true, payload: { uid: learner.uid, item: machine.id } });
   return {
-    unlocked: [...unlocked], gadgets: questGadgets.view(world).gadgets,
+    unlocked: [...unlocked], gadgets: questGadgets.unlockedGadgets(unlocked),
     bondHistory: bondHistoryView(world, modifiers.bondLens),
     leagueHistory: leagueHistoryView(world, modifiers.leagueNotes),
-    terminal: { unlocked: terminalUnlocked, recallUnlocked, freeCompatibleTM: modifiers.trainingTerminal.freeCompatibleTM, levelMoves: terminalMoves, machines: terminalUnlocked ? machineView(world) : [], description: '只列FRLG合法的本等级前升级招式与背包中已持有、兼容的TM；机器无耗许可只对终端研修生效。' },
+    terminal: { unlocked: terminalUnlocked, recallUnlocked, freeCompatibleTM: modifiers.trainingTerminal.freeCompatibleTM, levelMoves: terminalMoves, machines: terminalMachines, description: '只列FRLG合法的本等级前升级招式与背包中已持有、兼容的TM；机器无耗许可只对终端研修生效。' },
     camp, ecology: { ...ecology, description: modifiers.fieldRadar.unlocked ? '只显示当前位置地图资料标记的野生宝可梦与属性；属性筛选需解锁雷达升级。' : '尚未解锁生态雷达。' }, actions,
   };
 }

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "mythical-celebi-path-after-rain",
+    "title": "雨后来走这条路",
+    "speciesId": 251,
+    "level": 30,
+    "contact": {
+      "node": "sevii-three",
+      "npcName": "护林员·澄枝",
+      "npcId": "ranger-chengzhi"
+    },
+    "encounterNode": "berry-forest",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "followupOf": "mythical-celebi-tomorrows-path",
+    "opening": "树边长了新草，小葵正坐在原来修好的小路旁读信。",
+    "reportPrompt": "随时可以再来坐坐。",
+    "stages": [
+      {
+        "id": "short-reunion",
+        "node": "berry-forest",
+        "speaker": "护林员·澄枝",
+        "npcId": "ranger-chengzhi",
+        "emotion": "happy",
+        "text": "雨后的树边长出新草，小葵坐在修好的小路旁读信。时拉比没有留下答案，只把这条路重新交还给后来的人。",
+        "choices": [
+          {
+            "id": "sit",
+            "label": "坐下来听小葵读一段信",
+            "intentPhrases": [
+              "坐下来听小葵读一段信",
+              "坐下来听"
+            ],
+            "text": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。",
+            "reply": "下次路过再见。"
+          },
+          {
+            "id": "help",
+            "label": "帮她扶正旁边的小路牌",
+            "intentPhrases": [
+              "帮她扶正旁边的小路牌",
+              "帮她扶正"
+            ],
+            "text": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。",
+            "reply": "今天这样就很好。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "",
+      "observeText": "",
+      "leaveText": ""
+    },
+    "aftermath": {
+      "caught": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。",
+      "defeated": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。",
+      "fled": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。",
+      "observed": "你们拍下一张新草旁的照片，路牌稳稳朝向回家的路。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true
+  },
+  {
+    "id": "legendary-mewtwo-room-for-silence",
+    "title": "给沉默留一个位置",
+    "speciesId": 150,
+    "level": 70,
+    "contact": {
+      "node": "saffron",
+      "npcName": "娜姿",
+      "npcId": "sabrina"
+    },
+    "encounterNode": "cerulean-cave",
+    "gates": {
+      "badges": 8,
+      "league": 5
+    },
+    "followupOf": "legendary-mewtwo-an-unasked-question",
+    "opening": "洞口的一块小石头静静漂起又落下，娜姿问你这次真正看见了什么。",
+    "reportPrompt": "随时可以再来坐坐。",
+    "stages": [
+      {
+        "id": "short-reunion",
+        "node": "cerulean-cave",
+        "speaker": "娜姿",
+        "npcId": "sabrina",
+        "emotion": "happy",
+        "text": "华蓝洞窟里，一块小石头静静浮起又落下。娜姿没有替超梦解释，只问你这次真正看见了什么。",
+        "choices": [
+          {
+            "id": "sit",
+            "label": "说说自己亲眼见过的那一刻",
+            "intentPhrases": [
+              "说说自己亲眼见过的那一刻",
+              "说说自己"
+            ],
+            "text": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。",
+            "reply": "下次路过再见。"
+          },
+          {
+            "id": "help",
+            "label": "安静看完石头落下再告别",
+            "intentPhrases": [
+              "安静看完石头落下再告别",
+              "安静看完"
+            ],
+            "text": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。",
+            "reply": "今天这样就很好。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "",
+      "observeText": "",
+      "leaveText": ""
+    },
+    "aftermath": {
+      "caught": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。",
+      "defeated": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。",
+      "fled": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。",
+      "observed": "娜姿听完，只把这次实际相遇留在共同记忆里。你们没有替洞中的身影解释心意。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true
+  },
+  {
+    "id": "legendary-lugia-the-light-on-the-pier",
+    "title": "码头灯还亮着",
+    "speciesId": 249,
+    "level": 70,
+    "contact": {
+      "node": "sevii-one",
+      "npcName": "科拿",
+      "npcId": "lorelei"
+    },
+    "encounterNode": "orange-daigan",
+    "gates": {
+      "badges": 8,
+      "fieldClaim": "orange-briefing"
+    },
+    "followupOf": "legendary-lugia-a-safe-return",
+    "allowPriorDefeat": true,
+    "opening": "澜生提着一份饭回到码头，母亲拍掉她肩上的盐，科拿在长凳旁留了个位。",
+    "reportPrompt": "随时可以再来坐坐。",
+    "stages": [
+      {
+        "id": "short-reunion",
+        "node": "orange-daigan",
+        "speaker": "科拿",
+        "npcId": "lorelei",
+        "emotion": "happy",
+        "text": "澜生提着一份饭回到码头，母亲拍掉她肩上的盐，科拿在长凳旁留了个位。海风很大，那盏灯却一直没有熄。",
+        "choices": [
+          {
+            "id": "sit",
+            "label": "帮澜生把饭放到桌上",
+            "intentPhrases": [
+              "帮澜生把饭放到桌上",
+              "帮澜生把"
+            ],
+            "text": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+            "reply": "下次路过再见。"
+          },
+          {
+            "id": "help",
+            "label": "和科拿坐下来吃一口",
+            "intentPhrases": [
+              "和科拿坐下来吃一口",
+              "和科拿坐"
+            ],
+            "text": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+            "reply": "今天这样就很好。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "",
+      "observeText": "",
+      "leaveText": ""
+    },
+    "aftermath": {
+      "caught": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+      "defeated": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+      "fled": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+      "observed": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。",
+      "lost": "热饭分进几只碗里，码头的灯亮了。吃完以后，大家各自收碗，航船仍等着下一段旅途。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true
+  }
+]

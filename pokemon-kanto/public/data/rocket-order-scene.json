@@ -1,0 +1,194 @@
+[
+  {
+    "id": "celadon-rocket-unaddressed-order",
+    "node": "celadon",
+    "title": "没有寄出的那一栏",
+    "speaker": "武藏",
+    "portraitId": "trainer_jessie",
+    "canonicalIds": [
+      "trainer-jessie",
+      "trainer-james"
+    ],
+    "sceneTag": "city",
+    "musicEvent": "rocketAppears",
+    "requires": {
+      "completedEvents": [
+        "celadon-jessie-exit-rehearsal"
+      ]
+    },
+    "memorySources": {
+      "events": [
+        "celadon-jessie-exit-rehearsal"
+      ]
+    },
+    "memoryBoundary": "只引用实际保存的玉虹排演结局；这次没有向组织发报，也不声称组织已经发现或惩罚他们。",
+    "eventEchoes": {
+      "celadon-jessie-exit-rehearsal": {
+        "keep-grand-exit": "上回我说退场是自己要走的。现在这张命令偏要我们把别人的退路画出来。",
+        "change-invitation": "上次我们练过让人自己选要不要跟上。现在这张命令却要我们替别人决定出口。"
+      }
+    },
+    "conversation": {
+      "focus": "武藏和小次郎收到要求记录玉虹临时避难通道的组织命令；两人争执怎样拒绝，又不想把风险推给对方。纸面仍在现场，没有发送。",
+      "beats": [
+        "武藏想立刻撕毁，小次郎担心没有证据时后来的人只会收到同样的命令。",
+        "先让玩家处理纸面和发报装置，不把沉默写成两人已经退出组织。",
+        "下一步让两人决定如何各自承担，不替远方的人宣布已经安全。"
+      ],
+      "questions": [
+        "先断开发报装置，还是留下原纸供核对？",
+        "两人该怎样留下一份不暴露路线的记录？"
+      ],
+      "revisit": "只回顾实际选择和纸面的去向；不编造发送、惩罚或组织解散。"
+    },
+    "stages": [
+      {
+        "id": "break-the-transmission",
+        "text": "玉虹侧街的旧排演箱里夹着一张组织命令：要求武藏与小次郎绘出临时避难通道。发报器上的灯还亮着，但纸尚未送入。武藏攥紧纸边，小次郎却按住了她的手：如果只撕掉这一张，下一个收到命令的人会知道自己在做什么吗？",
+        "conversation": {
+          "focus": "发报器的灯仍亮着，命令纸没有送入，也没有写下避难路线。武藏想立刻拒绝，却不愿把解释留给小次郎一个人。小次郎想留下能核对命令来源的纸，担心这会被误解为替组织保管路线。",
+          "beats": [
+            "武藏可以先问玩家，留下命令是不是也等于答应照办。小次郎听完再区分纸面证据和实际发送。",
+            "若玩家提起上次排演，只引用 memory 中保存的那个结局。小次郎可以问：我们当时练习的是怎样退场，还是怎样让别人自己决定？",
+            "灯还亮着。玩家能先谈纸面保密或装置断电，只有做了对应选择才把装置写成已停。"
+          ],
+          "questions": [
+            "留着命令，怎样让拿到它的人知道我们没有照做？",
+            "你要先切断传送，还是先盖住纸面以免旁人看见？"
+          ],
+          "revisit": "只承接实际断电次序和已保存的排演回忆。没有发报记录，不能写成有人收到消息。",
+          "pacing": "先接玩家说的话，用两到四句讨论一个风险。双方可不同意，保留原有选择。"
+        },
+        "performance": {
+          "emotion": "坚定",
+          "poseIntent": "武藏握住纸边，小次郎看向仍亮着的发报器，留出回应间隙",
+          "camera": "中景保持两人和旧排演箱同框，发报器灯短暂入画",
+          "music": "anime-rocket-plan"
+        },
+        "stageLines": [
+          {
+            "speaker": "武藏",
+            "portraitId": "trainer_jessie",
+            "emotion": "坚定",
+            "text": "我才不要替他们画出口！可是，要是只剩小次郎一个人解释，我又算什么搭档？",
+            "reactions": [
+              {
+                "portraitId": "trainer_james",
+                "emotion": "紧张"
+              }
+            ]
+          },
+          {
+            "speaker": "小次郎",
+            "portraitId": "trainer_james",
+            "emotion": "认真",
+            "text": "我想留下命令本身，不留路线。可发报器还通着，我们先处理哪一边？",
+            "reactions": [
+              {
+                "portraitId": "trainer_jessie",
+                "emotion": "沉思"
+              }
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "id": "disconnect-first",
+            "label": "先断开发报器，再收起命令",
+            "intentPhrases": [
+              "先断开发报器",
+              "先拔掉发报器"
+            ],
+            "success": true,
+            "nextStage": "choose-custody",
+            "text": "你拔下发报器的电源，灯灭了。小次郎将没有路线的命令原纸放平；武藏松开手，却仍把纸压在两人之间。"
+          },
+          {
+            "id": "cover-and-disconnect",
+            "label": "先遮住纸面，再断开发报器",
+            "intentPhrases": [
+              "先遮住纸面",
+              "把命令盖住再断电"
+            ],
+            "success": true,
+            "nextStage": "choose-custody",
+            "text": "你把空白纸盖在命令上，小次郎拔下电源。武藏确认没有任何路线写进上面，才把手从盖纸上移开。"
+          }
+        ]
+      },
+      {
+        "id": "choose-custody",
+        "text": "电源已断，纸上只有命令，没有避难路线。武藏拿起笔又停住：把两人的名字都写上，才像一起担事；小次郎却说，也可以只记录命令来源，让他们各自保留什么时候署名的选择。你建议怎样处理这份纸面记录？",
+        "performance": {
+          "emotion": "关心",
+          "poseIntent": "小次郎让笔停在两人之间，武藏抬眼听完再答",
+          "camera": "笔和未签署的纸在前景，两人轮流说话，听者留在画面内",
+          "music": "anime-rocket-plan"
+        },
+        "stageLines": [
+          {
+            "speaker": "小次郎",
+            "portraitId": "trainer_james",
+            "emotion": "关心",
+            "text": "我愿意写自己的名字，但不能替你签。你也不用为了让我不害怕，替我决定。",
+            "reactions": [
+              {
+                "portraitId": "trainer_jessie",
+                "emotion": "惊讶"
+              }
+            ]
+          },
+          {
+            "speaker": "武藏",
+            "portraitId": "trainer_jessie",
+            "emotion": "认真",
+            "text": "哼，我是想跟你站在一边，又不是抢你的笔。到底把哪一页留下来？",
+            "reactions": [
+              {
+                "portraitId": "trainer_james",
+                "emotion": "释然"
+              }
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "id": "separate-signatures",
+            "label": "各自签名，保留未发送的命令原纸",
+            "intentPhrases": [
+              "各自签名",
+              "两个人各自签名"
+            ],
+            "success": true,
+            "text": "武藏先写下自己的名字，把笔推给小次郎；小次郎也写下自己的名字。原纸与签名留在排演箱内，路线栏仍空着。两人说好以后可以拿它说明自己的决定，但没有替任何人发出报告。"
+          },
+          {
+            "id": "source-without-names",
+            "label": "只记命令来源，两人各自保留署名决定",
+            "intentPhrases": [
+              "只记命令来源",
+              "先不替两人署名"
+            ],
+            "success": true,
+            "text": "你们在副页记下命令来源与未发送的状态，不抄写路线，也不替两人签名。武藏把笔递给小次郎：下次你想签，就自己拿。小次郎把笔放在两人都够得到的箱沿。原纸仍在箱里，是否公开还没有决定。"
+          }
+        ],
+        "conversation": {
+          "focus": "发报器已经断电，原纸留在排演箱旁，路线栏为空。武藏愿意一起担事，小次郎在意两个人都能自行署名。此刻没有签字或公开记录。",
+          "beats": [
+            "若玩家追问刚才的处理，按 history 说是先断电还是先遮纸。不要让灯重新亮起。",
+            "小次郎可以把笔放到两人都够得到的位置，问武藏她想留下的是证明还是两个人的名字。",
+            "武藏可以说她愿意自己签，也可以听玩家解释只记来源如何保护两个人之后的决定。"
+          ],
+          "questions": [
+            "两人分别署名，还是先只记命令来源？",
+            "如果将来有人问起，要让原纸说明什么，又有哪些东西仍该留空？"
+          ],
+          "revisit": "按实际选择说清两人是否已署名，原纸仍在箱内。只有来源副页的分支保留今后自行署名的决定。",
+          "pacing": "一轮只回应玩家关心的一项纸面决定。选择前两个人都没落笔。"
+        }
+      }
+    ],
+    "mergedInto": "celadon-rocket-trio-ledger"
+  }
+]

@@ -1,0 +1,6818 @@
+{
+  "sourceRevision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "format": "frlg-source-sfx-adaptation-v1",
+  "sampleRate": 32768,
+  "sourceHz": 59.72750056960583,
+  "moves": {
+    "pound": [
+      "SE_M_DOUBLE_SLAP"
+    ],
+    "karatechop": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DOUBLE_TEAM"
+    ],
+    "doubleslap": [
+      "SE_M_DOUBLE_SLAP"
+    ],
+    "cometpunch": [
+      "SE_M_COMET_PUNCH"
+    ],
+    "megapunch": [
+      "SE_M_MEGA_KICK",
+      "SE_M_VITAL_THROW2"
+    ],
+    "payday": [
+      "SE_M_PAY_DAY",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "firepunch": [
+      "SE_M_FIRE_PUNCH",
+      "SE_M_FLAME_WHEEL"
+    ],
+    "icepunch": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_ICY_WIND",
+      "SE_M_STRING_SHOT"
+    ],
+    "thunderpunch": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_TRI_ATTACK2"
+    ],
+    "scratch": [
+      "SE_M_SCRATCH"
+    ],
+    "visegrip": [
+      "SE_M_VICEGRIP"
+    ],
+    "guillotine": [
+      "SE_M_RAZOR_WIND",
+      "SE_M_VICEGRIP"
+    ],
+    "razorwind": [
+      "SE_M_GUST",
+      "SE_M_GUST2",
+      "SE_M_RAZOR_WIND",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "swordsdance": [
+      "SE_M_SWORDS_DANCE"
+    ],
+    "cut": [
+      "SE_M_CUT"
+    ],
+    "gust": [
+      "SE_M_GUST",
+      "SE_M_GUST2"
+    ],
+    "wingattack": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_WING_ATTACK"
+    ],
+    "whirlwind": [
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_STRING_SHOT"
+    ],
+    "fly": [
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_FLY",
+      "SE_M_RAZOR_WIND"
+    ],
+    "bind": [
+      "SE_M_BIND"
+    ],
+    "slam": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_MEGA_KICK2"
+    ],
+    "vinewhip": [
+      "SE_M_JUMP_KICK",
+      "SE_M_SCRATCH"
+    ],
+    "stomp": [
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_MEGA_KICK2"
+    ],
+    "doublekick": [
+      "SE_M_VITAL_THROW2"
+    ],
+    "megakick": [
+      "SE_M_MEGA_KICK",
+      "SE_M_MEGA_KICK2"
+    ],
+    "jumpkick": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_JUMP_KICK"
+    ],
+    "rollingkick": [
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_VITAL_THROW2"
+    ],
+    "sandattack": [
+      "SE_M_SAND_ATTACK"
+    ],
+    "headbutt": [
+      "SE_M_HEADBUTT",
+      "SE_M_VITAL_THROW2"
+    ],
+    "hornattack": [
+      "SE_M_HEADBUTT",
+      "SE_M_HORN_ATTACK"
+    ],
+    "furyattack": [
+      "SE_M_HORN_ATTACK"
+    ],
+    "horndrill": [
+      "SE_BANG",
+      "SE_M_HEADBUTT",
+      "SE_M_HORN_ATTACK"
+    ],
+    "tackle": [
+      "SE_M_COMET_PUNCH"
+    ],
+    "bodyslam": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_TAKE_DOWN"
+    ],
+    "wrap": [
+      "SE_M_BIND"
+    ],
+    "takedown": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_TAKE_DOWN"
+    ],
+    "thrash": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_MEGA_KICK2",
+      "SE_M_VITAL_THROW2"
+    ],
+    "doubleedge": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SWAGGER",
+      "SE_M_SWIFT"
+    ],
+    "tailwhip": [
+      "SE_M_TAIL_WHIP"
+    ],
+    "poisonsting": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_RAZOR_WIND2",
+      "SE_M_TOXIC"
+    ],
+    "twineedle": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "pinmissile": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_JUMP_KICK"
+    ],
+    "leer": [
+      "SE_M_LEER"
+    ],
+    "bite": [
+      "SE_M_BITE"
+    ],
+    "sing": [
+      "SE_M_SING"
+    ],
+    "supersonic": [
+      "SE_M_SUPERSONIC"
+    ],
+    "sonicboom": [
+      "SE_M_RAZOR_WIND2"
+    ],
+    "disable": [
+      "SE_M_BIND",
+      "SE_M_DETECT"
+    ],
+    "acid": [
+      "SE_M_BUBBLE",
+      "SE_M_BUBBLE3"
+    ],
+    "ember": [
+      "SE_M_EMBER",
+      "SE_M_FLAME_WHEEL"
+    ],
+    "flamethrower": [
+      "SE_M_FLAMETHROWER"
+    ],
+    "mist": [
+      "SE_M_MIST"
+    ],
+    "watergun": [
+      "SE_M_BUBBLE",
+      "SE_M_CRABHAMMER"
+    ],
+    "hydropump": [
+      "SE_M_HYDRO_PUMP"
+    ],
+    "surf": [
+      "SE_M_SURF"
+    ],
+    "icebeam": [
+      "SE_M_BUBBLE_BEAM2",
+      "SE_M_ICY_WIND"
+    ],
+    "blizzard": [
+      "SE_M_BLIZZARD",
+      "SE_M_BLIZZARD2",
+      "SE_M_ICY_WIND"
+    ],
+    "psybeam": [
+      "SE_M_PSYBEAM",
+      "SE_M_PSYBEAM2"
+    ],
+    "bubblebeam": [
+      "SE_M_BUBBLE",
+      "SE_M_BUBBLE3"
+    ],
+    "aurorabeam": [
+      "SE_M_BUBBLE_BEAM",
+      "SE_M_BUBBLE_BEAM2"
+    ],
+    "hyperbeam": [
+      "SE_M_HYPER_BEAM",
+      "SE_M_HYPER_BEAM2"
+    ],
+    "peck": [
+      "SE_M_HORN_ATTACK"
+    ],
+    "drillpeck": [
+      "SE_M_HEADBUTT",
+      "SE_M_HORN_ATTACK"
+    ],
+    "submission": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DOUBLE_TEAM"
+    ],
+    "lowkick": [
+      "SE_M_VITAL_THROW2"
+    ],
+    "counter": [
+      "SE_M_VITAL_THROW",
+      "SE_M_VITAL_THROW2"
+    ],
+    "seismictoss": [
+      "SE_M_ROCK_THROW",
+      "SE_M_SKY_UPPERCUT",
+      "SE_M_STRENGTH"
+    ],
+    "strength": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_TAKE_DOWN"
+    ],
+    "absorb": [
+      "SE_M_ABSORB",
+      "SE_M_ABSORB_2",
+      "SE_M_CRABHAMMER"
+    ],
+    "megadrain": [
+      "SE_M_ABSORB",
+      "SE_M_ABSORB_2",
+      "SE_M_BUBBLE3"
+    ],
+    "leechseed": [
+      "SE_M_POISON_POWDER",
+      "SE_M_TAIL_WHIP"
+    ],
+    "growth": [
+      "SE_M_TAKE_DOWN"
+    ],
+    "razorleaf": [
+      "SE_M_POISON_POWDER",
+      "SE_M_RAZOR_WIND",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "solarbeam": [
+      "SE_M_MEGA_KICK",
+      "SE_M_SOLAR_BEAM"
+    ],
+    "poisonpowder": [
+      "SE_M_POISON_POWDER"
+    ],
+    "stunspore": [
+      "SE_M_POISON_POWDER"
+    ],
+    "sleeppowder": [
+      "SE_M_POISON_POWDER"
+    ],
+    "petaldance": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_PETAL_DANCE"
+    ],
+    "stringshot": [
+      "SE_M_STRING_SHOT",
+      "SE_M_STRING_SHOT2"
+    ],
+    "dragonrage": [
+      "SE_M_DRAGON_RAGE",
+      "SE_M_FLAME_WHEEL2"
+    ],
+    "firespin": [
+      "SE_M_SACRED_FIRE2"
+    ],
+    "thundershock": [
+      "SE_M_THUNDERBOLT",
+      "SE_M_THUNDERBOLT2"
+    ],
+    "thunderbolt": [
+      "SE_M_HYPER_BEAM",
+      "SE_M_THUNDERBOLT",
+      "SE_M_THUNDERBOLT2"
+    ],
+    "thunderwave": [
+      "SE_M_THUNDERBOLT2",
+      "SE_M_THUNDER_WAVE"
+    ],
+    "thunder": [
+      "SE_M_THUNDER_WAVE",
+      "SE_M_TRI_ATTACK2"
+    ],
+    "rockthrow": [
+      "SE_M_ROCK_THROW"
+    ],
+    "earthquake": [
+      "SE_M_EARTHQUAKE"
+    ],
+    "fissure": [
+      "SE_M_DIG",
+      "SE_M_EARTHQUAKE"
+    ],
+    "dig": [
+      "SE_M_DIG",
+      "SE_M_MEGA_KICK2"
+    ],
+    "toxic": [
+      "SE_M_TOXIC"
+    ],
+    "confusion": [
+      "SE_M_SUPERSONIC"
+    ],
+    "psychic": [
+      "SE_M_SUPERSONIC"
+    ],
+    "hypnosis": [
+      "SE_M_SUPERSONIC"
+    ],
+    "meditate": [
+      "SE_M_HEADBUTT",
+      "SE_M_TAKE_DOWN"
+    ],
+    "agility": [
+      "SE_M_DOUBLE_TEAM"
+    ],
+    "quickattack": [
+      "SE_M_JUMP_KICK",
+      "SE_M_VITAL_THROW2"
+    ],
+    "rage": [
+      "SE_M_SWAGGER2",
+      "SE_M_VITAL_THROW2"
+    ],
+    "teleport": [
+      "SE_M_TELEPORT"
+    ],
+    "nightshade": [
+      "SE_M_LEER",
+      "SE_M_PSYBEAM"
+    ],
+    "mimic": [
+      "SE_M_MINIMIZE",
+      "SE_M_TAKE_DOWN"
+    ],
+    "screech": [
+      "SE_M_SCREECH"
+    ],
+    "doubleteam": [
+      "SE_M_DOUBLE_TEAM"
+    ],
+    "recover": [
+      "SE_M_ABSORB_2",
+      "SE_M_MEGA_KICK"
+    ],
+    "harden": [
+      "SE_M_HARDEN"
+    ],
+    "minimize": [
+      "SE_M_MINIMIZE"
+    ],
+    "smokescreen": [
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_SAND_ATTACK"
+    ],
+    "confuseray": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_STRING_SHOT2"
+    ],
+    "withdraw": [
+      "SE_M_HEADBUTT"
+    ],
+    "defensecurl": [
+      "SE_M_TRI_ATTACK"
+    ],
+    "barrier": [
+      "SE_M_BARRIER"
+    ],
+    "lightscreen": [
+      "SE_M_REFLECT"
+    ],
+    "haze": [
+      "SE_M_HAZE"
+    ],
+    "reflect": [
+      "SE_M_REFLECT"
+    ],
+    "focusenergy": [
+      "SE_M_DRAGON_RAGE"
+    ],
+    "bide": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_TAKE_DOWN"
+    ],
+    "metronome": [
+      "SE_M_METRONOME",
+      "SE_M_TAIL_WHIP"
+    ],
+    "mirrormove": [
+      "SE_M_DOUBLE_SLAP"
+    ],
+    "selfdestruct": [
+      "SE_M_SELF_DESTRUCT"
+    ],
+    "eggbomb": [
+      "SE_M_SELF_DESTRUCT",
+      "SE_M_TAIL_WHIP"
+    ],
+    "lick": [
+      "SE_M_LICK"
+    ],
+    "smog": [
+      "SE_M_MIST",
+      "SE_M_TOXIC"
+    ],
+    "sludge": [
+      "SE_M_BUBBLE3",
+      "SE_M_TOXIC"
+    ],
+    "boneclub": [
+      "SE_M_BONEMERANG",
+      "SE_M_VITAL_THROW2"
+    ],
+    "fireblast": [
+      "SE_M_FLAME_WHEEL",
+      "SE_M_FLAME_WHEEL2"
+    ],
+    "waterfall": [
+      "SE_M_CRABHAMMER",
+      "SE_M_WATERFALL"
+    ],
+    "clamp": [
+      "SE_M_VICEGRIP"
+    ],
+    "swift": [
+      "SE_M_SWIFT"
+    ],
+    "skullbash": [
+      "SE_BANG",
+      "SE_M_MEGA_KICK2",
+      "SE_M_TAKE_DOWN"
+    ],
+    "spikecannon": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "constrict": [
+      "SE_M_BIND",
+      "SE_M_SCRATCH"
+    ],
+    "amnesia": [
+      "SE_M_METRONOME"
+    ],
+    "kinesis": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_DIZZY_PUNCH",
+      "SE_M_PSYBEAM",
+      "SE_M_SWAGGER2"
+    ],
+    "softboiled": [
+      "SE_M_ABSORB_2",
+      "SE_M_HORN_ATTACK",
+      "SE_M_TAIL_WHIP"
+    ],
+    "highjumpkick": [
+      "SE_M_JUMP_KICK",
+      "SE_M_VITAL_THROW2"
+    ],
+    "glare": [
+      "SE_M_LEER",
+      "SE_M_PSYBEAM2"
+    ],
+    "dreameater": [
+      "SE_M_ABSORB_2",
+      "SE_M_MINIMIZE",
+      "SE_M_PSYBEAM",
+      "SE_M_SWAGGER"
+    ],
+    "poisongas": [
+      "SE_M_MIST"
+    ],
+    "barrage": [
+      "SE_M_STRENGTH",
+      "SE_M_SWAGGER"
+    ],
+    "leechlife": [
+      "SE_M_ABSORB",
+      "SE_M_ABSORB_2",
+      "SE_M_CRABHAMMER"
+    ],
+    "lovelykiss": [
+      "SE_M_ATTRACT",
+      "SE_M_PSYBEAM2"
+    ],
+    "skyattack": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SKY_UPPERCUT",
+      "SE_M_STAT_INCREASE"
+    ],
+    "transform": [
+      "SE_M_MINIMIZE",
+      "SE_M_TELEPORT"
+    ],
+    "bubble": [
+      "SE_M_BUBBLE",
+      "SE_M_BUBBLE2",
+      "SE_M_BUBBLE3"
+    ],
+    "dizzypunch": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_VITAL_THROW2"
+    ],
+    "spore": [
+      "SE_M_POISON_POWDER"
+    ],
+    "flash": [
+      "SE_M_LEER"
+    ],
+    "psywave": [
+      "SE_M_PSYBEAM",
+      "SE_M_TELEPORT"
+    ],
+    "splash": [
+      "SE_M_TAIL_WHIP"
+    ],
+    "acidarmor": [
+      "SE_M_ACID_ARMOR"
+    ],
+    "crabhammer": [
+      "SE_M_CRABHAMMER",
+      "SE_M_VITAL_THROW2"
+    ],
+    "explosion": [
+      "SE_M_EXPLOSION"
+    ],
+    "furyswipes": [
+      "SE_M_SCRATCH"
+    ],
+    "bonemerang": [
+      "SE_M_BONEMERANG",
+      "SE_M_HORN_ATTACK",
+      "SE_M_VITAL_THROW"
+    ],
+    "rest": [
+      "SE_M_SNORE"
+    ],
+    "rockslide": [
+      "SE_M_ROCK_THROW"
+    ],
+    "hyperfang": [
+      "SE_M_BITE",
+      "SE_M_LEER"
+    ],
+    "sharpen": [
+      "SE_M_SWAGGER2"
+    ],
+    "conversion": [
+      "SE_M_BARRIER",
+      "SE_M_SWIFT"
+    ],
+    "triattack": [
+      "SE_M_FLAME_WHEEL2",
+      "SE_M_ICY_WIND",
+      "SE_M_TRI_ATTACK",
+      "SE_M_TRI_ATTACK2"
+    ],
+    "superfang": [
+      "SE_M_BITE",
+      "SE_M_DRAGON_RAGE"
+    ],
+    "slash": [
+      "SE_M_RAZOR_WIND"
+    ],
+    "substitute": [
+      "SE_M_ATTRACT",
+      "SE_M_BUBBLE2"
+    ],
+    "struggle": [
+      "SE_M_HEADBUTT",
+      "SE_M_MEGA_KICK2"
+    ],
+    "sketch": [
+      "SE_M_SKETCH",
+      "SE_M_TAIL_WHIP"
+    ],
+    "triplekick": [
+      "SE_M_VITAL_THROW2"
+    ],
+    "thief": [
+      "SE_M_VITAL_THROW"
+    ],
+    "spiderweb": [
+      "SE_M_STRING_SHOT",
+      "SE_M_STRING_SHOT2"
+    ],
+    "mindreader": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_LEER"
+    ],
+    "nightmare": [
+      "SE_M_NIGHTMARE"
+    ],
+    "flamewheel": [
+      "SE_M_FLAME_WHEEL",
+      "SE_M_FLAME_WHEEL2"
+    ],
+    "snore": [
+      "SE_M_SNORE"
+    ],
+    "curse": [
+      "SE_M_BIND",
+      "SE_M_DRAGON_RAGE",
+      "SE_M_NIGHTMARE"
+    ],
+    "flail": [
+      "SE_M_HEADBUTT",
+      "SE_M_MEGA_KICK2"
+    ],
+    "conversion2": [
+      "SE_M_BARRIER",
+      "SE_M_SWIFT"
+    ],
+    "aeroblast": [
+      "SE_M_JUMP_KICK",
+      "SE_M_RAZOR_WIND"
+    ],
+    "cottonspore": [
+      "SE_M_POISON_POWDER"
+    ],
+    "reversal": [
+      "SE_M_DETECT",
+      "SE_M_REVERSAL",
+      "SE_M_VITAL_THROW2"
+    ],
+    "spite": [
+      "SE_M_PSYBEAM"
+    ],
+    "powdersnow": [
+      "SE_M_GUST",
+      "SE_M_GUST2",
+      "SE_M_ICY_WIND"
+    ],
+    "protect": [
+      "SE_M_REFLECT"
+    ],
+    "machpunch": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_JUMP_KICK"
+    ],
+    "scaryface": [
+      "SE_M_LEER",
+      "SE_M_PSYBEAM",
+      "SE_M_STRING_SHOT2"
+    ],
+    "feintattack": [
+      "SE_M_FAINT_ATTACK",
+      "SE_M_VITAL_THROW2"
+    ],
+    "sweetkiss": [
+      "SE_M_ATTRACT",
+      "SE_M_HEAL_BELL"
+    ],
+    "bellydrum": [
+      "SE_M_BELLY_DRUM"
+    ],
+    "sludgebomb": [
+      "SE_M_BUBBLE3",
+      "SE_M_DIG",
+      "SE_M_TOXIC"
+    ],
+    "mudslap": [
+      "SE_M_SAND_ATTACK"
+    ],
+    "octazooka": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SELF_DESTRUCT"
+    ],
+    "spikes": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_JUMP_KICK"
+    ],
+    "zapcannon": [
+      "SE_M_THUNDERBOLT2",
+      "SE_M_THUNDER_WAVE"
+    ],
+    "foresight": [
+      "SE_M_DETECT",
+      "SE_M_SKETCH"
+    ],
+    "destinybond": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_NIGHTMARE",
+      "SE_M_PSYBEAM"
+    ],
+    "perishsong": [
+      "SE_M_PERISH_SONG"
+    ],
+    "icywind": [
+      "SE_M_GUST",
+      "SE_M_GUST2",
+      "SE_M_ICY_WIND"
+    ],
+    "detect": [
+      "SE_M_DETECT"
+    ],
+    "bonerush": [
+      "SE_M_BONEMERANG",
+      "SE_M_HORN_ATTACK"
+    ],
+    "lockon": [
+      "SE_M_LEER",
+      "SE_M_LOCK_ON"
+    ],
+    "outrage": [
+      "SE_M_DRAGON_RAGE"
+    ],
+    "sandstorm": [
+      "SE_M_SANDSTORM"
+    ],
+    "gigadrain": [
+      "SE_M_ABSORB",
+      "SE_M_ABSORB_2",
+      "SE_M_GIGA_DRAIN"
+    ],
+    "endure": [
+      "SE_M_DRAGON_RAGE"
+    ],
+    "charm": [
+      "SE_M_CHARM"
+    ],
+    "rollout": [
+      "SE_M_DIG",
+      "SE_M_HEADBUTT",
+      "SE_M_MEGA_KICK2"
+    ],
+    "falseswipe": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_VITAL_THROW"
+    ],
+    "swagger": [
+      "SE_M_SWAGGER",
+      "SE_M_SWAGGER2"
+    ],
+    "milkdrink": [
+      "SE_M_ABSORB_2",
+      "SE_M_CRABHAMMER",
+      "SE_M_MILK_DRINK"
+    ],
+    "spark": [
+      "SE_M_HYPER_BEAM",
+      "SE_M_THUNDERBOLT2"
+    ],
+    "furycutter": [
+      "SE_M_RAZOR_WIND"
+    ],
+    "steelwing": [
+      "SE_M_HARDEN",
+      "SE_M_RAZOR_WIND",
+      "SE_M_WING_ATTACK"
+    ],
+    "meanlook": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_LEER",
+      "SE_M_PSYBEAM"
+    ],
+    "attract": [
+      "SE_M_ATTRACT",
+      "SE_M_ATTRACT2",
+      "SE_M_CHARM"
+    ],
+    "sleeptalk": [
+      "SE_M_SNORE"
+    ],
+    "healbell": [
+      "SE_M_HEAL_BELL",
+      "SE_M_MORNING_SUN",
+      "SE_SHINY"
+    ],
+    "return": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_MEGA_KICK2",
+      "SE_M_TAIL_WHIP",
+      "SE_M_VITAL_THROW2"
+    ],
+    "present": [
+      "SE_M_ABSORB_2",
+      "SE_M_BUBBLE2",
+      "SE_M_MORNING_SUN",
+      "SE_M_SELF_DESTRUCT",
+      "SE_M_TAIL_WHIP"
+    ],
+    "frustration": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DRAGON_RAGE",
+      "SE_M_SWAGGER2"
+    ],
+    "safeguard": [
+      "SE_M_MILK_DRINK",
+      "SE_SHINY"
+    ],
+    "painsplit": [
+      "SE_M_SWAGGER2"
+    ],
+    "sacredfire": [
+      "SE_M_FLAME_WHEEL2",
+      "SE_M_SACRED_FIRE",
+      "SE_M_SACRED_FIRE2"
+    ],
+    "magnitude": [
+      "SE_M_STRENGTH"
+    ],
+    "dynamicpunch": [
+      "SE_M_SELF_DESTRUCT",
+      "SE_M_VITAL_THROW2"
+    ],
+    "megahorn": [
+      "SE_M_DRAGON_RAGE",
+      "SE_M_VICEGRIP"
+    ],
+    "dragonbreath": [
+      "SE_M_FLAME_WHEEL"
+    ],
+    "batonpass": [
+      "SE_M_BATON_PASS"
+    ],
+    "encore": [
+      "SE_M_ENCORE",
+      "SE_M_ENCORE2"
+    ],
+    "pursuit": [
+      "SE_M_COMET_PUNCH"
+    ],
+    "rapidspin": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "sweetscent": [
+      "SE_M_SWEET_SCENT"
+    ],
+    "irontail": [
+      "SE_M_HARDEN",
+      "SE_M_VITAL_THROW2"
+    ],
+    "metalclaw": [
+      "SE_M_HARDEN",
+      "SE_M_RAZOR_WIND"
+    ],
+    "vitalthrow": [
+      "SE_M_VITAL_THROW",
+      "SE_M_VITAL_THROW2"
+    ],
+    "morningsun": [
+      "SE_M_ABSORB_2",
+      "SE_M_MORNING_SUN"
+    ],
+    "synthesis": [
+      "SE_M_ABSORB_2",
+      "SE_M_MEGA_KICK"
+    ],
+    "moonlight": [
+      "SE_M_ABSORB_2",
+      "SE_M_MOONLIGHT"
+    ],
+    "hiddenpower": [
+      "SE_M_REFLECT",
+      "SE_M_REVERSAL",
+      "SE_M_TAKE_DOWN"
+    ],
+    "crosschop": [
+      "SE_M_MEGA_KICK",
+      "SE_M_RAZOR_WIND"
+    ],
+    "twister": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_TWISTER"
+    ],
+    "raindance": [
+      "SE_M_RAIN_DANCE"
+    ],
+    "sunnyday": [
+      "SE_M_PETAL_DANCE"
+    ],
+    "crunch": [
+      "SE_M_BITE"
+    ],
+    "mirrorcoat": [
+      "SE_M_REFLECT"
+    ],
+    "psychup": [
+      "SE_M_PSYBEAM",
+      "SE_M_PSYBEAM2"
+    ],
+    "extremespeed": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_RAZOR_WIND2",
+      "SE_M_VITAL_THROW2"
+    ],
+    "ancientpower": [
+      "SE_M_DRAGON_RAGE",
+      "SE_M_SELF_DESTRUCT"
+    ],
+    "shadowball": [
+      "SE_M_MIST",
+      "SE_M_SAND_ATTACK"
+    ],
+    "futuresight": [
+      "SE_M_PSYBEAM",
+      "SE_M_SUPERSONIC"
+    ],
+    "rocksmash": [
+      "SE_M_ROCK_THROW",
+      "SE_M_VITAL_THROW2"
+    ],
+    "whirlpool": [
+      "SE_M_WHIRLPOOL"
+    ],
+    "beatup": [
+      "SE_M_VITAL_THROW2"
+    ],
+    "fakeout": [
+      "SE_M_FLATTER",
+      "SE_M_SKETCH"
+    ],
+    "uproar": [
+      "SE_M_UPROAR"
+    ],
+    "stockpile": [
+      "SE_M_MEGA_KICK"
+    ],
+    "spitup": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_SPIT_UP",
+      "SE_M_TAKE_DOWN"
+    ],
+    "swallow": [
+      "SE_M_ABSORB_2",
+      "SE_M_SPIT_UP",
+      "SE_M_TAKE_DOWN"
+    ],
+    "heatwave": [
+      "SE_M_HEAT_WAVE"
+    ],
+    "hail": [
+      "SE_M_HAIL"
+    ],
+    "torment": [
+      "SE_M_METRONOME",
+      "SE_M_SWAGGER2"
+    ],
+    "flatter": [
+      "SE_M_ENCORE2",
+      "SE_M_FLATTER"
+    ],
+    "willowisp": [
+      "SE_M_EMBER",
+      "SE_M_FLAME_WHEEL",
+      "SE_M_FLAME_WHEEL2"
+    ],
+    "memento": [
+      "SE_M_PSYBEAM",
+      "SE_M_PSYBEAM2"
+    ],
+    "facade": [
+      "SE_M_SWAGGER"
+    ],
+    "focuspunch": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SWAGGER",
+      "SE_M_VITAL_THROW2"
+    ],
+    "smellingsalts": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_SWAGGER2"
+    ],
+    "followme": [
+      "SE_M_ATTRACT",
+      "SE_M_TAIL_WHIP"
+    ],
+    "naturepower": [
+      "SE_M_DRAGON_RAGE",
+      "SE_M_SELF_DESTRUCT"
+    ],
+    "charge": [
+      "SE_M_CHARGE",
+      "SE_M_THUNDERBOLT2"
+    ],
+    "taunt": [
+      "SE_M_METRONOME",
+      "SE_M_SWAGGER2",
+      "SE_M_TAIL_WHIP"
+    ],
+    "helpinghand": [
+      "SE_M_ENCORE"
+    ],
+    "trick": [
+      "SE_M_ATTRACT",
+      "SE_M_DOUBLE_TEAM",
+      "SE_M_SKETCH"
+    ],
+    "roleplay": [
+      "SE_M_DETECT",
+      "SE_M_TRI_ATTACK"
+    ],
+    "wish": [
+      "SE_M_HEAL_BELL",
+      "SE_M_REFLECT"
+    ],
+    "assist": [
+      "SE_M_SCRATCH"
+    ],
+    "ingrain": [
+      "SE_M_BUBBLE3",
+      "SE_M_SCRATCH"
+    ],
+    "superpower": [
+      "SE_M_EARTHQUAKE",
+      "SE_M_MEGA_KICK",
+      "SE_M_MEGA_KICK2",
+      "SE_M_SWAGGER"
+    ],
+    "magiccoat": [
+      "SE_M_BARRIER"
+    ],
+    "recycle": [
+      "SE_M_TAKE_DOWN"
+    ],
+    "revenge": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SWAGGER",
+      "SE_M_TAKE_DOWN",
+      "SE_M_VITAL_THROW2"
+    ],
+    "brickbreak": [
+      "SE_M_BRICK_BREAK",
+      "SE_M_VITAL_THROW",
+      "SE_M_VITAL_THROW2"
+    ],
+    "yawn": [
+      "SE_M_SPIT_UP",
+      "SE_M_YAWN"
+    ],
+    "knockoff": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_VITAL_THROW"
+    ],
+    "endeavor": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_TAIL_WHIP"
+    ],
+    "eruption": [
+      "SE_M_EXPLOSION",
+      "SE_M_ROCK_THROW"
+    ],
+    "skillswap": [
+      "SE_M_REVERSAL"
+    ],
+    "imprison": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_HYPER_BEAM"
+    ],
+    "refresh": [
+      "SE_M_MORNING_SUN",
+      "SE_M_STAT_INCREASE",
+      "SE_SHINY"
+    ],
+    "grudge": [
+      "SE_M_EMBER",
+      "SE_M_NIGHTMARE",
+      "SE_M_PSYBEAM"
+    ],
+    "snatch": [
+      "SE_M_TAKE_DOWN"
+    ],
+    "secretpower": [
+      "SE_M_BITE",
+      "SE_M_BUBBLE",
+      "SE_M_BUBBLE3",
+      "SE_M_COMET_PUNCH",
+      "SE_M_CRABHAMMER",
+      "SE_M_HORN_ATTACK",
+      "SE_M_MEGA_KICK2",
+      "SE_M_POISON_POWDER",
+      "SE_M_RAZOR_WIND",
+      "SE_M_RAZOR_WIND2",
+      "SE_M_ROCK_THROW",
+      "SE_M_SURF",
+      "SE_M_TAKE_DOWN",
+      "SE_M_VITAL_THROW2",
+      "SE_M_WATERFALL",
+      "SE_M_WHIRLPOOL"
+    ],
+    "dive": [
+      "SE_M_DIVE",
+      "SE_M_EXPLOSION",
+      "SE_M_HEADBUTT",
+      "SE_M_WATERFALL"
+    ],
+    "armthrust": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_SWAGGER"
+    ],
+    "camouflage": [
+      "SE_M_FAINT_ATTACK"
+    ],
+    "tailglow": [
+      "SE_M_MORNING_SUN"
+    ],
+    "lusterpurge": [
+      "SE_M_HYPER_BEAM",
+      "SE_M_SOLAR_BEAM"
+    ],
+    "mistball": [
+      "SE_M_HAZE",
+      "SE_M_SAND_ATTACK",
+      "SE_M_STRING_SHOT"
+    ],
+    "featherdance": [
+      "SE_M_PETAL_DANCE"
+    ],
+    "teeterdance": [
+      "SE_M_TEETER_DANCE"
+    ],
+    "blazekick": [
+      "SE_M_FIRE_PUNCH",
+      "SE_M_FLAME_WHEEL"
+    ],
+    "mudsport": [
+      "SE_M_BUBBLE2",
+      "SE_M_DIG"
+    ],
+    "iceball": [
+      "SE_M_BRICK_BREAK",
+      "SE_M_ICY_WIND"
+    ],
+    "needlearm": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_VITAL_THROW2"
+    ],
+    "slackoff": [
+      "SE_M_ABSORB_2",
+      "SE_M_YAWN"
+    ],
+    "poisonfang": [
+      "SE_M_BITE",
+      "SE_M_TOXIC"
+    ],
+    "crushclaw": [
+      "SE_M_RAZOR_WIND"
+    ],
+    "blastburn": [
+      "SE_M_FLAME_WHEEL2",
+      "SE_M_SACRED_FIRE"
+    ],
+    "hydrocannon": [
+      "SE_M_HYDRO_PUMP",
+      "SE_M_SURF"
+    ],
+    "meteormash": [
+      "SE_M_BARRIER",
+      "SE_M_VITAL_THROW2"
+    ],
+    "astonish": [
+      "SE_M_ENCORE",
+      "SE_M_SKETCH"
+    ],
+    "weatherball": [
+      "SE_M_CRABHAMMER",
+      "SE_M_DETECT",
+      "SE_M_FLAME_WHEEL",
+      "SE_M_FLAME_WHEEL2",
+      "SE_M_GIGA_DRAIN",
+      "SE_M_HAIL",
+      "SE_M_ICY_WIND",
+      "SE_M_MEGA_KICK2",
+      "SE_M_ROCK_THROW",
+      "SE_M_STRENGTH",
+      "SE_M_SWAGGER"
+    ],
+    "aromatherapy": [
+      "SE_M_MORNING_SUN",
+      "SE_M_PETAL_DANCE",
+      "SE_M_STAT_INCREASE",
+      "SE_SHINY"
+    ],
+    "faketears": [
+      "SE_M_TAIL_WHIP"
+    ],
+    "aircutter": [
+      "SE_M_BLIZZARD2",
+      "SE_M_CUT"
+    ],
+    "overheat": [
+      "SE_M_DRAGON_RAGE",
+      "SE_M_FIRE_PUNCH",
+      "SE_M_FLAME_WHEEL2"
+    ],
+    "odorsleuth": [
+      "SE_M_LEER",
+      "SE_M_SWAGGER"
+    ],
+    "rocktomb": [
+      "SE_M_HYPER_BEAM",
+      "SE_M_STRENGTH"
+    ],
+    "silverwind": [
+      "SE_M_GUST",
+      "SE_M_GUST2",
+      "SE_M_MORNING_SUN"
+    ],
+    "metalsound": [
+      "SE_M_SCREECH"
+    ],
+    "grasswhistle": [
+      "SE_M_GRASSWHISTLE"
+    ],
+    "tickle": [
+      "SE_M_DETECT",
+      "SE_M_TAIL_WHIP"
+    ],
+    "cosmicpower": [
+      "SE_M_COSMIC_POWER",
+      "SE_M_MORNING_SUN"
+    ],
+    "waterspout": [
+      "SE_M_DIVE",
+      "SE_M_HEADBUTT",
+      "SE_M_SURF"
+    ],
+    "signalbeam": [
+      "SE_M_BUBBLE_BEAM"
+    ],
+    "shadowpunch": [
+      "SE_M_COMET_PUNCH",
+      "SE_M_JUMP_KICK"
+    ],
+    "extrasensory": [
+      "SE_M_BIND",
+      "SE_M_LEER"
+    ],
+    "skyuppercut": [
+      "SE_M_SKY_UPPERCUT",
+      "SE_M_VITAL_THROW2"
+    ],
+    "sandtomb": [
+      "SE_M_SAND_TOMB"
+    ],
+    "sheercold": [
+      "SE_M_HAIL",
+      "SE_M_ICY_WIND"
+    ],
+    "muddywater": [
+      "SE_M_WHIRLPOOL"
+    ],
+    "bulletseed": [
+      "SE_M_HORN_ATTACK"
+    ],
+    "aerialace": [
+      "SE_M_RAZOR_WIND",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "iciclespear": [
+      "SE_M_HORN_ATTACK",
+      "SE_M_ICY_WIND"
+    ],
+    "irondefense": [
+      "SE_SHINY"
+    ],
+    "block": [
+      "SE_M_LEER",
+      "SE_M_SKETCH",
+      "SE_M_SWAGGER"
+    ],
+    "dragonclaw": [
+      "SE_M_RAZOR_WIND",
+      "SE_M_SACRED_FIRE2"
+    ],
+    "frenzyplant": [
+      "SE_M_DOUBLE_SLAP",
+      "SE_M_SCRATCH"
+    ],
+    "bulkup": [
+      "SE_M_SWAGGER"
+    ],
+    "bounce": [
+      "SE_M_MEGA_KICK2",
+      "SE_M_SWAGGER",
+      "SE_M_TELEPORT"
+    ],
+    "mudshot": [
+      "SE_M_WHIRLPOOL"
+    ],
+    "poisontail": [
+      "SE_M_HARDEN",
+      "SE_M_TOXIC",
+      "SE_M_VITAL_THROW2"
+    ],
+    "covet": [
+      "SE_M_CHARM",
+      "SE_M_DIZZY_PUNCH"
+    ],
+    "volttackle": [
+      "SE_M_CHARGE",
+      "SE_M_SELF_DESTRUCT",
+      "SE_M_THUNDERBOLT",
+      "SE_M_THUNDERBOLT2"
+    ],
+    "magicalleaf": [
+      "SE_M_POISON_POWDER",
+      "SE_M_RAZOR_WIND",
+      "SE_M_RAZOR_WIND2"
+    ],
+    "watersport": [
+      "SE_M_SURF"
+    ],
+    "calmmind": [
+      "SE_M_SUPERSONIC"
+    ],
+    "leafblade": [
+      "SE_M_CUT",
+      "SE_M_LEER"
+    ],
+    "dragondance": [
+      "SE_M_TELEPORT"
+    ],
+    "rockblast": [
+      "SE_M_ROCK_THROW",
+      "SE_M_SWAGGER"
+    ],
+    "shockwave": [
+      "SE_M_CHARGE",
+      "SE_M_THUNDERBOLT",
+      "SE_M_TRI_ATTACK2"
+    ],
+    "waterpulse": [
+      "SE_M_BUBBLE3",
+      "SE_M_GIGA_DRAIN"
+    ],
+    "doomdesire": [
+      "SE_M_CONFUSE_RAY",
+      "SE_M_PSYBEAM",
+      "SE_M_SELF_DESTRUCT"
+    ],
+    "psychoboost": [
+      "SE_M_LEER",
+      "SE_M_PSYBEAM2",
+      "SE_M_TELEPORT"
+    ]
+  },
+  "limitations": [
+    "Offline isolated SE playback with source note/tempo/voice data. No emulator or hardware comparison has been run.",
+    "Neutral external pan. Stereo carries the authored per-track pan; battle pan and channel scheduling are handled by the caller.",
+    "DirectSound ADSR is stepped once per video frame. PCM interpolation and master output gain are software approximations.",
+    "PSG noise and pulse use the source pitches, width/duty, ADSR and sweep parameters, with approximate oscillator/envelope timing and mix levels.",
+    "Global m4a reverb, hardware PWM, PSG register-trigger and pan-mask behavior, and cross-score channel arbitration are omitted.",
+    "Within-score PSG channels are monophonic. DirectSound channel allocation and competing song priority are omitted.",
+    "Looped WAVs replay one rendered period. The emulator would carry its running oscillator, envelope and mixer states across jumps."
+  ],
+  "sourceDependencies": {
+    "include/constants/songs.h": "ae4166b40bdde0bc014657636f63b49ebe0d3e00f7fb61531c99bf714eba36b4",
+    "sound/song_table.inc": "015887679404738d0bbe02ee20c891d79d28284ef29d4f180cfec46510e8e061",
+    "sound/music_player_table.inc": "13a0f7bb4f9cd5bfd572cb32db4869fe88c024c2f32796b179b3a704553b8ab5",
+    "sound/voice_groups.inc": "8e0825c62716927ca2f673274353235d4119d786d31186efd515869803f7f0d3",
+    "sound/songs/midi/midi.cfg": "49b3a0b5a2809ccd8b504da3bedfb0f5168afd073b94ef6c10a3904e1ea62560",
+    "sound/direct_sound_data.inc": "dff5cf383b7a93e80c3de38099fe3a8cc2aeb856a1c13aab8030e03ba1f74e81",
+    "asm/macros/music_voice.inc": "3fc6bfaa1d84fd5139b23a6d7c6e7caaa8cf355426dc96b7c3da8c92783807b0",
+    "src/m4a_tables.c": "2ce635365c1dcd704a1c7fc7d24e9e92589c87fee2152676edfaf7319e48a07b",
+    "src/m4a.c": "db6bea72be02870e19a9c95f5895c6f34b75af36e6bf7f3b75b10f5b4877fe92",
+    "src/m4a_1.s": "348ed832bb30b24fa3ad9cf90242cc708ad972c19dff43b4dd550de4e5716dbf",
+    "tools/mid2agb/midi.cpp": "53b1f3a275a6dc2b2ba3184e7c74b79b602eefed1ae3e2ee01f51d09e5206982",
+    "tools/mid2agb/agb.cpp": "a8064724fd3a4d74f83a314a26fceaa08b790869100ded6fe43ded0b63ed3bab",
+    "tools/mid2agb/tables.cpp": "a32ff9842af8874ea268b445f20dfb8d353860d9036e11d7425681086d049382",
+    "tools/wav2agb/wav_file.cpp": "a511c1253b854d08052c3a9824f204034e12667f1e67e3175ee881c69df14aa6",
+    "tools/wav2agb/converter.cpp": "717d3ba8897af54425226104ca2441e2483584b05d15950279667c2950146664"
+  },
+  "scores": {
+    "SE_BANG": {
+      "file": "se_bang.wav",
+      "sha256": "5620425da088c957868b5b93327adb380ca15dec956a0ea341542b81eef15d92",
+      "frames": 30723,
+      "seconds": 0.937591552734375,
+      "activeFrames": 46,
+      "songId": 20,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.28773248766890025,
+      "sourceMidi": "sound/songs/midi/se_bang.mid",
+      "midiSha256": "586480c54a8201bf9b2670db17d89af252da1f18762f6e75dddac1df2ccb7dc2",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_ABSORB": {
+      "file": "se_m_absorb.wav",
+      "sha256": "515aadc960f80df3a6f7fef7a490db257342d53636547add2598622fad9a0844",
+      "frames": 7132,
+      "seconds": 0.2176513671875,
+      "activeFrames": 13,
+      "songId": 173,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1660823786330477,
+      "sourceMidi": "sound/songs/midi/se_m_absorb.mid",
+      "midiSha256": "dbb28f9a98b13c52160af581e421ac0922311a146417c5319e5be72c7d87e65a",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "24": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_rnd_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "38": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_65",
+            "255",
+            "0",
+            "255",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_rnd_snare.wav": "8224fcfb6ae79bb6e72e64a4ffa94f799a1084963bf2f9f645f20eb08ae0a751",
+        "sound/direct_sound_samples/wave_65.wav": "87d4ca6a407778f561c914ee8860e0d800e21bcc1c55f56e6119bca86015f285"
+      }
+    },
+    "SE_M_ABSORB_2": {
+      "file": "se_m_absorb_2.wav",
+      "sha256": "7e687bf7d0911408a0146725485fd09e4ff94ea477716b138859b220eb745f55",
+      "frames": 37306,
+      "seconds": 1.13848876953125,
+      "activeFrames": 52,
+      "songId": 172,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1888808227397924,
+      "sourceMidi": "sound/songs/midi/se_m_absorb_2.mid",
+      "midiSha256": "42d6aa14c7d66167e3df91242b61008972fcf5702d2c84520473ec657bd5e987",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_ACID_ARMOR": {
+      "file": "se_m_acid_armor.wav",
+      "sha256": "0fb404881acb4fc49afa7fe6be179a8b122cf1fafd8595bcbbdbffa12e100571",
+      "frames": 40598,
+      "seconds": 1.23895263671875,
+      "activeFrames": 73,
+      "songId": 211,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22925564362238168,
+      "sourceMidi": "sound/songs/midi/se_m_acid_armor.mid",
+      "midiSha256": "a6e16f685770a9653d331b1489cd006e2e9a655d380597de38be78b05c79f95d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "31": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c",
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_ATTRACT": {
+      "file": "se_m_attract.wav",
+      "sha256": "a58d89548f22895410f1d40121b496d3825bb0a6be76b6345c519b79a9c0cffc",
+      "frames": 33466,
+      "seconds": 1.02130126953125,
+      "activeFrames": 50,
+      "songId": 219,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12157006841531882,
+      "sourceMidi": "sound/songs/midi/se_m_attract.mid",
+      "midiSha256": "114450aa4c59c0165f33e369877d5c92dc12078687847408fac370be9c98f222",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_ATTRACT2": {
+      "file": "se_m_attract2.wav",
+      "sha256": "46de2fd47597fab1d25d0abf403c3300183eee800228d094b50b38eb61226d34",
+      "frames": 121246,
+      "seconds": 3.70013427734375,
+      "activeFrames": 217,
+      "songId": 220,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12511202836731167,
+      "sourceMidi": "sound/songs/midi/se_m_attract2.mid",
+      "midiSha256": "c3c5ef10d3e191b440a7e637757106c7ad2ccc29e51d061170856b92eda71096",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "61": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_french_horn_72",
+            "11",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "62": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "4",
+            "6",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_french_horn_72.wav": "7f51af6a4b0efb68aa0f50cb96e49e7fab2f214f4f719fd77255e2930c2e3997"
+      }
+    },
+    "SE_M_BARRIER": {
+      "file": "se_m_barrier.wav",
+      "sha256": "616f0a78847d98887c7819c2f639a675a3b1511bcb2d9ce5ca438c3a05949993",
+      "frames": 30174,
+      "seconds": 0.92083740234375,
+      "activeFrames": 55,
+      "songId": 201,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.13210537467288386,
+      "sourceMidi": "sound/songs/midi/se_m_barrier.mid",
+      "midiSha256": "a6843697c813145b791e636081efb703ff628cf124c7045f8093bfe0da3d4967",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "19": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_BATON_PASS": {
+      "file": "se_m_baton_pass.wav",
+      "sha256": "ab9385daa7d9f8f9b55b53ccc1cc299ea2a5282967c0c3047339094fe860d1cf",
+      "frames": 28528,
+      "seconds": 0.87060546875,
+      "activeFrames": 46,
+      "songId": 217,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1554485303235703,
+      "sourceMidi": "sound/songs/midi/se_m_baton_pass.mid",
+      "midiSha256": "119d322a5641f08d5c600ea13b4b51f710380ecb79a021286218d25b80e04a25",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "19": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "57": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "6",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e",
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_BELLY_DRUM": {
+      "file": "se_m_belly_drum.wav",
+      "sha256": "36c51907b42e1521e6178a8bdbe8fc3da73dbe53f64aafe1365985383ddf3f70",
+      "frames": 16459,
+      "seconds": 0.502288818359375,
+      "activeFrames": 25,
+      "songId": 178,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18369475920396675,
+      "sourceMidi": "sound/songs/midi/se_m_belly_drum.mid",
+      "midiSha256": "7886c4c11ccc981e4fdec4ae14d8c08895c0a6ddb19e8935c97ea6019a02e62d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "6": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_timpani",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_timpani.wav": "084694b94465a50176c67dcb8ccc8f49329cc9e186ede117e57b76dbf1e59826"
+      }
+    },
+    "SE_M_BIND": {
+      "file": "se_m_bind.wav",
+      "sha256": "d495ee06ee8e0b0ad971fae86f51a893773845e000f1ce06389c184c9f0e93d9",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 163,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.17112830648053245,
+      "sourceMidi": "sound/songs/midi/se_m_bind.mid",
+      "midiSha256": "0e7122d89f931f76defb1b2c92b531242d6f7fc30be724981fc2e20bab5514e3",
+      "midiConfig": "-E -R50 -G128 -V100 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "38": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_65",
+            "255",
+            "0",
+            "255",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_65.wav": "87d4ca6a407778f561c914ee8860e0d800e21bcc1c55f56e6119bca86015f285"
+      }
+    },
+    "SE_M_BITE": {
+      "file": "se_m_bite.wav",
+      "sha256": "5f229ea1fb4c7657b8a295498928ba8dbc8dcfc070a66bc04e672bb57e0e8d08",
+      "frames": 12070,
+      "seconds": 0.36834716796875,
+      "activeFrames": 18,
+      "songId": 154,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.24334346626691153,
+      "sourceMidi": "sound/songs/midi/se_m_bite.mid",
+      "midiSha256": "b1ae66920c78f04bc03d2ad50944ebbcb0879df76e55f214789d082d6324a7cf",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "21": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_orchestra_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_orchestra_snare.wav": "93226433c4d370c4b416fcc0f71ee2f65501c425a97369bea9f3000b80863e30",
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb"
+      }
+    },
+    "SE_M_BLIZZARD": {
+      "file": "se_m_blizzard.wav",
+      "sha256": "4cf01ca602740a0c25ea2d4d63f8ca25316050b9f4f4d52eb9eb4cb58e29ad55",
+      "frames": 65835,
+      "seconds": 2.009124755859375,
+      "activeFrames": null,
+      "songId": 146,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1896452595800474,
+      "sourceMidi": "sound/songs/midi/se_m_blizzard.mid",
+      "midiSha256": "31b68c486a240e938c8dec83ee42cdd197d49cd8ebfb47031a5235683236ec0c",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      },
+      "loopStart": 1.205474853515625,
+      "loopEnd": 2.009124755859375,
+      "loopVerification": {
+        "startTick": 24,
+        "endTick": 72,
+        "periodTicks": 48,
+        "firstPeriodSamples": 26334,
+        "secondPeriodSamples": 26334,
+        "thirdPeriodSamples": 26334,
+        "firstToSecondRelativeRms": 0.09907457765700206,
+        "secondToThirdRelativeRms": 0.0
+      }
+    },
+    "SE_M_BLIZZARD2": {
+      "file": "se_m_blizzard2.wav",
+      "sha256": "4cb66bb181cb4924032d59a803849d0d7b1bbf22d0c442ce5b6c35130f2330db",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 147,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.16943008733982776,
+      "sourceMidi": "sound/songs/midi/se_m_blizzard2.mid",
+      "midiSha256": "da807e50f21b87c07802bde97dc3ada01aecdcb7ac07a0aa81b3a579da83fcef",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_BONEMERANG": {
+      "file": "se_m_bonemerang.wav",
+      "sha256": "d282c6dae1a958b425754a5cc2e0ed814eb871b426a7dffd96f30e6e42082605",
+      "frames": 7132,
+      "seconds": 0.2176513671875,
+      "activeFrames": 13,
+      "songId": 180,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18091172290104918,
+      "sourceMidi": "sound/songs/midi/se_m_bonemerang.mid",
+      "midiSha256": "de68349d75f036743fb06ee75ee2a7083f80835ef6af9c38ac59315a590d0332",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "24": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_rnd_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_rnd_snare.wav": "8224fcfb6ae79bb6e72e64a4ffa94f799a1084963bf2f9f645f20eb08ae0a751"
+      }
+    },
+    "SE_M_BRICK_BREAK": {
+      "file": "se_m_brick_break.wav",
+      "sha256": "be956f50a8563bc99047ce7e73d201298c047f1d7bb88fa9d1d77a0c688cd62b",
+      "frames": 26334,
+      "seconds": 0.80364990234375,
+      "activeFrames": 37,
+      "songId": 191,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2507355577159432,
+      "sourceMidi": "sound/songs/midi/se_m_brick_break.mid",
+      "midiSha256": "b86e27dd8abcf2a2b9b81806dd355d3fa99c730d4f10ea7a6f08f091713c130c",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "3": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "41": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_68",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583",
+        "sound/direct_sound_samples/wave_68.wav": "0d10baa72e2563e388577f6ab74491eff536abe51e457b7b4cf239b214d09031"
+      }
+    },
+    "SE_M_BUBBLE": {
+      "file": "se_m_bubble.wav",
+      "sha256": "b501b22287d2cc95067a381dd30cc32b958cec0f20c4ed9f1d04036a7410b0e5",
+      "frames": 9875,
+      "seconds": 0.301361083984375,
+      "activeFrames": 18,
+      "songId": 117,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19329803137672816,
+      "sourceMidi": "sound/songs/midi/se_m_bubble.mid",
+      "midiSha256": "c9a4a781b7d58c6e19dca457800770c52ea21fedfc3f8ed17d2eb06b6af3ed4d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c"
+      }
+    },
+    "SE_M_BUBBLE2": {
+      "file": "se_m_bubble2.wav",
+      "sha256": "8576ec3f9df2bd6a61c4e793fdc1c828eb9ba06d00bae4a49c25995be84272b7",
+      "frames": 9875,
+      "seconds": 0.301361083984375,
+      "activeFrames": 18,
+      "songId": 118,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1898898182150098,
+      "sourceMidi": "sound/songs/midi/se_m_bubble2.mid",
+      "midiSha256": "061065b243f546e9ab4a93b1ab28600b3a78150e5c4a796dfc5ae7a42213c2be",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "24": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_rnd_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_rnd_snare.wav": "8224fcfb6ae79bb6e72e64a4ffa94f799a1084963bf2f9f645f20eb08ae0a751"
+      }
+    },
+    "SE_M_BUBBLE3": {
+      "file": "se_m_bubble3.wav",
+      "sha256": "995a0a89812e055e1540d53238c64e92bdd61918ab5e6d417361023c77216ea4",
+      "frames": 12070,
+      "seconds": 0.36834716796875,
+      "activeFrames": 18,
+      "songId": 119,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19780728246614276,
+      "sourceMidi": "sound/songs/midi/se_m_bubble3.mid",
+      "midiSha256": "4f7a373813828d8e247fb183901ad8ec12e751091bf5d17b3001c98c41a8a178",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c"
+      }
+    },
+    "SE_M_BUBBLE_BEAM": {
+      "file": "se_m_bubble_beam.wav",
+      "sha256": "742b809a98b7e66e047b633fff8a20edd2611e7b38b5808d45b871910a853da7",
+      "frames": 46633,
+      "seconds": 1.423126220703125,
+      "activeFrames": 79,
+      "songId": 175,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1305192476088047,
+      "sourceMidi": "sound/songs/midi/se_m_bubble_beam.mid",
+      "midiSha256": "4a5f306a7bc53cbcc2f9c3412771055e3417328e0173cb1bb254950b5de7d24c",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "9": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_pizzicato_strings",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_pizzicato_strings.wav": "e81caf77b8adaab319e45dc96170e198adcab8fa63addc033f1fd61f5c0580f5"
+      }
+    },
+    "SE_M_BUBBLE_BEAM2": {
+      "file": "se_m_bubble_beam2.wav",
+      "sha256": "7875a6b38164c4a555d2ace0e125fc9ed8e0387d1ca3117f696b8b6b94b0faf2",
+      "frames": 20299,
+      "seconds": 0.619476318359375,
+      "activeFrames": 37,
+      "songId": 176,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20269809029149588,
+      "sourceMidi": "sound/songs/midi/se_m_bubble_beam2.mid",
+      "midiSha256": "e25b98489e1927164c388bd6c2056508beb3e5bf3fde18b4cbecd2f7c4e383b1",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "9": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_pizzicato_strings",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_pizzicato_strings.wav": "e81caf77b8adaab319e45dc96170e198adcab8fa63addc033f1fd61f5c0580f5"
+      }
+    },
+    "SE_M_CHARGE": {
+      "file": "se_m_charge.wav",
+      "sha256": "72f9e2ac5886b6cafc2f054afb601c229164236941dcd0ad661e0e7ad047db3f",
+      "frames": 40050,
+      "seconds": 1.22222900390625,
+      "activeFrames": 73,
+      "songId": 206,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.15025273601685452,
+      "sourceMidi": "sound/songs/midi/se_m_charge.mid",
+      "midiSha256": "9a8d397dd0ec0493e4db8390140c5ba9c7efe4ac4f71ea93b4a8ded75fd8def5",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_CHARM": {
+      "file": "se_m_charm.wav",
+      "sha256": "8abcde5eb0f58b173713da1fae91993f609d0fc52462de913b6391f476ef00d9",
+      "frames": 10424,
+      "seconds": 0.318115234375,
+      "activeFrames": 19,
+      "songId": 205,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.11927617713327812,
+      "sourceMidi": "sound/songs/midi/se_m_charm.mid",
+      "midiSha256": "eddfb33fa8e2182d79a41fd2258390cabc6de1e9bb91a95d08af2b85408ddd08",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "37": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "242",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_COMET_PUNCH": {
+      "file": "se_m_comet_punch.wav",
+      "sha256": "d34ea3c951bcef69c82f5b467bd1a8115dd121dbbfb9523a672c5beebf757994",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 132,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22055443988415552,
+      "sourceMidi": "sound/songs/midi/se_m_comet_punch.mid",
+      "midiSha256": "c611f2186d53f3f9ac5dae78e74c815ffdfd0a9ef33c326c57a59599d4b0d2b8",
+      "midiConfig": "-E -R50 -G128 -V120 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "6": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_timpani",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_timpani.wav": "084694b94465a50176c67dcb8ccc8f49329cc9e186ede117e57b76dbf1e59826"
+      }
+    },
+    "SE_M_CONFUSE_RAY": {
+      "file": "se_m_confuse_ray.wav",
+      "sha256": "e2d922fab7b5b3a49772a7d444cdbdd8b63887dbba5f0aa66a6ad5c1940e8227",
+      "frames": 21396,
+      "seconds": 0.6529541015625,
+      "activeFrames": 34,
+      "songId": 189,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.16254005326507392,
+      "sourceMidi": "sound/songs/midi/se_m_confuse_ray.mid",
+      "midiSha256": "2baf95683d033d482435874962c0b1ecfee8866fa4d05b478b1543f2550fc3ca",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "52": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_orchestra_cymbal_crash",
+            "26",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_orchestra_cymbal_crash.wav": "1706f2e7b6bfcb0d2d7be83e952f9f8c16daad5f37aba9b5e6219cb8af5bcd8c"
+      }
+    },
+    "SE_M_COSMIC_POWER": {
+      "file": "se_m_cosmic_power.wav",
+      "sha256": "12e61ccbf79efb28109865dc4f6d5fd9a5908a665ac5dffb5e00106a8da47555",
+      "frames": 115211,
+      "seconds": 3.515960693359375,
+      "activeFrames": 199,
+      "songId": 236,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.14724022887911725,
+      "sourceMidi": "sound/songs/midi/se_m_cosmic_power.mid",
+      "midiSha256": "d21b0c522da14e1585d2fd505dd049e5122bbaf96409162006e87bb1b591b657",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_CRABHAMMER": {
+      "file": "se_m_crabhammer.wav",
+      "sha256": "a5b243e5636b85b859936b6a86a2ede298b2a9adea608fec36b4ccef52d3157d",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 135,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19034402661733704,
+      "sourceMidi": "sound/songs/midi/se_m_crabhammer.mid",
+      "midiSha256": "3df1853b6a2ce4cfc4c9fbf5ed441c2c724bb77fd1b3c69c6a2418c99a7bc820",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c"
+      }
+    },
+    "SE_M_CUT": {
+      "file": "se_m_cut.wav",
+      "sha256": "fefb4653a6169cea863a08d1793a7d531eb4ae3164fb1c31317ba5de6bc24c67",
+      "frames": 23042,
+      "seconds": 0.70318603515625,
+      "activeFrames": 34,
+      "songId": 121,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2033936013268563,
+      "sourceMidi": "sound/songs/midi/se_m_cut.mid",
+      "midiSha256": "53cb388934324764c9a0b7597e7c4e4d6793f9adf0566fc71ba496d4d33b7207",
+      "midiConfig": "-E -R50 -G128 -V120 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672",
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_DETECT": {
+      "file": "se_m_detect.wav",
+      "sha256": "d53bbc1d68beb11614a455b63e12a74af55ef69f29bdc81a40a363cdcf233317",
+      "frames": 18105,
+      "seconds": 0.552520751953125,
+      "activeFrames": 30,
+      "songId": 202,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.16739143489307312,
+      "sourceMidi": "sound/songs/midi/se_m_detect.mid",
+      "midiSha256": "671ffce8bb7d51e2ee4059db5912d8d380197e21aba62657eeb6d9a73a38b222",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "54": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "252",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_DIG": {
+      "file": "se_m_dig.wav",
+      "sha256": "6603b3150b1a4c4d1159e409e60011b46d58cfaaea8cb5c6848c3aad168d34d8",
+      "frames": 11521,
+      "seconds": 0.351593017578125,
+      "activeFrames": 16,
+      "songId": 168,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.23313437424901373,
+      "sourceMidi": "sound/songs/midi/se_m_dig.mid",
+      "midiSha256": "96b43d0dcd42ab6f8290664bcc2460574dceb1d8026ed682c70a4cf3c85e2a77",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_DIVE": {
+      "file": "se_m_dive.wav",
+      "sha256": "1579bceff063bc6fe6082fd3368a088d3b819552cf06067b48073cf5c5a22d68",
+      "frames": 33466,
+      "seconds": 1.02130126953125,
+      "activeFrames": 49,
+      "songId": 226,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20012382874165596,
+      "sourceMidi": "sound/songs/midi/se_m_dive.mid",
+      "midiSha256": "063814a738afe3c86788a4e2e6f180127c9504257491a7e7fc135851cb43e6bb",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_DIZZY_PUNCH": {
+      "file": "se_m_dizzy_punch.wav",
+      "sha256": "262a4e466c8dea1b18355130cbddc96d8b3eff35237e2b1bde48eabd627c678e",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 169,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.11194384976494068,
+      "sourceMidi": "sound/songs/midi/se_m_dizzy_punch.mid",
+      "midiSha256": "d791838ea440a9c31dc18a2c29f73c1ecba3667a1920a3f86d7bddef992821a5",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "19": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_DOUBLE_SLAP": {
+      "file": "se_m_double_slap.wav",
+      "sha256": "7c4cce6e61007be67398902445376f72ef5bc3c7f2ff240d45fe433efc6817ca",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 127,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17986311271216,
+      "sourceMidi": "sound/songs/midi/se_m_double_slap.mid",
+      "midiSha256": "2596ff0d13e5f2528b4cee2beb1ac85142f89cfea3107d43169fa1df080767b5",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_DOUBLE_TEAM": {
+      "file": "se_m_double_team.wav",
+      "sha256": "9b333b2c6c8fcbf78369945024dda14e6bf267df666dbfb91fc8802a46c5f7d9",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 25,
+      "songId": 128,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.13627888932248453,
+      "sourceMidi": "sound/songs/midi/se_m_double_team.mid",
+      "midiSha256": "5970b25f2a3deb6edf749b86a40acb94b30b662256cc5309b29de1d92b6631d4",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_DRAGON_RAGE": {
+      "file": "se_m_dragon_rage.wav",
+      "sha256": "0371f1f00dd3b669a10d09aae54d80153d9ae758f1f3f544cf5f3a903a968bdd",
+      "frames": 53217,
+      "seconds": 1.624053955078125,
+      "activeFrames": 97,
+      "songId": 164,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2075621586572326,
+      "sourceMidi": "sound/songs/midi/se_m_dragon_rage.mid",
+      "midiSha256": "a60b51c46367cf348c2ea37c373b1d3b4f877713e357b67bd9ac0068ca8c4911",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_EARTHQUAKE": {
+      "file": "se_m_earthquake.wav",
+      "sha256": "0ef724dd9c5803d51c6cf5a01cf2936c1f63d800d7bf8b2f6f45d8c2f6abbc10",
+      "frames": 120149,
+      "seconds": 3.666656494140625,
+      "activeFrames": 205,
+      "songId": 227,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.2650972398881232,
+      "sourceMidi": "sound/songs/midi/se_m_earthquake.mid",
+      "midiSha256": "6fd34d86d5cd93709d91ba77de1644adece889e0781a0512d95741f34c055336",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb"
+      }
+    },
+    "SE_M_EMBER": {
+      "file": "se_m_ember.wav",
+      "sha256": "57e19663185242975ad6174f6196792a5e66451c6e68f106482097707ce15c45",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 144,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17472201926846234,
+      "sourceMidi": "sound/songs/midi/se_m_ember.mid",
+      "midiSha256": "d6dc7700022d385fa25c5efa81047422ba4551aecedc27584659c08058c9e6d2",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_ENCORE": {
+      "file": "se_m_encore.wav",
+      "sha256": "2514bd9d762718b337db3a828a0cea21176f59eef32a19cde00adbcbd9b34dfb",
+      "frames": 7132,
+      "seconds": 0.2176513671875,
+      "activeFrames": 13,
+      "songId": 215,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19329465057504971,
+      "sourceMidi": "sound/songs/midi/se_m_encore.mid",
+      "midiSha256": "cd0166f195c95dc1f5039c7fed7c3d9ad29da5cd95c2aa0b59a8e9ba6635d4a3",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "59": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_tr909_hand_clap",
+            "255",
+            "255",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_tr909_hand_clap.wav": "320084825a422ea761ee6511253c7b9436f3e96ec7a1e63b4e9e6c6e1e57a152"
+      }
+    },
+    "SE_M_ENCORE2": {
+      "file": "se_m_encore2.wav",
+      "sha256": "0ea4308679551c17b4bb176aa560ab719f40e96d83fb99c19f5514a9f63d1697",
+      "frames": 82842,
+      "seconds": 2.52813720703125,
+      "activeFrames": 145,
+      "songId": 216,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.17463782037944361,
+      "sourceMidi": "sound/songs/midi/se_m_encore2.mid",
+      "midiSha256": "74b8f360ed818a13edd70c2905ebaa64d203c483b3b5d8666b64b4c554596dea",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "60": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_72",
+            "255",
+            "255",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_72.wav": "6d4d47ad09e9a41a4ccedafc910998428e4585ff7ccd88e126738c1c3162b214"
+      }
+    },
+    "SE_M_EXPLOSION": {
+      "file": "se_m_explosion.wav",
+      "sha256": "292661724b3e0d0de05ee9e57643b3cd40b4d68f48a3ff355267a17a946d485b",
+      "frames": 40050,
+      "seconds": 1.22222900390625,
+      "activeFrames": 73,
+      "songId": 171,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2598495804035978,
+      "sourceMidi": "sound/songs/midi/se_m_explosion.mid",
+      "midiSha256": "2358126344bd6633046a4b63f6dd3a2000a502b25a27dd8e3c4b89e4f0b0db2d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "41": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_68",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_68.wav": "0d10baa72e2563e388577f6ab74491eff536abe51e457b7b4cf239b214d09031"
+      }
+    },
+    "SE_M_FAINT_ATTACK": {
+      "file": "se_m_faint_attack.wav",
+      "sha256": "0d7401debcf7080f84cf6c95cf9c69446a158b86102b5946bc30388cef25b779",
+      "frames": 20299,
+      "seconds": 0.619476318359375,
+      "activeFrames": 31,
+      "songId": 183,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2111550125732497,
+      "sourceMidi": "sound/songs/midi/se_m_faint_attack.mid",
+      "midiSha256": "7d34b87bb27ede05abdf6a3f6474e81d673cc61ca38e5bd8cfaecb427e812877",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_FIRE_PUNCH": {
+      "file": "se_m_fire_punch.wav",
+      "sha256": "1d826a9131bdd841696d18710dae305389f3be9410caaf77208d5032a65ce91b",
+      "frames": 30174,
+      "seconds": 0.92083740234375,
+      "activeFrames": 50,
+      "songId": 140,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2529551060263735,
+      "sourceMidi": "sound/songs/midi/se_m_fire_punch.mid",
+      "midiSha256": "7959fd1e4fc270be92a7e8116dee54df50c2b046f49c5ee8c5f042ec296b47e6",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "6": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_timpani",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_timpani.wav": "084694b94465a50176c67dcb8ccc8f49329cc9e186ede117e57b76dbf1e59826",
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_FLAMETHROWER": {
+      "file": "se_m_flamethrower.wav",
+      "sha256": "9a0ffe7d7af810a88de015817710dcd5b2ccffc3dbeba1f60d034316b6603483",
+      "frames": 109176,
+      "seconds": 3.331787109375,
+      "activeFrames": 193,
+      "songId": 139,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2224066948934261,
+      "sourceMidi": "sound/songs/midi/se_m_flamethrower.mid",
+      "midiSha256": "33444324068e18803cc7b07e8688f6e09c193c733c077ea4e2868643f6ff9446",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_FLAME_WHEEL": {
+      "file": "se_m_flame_wheel.wav",
+      "sha256": "c81abfbda94d61c9a3e2fa82e5cdb3cf741e509d79f0eef5700f9a49bbc2fde5",
+      "frames": 24688,
+      "seconds": 0.75341796875,
+      "activeFrames": 34,
+      "songId": 137,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20489002035814669,
+      "sourceMidi": "sound/songs/midi/se_m_flame_wheel.mid",
+      "midiSha256": "429b8931910c1ca88a72cbe3bd09755a441dec4f44decbdfac5149b04392ae79",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_FLAME_WHEEL2": {
+      "file": "se_m_flame_wheel2.wav",
+      "sha256": "01d5c5c96fa98ce8738276a47f7783191a85787003f80304f9f2943dd0a6247b",
+      "frames": 34563,
+      "seconds": 1.054779052734375,
+      "activeFrames": 49,
+      "songId": 138,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2164613249913458,
+      "sourceMidi": "sound/songs/midi/se_m_flame_wheel2.mid",
+      "midiSha256": "212cd3f16a3f4026755b21a3b3f22765a628aa1ad3088cfca94334c93760bd3e",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_FLATTER": {
+      "file": "se_m_flatter.wav",
+      "sha256": "64650bd340f9b0a121b88f4642623ec3e5b542b99f41faf4820bf676a81fca5a",
+      "frames": 12070,
+      "seconds": 0.36834716796875,
+      "activeFrames": 13,
+      "songId": 222,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.23887475458182597,
+      "sourceMidi": "sound/songs/midi/se_m_flatter.mid",
+      "midiSha256": "11f7350b39e80aa7a8db5c6a66bc55277b928e3197922541c28677ce935c2d6f",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "41": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_68",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_68.wav": "0d10baa72e2563e388577f6ab74491eff536abe51e457b7b4cf239b214d09031"
+      }
+    },
+    "SE_M_FLY": {
+      "file": "se_m_fly.wav",
+      "sha256": "dc66428be3e6010918cce0c9d28cb6ab510bf060f4844f348c5c88b52e56d53c",
+      "frames": 26334,
+      "seconds": 0.80364990234375,
+      "activeFrames": 34,
+      "songId": 151,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19491197532338014,
+      "sourceMidi": "sound/songs/midi/se_m_fly.mid",
+      "midiSha256": "edab8950f2372217d1cbe6db2c34f46310cc4a4a257946003c2337f3efe3b782",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_GIGA_DRAIN": {
+      "file": "se_m_giga_drain.wav",
+      "sha256": "35e6eedf512aadf7930acf9036e778b0d2e091e2f0f22649589f94e9087ce97c",
+      "frames": 16459,
+      "seconds": 0.502288818359375,
+      "activeFrames": 25,
+      "songId": 192,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2035417218764179,
+      "sourceMidi": "sound/songs/midi/se_m_giga_drain.mid",
+      "midiSha256": "2b55723d24373b45c2206471dde2dd699bfbe8cc5e61ab63b1c3adf7c98244fb",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_GRASSWHISTLE": {
+      "file": "se_m_grasswhistle.wav",
+      "sha256": "ddb1ae9dc585ff87045d8bae5b8337e3cfe1474c4ed3f1161ec472d9fc535e5e",
+      "frames": 109725,
+      "seconds": 3.348541259765625,
+      "activeFrames": 200,
+      "songId": 224,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1574872332012033,
+      "sourceMidi": "sound/songs/midi/se_m_grasswhistle.mid",
+      "midiSha256": "6fecda3e3e43dfe5631b8a8df70a0e3b1c72fe32702f665aa3a0010e94ece8f6",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "64": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_accordion",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_accordion.wav": "79a0fe5de922f46f49451a047ba6acdaf23b84a6e5ca9145bbd91a9981d6f741"
+      }
+    },
+    "SE_M_GUST": {
+      "file": "se_m_gust.wav",
+      "sha256": "0fde0983ebe7d3ee6ad8dff6229b3224777cb029261867e56c923af776cbe3ea",
+      "frames": 65835,
+      "seconds": 2.009124755859375,
+      "activeFrames": null,
+      "songId": 125,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.19248197976908432,
+      "sourceMidi": "sound/songs/midi/se_m_gust.mid",
+      "midiSha256": "386270752168ebd902cc455cb457f7f695804ce84c0f58a61be125febbeac75c",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      },
+      "loopStart": 1.205474853515625,
+      "loopEnd": 2.009124755859375,
+      "loopVerification": {
+        "startTick": 24,
+        "endTick": 72,
+        "periodTicks": 48,
+        "firstPeriodSamples": 26334,
+        "secondPeriodSamples": 26334,
+        "thirdPeriodSamples": 26334,
+        "firstToSecondRelativeRms": 0.11484120092066868,
+        "secondToThirdRelativeRms": 0.0
+      }
+    },
+    "SE_M_GUST2": {
+      "file": "se_m_gust2.wav",
+      "sha256": "278524c84b7736ac9c2d14dc3c96733de256f11b9549419e7a15e175032c1384",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 126,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.17188366736440128,
+      "sourceMidi": "sound/songs/midi/se_m_gust2.mid",
+      "midiSha256": "aabdfa6ade58002f3d62ebe7bbd4298e621790ca527fab66e3d2d2b8e8bf0eb1",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_HAIL": {
+      "file": "se_m_hail.wav",
+      "sha256": "80dbbd6345131ad80bee6107de7266f19f4a8e3d1aaf32bb2d667e41bafa18f0",
+      "frames": 23042,
+      "seconds": 0.70318603515625,
+      "activeFrames": 31,
+      "songId": 235,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19157502317211128,
+      "sourceMidi": "sound/songs/midi/se_m_hail.mid",
+      "midiSha256": "03f2c1d7b11493f1f1833f28b085b0375f259bd92f088b0bc64016db3bb704c8",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "3": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_HARDEN": {
+      "file": "se_m_harden.wav",
+      "sha256": "a281cf2e8e1ab26ca3186b99695806100eb2ffe2bda6fa37fd5e72a2610b5234",
+      "frames": 15362,
+      "seconds": 0.46881103515625,
+      "activeFrames": 25,
+      "songId": 113,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1568090514671852,
+      "sourceMidi": "sound/songs/midi/se_m_harden.mid",
+      "midiSha256": "d10454632e8e9491e52bddd5b78bf9817cc503384087bb2c5b070e8677be8201",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "28": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "246",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_HAZE": {
+      "file": "se_m_haze.wav",
+      "sha256": "ffc0ae3e113d9d613aebeb1a7c3f1580ab9518f7176478050970bea0181ae97e",
+      "frames": 94912,
+      "seconds": 2.896484375,
+      "activeFrames": 167,
+      "songId": 239,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20780926003384598,
+      "sourceMidi": "sound/songs/midi/se_m_haze.mid",
+      "midiSha256": "6695e3c21a5f0a82756ad49abe6485492c9464e5eaa96dd6d906c12fb8637d40",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "70": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "6",
+            "6",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_HEADBUTT": {
+      "file": "se_m_headbutt.wav",
+      "sha256": "4ffed87d60a103422920c55b6ae7c5dfbcb5c8ddb9b13a0de6751b37462ceb3f",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 25,
+      "songId": 155,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20439074698114165,
+      "sourceMidi": "sound/songs/midi/se_m_headbutt.mid",
+      "midiSha256": "d6cb674bb6b8c154a6c5b19b0e5464970ca13fe616c323e9901cc54be9e1d3d2",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_HEAL_BELL": {
+      "file": "se_m_heal_bell.wav",
+      "sha256": "8dea89395b9501ffcc4d080bab74c12ce8b83db7689ac848fca78ca30888ba74",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 25,
+      "songId": 188,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.14599884124911633,
+      "sourceMidi": "sound/songs/midi/se_m_heal_bell.mid",
+      "midiSha256": "534c0cf73098d9173bc8047f07a256578699d574080d5fa748267609dd27275a",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "51": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_tubular_bell",
+            "255",
+            "226",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_tubular_bell.wav": "d0bcf7a5f6fd5f159bf6cf6b7987149f3a06764824690ded05478ddc063eceb6"
+      }
+    },
+    "SE_M_HEAT_WAVE": {
+      "file": "se_m_heat_wave.wav",
+      "sha256": "b59eb3fe5f857ce9527e0acfc15cef55a6cfc0fe593fe032e5c955b3109a1258",
+      "frames": 76259,
+      "seconds": 2.327239990234375,
+      "activeFrames": 133,
+      "songId": 233,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.21597840311309544,
+      "sourceMidi": "sound/songs/midi/se_m_heat_wave.mid",
+      "midiSha256": "d72829093348bd2ee44629366157d91ab34d8eb455b4213f29c251134f340714",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_HORN_ATTACK": {
+      "file": "se_m_horn_attack.wav",
+      "sha256": "86daed44af4231a6365155895ea072872d78c87aede672a16c89fe3b3da06c38",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 159,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.16616031776289913,
+      "sourceMidi": "sound/songs/midi/se_m_horn_attack.mid",
+      "midiSha256": "baca885b8d8c5d28277c396c48466916cba43eaa34f48ffa5074f888b8b02d69",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "21": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_orchestra_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_orchestra_snare.wav": "93226433c4d370c4b416fcc0f71ee2f65501c425a97369bea9f3000b80863e30",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_HYDRO_PUMP": {
+      "file": "se_m_hydro_pump.wav",
+      "sha256": "d040740dd4aad0efa58fc07f0c915ba33429cbdef3b4b788bdc3c83a2a875c71",
+      "frames": 69675,
+      "seconds": 2.126312255859375,
+      "activeFrames": 121,
+      "songId": 157,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2234082346122956,
+      "sourceMidi": "sound/songs/midi/se_m_hydro_pump.mid",
+      "midiSha256": "64dcf03987da14ba6092914a1c1ee8adc72885cc4e090de6ce680e7f406a0f4c",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "0": [
+          "voice_directsound_no_resample",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_bicycle_bell",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/bicycle_bell.wav": "18d8532f72cbab35e18453183659abee4bdfb7b0a56a67e5c5c4adf32ef2e441",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_HYPER_BEAM": {
+      "file": "se_m_hyper_beam.wav",
+      "sha256": "f6f709789a41f8663cf980f240a684ffb065cff1e39e22977e3bee7bbecc75d4",
+      "frames": 19750,
+      "seconds": 0.60272216796875,
+      "activeFrames": 25,
+      "songId": 208,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18097618354772732,
+      "sourceMidi": "sound/songs/midi/se_m_hyper_beam.mid",
+      "midiSha256": "4e00120435d1cf1e01f5283c6dcee369b1160e227b30080cf1b048bba8fb6819",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_HYPER_BEAM2": {
+      "file": "se_m_hyper_beam2.wav",
+      "sha256": "390636c8edbd4a41c18293c9401d93e170af4cbc21c70259f868e0c27fa866e3",
+      "frames": 19750,
+      "seconds": 0.60272216796875,
+      "activeFrames": 25,
+      "songId": 240,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18141361847604975,
+      "sourceMidi": "sound/songs/midi/se_m_hyper_beam2.mid",
+      "midiSha256": "0ec3aebca27b222e6b5b660e106fcd5e39b6d45aced5901fb4dc4c2cec2b8a7e",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_ICY_WIND": {
+      "file": "se_m_icy_wind.wav",
+      "sha256": "a46f16ae52d908f3676f7c13d55c919aaf5155cb45dd949502fb7070cc2a9e5e",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 13,
+      "songId": 130,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1742078681870016,
+      "sourceMidi": "sound/songs/midi/se_m_icy_wind.mid",
+      "midiSha256": "9ec5eed4c2097b135bbe7ccef3f0c5e512979c53e776375493dd517a86700101",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "3": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_JUMP_KICK": {
+      "file": "se_m_jump_kick.wav",
+      "sha256": "2e4247cf693fc3d2f3b7de3d2ac9b6dde0d43bc6ee6f40a28cb6029c9aca4cef",
+      "frames": 12618,
+      "seconds": 0.38507080078125,
+      "activeFrames": 21,
+      "songId": 136,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12060755120333426,
+      "sourceMidi": "sound/songs/midi/se_m_jump_kick.mid",
+      "midiSha256": "a7b8cd1d27f5a3d7f5ec90b54ee0a868e94f4e90cf3be70584162c02685711c8",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_LEER": {
+      "file": "se_m_leer.wav",
+      "sha256": "f586a928ea7dffa6897b6c63649c461d24195e000340013727c6c58d6dbd9b80",
+      "frames": 36209,
+      "seconds": 1.105010986328125,
+      "activeFrames": 61,
+      "songId": 185,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18950086431137733,
+      "sourceMidi": "sound/songs/midi/se_m_leer.mid",
+      "midiSha256": "6d82fb2d534d889240819f35f7d7c29c72eec755b6b1de1536da473b763f3844",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_LICK": {
+      "file": "se_m_lick.wav",
+      "sha256": "9a141811e1fc5d491285242c8c64e77f80661535646dc93f2d8c0b81844df797",
+      "frames": 21396,
+      "seconds": 0.6529541015625,
+      "activeFrames": 37,
+      "songId": 181,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1892183445818374,
+      "sourceMidi": "sound/songs/midi/se_m_lick.mid",
+      "midiSha256": "0e5361e82ea19369399cf943200a7159565c662f3aa6554af11622ff55ea18e8",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "31": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_LOCK_ON": {
+      "file": "se_m_lock_on.wav",
+      "sha256": "361e08b8b3dd2102a60a744bb0970bdb86b011e147b754b8a0686fcb81b73bfa",
+      "frames": 10424,
+      "seconds": 0.318115234375,
+      "activeFrames": 19,
+      "songId": 203,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12148638134668022,
+      "sourceMidi": "sound/songs/midi/se_m_lock_on.mid",
+      "midiSha256": "4503fb773385c422436339b502021fb4a47d44747763180a2ebc0559f7681baf",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "40": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_close_hihat",
+            "255",
+            "127",
+            "0",
+            "188"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_close_hihat.wav": "4cac42f9da051770d8f2d17dfcc5f5e7eb8766cb870ae0cd0e97cba67a86fdbb"
+      }
+    },
+    "SE_M_MEGA_KICK": {
+      "file": "se_m_mega_kick.wav",
+      "sha256": "4fb6d7b235fc9c7e9a1ab468c3bb5031aa41444fb6b9909960231f9ea6d4572f",
+      "frames": 43341,
+      "seconds": 1.322662353515625,
+      "activeFrames": 73,
+      "songId": 133,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1459885086241894,
+      "sourceMidi": "sound/songs/midi/se_m_mega_kick.mid",
+      "midiSha256": "b3fc96c01534ea4565785f607d7470bb86c2dcf00162207f6c756aa7c066e38c",
+      "midiConfig": "-E -R50 -G128 -V090 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_MEGA_KICK2": {
+      "file": "se_m_mega_kick2.wav",
+      "sha256": "51992316b860ec9ddbe1783ad731156f9bf4aa71553dc350dbb1bd9923e5d586",
+      "frames": 18653,
+      "seconds": 0.569244384765625,
+      "activeFrames": 34,
+      "songId": 134,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.24538257486453585,
+      "sourceMidi": "sound/songs/midi/se_m_mega_kick2.mid",
+      "midiSha256": "6ab36bc16b5cb50269018509aa706ec9592a85e45254fb8474b3735cb990756d",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "6": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_timpani",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_timpani.wav": "084694b94465a50176c67dcb8ccc8f49329cc9e186ede117e57b76dbf1e59826"
+      }
+    },
+    "SE_M_METRONOME": {
+      "file": "se_m_metronome.wav",
+      "sha256": "fab70010edbc5acf40a00ce90efa9101492e91f05d6e0bff2b5ee853864ae617",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 179,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1837934867828583,
+      "sourceMidi": "sound/songs/midi/se_m_metronome.mid",
+      "midiSha256": "4c210a95daa4084fb876642e08d3c2d197beb1e072c27531ec0922fb0923258d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "37": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "242",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_MILK_DRINK": {
+      "file": "se_m_milk_drink.wav",
+      "sha256": "920d40b00b26405b3e3c91cce53902d64195456275846c565e8f9d0e2831da03",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 26,
+      "songId": 218,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1432798192642833,
+      "sourceMidi": "sound/songs/midi/se_m_milk_drink.mid",
+      "midiSha256": "bc7434080f01072b475a6d5c1388cf8aaafdac60fb0e8d3c471aed7ec2fda645",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "16": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "204",
+            "0",
+            "127"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_MINIMIZE": {
+      "file": "se_m_minimize.wav",
+      "sha256": "e776698677d03df89cd995726a1f1214a3a64995f1c00a5065c988b59dec7329",
+      "frames": 33466,
+      "seconds": 1.02130126953125,
+      "activeFrames": 55,
+      "songId": 197,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.16702093646287575,
+      "sourceMidi": "sound/songs/midi/se_m_minimize.mid",
+      "midiSha256": "16412a096a5007efdb9ad24e6bc8a8dbe52c2a255beac958632666b4d0f8a964",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_MIST": {
+      "file": "se_m_mist.wav",
+      "sha256": "ac666063619861da241f2434a89127d635e35a2ff2c85eef41b4613bdb1be626",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 161,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.08401852285784427,
+      "sourceMidi": "sound/songs/midi/se_m_mist.mid",
+      "midiSha256": "f14bfd1f07162941f412897049a2d92c5dd58c662f1bafc229612a5f46d0af17",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_MOONLIGHT": {
+      "file": "se_m_moonlight.wav",
+      "sha256": "4f6136bd22026b7a851333ea361e95465e697047a67230d31ad5ea2c4d62856e",
+      "frames": 167331,
+      "seconds": 5.106536865234375,
+      "activeFrames": 289,
+      "songId": 204,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.14573546516313354,
+      "sourceMidi": "sound/songs/midi/se_m_moonlight.mid",
+      "midiSha256": "bca295ddb928537c844d858eaad428e6ddc5cbaf8721a2d845e8f2be8288016f",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "55": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_MORNING_SUN": {
+      "file": "se_m_morning_sun.wav",
+      "sha256": "6a952737255636269f1c4e284351aefe9f80eb0ed84855c7f1120603d8a80a67",
+      "frames": 51571,
+      "seconds": 1.573822021484375,
+      "activeFrames": 76,
+      "songId": 221,
+      "player": 1,
+      "priority": 5,
+      "peak": 0.12355383466648688,
+      "sourceMidi": "sound/songs/midi/se_m_morning_sun.mid",
+      "midiSha256": "98cabc9316dfaa429048241fba0e5f921b7ce1455ac6f4ac2febf6793d1804c8",
+      "midiConfig": "-E -R50 -G128 -P5",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_NIGHTMARE": {
+      "file": "se_m_nightmare.wav",
+      "sha256": "65d7e62f78e534fa1efdc4e6084dea21eedcd7d9a819fa4f6fb290328f9c083b",
+      "frames": 36758,
+      "seconds": 1.12176513671875,
+      "activeFrames": 67,
+      "songId": 114,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.19185372932316053,
+      "sourceMidi": "sound/songs/midi/se_m_nightmare.mid",
+      "midiSha256": "8be0930726a91e3ba368f4e9ca3259745cd808781d5b2d32c1dd4b8f8f3f9763",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "3": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "20": [
+          "voice_square_1",
+          [
+            "60",
+            "0",
+            "103",
+            "0",
+            "0",
+            "7",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_PAY_DAY": {
+      "file": "se_m_pay_day.wav",
+      "sha256": "a1e4ae987f29cb588329c470501f6e4dad77feb0f4f074812512a71ade40eedc",
+      "frames": 27980,
+      "seconds": 0.8538818359375,
+      "activeFrames": 37,
+      "songId": 167,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1923055970809467,
+      "sourceMidi": "sound/songs/midi/se_m_pay_day.mid",
+      "midiSha256": "2a153d62fa9ce9deb6293cada02f62227fb3d3e4b5c0c2c97c9738ffd7f717a1",
+      "midiConfig": "-E -R50 -G128 -V095 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "39": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_tubular_bell",
+            "255",
+            "165",
+            "90",
+            "216"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_tubular_bell.wav": "d0bcf7a5f6fd5f159bf6cf6b7987149f3a06764824690ded05478ddc063eceb6"
+      }
+    },
+    "SE_M_PERISH_SONG": {
+      "file": "se_m_perish_song.wav",
+      "sha256": "e8809548fc25137416463a781f12c55570b2cc2a9696a1f43471f105d3f99ec7",
+      "frames": 107530,
+      "seconds": 3.28155517578125,
+      "activeFrames": 191,
+      "songId": 166,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2759261199035473,
+      "sourceMidi": "sound/songs/midi/se_m_perish_song.mid",
+      "midiSha256": "cdffa1b51cf3ab8d428488366ea9c06b0dbffd660bc1b3e6625faa75b37bd536",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "73": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "15",
+            "127",
+            "231",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_PETAL_DANCE": {
+      "file": "se_m_petal_dance.wav",
+      "sha256": "e9c6db085fbcb7629730bba88ddf5c38f90ef293383c156089e0bec4c24e613c",
+      "frames": 84488,
+      "seconds": 2.578369140625,
+      "activeFrames": 136,
+      "songId": 195,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1191542126887317,
+      "sourceMidi": "sound/songs/midi/se_m_petal_dance.mid",
+      "midiSha256": "bb06f8d8f8c33a1bdd52373100e5f9084b399cc7a467ff677b2060bc585fb7d7",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    },
+    "SE_M_POISON_POWDER": {
+      "file": "se_m_poison_powder.wav",
+      "sha256": "9e23e9e47031322adbf8382522f77f59da8631e59c4ecef3e6efb94efa92af3e",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 162,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.10437740897332384,
+      "sourceMidi": "sound/songs/midi/se_m_poison_powder.mid",
+      "midiSha256": "ccdd14a8dd1af6c8e680f36e0c56d9fe98e41cd907222b865275bbc4056c2eed",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_PSYBEAM": {
+      "file": "se_m_psybeam.wav",
+      "sha256": "674da2b26ad2a583fad422981b68d9afce9e6fd136246458a00e6e30f9cd004a",
+      "frames": 22494,
+      "seconds": 0.68646240234375,
+      "activeFrames": 34,
+      "songId": 182,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2156225876177242,
+      "sourceMidi": "sound/songs/midi/se_m_psybeam.mid",
+      "midiSha256": "00c758328d3e8b187467ccf77ef3f57630d35e74587de11243cd2f99972ca7fd",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "47": [
+          "voice_square_1",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "0",
+            "15",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_PSYBEAM2": {
+      "file": "se_m_psybeam2.wav",
+      "sha256": "9baf8df419c1461cf1a491c22b58f6464cf5314af028473daa64e0ed3bbb2a95",
+      "frames": 27980,
+      "seconds": 0.8538818359375,
+      "activeFrames": 49,
+      "songId": 193,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20353785511356406,
+      "sourceMidi": "sound/songs/midi/se_m_psybeam2.mid",
+      "midiSha256": "3d3c1c04f915f063c4d7775e846db5472abe0b981e52b156ed3286d1ce1bb726",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "37": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "242",
+            "0",
+            "0"
+          ]
+        ],
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31",
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_RAIN_DANCE": {
+      "file": "se_m_rain_dance.wav",
+      "sha256": "cd5573c3d36c2c29e2d769058bd184c549570099945ca19f92e7af9130da548d",
+      "frames": 66932,
+      "seconds": 2.0426025390625,
+      "activeFrames": 116,
+      "songId": 120,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12805790331229158,
+      "sourceMidi": "sound/songs/midi/se_m_rain_dance.mid",
+      "midiSha256": "a9661e0ca5fedcd904e07381d33db865b7dd0861ca4940fa871e7435a70dcadb",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_RAZOR_WIND": {
+      "file": "se_m_razor_wind.wav",
+      "sha256": "817f9fea55e48475cd09692d93e9412489272078a294af4a245cf047d12c3d29",
+      "frames": 18653,
+      "seconds": 0.569244384765625,
+      "activeFrames": 34,
+      "songId": 129,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1786592948996882,
+      "sourceMidi": "sound/songs/midi/se_m_razor_wind.mid",
+      "midiSha256": "e0640eeef142d9238c4de7ac46a95563f3e377713d1b34934bf2dd85f7e9326f",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_RAZOR_WIND2": {
+      "file": "se_m_razor_wind2.wav",
+      "sha256": "2ce69c6f8df689fcfeb2711c7a6a2b3e4f0ad1dea69f1244325a20d31b0d14a2",
+      "frames": 8778,
+      "seconds": 0.26788330078125,
+      "activeFrames": 15,
+      "songId": 153,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.11829078538372534,
+      "sourceMidi": "sound/songs/midi/se_m_razor_wind2.mid",
+      "midiSha256": "d959b3a3ce3249a11e6ab08b81d71706f4dc9a753b0c80b972e59c58e53fdb0f",
+      "midiConfig": "-E -R50 -G128 -V090 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_REFLECT": {
+      "file": "se_m_reflect.wav",
+      "sha256": "295602729846faa38f184396d23e039be4beea0197644f2f34954131c407c526",
+      "frames": 30174,
+      "seconds": 0.92083740234375,
+      "activeFrames": 55,
+      "songId": 200,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.12950646878343133,
+      "sourceMidi": "sound/songs/midi/se_m_reflect.mid",
+      "midiSha256": "fa02ebc3629b278962492b08339a8161631d31e01f82e32aa6e529a6c11c6c85",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "19": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_REVERSAL": {
+      "file": "se_m_reversal.wav",
+      "sha256": "9781405e32ae6c4f7be44624a820d346b96bb0fb29cd4c3ba8bb5c40a7774aa6",
+      "frames": 42793,
+      "seconds": 1.305938720703125,
+      "activeFrames": 67,
+      "songId": 210,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1831310021743464,
+      "sourceMidi": "sound/songs/midi/se_m_reversal.mid",
+      "midiSha256": "c79689ce86865cd762214c8528afe2a474b6be297bfdd0104f145d2327fbf38e",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "17": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "2",
+            "0",
+            "1"
+          ]
+        ],
+        "19": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e",
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_ROCK_THROW": {
+      "file": "se_m_rock_throw.wav",
+      "sha256": "1cadf99526d17afa116a570a48a0dca5e389946a1fb5bae978c44893039889a8",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 124,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.229746884750241,
+      "sourceMidi": "sound/songs/midi/se_m_rock_throw.mid",
+      "midiSha256": "6a7bebf9bdef1e1f56f1a91da8fbe263fcb00d6a3c4ab51f099268fda3da6a74",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb"
+      }
+    },
+    "SE_M_SACRED_FIRE": {
+      "file": "se_m_sacred_fire.wav",
+      "sha256": "bd10a336dc0c4766cc46cf441d0d357553332131556d1918125b81f24cb84f07",
+      "frames": 20299,
+      "seconds": 0.619476318359375,
+      "activeFrames": 25,
+      "songId": 142,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20925805060306854,
+      "sourceMidi": "sound/songs/midi/se_m_sacred_fire.mid",
+      "midiSha256": "15d133ed70ecd09ec0c65a72f6f0982b8645d0f307d720342e6ae70c374c24d4",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_SACRED_FIRE2": {
+      "file": "se_m_sacred_fire2.wav",
+      "sha256": "6d5baf54a28a95343d9b05c6f63bae7e23a668b27c525202e7a16dd26f21cc6b",
+      "frames": 60897,
+      "seconds": 1.858428955078125,
+      "activeFrames": 97,
+      "songId": 143,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.2017282519499946,
+      "sourceMidi": "sound/songs/midi/se_m_sacred_fire2.mid",
+      "midiSha256": "1ec95560ac52f6ba8cc640467eda50c7e5f264a1472cc979ec172492ee142869",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "29": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_62",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_62.wav": "68da5d43275fb5085d6c29c3352d55489e4c8d153efa7ab037f2526002540665"
+      }
+    },
+    "SE_M_SANDSTORM": {
+      "file": "se_m_sandstorm.wav",
+      "sha256": "f873870e33ff32808a932008af44f1e8adc763f929614bdd76df2f9fda983462",
+      "frames": 85037,
+      "seconds": 2.595123291015625,
+      "activeFrames": 145,
+      "songId": 212,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.11231848327411968,
+      "sourceMidi": "sound/songs/midi/se_m_sandstorm.mid",
+      "midiSha256": "915a02c660adf1e145c94575ed552aea3c4272564ba38c39dfecec0d9262b5d2",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "57": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "6",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_SAND_ATTACK": {
+      "file": "se_m_sand_attack.wav",
+      "sha256": "b2fbdb793fe51b645c2ef7c27b30e5162aab3fb7d072f5fbf23d53c9e8f9fba9",
+      "frames": 15362,
+      "seconds": 0.46881103515625,
+      "activeFrames": 25,
+      "songId": 152,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.15067548065758438,
+      "sourceMidi": "sound/songs/midi/se_m_sand_attack.mid",
+      "midiSha256": "82706aa09283b5796b2dd3d49a21d2b25b7f0112ab89180e07781d08a5edb2f1",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb",
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_SAND_TOMB": {
+      "file": "se_m_sand_tomb.wav",
+      "sha256": "2e9040368554727d5e5d5ca793aea0f82079e6645f555996ca34e66f9b6db9b4",
+      "frames": 56508,
+      "seconds": 1.7244873046875,
+      "activeFrames": 97,
+      "songId": 223,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22388844016588902,
+      "sourceMidi": "sound/songs/midi/se_m_sand_tomb.mid",
+      "midiSha256": "efa66bd3c9c4e210266aa424f499388b77c2f47d25302f8d6f936f1222eb115f",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "57": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "6",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_SCRATCH": {
+      "file": "se_m_scratch.wav",
+      "sha256": "b9de77d555ea1f0e710b1644ee68f8579d897a2e5f07b1f3b22ef2238369f26a",
+      "frames": 9875,
+      "seconds": 0.301361083984375,
+      "activeFrames": 18,
+      "songId": 148,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.15667998420777482,
+      "sourceMidi": "sound/songs/midi/se_m_scratch.mid",
+      "midiSha256": "699d97e73429020569687f5b0ab61e373c892421b02930f0a8de622915c53682",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "21": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_orchestra_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_orchestra_snare.wav": "93226433c4d370c4b416fcc0f71ee2f65501c425a97369bea9f3000b80863e30",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_SCREECH": {
+      "file": "se_m_screech.wav",
+      "sha256": "a194584c09dd5255f65b4972bdb780e2c049c342e25206a80c8e1e1de5235026",
+      "frames": 15362,
+      "seconds": 0.46881103515625,
+      "activeFrames": 25,
+      "songId": 174,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.16073624635203712,
+      "sourceMidi": "sound/songs/midi/se_m_screech.mid",
+      "midiSha256": "06dd97c21961c6b48efdf9719265e16af16f9d12cfe462fec2166d76f919afb7",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "42": [
+          "voice_square_1",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "4",
+            "6",
+            "0",
+            "0"
+          ]
+        ],
+        "44": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_tubular_bell",
+            "13",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_tubular_bell.wav": "d0bcf7a5f6fd5f159bf6cf6b7987149f3a06764824690ded05478ddc063eceb6"
+      }
+    },
+    "SE_M_SELF_DESTRUCT": {
+      "file": "se_m_self_destruct.wav",
+      "sha256": "679a46369ccae23426aa23e4b281cdea536a9c9d139a024fcc0fefb02ef32b32",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 170,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2827973899079258,
+      "sourceMidi": "sound/songs/midi/se_m_self_destruct.mid",
+      "midiSha256": "860349b3c616e2a85c3b33b19376af81298acb226bad6282859d981e233a4dfa",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "41": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_68",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_68.wav": "0d10baa72e2563e388577f6ab74491eff536abe51e457b7b4cf239b214d09031"
+      }
+    },
+    "SE_M_SING": {
+      "file": "se_m_sing.wav",
+      "sha256": "c4cacf5a3cabb50d2a4eed1e9d79c2cbc2797ec315862ce2a1ac34bfd159edb9",
+      "frames": 147032,
+      "seconds": 4.487060546875,
+      "activeFrames": 263,
+      "songId": 165,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18839042593737498,
+      "sourceMidi": "sound/songs/midi/se_m_sing.mid",
+      "midiSha256": "e43cfb5cf531e4bd4a252aebfc4301a070122b914aa7ec7cc8fa2699d8b0a49a",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "73": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "15",
+            "127",
+            "231",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_SKETCH": {
+      "file": "se_m_sketch.wav",
+      "sha256": "b6244735bc50b263ef0dbd146529ad18742b50e66c9ea96df04b1f30e4643f0e",
+      "frames": 7681,
+      "seconds": 0.234405517578125,
+      "activeFrames": 11,
+      "songId": 198,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17805149564430045,
+      "sourceMidi": "sound/songs/midi/se_m_sketch.mid",
+      "midiSha256": "0278c97d39c867a70a39d9e50b2dd8de12c12bd24ceb554b7a9fb98c3e80fcc8",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "31": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "38": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_65",
+            "255",
+            "0",
+            "255",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31",
+        "sound/direct_sound_samples/wave_65.wav": "87d4ca6a407778f561c914ee8860e0d800e21bcc1c55f56e6119bca86015f285"
+      }
+    },
+    "SE_M_SKY_UPPERCUT": {
+      "file": "se_m_sky_uppercut.wav",
+      "sha256": "06033d9e62c1a3f88589173e948f917d3be2fa45aa74cd774a8bf3a62f41275f",
+      "frames": 17007,
+      "seconds": 0.519012451171875,
+      "activeFrames": 26,
+      "songId": 231,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.21750598019027176,
+      "sourceMidi": "sound/songs/midi/se_m_sky_uppercut.mid",
+      "midiSha256": "1fd705781dbba2fc7343316aaddaa30e92b6eab409529ef1ce38eb6a80dae7b7",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "41": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_68",
+            "255",
+            "249",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672",
+        "sound/direct_sound_samples/wave_68.wav": "0d10baa72e2563e388577f6ab74491eff536abe51e457b7b4cf239b214d09031"
+      }
+    },
+    "SE_M_SNORE": {
+      "file": "se_m_snore.wav",
+      "sha256": "468baffd42d82e7e70df144aaba50fd1aef383ff5044980051028cfad7561b7e",
+      "frames": 15362,
+      "seconds": 0.46881103515625,
+      "activeFrames": 22,
+      "songId": 190,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20564552634471706,
+      "sourceMidi": "sound/songs/midi/se_m_snore.mid",
+      "midiSha256": "df86fcb82fbcb8751b3386a1a9ba9f6919e33e3d4aa91254da09f3099c3b9d48",
+      "midiConfig": "-E -R50 -G128 -V120 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "38": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_65",
+            "255",
+            "0",
+            "255",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885",
+        "sound/direct_sound_samples/wave_65.wav": "87d4ca6a407778f561c914ee8860e0d800e21bcc1c55f56e6119bca86015f285"
+      }
+    },
+    "SE_M_SOLAR_BEAM": {
+      "file": "se_m_solar_beam.wav",
+      "sha256": "4f299d8b800c3deb59ee4f8d4f1dae07f62e924d2b0564f4184e47a5e7f3dcd5",
+      "frames": 109176,
+      "seconds": 3.331787109375,
+      "activeFrames": 193,
+      "songId": 194,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.17139488460993038,
+      "sourceMidi": "sound/songs/midi/se_m_solar_beam.mid",
+      "midiSha256": "443643ab20faa9022eccf24cee27ea8ecfeec0c5c84ed59b6be0bc6ee732b67d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_SPIT_UP": {
+      "file": "se_m_spit_up.wav",
+      "sha256": "a1ac0d86ae38bd821969d48c21a2acefdb9123447d4841af8dfd2b0e27a04b48",
+      "frames": 12618,
+      "seconds": 0.38507080078125,
+      "activeFrames": 16,
+      "songId": 225,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2007849602678475,
+      "sourceMidi": "sound/songs/midi/se_m_spit_up.mid",
+      "midiSha256": "dfc271f2d24fbab7be2e8f5b465f9ece2e07fd64747b2dc167551707c1984b74",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "57": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "6",
+            "0",
+            "0"
+          ]
+        ],
+        "65": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unused_sc55_tom",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unused_sc55_tom.wav": "70ebb29206507beebd4d220418d6e98e440334483ec5435b4dcd38f317853700"
+      }
+    },
+    "SE_M_STAT_INCREASE": {
+      "file": "se_m_stat_increase.wav",
+      "sha256": "235364f44a54343174fa5fcf181e8d8db5ca21b71ebb05a0bb1388d8abc82634",
+      "frames": 42793,
+      "seconds": 1.305938720703125,
+      "activeFrames": 70,
+      "songId": 232,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.10226620800815639,
+      "sourceMidi": "sound/songs/midi/se_m_stat_increase.mid",
+      "midiSha256": "e24f2ee7a41e48e37b36d8b9747f1bcf49f76f4f8e0b7115cb93bf1efa5801f8",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "55": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "0"
+          ]
+        ],
+        "67": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "128",
+            "242",
+            "0",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_STRENGTH": {
+      "file": "se_m_strength.wav",
+      "sha256": "a3c135fe74b2738e2b4a58e02d946048733fa25c56d244151fb4192ee9e81759",
+      "frames": 18653,
+      "seconds": 0.569244384765625,
+      "activeFrames": 25,
+      "songId": 207,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18913935022789682,
+      "sourceMidi": "sound/songs/midi/se_m_strength.mid",
+      "midiSha256": "b3d00179e34f4c303d81180787322ad0c1e66f191bc9124da79ea8c5f3287f90",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "26": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_61",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_61.wav": "e6c2dd29149e5c991285385d46131498358ad7683c9eddacfc842ffbda588acb"
+      }
+    },
+    "SE_M_STRING_SHOT": {
+      "file": "se_m_string_shot.wav",
+      "sha256": "b9148fd3595f8d40ed6d84f67a74d56f575768816a0dcb018853e6d330e71171",
+      "frames": 19750,
+      "seconds": 0.60272216796875,
+      "activeFrames": 30,
+      "songId": 122,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1849871606267737,
+      "sourceMidi": "sound/songs/midi/se_m_string_shot.mid",
+      "midiSha256": "9924a8b8d5f4b0f203dde878c2eecf9cdd08902af24cc2f374f1edcf6ebe6d18",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_STRING_SHOT2": {
+      "file": "se_m_string_shot2.wav",
+      "sha256": "bd20592a6b39b6fa2329a21aba5d01fbf5a863e5127e845d748ae074439d6696",
+      "frames": 37306,
+      "seconds": 1.13848876953125,
+      "activeFrames": 59,
+      "songId": 123,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2351175712213016,
+      "sourceMidi": "sound/songs/midi/se_m_string_shot2.mid",
+      "midiSha256": "d2b9616afd01382b378eceb585bdea11fbc6177bbfa5bdc9515b65133e1bd4fd",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "10": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_56",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_56.wav": "1f8283e61564ee3406067ac5b8852a536f8e3a7dc2885883b2158ef1d2ee66d2"
+      }
+    },
+    "SE_M_SUPERSONIC": {
+      "file": "se_m_supersonic.wav",
+      "sha256": "fc78d590db3320358e22f690780a0731e8b6484927a80e0c6069219ff02903b2",
+      "frames": 25785,
+      "seconds": 0.786895751953125,
+      "activeFrames": 43,
+      "songId": 177,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17205921462113222,
+      "sourceMidi": "sound/songs/midi/se_m_supersonic.mid",
+      "midiSha256": "42491a2e4b5fa526f3dcaff1dae53d933b72c5df76285cedef21c7cd468a8601",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "43": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "13",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583"
+      }
+    },
+    "SE_M_SURF": {
+      "file": "se_m_surf.wav",
+      "sha256": "9273e88593ef65e5eebca4971e1a7b25d3822381e5eda34eb0a13cd1e30eb88a",
+      "frames": 56508,
+      "seconds": 1.7244873046875,
+      "activeFrames": 97,
+      "songId": 156,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17915677827393445,
+      "sourceMidi": "sound/songs/midi/se_m_surf.mid",
+      "midiSha256": "9b7d22242183407fb496c3fb5c524c3009bed8b50b73c526488274286d29b9d2",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_SWAGGER": {
+      "file": "se_m_swagger.wav",
+      "sha256": "2457c72f9e30bba6f9c048ef77610670e8f1f2fbe4128e8e0c21aa7ec2a384ab",
+      "frames": 12618,
+      "seconds": 0.38507080078125,
+      "activeFrames": 15,
+      "songId": 186,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18549775252129916,
+      "sourceMidi": "sound/songs/midi/se_m_swagger.mid",
+      "midiSha256": "49fa790f2b79b7cfcbd82bfee5609ec3d5a024d39ffe00a595811be7d4cccffb",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_SWAGGER2": {
+      "file": "se_m_swagger2.wav",
+      "sha256": "c3c5db636574f2f8116984c0eae2c359000ab87e5271491f3ffa1c8205cd17f8",
+      "frames": 8778,
+      "seconds": 0.26788330078125,
+      "activeFrames": 13,
+      "songId": 187,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.09411895654932081,
+      "sourceMidi": "sound/songs/midi/se_m_swagger2.mid",
+      "midiSha256": "112b96fe5193277923f66bbf6008cbb33f808d7b3d564560b9ab3ed961868c2b",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "56": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_pizzicato_strings",
+            "255",
+            "127",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_pizzicato_strings.wav": "e81caf77b8adaab319e45dc96170e198adcab8fa63addc033f1fd61f5c0580f5"
+      }
+    },
+    "SE_M_SWEET_SCENT": {
+      "file": "se_m_sweet_scent.wav",
+      "sha256": "a611d0058f8849dd9685a8281ce5144689e053c1a6289a322d3d710e146aed22",
+      "frames": 96009,
+      "seconds": 2.929962158203125,
+      "activeFrames": 169,
+      "songId": 229,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22727217595281496,
+      "sourceMidi": "sound/songs/midi/se_m_sweet_scent.mid",
+      "midiSha256": "0440f29323f434b9746521da2c541e7da1f68873cfe83c9074f1a280bad29a79",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "61": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_french_horn_72",
+            "11",
+            "242",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_french_horn_72.wav": "7f51af6a4b0efb68aa0f50cb96e49e7fab2f214f4f719fd77255e2930c2e3997",
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_SWIFT": {
+      "file": "se_m_swift.wav",
+      "sha256": "0eb1d7780e874a90b2185f4e61a4907098353019c8175c92051c8d6fcd10682a",
+      "frames": 11521,
+      "seconds": 0.351593017578125,
+      "activeFrames": 16,
+      "songId": 199,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.1395515669950857,
+      "sourceMidi": "sound/songs/midi/se_m_swift.mid",
+      "midiSha256": "e36eaebb47a6376c344b9f545d3ed245d684e88c599b095f24d189b7216127a2",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "16": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_square_wave",
+            "255",
+            "204",
+            "0",
+            "127"
+          ]
+        ],
+        "53": [
+          "voice_square_1_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_square_wave.wav": "7777c6751ea6d99d85463d0d214f77169217b65725368d610bb1e3fbdda09b8e"
+      }
+    },
+    "SE_M_SWORDS_DANCE": {
+      "file": "se_m_swords_dance.wav",
+      "sha256": "5db549c1243b8f4923ac9c3bbd0889a75b7f084dc2ed8f7e1738519f0cd2d662",
+      "frames": 36209,
+      "seconds": 1.105010986328125,
+      "activeFrames": 61,
+      "songId": 184,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.15523656063271984,
+      "sourceMidi": "sound/songs/midi/se_m_swords_dance.mid",
+      "midiSha256": "2381414b4774a2a56167a9cb05d630857c7820a35535b9e3391a81dd331d7353",
+      "midiConfig": "-E -R50 -G128 -V100 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "28": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_glockenspiel",
+            "255",
+            "246",
+            "0",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_glockenspiel.wav": "34b391fdbdd626b4fa292a749571ea6cb2e87be10056edf54c17b118d627f583",
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_TAIL_WHIP": {
+      "file": "se_m_tail_whip.wav",
+      "sha256": "208bc12d967b70e5e5c0140d5ad0b96463050f531beb76497374192a063fdee8",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 160,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.17802438117359437,
+      "sourceMidi": "sound/songs/midi/se_m_tail_whip.mid",
+      "midiSha256": "ade00718e6bf3a9056eb5561502257043abf13cb7b49a9b8a73f4b407ea8a818",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "15": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_57",
+            "255",
+            "0",
+            "255",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_57.wav": "23ea6d79a3849399f22e82a774aa5770b5a84cf1e73a71920730f508652b7850"
+      }
+    },
+    "SE_M_TAKE_DOWN": {
+      "file": "se_m_take_down.wav",
+      "sha256": "793cc291483c4787bccaf56363ad9dc21966469a8020ccc0978ace847b934860",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 145,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.20773126333624953,
+      "sourceMidi": "sound/songs/midi/se_m_take_down.mid",
+      "midiSha256": "56af1407c8929955bd29520a03c26f5730714862dcad1efb49b2ca409418205b",
+      "midiConfig": "-E -R50 -G128 -V105 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_TEETER_DANCE": {
+      "file": "se_m_teeter_dance.wav",
+      "sha256": "9a9e6bde98c0d9de6c648aac533342a23dbc9d1303fdc54cc5d597ce859066c7",
+      "frames": 29626,
+      "seconds": 0.90411376953125,
+      "activeFrames": 54,
+      "songId": 237,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.15268370449171895,
+      "sourceMidi": "sound/songs/midi/se_m_teeter_dance.mid",
+      "midiSha256": "a99ee5c86d2f0e41fa0b3ce752341801aa7ce2207a73f96ea838cc80bb368236",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "37": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "242",
+            "0",
+            "0"
+          ]
+        ],
+        "47": [
+          "voice_square_1",
+          [
+            "60",
+            "0",
+            "0",
+            "2",
+            "0",
+            "0",
+            "15",
+            "0"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_TELEPORT": {
+      "file": "se_m_teleport.wav",
+      "sha256": "0caae2f66578986df7f1e31182fb085a4d99e37755d3e6d0be128f73e4c0d8a7",
+      "frames": 33466,
+      "seconds": 1.02130126953125,
+      "activeFrames": 55,
+      "songId": 196,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2070890147400466,
+      "sourceMidi": "sound/songs/midi/se_m_teleport.mid",
+      "midiSha256": "213ca4e506ff0a042fd2dd90cf0aa84e2185f8402ed71677e1273e26f925cb12",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "45": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_big_boned",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/trinity_big_boned.wav": "61b109ce9e777d337efd7cf57b1d5dceaed61094e55b1c54f49540351f54cf89"
+      }
+    },
+    "SE_M_THUNDERBOLT": {
+      "file": "se_m_thunderbolt.wav",
+      "sha256": "05d36bb99100e061712c351ed05346891ba01e1f6e19c61e88341809ae88c53e",
+      "frames": 18653,
+      "seconds": 0.569244384765625,
+      "activeFrames": 34,
+      "songId": 111,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.24283149871792517,
+      "sourceMidi": "sound/songs/midi/se_m_thunderbolt.mid",
+      "midiSha256": "2de518513a4b8950ff5acdfda16580390c21563f26aef3f6c472993c83af2051",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_THUNDERBOLT2": {
+      "file": "se_m_thunderbolt2.wav",
+      "sha256": "6eb713246a570ee81ea0326b49f149de2eff6cbff8389d88a4592ef0c2bd374e",
+      "frames": 20299,
+      "seconds": 0.619476318359375,
+      "activeFrames": 34,
+      "songId": 112,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.13804220931971276,
+      "sourceMidi": "sound/songs/midi/se_m_thunderbolt2.mid",
+      "midiSha256": "fc1a021bc4db49858eb1a38c1ab05a391d5c942e31c0165fbcffccd5ecb02f51",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_THUNDER_WAVE": {
+      "file": "se_m_thunder_wave.wav",
+      "sha256": "c87ed717d0118c07a49549e51e71613d00f56898f99bef07b22349d2745979cd",
+      "frames": 26883,
+      "seconds": 0.820404052734375,
+      "activeFrames": 49,
+      "songId": 131,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.21873292833051797,
+      "sourceMidi": "sound/songs/midi/se_m_thunder_wave.mid",
+      "midiSha256": "d6909611d248397eddb23d792b0a2ea73b6bae3ea07554753a9eb37e44d7cd2d",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_TOXIC": {
+      "file": "se_m_toxic.wav",
+      "sha256": "e541480f426fb0564d7d8578fece4a5820a010431dd8879ffd2dc4c505bf2ad5",
+      "frames": 13716,
+      "seconds": 0.4185791015625,
+      "activeFrames": 25,
+      "songId": 141,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22575063840908197,
+      "sourceMidi": "sound/songs/midi/se_m_toxic.mid",
+      "midiSha256": "668e1eb21922c155c8b2acedc35041de024696a8e239d6077950553356305542",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "23": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_bubbles",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "31": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_trinity_30303_mega_bass",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_bubbles.wav": "3ec3005cf5014a68110eee16503bb0d3b2727b971fbb8ceb0806cca811cc091c",
+        "sound/direct_sound_samples/trinity_30303_mega_bass.wav": "9d3f8dff614f299409d4c37c1ba77e47ebf3643441a472081d1e588dfab33a31"
+      }
+    },
+    "SE_M_TRI_ATTACK": {
+      "file": "se_m_tri_attack.wav",
+      "sha256": "5fedcb5fd7938e4af76ebd5d0f06ffc82a130d0677eb900ef14aaa79039a7aaf",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 18,
+      "songId": 213,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18036065185957442,
+      "sourceMidi": "sound/songs/midi/se_m_tri_attack.mid",
+      "midiSha256": "8bed414ad73c0bc9ebbf0aff9aff93f147da5712163b91a626f70cb1d3d3778c",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "58": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_slap_bass",
+            "255",
+            "255",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_slap_bass.wav": "55b82e76606f3a89e16ab56842502c2c603b69f50117ee18fd21244d7bbb6af3"
+      }
+    },
+    "SE_M_TRI_ATTACK2": {
+      "file": "se_m_tri_attack2.wav",
+      "sha256": "932280e0c869c896e358f04e4fe79d6fe06bacdb3652df3b98d937f322dffdb7",
+      "frames": 38952,
+      "seconds": 1.188720703125,
+      "activeFrames": 67,
+      "songId": 214,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.22086237126552088,
+      "sourceMidi": "sound/songs/midi/se_m_tri_attack2.mid",
+      "midiSha256": "2fb5de9e5b9e6165778cdc0c65736c7e49170e91c5c282df87f26efdd3305e26",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_TWISTER": {
+      "file": "se_m_twister.wav",
+      "sha256": "c60074e0926a3c38f925b54dfd5eb78a29b9f5e906e3b80c51d3ab122c760852",
+      "frames": 100398,
+      "seconds": 3.06390380859375,
+      "activeFrames": 169,
+      "songId": 228,
+      "player": 2,
+      "priority": 4,
+      "peak": 0.24215256801811444,
+      "sourceMidi": "sound/songs/midi/se_m_twister.mid",
+      "midiSha256": "b0c2091625348369ddff5c1456084c7b2424ce1dab8c12583cca34d948ac8cfc",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_UPROAR": {
+      "file": "se_m_uproar.wav",
+      "sha256": "7287fd2fb305f1789bb5fda747f6b367d43965ec76b520d62e6b8df476f8a385",
+      "frames": 17007,
+      "seconds": 0.519012451171875,
+      "activeFrames": 25,
+      "songId": 234,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17153420959496318,
+      "sourceMidi": "sound/songs/midi/se_m_uproar.mid",
+      "midiSha256": "05bb1f66041a4ef24a5b1cf8272f78678d0c69be06ccbbdc77bc00070c41ace2",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "60": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_72",
+            "255",
+            "255",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_72.wav": "6d4d47ad09e9a41a4ccedafc910998428e4585ff7ccd88e126738c1c3162b214"
+      }
+    },
+    "SE_M_VICEGRIP": {
+      "file": "se_m_vicegrip.wav",
+      "sha256": "95781f8ac0123bce03dc28a631d33ef3bb38614e06bea955111d94c5393a7247",
+      "frames": 13167,
+      "seconds": 0.401824951171875,
+      "activeFrames": 18,
+      "songId": 149,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.20917192993529665,
+      "sourceMidi": "sound/songs/midi/se_m_vicegrip.mid",
+      "midiSha256": "d915a911f2bf1f56f5fb454aefbfe9e7a4cf188d47878bc4fd2d95ec8961364c",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "8": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_54",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "18": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_58",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_54.wav": "dfac4743691951619932385c2389ba14939f3be7db18da80141def8d67a59866",
+        "sound/direct_sound_samples/wave_58.wav": "b527ac767b5ac7469f5e7f2a33d407da8881c00325691f5eec0fa367c61ffaaa"
+      }
+    },
+    "SE_M_VITAL_THROW": {
+      "file": "se_m_vital_throw.wav",
+      "sha256": "45f246a8ed4bd8423a20bfba7adfa230c9c997812b5bbc084b5ab5beb705aea3",
+      "frames": 15362,
+      "seconds": 0.46881103515625,
+      "activeFrames": 18,
+      "songId": 115,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2608788565625746,
+      "sourceMidi": "sound/songs/midi/se_m_vital_throw.mid",
+      "midiSha256": "80def20d1f6c3175986938df5fb9b10da11a86c70afa5f1da0faf292b818e273",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "4": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "21": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_orchestra_snare",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ],
+        "22": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_wind",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_orchestra_snare.wav": "93226433c4d370c4b416fcc0f71ee2f65501c425a97369bea9f3000b80863e30",
+        "sound/direct_sound_samples/sc88pro_wind.wav": "3811846377f52f94b4f84905e7a864936b0b8f6bc2475bb51aeed80d84736672"
+      }
+    },
+    "SE_M_VITAL_THROW2": {
+      "file": "se_m_vital_throw2.wav",
+      "sha256": "72e9e7375515827f7e9e64a335f94c8d53f5d2643f3e572551973d29b2f85fd1",
+      "frames": 14264,
+      "seconds": 0.435302734375,
+      "activeFrames": 18,
+      "songId": 116,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2529551060263735,
+      "sourceMidi": "sound/songs/midi/se_m_vital_throw2.mid",
+      "midiSha256": "ca698c14d97f7c0012f978e51a6e2868f03b8566c22fc4ffd2ccf470b8905d49",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "5": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "6": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_timpani",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_timpani.wav": "084694b94465a50176c67dcb8ccc8f49329cc9e186ede117e57b76dbf1e59826"
+      }
+    },
+    "SE_M_WATERFALL": {
+      "file": "se_m_waterfall.wav",
+      "sha256": "5ff6cfb3da265f85b9e464b8fa780c9f9613283436778479e384619cb8fb0ddb",
+      "frames": 41147,
+      "seconds": 1.255706787109375,
+      "activeFrames": 61,
+      "songId": 209,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.21968424646459975,
+      "sourceMidi": "sound/songs/midi/se_m_waterfall.mid",
+      "midiSha256": "742d33a0705681869bd684f7e0108567ae62b857b5bcf95d3b848a28b67054e1",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_WHIRLPOOL": {
+      "file": "se_m_whirlpool.wav",
+      "sha256": "51d617861b1b81adbef0fca6e8831e4375af19463d35ebe91dffd4e2b2e52e98",
+      "frames": 69675,
+      "seconds": 2.126312255859375,
+      "activeFrames": 121,
+      "songId": 158,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.2287953780794103,
+      "sourceMidi": "sound/songs/midi/se_m_whirlpool.mid",
+      "midiSha256": "c39c745bd6970893c9336ece4e3c8477fa022f21d12bc2a1ad8a8c5437a4bcc8",
+      "midiConfig": "-E -R50 -G128 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "36": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_wave_64",
+            "255",
+            "0",
+            "255",
+            "127"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/wave_64.wav": "2fe2bf32bdd7085d831d38ceb4b8c64d03c542144d775988dd0f2892e1d10885"
+      }
+    },
+    "SE_M_WING_ATTACK": {
+      "file": "se_m_wing_attack.wav",
+      "sha256": "65428234556f5cd1a3fa91679b151f22ded299ce25f99ad5d09b48ff1b49d1ed",
+      "frames": 15910,
+      "seconds": 0.48553466796875,
+      "activeFrames": 18,
+      "songId": 150,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.18034370533401164,
+      "sourceMidi": "sound/songs/midi/se_m_wing_attack.mid",
+      "midiSha256": "506ec7914e5e410422a3b3e80754fb475b5d4c7f42dead9031b3d8cf242e0a1b",
+      "midiConfig": "-E -R50 -G128 -V105 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "2": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_unknown_synth_snare",
+            "255",
+            "0",
+            "255",
+            "165"
+          ]
+        ],
+        "25": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ],
+        "27": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "1",
+            "0",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/unknown_synth_snare.wav": "7bda857d70fd9386ebc3d41a3d6bd72701d32997e9001b999b34a4eb16cdef75"
+      }
+    },
+    "SE_M_YAWN": {
+      "file": "se_m_yawn.wav",
+      "sha256": "9b0ecf967db0c76d8fe221e58dafbe8dd52c04959acbfa1a0444b4ef822ed7a3",
+      "frames": 32369,
+      "seconds": 0.987823486328125,
+      "activeFrames": 49,
+      "songId": 230,
+      "player": 1,
+      "priority": 4,
+      "peak": 0.17707951435166813,
+      "sourceMidi": "sound/songs/midi/se_m_yawn.mid",
+      "midiSha256": "41111902c2c0d30710c44b9bf46f11ef7ee3eacd1c50440ea35ead475efa1e8c",
+      "midiConfig": "-E -R50 -G128 -V110 -P4",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "61": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_french_horn_72",
+            "11",
+            "242",
+            "0",
+            "127"
+          ]
+        ],
+        "66": [
+          "voice_noise_alt",
+          [
+            "60",
+            "0",
+            "0",
+            "5",
+            "7",
+            "15",
+            "1"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_french_horn_72.wav": "7f51af6a4b0efb68aa0f50cb96e49e7fab2f214f4f719fd77255e2930c2e3997"
+      }
+    },
+    "SE_SHINY": {
+      "file": "se_shiny.wav",
+      "sha256": "e2947526e86f97e988026664785a70f94c23eb6bad594b9c43b1a6c55d77c08e",
+      "frames": 29077,
+      "seconds": 0.887359619140625,
+      "activeFrames": 34,
+      "songId": 95,
+      "player": 1,
+      "priority": 5,
+      "peak": 0.12992510244930222,
+      "sourceMidi": "sound/songs/midi/se_shiny.mid",
+      "midiSha256": "6a1a4c348e68f01fba3f84b9dd3436ed3dc02231a49ac22f7185fc8bf6fc5693",
+      "midiConfig": "-E -R50 -G128 -V095 -P5",
+      "voiceGroup": "voicegroup128",
+      "programs": {
+        "46": [
+          "voice_directsound",
+          [
+            "60",
+            "0",
+            "DirectSoundWaveData_sc88pro_harp",
+            "255",
+            "252",
+            "0",
+            "204"
+          ]
+        ]
+      },
+      "sourceSamples": {
+        "sound/direct_sound_samples/sc88pro_harp.wav": "127492fcf8d7aa3ebe929ad20af2d6044d56c6f404ab6fc8e22ec54964cd42a1"
+      }
+    }
+  }
+}

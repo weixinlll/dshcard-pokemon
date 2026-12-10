@@ -1,0 +1,637 @@
+[
+  {
+    "id": "ash-between-commands-preparation",
+    "questId": "ash-between-commands",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "viridian",
+    "title": "口令以前先看它",
+    "description": "小智把皮卡丘叫到身边，喊了两句又停住，帽檐被他自己抓歪。“它都动了，我才发现没看它。你帮我试一场，这次你来挑节奏。”",
+    "actor": "小智",
+    "portraitId": "ash",
+    "sceneTag": "stage-grass",
+    "musicEvent": "quietReflection",
+    "opening": "小智把皮卡丘叫到身边，喊了两句又停住，帽檐被他自己抓歪。“它都动了，我才发现没看它。你帮我试一场，这次你来挑节奏。”",
+    "phrasing": {
+      "watch": [
+        "用叫声",
+        "先观察伙伴"
+      ],
+      "signal": [
+        "用摇尾巴",
+        "用一个熟悉的手势"
+      ]
+    },
+    "steps": [
+      {
+        "id": "approach",
+        "text": "小智把皮卡丘叫到身边，喊了两句又停住，帽檐被他自己抓歪。“它都动了，我才发现没看它。你帮我试一场，这次你来挑节奏。”",
+        "emotion": "认真",
+        "choices": [
+          {
+            "id": "watch",
+            "label": "先看皮卡丘，再用叫声降低攻击",
+            "text": "小智停住连续的催促，先看了看皮卡丘的耳朵。",
+            "reply": "我也试试等它看过来。真正打起来，我可能还是会着急。"
+          },
+          {
+            "id": "signal",
+            "label": "给皮卡丘打手势，用摇尾巴降低防御",
+            "text": "你与小智约好用熟悉的手势提示换节奏，没有承诺它一定奏效。",
+            "reply": "好，手势也得让伙伴看得见。要是它没看到，我就重新喊清楚。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "期待",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "战前约定卡",
+      "clues": {
+        "watch": "皮卡丘开场用叫声降低攻击",
+        "signal": "皮卡丘看手势，开场用摇尾巴降低防御",
+        "singles": "约定与小智单打",
+        "doubles": "约定与小智双打"
+      }
+    },
+    "partnerText": "{name}走到白线前，小智刚吸一口气，皮卡丘已经回头看他。",
+    "partnerReply": "嘿，这次我看见它在等了。换你先站好！"
+  },
+  {
+    "id": "jessie-two-spotlights-preparation",
+    "questId": "jessie-two-spotlights",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "celadon",
+    "title": "第三盏灯没有亮",
+    "description": "武藏把两盏旧灯转向自己，阿柏怪抬头追光。小次郎抱着没插电的第三盏，双弹瓦斯正把它一点点推向场边。",
+    "actor": "武藏",
+    "portraitId": "trainer-jessie",
+    "outfitKey": "pose-spotlights",
+    "sceneTag": "downtown",
+    "musicEvent": "quietReflection",
+    "opening": "武藏把两盏旧灯转向自己，阿柏怪抬头追光。小次郎抱着没插电的第三盏，双弹瓦斯正把它一点点推向场边。",
+    "companions": [
+      {
+        "id": 24,
+        "uid": "field-jessie-arbok",
+        "name": "阿柏怪",
+        "owner": "武藏",
+        "shiny": false
+      },
+      {
+        "id": 110,
+        "uid": "field-james-weezing",
+        "name": "双弹瓦斯",
+        "owner": "小次郎",
+        "shiny": false
+      }
+    ],
+    "phrasing": {
+      "lead": [
+        "先由武藏主攻",
+        "阿柏怪用溶解液"
+      ],
+      "alternate": [
+        "两边轮流",
+        "让小次郎先出手",
+        "双弹瓦斯用大爆炸"
+      ]
+    },
+    "steps": [
+      {
+        "id": "approach",
+        "text": "武藏把两盏旧灯转向自己，阿柏怪抬头追光。小次郎抱着没插电的第三盏，双弹瓦斯正把它一点点推向场边。",
+        "emotion": "determined",
+        "choices": [
+          {
+            "id": "lead",
+            "replyEmotion": "determined",
+            "label": "武藏先攻，阿柏怪用溶解液",
+            "text": "武藏把第一轮口令留给自己，小次郎点点头，要求她也听见自己的换位提示。",
+            "reply": "我负责把场面打开。他说要换位时，我会听。听见没有，小次郎？"
+          },
+          {
+            "id": "alternate",
+            "replyEmotion": "embarrassed",
+            "label": "小次郎先攻，双弹瓦斯用大爆炸",
+            "text": "你们把口令排成彼此接续的节奏，武藏用鞋尖在地上划了一条换位线。",
+            "reply": "行，轮到我时别躲在后面。轮到他时……我也不挡路。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "joy",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "战前约定卡",
+      "clues": {
+        "lead": "阿柏怪用溶解液，双弹瓦斯守住",
+        "alternate": "阿柏怪守住，双弹瓦斯用大爆炸",
+        "doubles": "确认与武藏、小次郎双打",
+        "quiet-doubles": "约定少喊口号再开始双打"
+      }
+    },
+    "partnerText": "武藏把灯转过半圈，{name}和阿柏怪各占了一半亮处。",
+    "partnerReply": "谁把灯全打在我脸上我就跟谁急。它今天也有正脸！"
+  },
+  {
+    "id": "red-seventh-island-pause-preparation",
+    "questId": "red-seventh-island-pause",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "sevii-seven",
+    "title": "六枚球与一次停顿",
+    "description": "七之岛的风压低赤红的帽檐。他把六枚精灵球排开，手指在第一枚上停了很久：“准备好了吗？”",
+    "actor": "赤红",
+    "portraitId": "red",
+    "sceneTag": "downtown",
+    "musicEvent": "quietReflection",
+    "opening": "七之岛的风压低赤红的帽檐。他把六枚精灵球排开，手指在第一枚上停了很久：“准备好了吗？”",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "七之岛的风压低赤红的帽檐。他把六枚精灵球排开，手指在第一枚上停了很久：“准备好了吗？”",
+        "emotion": "认真",
+        "choices": [
+          {
+            "id": "patient",
+            "label": "先来三对三短赛",
+            "text": "你选择先来三对三短赛，赤红点头，等你选好首发。",
+            "reply": "……好。",
+            "replyEmotion": "determined"
+          },
+          {
+            "id": "ask",
+            "label": "挑战完整六对六",
+            "text": "你选择挑战完整六对六，赤红点头，等你选好首发。",
+            "reply": "……好。",
+            "replyEmotion": "determined"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "期待",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "战前约定卡",
+      "clues": {
+        "patient": "等赤红与伙伴确认后再开口",
+        "ask": "直接问这场想检验什么",
+        "singles": "确认与赤红六对六单打",
+        "singles-read": "约定战后先说一个看错的判断"
+      }
+    },
+    "partnerText": "{name}站稳以后，赤红才把第一枚球从掌心移到指尖。",
+    "partnerReply": "……嗯。开始吧。"
+  },
+  {
+    "id": "nessa-harbor-afterglow-preparation",
+    "questId": "nessa-harbor-afterglow",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "vermilion",
+    "title": "提示卡翻到背面",
+    "description": "摄影师收起三脚架，船缆在木桩上轻拍。露璃娜把“看镜头”提示卡反扣在长椅上，解下两颗精灵球，没有看向镜头。",
+    "actor": "露璃娜",
+    "portraitId": "nessa",
+    "sceneTag": "stage-water",
+    "musicEvent": "quietReflection",
+    "opening": "摄影师收起三脚架，船缆在木桩上轻拍。露璃娜把“看镜头”提示卡反扣在长椅上，解下两颗精灵球，没有看向镜头。",
+    "phrasing": {
+      "tempo": [
+        "宝石海星先上",
+        "试着接住她的进攻节奏"
+      ],
+      "patience": [
+        "美纳斯先上",
+        "等她先出手，再找反击机会"
+      ]
+    },
+    "prop": {
+      "kind": "ledger",
+      "name": "赛后相约卡",
+      "clues": {
+        "tempo": "让速度快的宝石海星先上",
+        "patience": "让耐打的美纳斯先上",
+        "singles-sunset": "约定单打后一起看一会儿落日",
+        "singles-tactics": "约定单打后先交换一次战术判断"
+      }
+    },
+    "partnerText": "露璃娜把提示卡压在毛巾底下，直到{name}站好也没朝镜头看。",
+    "partnerReply": "我习惯先找机位。这回，我想先看看你们。",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "摄影师收起三脚架，船缆在木桩上轻拍。露璃娜把“看镜头”提示卡反扣在长椅上，解下两颗精灵球，没有看向镜头。",
+        "emotion": "好奇",
+        "choices": [
+          {
+            "id": "tempo",
+            "label": "请宝石海星先上，试试跟上它的速度",
+            "text": "你选了宝石海星。露璃娜把它的球扣在指间，把另一颗挂回腰带。",
+            "legacyText": "你提出先看她怎样抢到主动，再找换人的空隙。露璃娜扬起眉，把球扣在指间。",
+            "reply": "那你可得看紧一点。我转身的时候，机会就过去了。"
+          },
+          {
+            "id": "patience",
+            "label": "请美纳斯先上，试试怎么打开局面",
+            "text": "你选了美纳斯。露璃娜往后退了几步，给它留出一片空地。",
+            "legacyText": "你没有抢着夸她的镜头表现，只把自己的应对方式说清。她笑了笑，站到场地另一端。",
+            "reply": "有耐心是好事。只是别把等机会，等成了只会看我。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "认真",
+        "partner": true
+      }
+    ]
+  },
+  {
+    "id": "cynthia-sevii-reading-preparation",
+    "questId": "cynthia-sevii-reading",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "sevii-seven",
+    "title": "别让茶沾湿刻痕",
+    "description": "遗迹石墙被太阳晒暖。竹兰用铅笔描下两道相近刻痕，又把茶杯挪远，免得水珠洇开纸角。",
+    "actor": "竹兰",
+    "portraitId": "cynthia",
+    "sceneTag": "stage-grass",
+    "musicEvent": "quietReflection",
+    "opening": "遗迹石墙被太阳晒暖。竹兰用铅笔描下两道相近刻痕，又把茶杯挪远，免得水珠洇开纸角。",
+    "phrasing": {
+      "history": [
+        "念力土偶先上",
+        "为什么停在这页记号"
+      ],
+      "direct": [
+        "美纳斯先攻",
+        "检验自己的换人判断"
+      ]
+    },
+    "prop": {
+      "kind": "ledger",
+      "name": "赛后相约卡",
+      "clues": {
+        "history": "念力土偶先上，用反射壁减轻物理伤害",
+        "direct": "美纳斯先攻，开场用冰冻光束",
+        "singles-tea": "约定单打后回来喝第二杯茶",
+        "singles-review": "约定单打后各说一个判断失误"
+      }
+    },
+    "partnerText": "竹兰在纸边写下{name}的名字，留了一行空白，然后把笔合上。",
+    "partnerReply": "这一行留到打完再写。我猜的东西已经写得够多啦。",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "遗迹石墙被太阳晒暖。竹兰用铅笔描下两道相近刻痕，又把茶杯挪远，免得水珠洇开纸角。",
+        "emotion": "好奇",
+        "choices": [
+          {
+            "id": "history",
+            "label": "请念力土偶先上，试试怎么应对反射壁",
+            "text": "你指向念力土偶的球。竹兰把球放在笔记旁，在两处刻痕下各留了一行空白，等着战后再写。",
+            "legacyText": "你坐到她对面，问起折角的那一页。竹兰指出两处相似却不相同的笔画，把最后一句解释留到战后。",
+            "reply": "战斗里也很容易把像的东西认成一样。等会儿，你会先相信哪一眼？"
+          },
+          {
+            "id": "direct",
+            "label": "请美纳斯先攻，试试怎么应对冰冻光束",
+            "text": "你请竹兰用美纳斯先攻，想试试该在什么时候换人。她把杯子放回托盘，拿起美纳斯的球。",
+            "legacyText": "你承认很想与她交手，也想知道自己的换人会不会太早。竹兰把杯子放回托盘，站起身。",
+            "reply": "那我就认真一点。别因为我刚才笑着，就以为会让着你。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "认真",
+        "partner": true
+      }
+    ]
+  },
+  {
+    "id": "diantha-island-rehearsal-preparation",
+    "questId": "diantha-island-rehearsal",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "sevii-five",
+    "title": "踩住飞起的一页",
+    "description": "五之岛海风掀乱排练纸，卡露妮用鞋尖压住飞到地上那页。沙奈朵等她的手势，美纳斯从潮水里抬头。",
+    "actor": "卡露妮",
+    "portraitId": "trainer_diantha",
+    "sceneTag": "stage-water",
+    "musicEvent": "quietReflection",
+    "opening": "五之岛海风掀乱排练纸，卡露妮用鞋尖压住飞到地上那页。沙奈朵等她的手势，美纳斯从潮水里抬头。",
+    "companions": [
+      {
+        "id": 282,
+        "uid": "diantha-gardevoir",
+        "name": "沙奈朵",
+        "shiny": false,
+        "owner": "卡露妮"
+      },
+      {
+        "id": 350,
+        "uid": "diantha-milotic",
+        "name": "美纳斯",
+        "shiny": false,
+        "owner": "卡露妮"
+      }
+    ],
+    "phrasing": {
+      "keep-script": [
+        "照稿",
+        "保留脚本"
+      ],
+      "give-choice": [
+        "留出空拍",
+        "留一拍"
+      ]
+    },
+    "partnerText": "{name}站进场里，卡露妮把吹到脚边的台词页折进衣袋。",
+    "partnerReply": "这一场要是忘词，我就看看你们在做什么。",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "五之岛海风掀乱排练纸，卡露妮用鞋尖压住飞到地上那页。沙奈朵等她的手势，美纳斯从潮水里抬头。",
+        "emotion": "determined",
+        "outfitKey": "pose-cue",
+        "choices": [
+          {
+            "id": "keep-script",
+            "label": "照稿开场：反射壁和冲浪",
+            "text": "你们把纸页压好，先约定大致节奏，也留出搭档拒绝的余地。",
+            "reply": "清楚的约定能让人安心，真正开始以后仍要看着搭档。"
+          },
+          {
+            "id": "give-choice",
+            "label": "留出空拍：让卡露妮看战况出招",
+            "text": "你们在排练卡上留出空拍，等待搭档自行决定下一步；这不预设它一定会怎样行动。",
+            "reply": "好，空拍不是沉默的命令。我们看看它想怎样回应。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "neutral",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "排练约定卡",
+      "clues": {
+        "keep-script": "照稿开场：沙奈朵用反射壁，美纳斯用冲浪",
+        "give-choice": "开场留一拍，卡露妮视战况出招",
+        "doubles": "双打结束后在五之岛原地交付"
+      }
+    }
+  },
+  {
+    "id": "route1-youngster-first-call-preparation",
+    "questId": "route1-youngster-first-call",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "route1",
+    "title": "先弄清它看哪里",
+    "description": "阿枚在土路上画条线，小拉达探出草尖，她连喊两遍撞击，它却还在看草。“妹妹问我口令怎么喊，我连它看哪儿都没弄清。你和我练一场吧。”",
+    "actor": "短裤少女·阿枚",
+    "portraitId": "trainer-amei",
+    "sceneTag": "stage-grass",
+    "musicEvent": "quietReflection",
+    "opening": "阿枚在土路上画条线，小拉达探出草尖，她连喊两遍撞击，它却还在看草。“妹妹问我口令怎么喊，我连它看哪儿都没弄清。你和我练一场吧。”",
+    "companions": [
+      {
+        "id": 19,
+        "uid": "route1-youngster-rattata",
+        "name": "小拉达",
+        "shiny": false,
+        "owner": "短裤少女·阿枚"
+      }
+    ],
+    "steps": [
+      {
+        "id": "approach",
+        "text": "阿枚在土路上画条线，小拉达探出草尖，她连喊两遍撞击，它却还在看草。“妹妹问我口令怎么喊，我连它看哪儿都没弄清。你和我练一场吧。”",
+        "emotion": "nervous",
+        "choices": [
+          {
+            "id": "name-first",
+            "label": "先叫名字，等小拉达看过来（开场用撞击）",
+            "text": "短裤少女·阿枚只叫了一声名字。小拉达转了转耳朵，她把下一句留在嘴边。",
+            "reply": "原来可以把名字和招式分开喊。我试试。"
+          },
+          {
+            "id": "wait-first",
+            "label": "等小拉达自己回头，再开口（开场用摇尾巴）",
+            "text": "短裤少女·阿枚等了一会儿。小拉达从草尖移开视线，先看了看她的鞋。",
+            "reply": "它早就知道我在这儿。好，我等它看我一眼。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "joy",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "给妹妹的口令便条",
+      "clues": {
+        "name-first": "先叫名字，小拉达开场用撞击",
+        "wait-first": "等它自己回头，小拉达开场用摇尾巴",
+        "singles": "单打练习，赛后在草边交付"
+      }
+    },
+    "phrasing": {
+      "name-first": [
+        "先叫名字",
+        "开场用撞击"
+      ],
+      "wait-first": [
+        "等小拉达自己回头",
+        "等它自己回头",
+        "开场用摇尾巴"
+      ]
+    },
+    "partnerText": "{name}走到土线上，阿枚赶紧把自己跨过线的脚收回来。",
+    "partnerReply": "小拉达，你看清楚了才动。嗯，我也会等你看清楚的。"
+  },
+  {
+    "id": "marnie-fuchsia-quiet-call-preparation",
+    "questId": "marnie-fuchsia-quiet-call",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "fuchsia",
+    "title": "等推车铃声过去",
+    "description": "闭园人群从浅红市路口经过，玛俐把莫鲁贝可抱到石凳上。她等铃声过去，才向你抬手打招呼。",
+    "actor": "玛俐",
+    "portraitId": "trainer_marnie",
+    "sceneTag": "downtown",
+    "musicEvent": "quietReflection",
+    "opening": "闭园人群从浅红市路口经过，玛俐把莫鲁贝可抱到石凳上。她等铃声过去，才向你抬手打招呼。",
+    "companions": [
+      {
+        "id": 877,
+        "uid": "marnie-morpeko",
+        "name": "莫鲁贝可",
+        "shiny": false,
+        "owner": "玛俐"
+      }
+    ],
+    "phrasing": {
+      "spark": [
+        "请莫鲁贝可先上",
+        "电光先攻"
+      ],
+      "disrupt": [
+        "请酷豹先上",
+        "击掌奇袭"
+      ]
+    },
+    "partnerText": "{name}走出人群的影子。玛俐把莫鲁贝可放下，手还低低悬了一会儿。",
+    "partnerReply": "这样就好。用咱们两个都听得见的音量。",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "闭园人群从浅红市路口经过，玛俐把莫鲁贝可抱到石凳上。她等铃声过去，才向你抬手打招呼。",
+        "emotion": "determined",
+        "outfitKey": "pose-signal",
+        "choices": [
+          {
+            "id": "spark",
+            "label": "请莫鲁贝可先上，用电光先攻",
+            "text": "玛俐把莫鲁贝可的球留在手心，确认第一声口令是电光。",
+            "reply": "那你也看着它。别只顾着听我说什么。"
+          },
+          {
+            "id": "disrupt",
+            "label": "请酷豹先上，用击掌奇袭打乱节奏",
+            "text": "玛俐换出酷豹的球，向你说明它会用击掌奇袭开场。",
+            "reply": "想得太久，就会把第一拍让出去。我们试试。"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "neutral",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "练习赛约定",
+      "clues": {
+        "spark": "莫鲁贝可电光开场",
+        "disrupt": "酷豹击掌奇袭开场",
+        "singles-walk": "复盘交付后可自行决定沿街走走",
+        "singles-review": "仅进行单打和复盘"
+      }
+    }
+  },
+  {
+    "id": "karen-lavender-favorite-partner-preparation",
+    "questId": "karen-lavender-favorite-partner",
+    "questKind": "ordinary",
+    "flowVersion": 1,
+    "stage": 0,
+    "node": "lavender",
+    "title": "等它闻完这朵花",
+    "description": "紫苑镇钟声刚落，梨花蹲在路旁，等月亮伊布闻完一丛小花。她唤回伙伴，抬头问你想从哪一位开始。",
+    "actor": "梨花",
+    "portraitId": "trainer_karen",
+    "sceneTag": "downtown",
+    "musicEvent": "quietReflection",
+    "opening": "紫苑镇钟声刚落，梨花蹲在路旁，等月亮伊布闻完一丛小花。她唤回伙伴，抬头问你想从哪一位开始。",
+    "companions": [
+      {
+        "id": 197,
+        "uid": "karen-umbreon",
+        "name": "月亮伊布",
+        "shiny": false,
+        "owner": "梨花"
+      }
+    ],
+    "phrasing": {
+      "steady": [
+        "请月亮伊布用奇异之光开场"
+      ],
+      "sunshine": [
+        "请黑鲁加用大晴天开场"
+      ]
+    },
+    "partnerText": "梨花等{name}在场边站稳，才让月亮伊布从花丛边回来。",
+    "partnerReply": "它刚才一直看着你。待会儿你下指令，也记得看它一眼。",
+    "steps": [
+      {
+        "id": "approach",
+        "text": "紫苑镇钟声刚落，梨花蹲在路旁，等月亮伊布闻完一丛小花。她唤回伙伴，抬头问你想从哪一位开始。",
+        "emotion": "determined",
+        "outfitKey": "pose-signal",
+        "choices": [
+          {
+            "id": "steady",
+            "label": "请月亮伊布用奇异之光开场",
+            "text": "梨花把月亮伊布的球留在手里，说明第一声口令是奇异之光。",
+            "reply": "看清它的动作，再决定自己的下一步。"
+          },
+          {
+            "id": "sunshine",
+            "label": "请黑鲁加用大晴天开场",
+            "text": "梨花换出黑鲁加的球，确认会先用大晴天改变天气。",
+            "reply": "太阳照下来，火焰会更有精神。你也有自己的应对吧？"
+          }
+        ]
+      },
+      {
+        "id": "partner",
+        "text": "选好实际首发就可以开战。战后想聊天、休息或离开，由你决定。",
+        "emotion": "neutral",
+        "partner": true
+      }
+    ],
+    "prop": {
+      "kind": "ledger",
+      "name": "紫苑镇练习约定",
+      "clues": {
+        "steady": "月亮伊布以奇异之光开场",
+        "sunshine": "黑鲁加以大晴天开场",
+        "singles-walk": "复盘后另行决定是否同行",
+        "singles-review": "这次只单打和复盘"
+      }
+    }
+  }
+]

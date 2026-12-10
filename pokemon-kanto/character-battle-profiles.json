@@ -1,0 +1,926 @@
+{
+  "tiers": [
+    "hard",
+    "expert",
+    "hell",
+    "ai"
+  ],
+  "ashFriendProgression": [
+    {
+      "minBadges": 0,
+      "species": [
+        25,
+        16
+      ],
+      "levels": [
+        7,
+        6
+      ],
+      "sets": {
+        "25": {
+          "moves": [
+            "thundershock",
+            "quickattack",
+            "growl"
+          ]
+        },
+        "16": {
+          "moves": [
+            "gust",
+            "tackle",
+            "sandattack"
+          ]
+        }
+      }
+    },
+    {
+      "minBadges": 2,
+      "species": [
+        25,
+        17,
+        1
+      ],
+      "levels": [
+        20,
+        19,
+        18
+      ],
+      "sets": {
+        "25": {
+          "moves": [
+            "thundershock",
+            "quickattack",
+            "thunderwave"
+          ]
+        },
+        "17": {
+          "moves": [
+            "gust",
+            "quickattack",
+            "sandattack"
+          ]
+        },
+        "1": {
+          "moves": [
+            "vinewhip",
+            "leechseed",
+            "growl"
+          ]
+        }
+      }
+    },
+    {
+      "minBadges": 4,
+      "species": [
+        25,
+        18,
+        2,
+        7
+      ],
+      "levels": [
+        31,
+        29,
+        30,
+        28
+      ],
+      "sets": {
+        "25": {
+          "moves": [
+            "thunderbolt",
+            "quickattack",
+            "thunderwave"
+          ],
+          "item": "oranberry"
+        },
+        "18": {
+          "moves": [
+            "aerialace",
+            "quickattack",
+            "sandattack"
+          ]
+        },
+        "2": {
+          "moves": [
+            "razorleaf",
+            "leechseed",
+            "sleeppowder"
+          ]
+        },
+        "7": {
+          "moves": [
+            "watergun",
+            "bite",
+            "protect"
+          ]
+        }
+      }
+    },
+    {
+      "minBadges": 6,
+      "species": [
+        25,
+        18,
+        3,
+        8,
+        6
+      ],
+      "levels": [
+        43,
+        41,
+        42,
+        40,
+        41
+      ]
+    },
+    {
+      "minBadges": 8,
+      "species": [
+        25,
+        18,
+        3,
+        9,
+        6,
+        131
+      ],
+      "levels": [
+        54,
+        51,
+        53,
+        52,
+        54,
+        51
+      ]
+    }
+  ],
+  "rosters": {
+    "ash-friendship": {
+      "25": {
+        "moves": [
+          "thunderbolt",
+          "thunderwave",
+          "quickattack",
+          "brickbreak"
+        ],
+        "item": "oranberry"
+      },
+      "17": {
+        "moves": [
+          "aerialace",
+          "quickattack",
+          "steelwing",
+          "agility"
+        ],
+        "item": "sitrusberry"
+      },
+      "18": {
+        "moves": [
+          "aerialace",
+          "quickattack",
+          "steelwing",
+          "agility"
+        ],
+        "item": "sitrusberry"
+      },
+      "2": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "razorleaf",
+          "protect"
+        ],
+        "item": "miracleseed"
+      },
+      "3": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "gigadrain",
+          "sludgebomb"
+        ],
+        "item": "leftovers"
+      },
+      "8": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "bite",
+          "protect"
+        ],
+        "item": "mysticwater"
+      },
+      "7": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "bite",
+          "protect"
+        ],
+        "item": "mysticwater"
+      },
+      "9": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "earthquake",
+          "protect"
+        ],
+        "item": "leftovers"
+      },
+      "6": {
+        "moves": [
+          "flamethrower",
+          "aerialace",
+          "dragonclaw",
+          "protect"
+        ],
+        "item": "charcoal"
+      },
+      "58": {
+        "moves": [
+          "flamethrower",
+          "bite",
+          "sunnyday",
+          "dig"
+        ],
+        "item": "charcoal"
+      },
+      "130": {
+        "moves": [
+          "surf",
+          "dragondance",
+          "earthquake",
+          "hyperbeam"
+        ],
+        "item": "mysticwater"
+      },
+      "1": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "razorleaf",
+          "protect"
+        ],
+        "item": "miracleseed"
+      },
+      "16": {
+        "moves": [
+          "aerialace",
+          "quickattack",
+          "steelwing",
+          "agility"
+        ],
+        "item": "sitrusberry"
+      },
+      "131": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "thunderbolt",
+          "rest"
+        ],
+        "item": "chestoberry"
+      }
+    },
+    "ash-tournament": {
+      "25": {
+        "moves": [
+          "thunderbolt",
+          "thunderwave",
+          "quickattack",
+          "brickbreak"
+        ],
+        "item": "oranberry"
+      },
+      "1": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "razorleaf",
+          "protect"
+        ],
+        "item": "miracleseed"
+      },
+      "7": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "bite",
+          "protect"
+        ],
+        "item": "mysticwater"
+      },
+      "6": {
+        "moves": [
+          "flamethrower",
+          "aerialace",
+          "dragonclaw",
+          "protect"
+        ],
+        "item": "charcoal"
+      },
+      "58": {
+        "moves": [
+          "flamethrower",
+          "bite",
+          "sunnyday",
+          "dig"
+        ],
+        "item": "charcoal"
+      }
+    },
+    "rocket-duo": {
+      "24": {
+        "moves": [
+          "glare",
+          "sludgebomb",
+          "bite",
+          "protect"
+        ],
+        "item": "poisonbarb"
+      },
+      "110": {
+        "moves": [
+          "willowisp",
+          "sludgebomb",
+          "haze",
+          "explosion"
+        ],
+        "item": "sitrusberry"
+      },
+      "202": {
+        "moves": [
+          "counter",
+          "mirrorcoat",
+          "encore",
+          "destinybond"
+        ],
+        "item": "leftovers"
+      },
+      "71": {
+        "moves": [
+          "sleeppowder",
+          "razorleaf",
+          "sludgebomb",
+          "synthesis"
+        ],
+        "item": "miracleseed"
+      }
+    },
+    "red-seventh-island": {
+      "25": {
+        "moves": [
+          "thunderbolt",
+          "thunderwave",
+          "quickattack",
+          "brickbreak"
+        ],
+        "item": "lightball"
+      },
+      "143": {
+        "moves": [
+          "bodyslam",
+          "rest",
+          "shadowball",
+          "earthquake"
+        ],
+        "item": "leftovers"
+      },
+      "131": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "thunderbolt",
+          "rest"
+        ],
+        "item": "chestoberry"
+      },
+      "3": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "gigadrain",
+          "sludgebomb"
+        ],
+        "item": "miracleseed"
+      },
+      "6": {
+        "moves": [
+          "flamethrower",
+          "aerialace",
+          "dragonclaw",
+          "protect"
+        ],
+        "item": "charcoal"
+      },
+      "9": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "earthquake",
+          "protect"
+        ],
+        "item": "mysticwater"
+      }
+    },
+    "nessa-harbor-afterglow": {
+      "350": {
+        "moves": [
+          "surf",
+          "recover",
+          "icebeam",
+          "toxic"
+        ],
+        "item": "leftovers"
+      },
+      "121": {
+        "moves": [
+          "surf",
+          "psychic",
+          "icebeam",
+          "thunderbolt"
+        ],
+        "item": "twistedspoon"
+      },
+      "367": {
+        "moves": [
+          "surf",
+          "crunch",
+          "icebeam",
+          "irondefense"
+        ],
+        "item": "mysticwater"
+      },
+      "171": {
+        "moves": [
+          "surf",
+          "thunderbolt",
+          "thunderwave",
+          "icebeam"
+        ],
+        "item": "magnet"
+      }
+    },
+    "cynthia-sevii-reading": {
+      "350": {
+        "moves": [
+          "surf",
+          "recover",
+          "icebeam",
+          "toxic"
+        ],
+        "item": "leftovers"
+      },
+      "315": {
+        "moves": [
+          "toxic",
+          "leechseed",
+          "gigadrain",
+          "sludgebomb"
+        ],
+        "item": "miracleseed"
+      },
+      "344": {
+        "moves": [
+          "earthquake",
+          "psychic",
+          "reflect",
+          "icebeam"
+        ],
+        "item": "hardstone"
+      },
+      "445": {
+        "moves": [
+          "earthquake",
+          "dragonclaw",
+          "flamethrower",
+          "crunch"
+        ],
+        "item": "softsand"
+      }
+    },
+    "manga-green-tournament": {
+      "18": {
+        "moves": [
+          "aerialace",
+          "quickattack",
+          "steelwing",
+          "agility"
+        ],
+        "item": "sitrusberry"
+      },
+      "65": {
+        "moves": [
+          "psychic",
+          "calmmind",
+          "recover",
+          "thunderwave"
+        ],
+        "item": "twistedspoon"
+      },
+      "112": {
+        "moves": [
+          "earthquake",
+          "rockslide",
+          "megahorn",
+          "protect"
+        ],
+        "item": "hardstone"
+      },
+      "103": {
+        "moves": [
+          "psychic",
+          "gigadrain",
+          "sunnyday",
+          "solarbeam"
+        ],
+        "item": "miracleseed"
+      },
+      "130": {
+        "moves": [
+          "surf",
+          "dragondance",
+          "earthquake",
+          "hyperbeam"
+        ],
+        "item": "mysticwater"
+      }
+    },
+    "gary-final": {
+      "18": {
+        "moves": [
+          "aerialace",
+          "quickattack",
+          "steelwing",
+          "agility"
+        ],
+        "item": "sitrusberry"
+      },
+      "65": {
+        "moves": [
+          "psychic",
+          "calmmind",
+          "recover",
+          "thunderwave"
+        ],
+        "item": "twistedspoon"
+      },
+      "112": {
+        "moves": [
+          "earthquake",
+          "rockslide",
+          "megahorn",
+          "protect"
+        ],
+        "item": "hardstone"
+      },
+      "103": {
+        "moves": [
+          "psychic",
+          "gigadrain",
+          "sunnyday",
+          "solarbeam"
+        ],
+        "item": "miracleseed"
+      },
+      "130": {
+        "moves": [
+          "surf",
+          "dragondance",
+          "earthquake",
+          "hyperbeam"
+        ],
+        "item": "mysticwater"
+      },
+      "6": {
+        "moves": [
+          "flamethrower",
+          "aerialace",
+          "dragonclaw",
+          "protect"
+        ],
+        "item": "charcoal"
+      },
+      "3": {
+        "moves": [
+          "sleeppowder",
+          "leechseed",
+          "gigadrain",
+          "sludgebomb"
+        ],
+        "item": "leftovers"
+      },
+      "9": {
+        "moves": [
+          "surf",
+          "icebeam",
+          "earthquake",
+          "protect"
+        ],
+        "item": "leftovers"
+      }
+    },
+    "diantha-island-rehearsal": {
+      "282": {
+        "moves": [
+          "psychic",
+          "calmmind",
+          "thunderbolt",
+          "protect"
+        ],
+        "item": "twistedspoon"
+      },
+      "350": {
+        "moves": [
+          "waterpulse",
+          "icebeam",
+          "recover",
+          "protect"
+        ],
+        "item": "leftovers"
+      }
+    },
+    "marnie-fuchsia-quiet-call": {
+      "877": {
+        "moves": [
+          "thunderbolt",
+          "crunch",
+          "thunderwave",
+          "protect"
+        ],
+        "item": "sitrusberry"
+      },
+      "510": {
+        "moves": [
+          "fakeout",
+          "shadowball",
+          "thunderwave",
+          "taunt"
+        ],
+        "item": "leftovers"
+      },
+      "560": {
+        "moves": [
+          "brickbreak",
+          "crunch",
+          "bulkup",
+          "rockslide"
+        ],
+        "item": "leftovers"
+      },
+      "454": {
+        "moves": [
+          "sludgebomb",
+          "brickbreak",
+          "swordsdance",
+          "rockslide"
+        ],
+        "item": "sitrusberry"
+      }
+    },
+    "karen-lavender-favorite-partner": {
+      "197": {
+        "moves": [
+          "confuseray",
+          "toxic",
+          "feintattack",
+          "moonlight"
+        ],
+        "item": "leftovers"
+      },
+      "229": {
+        "moves": [
+          "sunnyday",
+          "flamethrower",
+          "crunch",
+          "solarbeam"
+        ],
+        "item": "charcoal"
+      },
+      "198": {
+        "moves": [
+          "drillpeck",
+          "feintattack",
+          "steelwing",
+          "taunt"
+        ],
+        "item": "sitrusberry"
+      },
+      "94": {
+        "moves": [
+          "psychic",
+          "thunderbolt",
+          "gigadrain",
+          "hypnosis"
+        ],
+        "item": "twistedspoon"
+      },
+      "45": {
+        "moves": [
+          "gigadrain",
+          "sludgebomb",
+          "sleeppowder",
+          "moonlight"
+        ],
+        "item": "miracleseed"
+      }
+    },
+    "gary-route": {
+      "16": {
+        "moves": [
+          "gust",
+          "sandattack",
+          "quickattack",
+          "tackle"
+        ],
+        "item": "oranberry"
+      },
+      "4": {
+        "moves": [
+          "ember",
+          "smokescreen",
+          "metalclaw",
+          "scratch"
+        ],
+        "item": "oranberry"
+      },
+      "7": {
+        "moves": [
+          "watergun",
+          "withdraw",
+          "bite",
+          "tackle"
+        ],
+        "item": "oranberry"
+      },
+      "1": {
+        "moves": [
+          "vinewhip",
+          "growl",
+          "leechseed",
+          "tackle"
+        ],
+        "item": "oranberry"
+      },
+      "5": {
+        "moves": [
+          "ember",
+          "smokescreen",
+          "metalclaw",
+          "scratch"
+        ],
+        "item": "sitrusberry"
+      },
+      "8": {
+        "moves": [
+          "watergun",
+          "withdraw",
+          "bite",
+          "tackle"
+        ],
+        "item": "sitrusberry"
+      },
+      "2": {
+        "moves": [
+          "vinewhip",
+          "growl",
+          "leechseed",
+          "tackle"
+        ],
+        "item": "sitrusberry"
+      },
+      "17": {
+        "moves": [
+          "gust",
+          "sandattack",
+          "quickattack",
+          "tackle"
+        ],
+        "item": "sitrusberry"
+      }
+    },
+    "brock-road": {
+      "74": {
+        "moves": [
+          "rockthrow",
+          "magnitude",
+          "defensecurl",
+          "selfdestruct"
+        ],
+        "item": "hardstone"
+      },
+      "95": {
+        "moves": [
+          "rockthrow",
+          "bind",
+          "screech",
+          "protect"
+        ],
+        "item": "leftovers"
+      }
+    },
+    "misty-road": {
+      "120": {
+        "moves": [
+          "raindance",
+          "surf",
+          "recover",
+          "swift"
+        ],
+        "item": "mysticwater"
+      },
+      "54": {
+        "moves": [
+          "waterpulse",
+          "confusion",
+          "disable",
+          "protect"
+        ],
+        "item": "sitrusberry"
+      },
+      "121": {
+        "moves": [
+          "surf",
+          "thunder",
+          "icebeam",
+          "recover"
+        ],
+        "item": "leftovers"
+      }
+    },
+    "erika-road": {
+      "71": {
+        "moves": [
+          "sunnyday",
+          "solarbeam",
+          "sludgebomb",
+          "protect"
+        ],
+        "item": "miracleseed"
+      },
+      "114": {
+        "moves": [
+          "sleeppowder",
+          "gigadrain",
+          "sunnyday",
+          "protect"
+        ],
+        "item": "leftovers"
+      },
+      "45": {
+        "moves": [
+          "solarbeam",
+          "sludgebomb",
+          "moonlight",
+          "protect"
+        ],
+        "item": "miracleseed"
+      }
+    },
+    "sabrina-road": {
+      "64": {
+        "moves": [
+          "psychic",
+          "reflect",
+          "recover",
+          "calmmind"
+        ],
+        "item": "twistedspoon"
+      },
+      "122": {
+        "moves": [
+          "psychic",
+          "lightscreen",
+          "encore",
+          "thunderwave"
+        ],
+        "item": "leftovers"
+      },
+      "65": {
+        "moves": [
+          "psychic",
+          "calmmind",
+          "recover",
+          "firepunch"
+        ],
+        "item": "twistedspoon"
+      }
+    }
+  },
+  "duelLengths": {
+    "nessa-harbor-afterglow": {
+      "first": 2,
+      "late": 3,
+      "lateBadges": 7
+    },
+    "karen-lavender-favorite-partner": {
+      "first": 3,
+      "late": 4,
+      "lateBadges": 8
+    },
+    "marnie-fuchsia-quiet-call": {
+      "first": 2,
+      "late": 3,
+      "lateBadges": 8
+    }
+  }
+}

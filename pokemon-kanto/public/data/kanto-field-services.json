@@ -10,7 +10,7 @@
     "route16": {"services": ["snorlax", "leftovers"]},
     "pokemon-tower": {"services": ["soothebell"]},
     "viridian": {"services": ["machobrace"]},
-    "pewter": {"services": ["oldamber"]},
+    "pewter": {"services": ["oldamber", "fossil-survey"]},
     "mt-moon": {"services": ["fossil-researcher"]},
     "cinnabar": {"services": ["fossil-revival"]},
     "saffron": {"services": ["dojo"]}
@@ -23,6 +23,8 @@
     "oldamber": {"name": "秘密琥珀", "kind": "key", "requires": ["cut", "blue-badge"]},
     "helixfossil": {"name": "贝壳化石", "kind": "key", "speciesId": 138, "level": 5},
     "domefossil": {"name": "甲壳化石", "kind": "key", "speciesId": 140, "level": 5},
+    "rootfossil": {"name": "根化石", "kind": "key", "speciesId": 345, "level": 5},
+    "clawfossil": {"name": "爪化石", "kind": "key", "speciesId": 347, "level": 5},
     "oldamber-fossil": {"name": "秘密琥珀", "kind": "key", "speciesId": 142, "level": 5}
   },
   "encounters": {

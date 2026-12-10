@@ -12,3 +12,158 @@
 .doubles-commands button:disabled { opacity:.45; cursor:not-allowed; }
 .doubles-feedback { min-height:1.4em; margin:7px 0 0; color:#b8d6e4; }
 @media(max-width:620px){.doubles-actors{grid-template-columns:1fr;}}
+
+.doubles-field,.doubles-plan { margin:10px 0; padding:10px 12px; border:1px solid #ffffff30; border-radius:8px; line-height:1.65; overflow-wrap:anywhere; }
+.doubles-advice { color:#ffe0a3; font-size:13px; line-height:1.65; }
+.doubles-advice:empty { display:none; }
+.doubles-actor select:focus-visible,.doubles-commands button:focus-visible { outline:3px solid #ffe0a3; outline-offset:2px; }
+.doubles-actor select { min-height:44px; }
+
+/* The same command flow as a cartridge battle, one partner at a time. */
+.doubles-commands{padding:0;border:0;border-radius:0;background:transparent;color:#24384c;font:14px/1.4 system-ui,"Microsoft YaHei",sans-serif}
+.doubles-commands>header,.doubles-commands>.doubles-actors,.doubles-commands>[data-submit]{display:none}
+.doubles-game-controls{min-width:0}
+.doubles-partner-tabs{display:flex;gap:6px;margin:0 0 9px}
+.doubles-partner-tabs button{margin:0;min-height:28px;padding:4px 12px;background:#e5edf4;border:1px solid #b7c8d8;color:#334e65;border-radius:5px;font-size:12px}
+.doubles-partner-tabs button[aria-pressed=true]{background:#2f5978;color:#fff;border-color:#2f5978}
+.doubles-command-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;min-height:28px}
+.doubles-command-heading strong{font-size:15px;color:#24384c}
+.doubles-command-heading button{margin:0;min-height:28px;padding:3px 10px;background:transparent;border:1px solid #b7c8d8;color:#334e65}
+.doubles-picks{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.doubles-picks .doubles-pick,.doubles-picks .doubles-confirm{min-height:46px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;margin:0;padding:7px 12px;background:#fff;border:1px solid #adc0d2;border-left:4px solid var(--type-color,#406881);color:#24384c;border-radius:5px;font:14px system-ui;text-align:left}
+.doubles-picks button:hover:not(:disabled){border-color:#305878;background:#e8f2fa}
+.doubles-picks button:focus-visible{outline:3px solid #c55463;outline-offset:2px}
+.doubles-picks small{color:#5f7282;font-size:11px}
+.doubles-picks .doubles-confirm{grid-column:1/-1;background:#2f5978;color:white;align-items:center}
+.doubles-plan{font-size:12px;padding:7px 0;margin:8px 0 0;border:0;border-top:1px solid #cad6df;border-radius:0;color:#516579;line-height:1.4}
+.doubles-feedback{margin:0;font-size:12px;min-height:0;color:#a13f46}
+.doubles-feedback:empty{display:none}
+.doubles-commands:not(.is-review) .doubles-plan{display:none}
+
+body.native-mode.battle-focus.double-battle .main-column .action-card[data-double=true] .battle-menu-bar {
+  display:none;
+}
+body.native-mode.battle-focus.double-battle .main-column .action-card[data-double=true] .battle-command-bar {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+body.native-mode.battle-focus.double-battle .main-column .action-card[data-double=true] .move-grid {
+  display:block;
+}
+.doubles-picks {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.doubles-picks .doubles-pick {
+  min-width:0;
+  min-height:44px;
+}
+.doubles-picks .doubles-pick[data-type] {
+  border-left-color:var(--move-accent,#8494a4);
+}
+.doubles-partner-tabs button {
+  min-height:30px;
+}
+@media(pointer:coarse) {
+  .doubles-game-controls :is(.doubles-partner-tabs,.doubles-command-heading) button {
+    min-height:44px;
+  }
+}
+.arena.is-doubles .double-active-grid { inset:0; display:block; }
+.arena.is-doubles .double-active-side { display:contents; }
+.arena.is-doubles .double-active-card {
+  position:absolute;
+  display:block;
+  width:var(--fighter-width,25%);
+  height:var(--fighter-height,32%);
+  left:var(--fighter-x);
+  top:var(--fighter-y);
+  padding:0;
+  background:none;
+  border:0;
+  box-shadow:none;
+}
+.double-active-card[data-side=player][data-slot="0"]{--fighter-x:5%;--fighter-y:47%}
+.double-active-card[data-side=player][data-slot="1"]{--fighter-x:24%;--fighter-y:40%}
+.double-active-card[data-side=foe][data-slot="0"]{--fighter-x:51%;--fighter-y:15%}
+.double-active-card[data-side=foe][data-slot="1"]{--fighter-x:71%;--fighter-y:22%}
+.arena.is-doubles .double-active-sprite {
+  position:absolute;
+  left:9%;
+  bottom:0;
+  width:82%;
+  height:82%;
+  object-fit:contain;
+  image-rendering:pixelated;
+  filter:drop-shadow(0 8px 4px #1b2b344a);
+}
+.arena.is-doubles .double-active-card[data-side=foe] .double-active-sprite {
+  left:17%;
+  width:66%;
+  height:68%;
+}
+.arena.is-doubles .double-active-status {
+  position:absolute;
+  left:50%;
+  top:var(--status-top,1%);
+  translate:-50% 0;
+  box-sizing:border-box;
+  width:min(95%,178px);
+  padding:6px 9px 5px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:2px 6px;
+  background:#f7fbfc;
+  color:#293945;
+  border:1px solid #6e8593;
+  border-left:4px solid #397692;
+  border-radius:5px 12px 5px 5px;
+  box-shadow:0 3px 12px #17273648;
+}
+.arena.is-doubles .double-active-card[data-side=foe] .double-active-status {
+  --status-top:10%;
+  border-left-color:#985564;
+}
+.arena.is-doubles .double-active-status strong { font-size:13px; text-align:left; }
+.arena.is-doubles .double-active-status small { font-size:11px; }
+.arena.is-doubles .double-active-hp {
+  grid-column:1/-1;
+  width:100%;
+  height:6px;
+  margin:1px 0;
+  background:#d7dfe3;
+  border-radius:4px;
+}
+.arena.is-doubles .double-active-hp-fill { background:#38a177; }
+.arena.is-doubles .double-active-hp-number { grid-column:2; text-align:right; }
+.arena.is-doubles .double-active-status small:empty { display:none; }
+.arena.is-doubles .is-commanding .double-active-status {
+  outline:2px solid #e7f9ff;
+  box-shadow:0 0 0 4px #26657ea6;
+}
+.arena.is-doubles .is-target .double-active-status {
+  outline:2px solid #ffe1a1;
+  box-shadow:0 0 0 4px #865312b0;
+}
+.arena.is-doubles .is-low .double-active-hp-fill { background:#d8605b; }
+.arena.is-doubles .is-fainted .double-active-sprite { visibility:hidden; }
+.arena.is-doubles .is-fainted .double-active-status { opacity:.65; }
+.arena.is-doubles .is-fainted .double-active-hp-fill { transition:none; }
+@container battle-field (width <= 680px) {
+  .arena.is-doubles .double-active-grid {
+    bottom:calc(var(--battle-menu-height,230px) + 14px);
+  }
+  .arena.is-doubles .double-active-card {
+    --fighter-width:45%;
+    --fighter-height:clamp(83px,42%,225px);
+  }
+  .double-active-card[data-side=player][data-slot="0"]{--fighter-x:3%;--fighter-y:54%}
+  .double-active-card[data-side=player][data-slot="1"]{--fighter-x:49%;--fighter-y:59%}
+  .double-active-card[data-side=foe][data-slot="0"]{--fighter-x:8%;--fighter-y:20%}
+  .double-active-card[data-side=foe][data-slot="1"]{--fighter-x:53%;--fighter-y:24%}
+  .arena.is-doubles .double-active-status {
+    width:min(90%,150px);
+    padding:3px 5px;
+  }
+  .arena.is-doubles .double-active-status strong { font-size:12px; }
+  .arena.is-doubles .double-active-status small { font-size:10px; }
+}

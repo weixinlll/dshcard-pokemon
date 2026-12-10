@@ -1,0 +1,133 @@
+[
+  {
+    "id": "nessa-after-camera",
+    "title": "镜头关掉以后",
+    "followupLabel": "去港边看看落日（可选）",
+    "node": "vermilion",
+    "sceneTag": "harbor-overlook",
+    "requires": {
+      "deliveredCharacterDuel": {
+        "questId": "nessa-harbor-afterglow",
+        "label": "露璃娜的伙伴对战"
+      }
+    },
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "conversation": {
+      "focus": "战前说过一起看落日，真实对战胜利且已交付；赴约由玩家现在决定，暂缓不等于坐在一起。",
+      "beats": [
+        "露璃娜收好镜头盖，向港边长椅看了一眼。"
+      ],
+      "questions": [
+        "现在坐一会儿，还是留到以后再谈？"
+      ],
+      "revisit": "依实际选择接话。坐过长椅时可提渡船汽笛；在码头道别时可谈后来各自的旅程；暂缓时留待玩家决定。"
+    },
+    "stages": [
+      {
+        "id": "bench-invitation",
+        "text": "港口的拍摄已经结束。露璃娜扣好镜头盖，把相机放回包里，望向先前说过的长椅。",
+        "stageLines": [
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "neutral",
+            "text": "那天说过赛后可以坐一会儿。现在方便吗？不方便也没关系，照片和这句话都可以留到以后。"
+          }
+        ],
+        "choices": [
+          {
+            "id": "sit-now",
+            "label": "现在去长椅坐一会儿",
+            "intentPhrases": [
+              "去长椅坐一会儿",
+              "现在一起坐一会儿"
+            ],
+            "success": true,
+            "text": "你们走到港边长椅。露璃娜向饮料摊看了一眼：“我想买柠檬水。你喜欢什么？不想喝也没关系。”",
+            "nextStage": "choose-drink"
+          },
+          {
+            "id": "say-goodbye",
+            "label": "今天在码头道别",
+            "intentPhrases": [
+              "今天在码头道别"
+            ],
+            "success": true,
+            "text": "你在码头向露璃娜道别。她把相机包往肩上一提：‘好，今天就到这里。下次碰见，再告诉我你去了哪儿。’你们在码头分开。"
+          },
+          {
+            "id": "later",
+            "label": "先把照片和约定留到以后再谈",
+            "intentPhrases": [
+              "以后再去长椅",
+              "先把照片留到以后"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想把照片和约定留到以后再谈。露璃娜点点头，把包背好：‘好，等你有空再说。’你们还没有去长椅，之后仍可以再决定。"
+          }
+        ]
+      },
+      {
+        "id": "choose-drink",
+        "text": "渡船汽笛从水面传来。露璃娜看着摊上的饮料，等你自己选。",
+        "choices": [
+          {
+            "id": "sit-now",
+            "label": "柠檬水",
+            "intentPhrases": [
+              "柠檬水"
+            ],
+            "success": true,
+            "text": "你选了柠檬水。露璃娜记住这次的回答，没有替你加糖。你们坐着听了一会儿潮声，然后各自起身。",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你们在港边一起坐过，饮料选择已记下；还未确认暧昧。"
+            }
+          },
+          {
+            "id": "sit-berry",
+            "label": "树果汁",
+            "intentPhrases": [
+              "树果汁"
+            ],
+            "success": true,
+            "text": "你选了树果汁。露璃娜记住这次的回答，没有替你加糖。你们坐着听了一会儿潮声，然后各自起身。",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你们在港边一起坐过，饮料选择已记下；还未确认暧昧。"
+            }
+          },
+          {
+            "id": "sit-water",
+            "label": "白水",
+            "intentPhrases": [
+              "白水"
+            ],
+            "success": true,
+            "text": "你选了白水。露璃娜记住这次的回答，没有替你加糖。你们坐着听了一会儿潮声，然后各自起身。",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你们在港边一起坐过，饮料选择已记下；还未确认暧昧。"
+            }
+          },
+          {
+            "id": "sit-no-drink",
+            "label": "这次不喝",
+            "intentPhrases": [
+              "这次不喝"
+            ],
+            "success": true,
+            "text": "你说这次不喝。露璃娜点点头，只买了自己的柠檬水。你们坐着听了一会儿潮声，然后各自起身。",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你们在港边一起坐过，饮料选择已记下；还未确认暧昧。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

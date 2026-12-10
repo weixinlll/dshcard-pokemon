@@ -3,9 +3,10 @@ import argparse,hashlib,json,shutil,urllib.request,zipfile
 from pathlib import Path,PurePosixPath
 
 ROOT=Path(__file__).resolve().parent.parent
-PREFIXES={'assets/kanto-media/assets/':ROOT/'pokemon-kanto/public/assets',
- 'assets/kanto-animated-096/':ROOT/'resources/kanto-animated-096',
- 'assets/kanto-fx-1027/':ROOT/'resources/kanto-fx-1027'}
+PREFIXES={
+ 'assets/kanto-native-stage/':ROOT/'resources/kanto-native-stage',
+ 'plugins/pokemon-kanto/assets/':ROOT/'pokemon-kanto/assets',
+}
 
 def digest(path):
  h=hashlib.sha256()
@@ -28,7 +29,8 @@ def prepare(archive,manifest):
      destination=base.joinpath(*parts).resolve()
      if not destination.is_relative_to(base.resolve()) or destination in seen:raise ValueError('Duplicate or escaped member')
      seen.add(destination);selected.append((info,destination));total+=info.file_size
-  if not selected or total>2*1024**3:raise ValueError('Invalid media set')
+  required={'assets/kanto-native-stage/manifest.json','plugins/pokemon-kanto/assets/web/data/frlg-animation-runtime.json'}
+  if not required.issubset(z.namelist()) or total>2*1024**3:raise ValueError('Invalid media set')
   for info,destination in selected:
    destination.parent.mkdir(parents=True,exist_ok=True)
    temporary=destination.with_name(destination.name+'.download')
@@ -46,7 +48,7 @@ def main():
  if archive is None:
   archive=ROOT/'.cache'/manifest['asset'];archive.parent.mkdir(parents=True,exist_ok=True)
   if not archive.exists() or archive.stat().st_size!=manifest['bytes'] or digest(archive)!=manifest['sha256']:
-   temporary=archive.with_suffix('.download');print('Downloading pinned release media (~545 MiB)...',flush=True)
+   temporary=archive.with_suffix('.download');print(f"Downloading pinned release ({manifest['bytes']//1024**2} MiB)...",flush=True)
    request=urllib.request.Request(manifest['url'],headers={'User-Agent':'dshcard-pokemon-assets/1.0'})
    try:
     with urllib.request.urlopen(request,timeout=120) as source,temporary.open('wb') as target:shutil.copyfileobj(source,target)

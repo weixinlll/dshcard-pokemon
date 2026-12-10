@@ -5,12 +5,12 @@
     "npcId": "oak",
     "npcName": "大木博士",
     "requiredBadges": 0,
-    "title": "把观察带回森林",
-    "description": "大木博士希望研究记录能反映训练家与伙伴共同探索的过程，而不只是图鉴数字。",
+    "title": "把森林带回笔记",
+    "description": "大木博士把观察地点留在研究室之外，铅笔却在记录册边停了停：“沿常青森林走一趟吧。别只数图鉴上的名字，看看伙伴怎样探索。”他替你把门推开，林梢的光落在空栏上。",
     "stages": [
       {
         "title": "走出研究室",
-        "description": "沿常青森林的道路实地观察一次。",
+        "description": "沿常青森林的道路实地观察一次，把研究室以外的反应带回来。",
         "objective": {
           "kind": "visit",
           "node": "viridian-forest",
@@ -27,7 +27,7 @@
       },
       {
         "title": "确认伙伴的节奏",
-        "description": "通过伙伴休整／露营行动增加至少2点信赖；一次露营带来的真实信赖增量会计入，不要求反复刷羁绊。",
+        "description": "通过伙伴休整或露营增加至少两点信赖；一次露营的真实增量也会计入。",
         "objective": {
           "kind": "bond",
           "target": 2
@@ -41,7 +41,7 @@
         "cost": {
           "coins": 300
         },
-        "echo": "公开记录让更多训练家看见全队共同成长的价值。"
+        "echo": "大木博士接过记录，先看的是伙伴停顿、试探和靠近的几处细节，才翻到图鉴编号：“森林已经写进笔记了。公开这份记录，让更多训练家看见全队共同成长；留在研究室，就把这些细小的共同经历原样保存。”"
       },
       {
         "id": "private",
@@ -53,66 +53,46 @@
     "reward": {
       "gadget": "partyExpShare"
     },
-    "rewardPreview": "解锁全队经验分享装置",
-    "afterimage": "旅程结束后，研究室仍会收到伙伴们留下的新观察。"
+    "rewardPreview": "并入「oak-field-notes」，只结算一次",
+    "afterimage": "研究室仍会收到伙伴们留下的新观察。大木博士把你写下的停顿和回头另标了一栏，下次见面，他会从那里问起。",
+    "mergedInto": "oak-field-notes"
   },
   {
     "id": "ash-path-notes",
-    "location": "viridian",
+    "location": "viridian-forest",
     "npcId": "trainer_ash",
     "npcName": "小智",
     "requiredBadges": 0,
-    "title": "沿着足迹找答案",
-    "description": "小智把一张被雨水打湿的路线草图交给你。他说先看它们往哪儿走，再写下我们看见了什么；记录要保留伙伴自己的节奏，而不是把每次相遇都变成捕捉清单。",
+    "title": "再看清一次脚印",
+    "description": "雨前的岔路上，小智把地图转了半圈，皮卡丘又把它转回来。两串脚印都朝向他们，谁也没先迈步。小智挠了挠帽檐：“怪了，出去和回来长得一模一样。”",
     "stages": [
       {
-        "title": "核对路线",
-        "description": "亲自走过常青森林。",
+        "title": "小智画错的箭头",
+        "description": "小智把地图转了半圈，皮卡丘又把它转回来。看清岔路两边脚印的方向。",
+        "reportNode": "viridian-forest",
         "objective": {
-          "kind": "visit",
-          "node": "viridian-forest",
-          "target": 1
-        }
-      },
-      {
-        "title": "补足观察样本",
-        "description": "接取后收服一只飞行属性伙伴。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Flying",
-          "target": 1
-        }
-      },
-      {
-        "title": "留下照护记号",
-        "description": "完成一次伙伴休整；小智先确认伙伴是否准备继续走，再把它主动休息的记号补进草图。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "field-kit",
-        "label": "支付250元做防水与标记整理",
-        "cost": {
-          "coins": 250
-        },
-        "echo": "草图上留下了耐用的防水标记，下一位旅人也能读懂；小智把敏感栖息点改成了安全范围。"
-      },
-      {
-        "id": "hand-copy",
-        "label": "亲手誊写并带走一份（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "手写副本保留了路上临时添改的痕迹；小智把原稿留给研究室，免得只有一份记录能作证。"
+        "echo": "小智蹲到脚印边，顺着鞋底纹一路比过去，脸一下红了：“原来我把回来的脚印当成出去的了！”皮卡丘别过脸，尾巴却拍着他的肩。他把错箭头擦掉，在纸角画了回头的路。"
       }
     ],
     "reward": {
-      "gadget": "fieldRadar"
+      "gadget": "fieldRadar",
+      "items": {
+        "trainingvoucher10": 1
+      }
     },
-    "rewardPreview": "解锁野外生态雷达",
-    "afterimage": "小智把新路线记在自己的笔记边角；下次相遇时，他会拿出被雨水洇开的原稿，和你逐处核对，而不把没看清的部分补成结论。"
+    "rewardPreview": "解锁原有设施、训练券+10×1",
+    "afterimage": "小智把新路线记在笔记边角。下次相遇，他会拿出被雨水洇开的原稿，和你逐处核对，没看清的部分仍空着。",
+    "flowVersion": 3
   },
   {
     "id": "brock-stone-practice",
@@ -120,57 +100,58 @@
     "npcId": "brock",
     "npcName": "小刚",
     "requiredBadges": 0,
-    "title": "让招式练习有根据",
-    "description": "小刚想整理一套安全的招式研修方法，要求每条建议都能从实际训练和图鉴资料中核实。",
+    "title": "滚石落下的瞬间",
+    "description": "小刚把滚石推上练习线，蹲下来检查地面。第一块石头落下时，他抬手拦住你半步：“先看伙伴的间距。小拳石缩起来以后，空隙会变，出招也得跟着变。”",
     "stages": [
       {
-        "title": "走访月见山",
-        "description": "亲自探访月见山，记录洞窟地形。",
+        "title": "滚石前先出哪招",
+        "description": "小刚把滚石推上练习线。先看清开场，再带喜欢的伙伴打一场。",
+        "reportNode": "pewter",
         "objective": {
-          "kind": "visit",
-          "node": "mt-moon",
-          "target": 1
-        }
-      },
-      {
-        "title": "寻找岩石伙伴",
-        "description": "接取后收服一只小拳石。",
-        "objective": {
-          "kind": "catch-species",
-          "species": 74,
-          "target": 1
-        }
-      },
-      {
-        "title": "把方法带进道馆",
-        "description": "接取后获得一枚新的道馆徽章。",
-        "objective": {
-          "kind": "badges",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "careful",
-        "label": "支付400元购置练习用具",
-        "cost": {
-          "coins": 400
-        },
-        "echo": "练习架留下磨痕，提醒后来者先确认伙伴的状态。"
-      },
-      {
-        "id": "improvise",
-        "label": "用现有器材完成记录（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "简朴的练习场证明，好方法不靠昂贵器材。"
+        "echo": "小拳石先变圆，滚石的路线贴着它擦过去。小刚没有替你喊下一招，只把视线从石头移到你身上：“现在你怎么应对，由你决定。”他记下你让伙伴退开的距离，又补了一句：那一步也值得练。"
       }
     ],
     "reward": {
+      "items": {
+        "trainingvoucher20": 1,
+        "superpotion": 1,
+        "hardstone": 1
+      },
       "gadget": "trainingTerminal"
     },
-    "rewardPreview": "解锁合法招式研修终端",
-    "afterimage": "小刚把研修记录留给后来挑战者，愿它先帮助伙伴变得更自信。"
+    "rewardPreview": "解锁原有设施、训练券+20×1、好伤药×1、硬石头×1",
+    "afterimage": "小刚把研修记录留给后来挑战者。翻开时，先看见的不是胜负，而是开场间距和伙伴重新站稳的位置。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "小刚",
+      "team": [
+        74
+      ],
+      "baseLevel": 12,
+      "badges": 0,
+      "theme": "rival",
+      "openings": {
+        "action-a": {
+          "lead": 74,
+          "move": "defensecurl"
+        },
+        "action-b": {
+          "lead": 74,
+          "move": "rockthrow"
+        }
+      },
+      "character": "brock"
+    }
   },
   {
     "id": "misty-water-memory",
@@ -178,67 +159,46 @@
     "npcId": "misty",
     "npcName": "小霞",
     "requiredBadges": 1,
-    "title": "水道边的观察册",
-    "description": "小霞想知道训练家是否能观察水边伙伴的习惯，而不是只记录它们的战斗表现。",
+    "title": "水流送回来的浮标",
+    "description": "小霞伸手去够台阶下的红绳，回流一推，浮标又退到池壁边。可达鸭抱着备用浮标游来，还等着她接。小霞看着近在眼前的那只，长长叹了口气：“今天水流归它管。”",
     "stages": [
       {
-        "title": "找到新的水边样本",
-        "description": "接取后收服一只水属性野生伙伴。",
+        "title": "漂走的浮标",
+        "description": "小霞去够浮标，可达鸭却抱着另一只游回来。真正那只卡在近岸台阶下。",
+        "reportNode": "cerulean",
         "objective": {
-          "kind": "catch-type",
-          "type": "Water",
-          "target": 1
-        }
-      },
-      {
-        "title": "沿北侧水道核查",
-        "description": "亲自探访24号道路。",
-        "objective": {
-          "kind": "visit",
-          "node": "route24",
-          "target": 1
-        }
-      },
-      {
-        "title": "建立照护记录",
-        "description": "通过一次伙伴休整照看队伍伙伴，并记下它恢复平静所需的时间。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "share",
-        "label": "支付300元公开印制观察册",
-        "cost": {
-          "coins": 300
-        },
-        "echo": "公开版在水道边留下几本，其他训练家开始补充自己的观察。"
-      },
-      {
-        "id": "keep",
-        "label": "把原稿交还小霞保存（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "原稿回到小霞手中，纸边还留着水珠干掉后的浅痕。"
+        "echo": "“从这边就能看见红绳。”小霞把备用浮标放到可达鸭怀里，蹲下给你指台阶下的空隙。她仍盯着水面：“你想怎么把它带回来？我看这次得让水流帮我们。”"
       }
     ],
     "reward": {
-      "gadget": "terminalArchive"
+      "gadget": "terminalArchive",
+      "items": {
+        "trainingvoucher20": 1,
+        "mysticwater": 1
+      }
     },
-    "rewardPreview": "解锁升级招式与合法TM研修档案",
-    "afterimage": "水道旁的讨论声慢慢散去，观察册却一直留在馆内。",
-    "requiresGadget": "trainingTerminal"
+    "rewardPreview": "训练券+20×1、神秘水滴×1；解锁招式研修档案",
+    "afterimage": "水道旁的讨论声慢慢散去，观察册却一直留在馆内。小霞把红绳卡住的位置画在页角，下一次教新人时，会先问他们看见了几只浮标。",
+    "flowVersion": 3
   },
   {
     "id": "rocket-cargo-ledger",
     "location": "celadon",
-    "npcId": "rocket_grunt_m",
-    "npcName": "火箭队员",
+    "npcId": "informant-closed-ledger",
+    "npcName": "匿名线人",
     "requiredBadges": 3,
-    "title": "没有写进货单的货物",
-    "description": "一名脱离火箭队的队员交来一张残缺货单。他承认自己替人搬箱，却不知道箱里装了什么；是否交警方由你决定，先查清被搬走的货物有没有伤到栖地。",
+    "title": "货单没有写到的箱子",
+    "description": "一名脱离火箭队的女队员把残缺货单压在桌下，指尖沾着搬运箱留下的灰。她承认替人搬过箱，却不知道里面是什么：“先查清栖地伤成什么样。货单能说清箱子，说不清我做过什么。”",
     "stages": [
       {
         "title": "复核旧线索",
@@ -251,7 +211,7 @@
       },
       {
         "title": "记录野外影响",
-        "description": "接取后收服一只毒属性野生伙伴，只把可观察到的栖地变化记下来；队员拒绝把野生伙伴当作指认货物的证物。",
+        "description": "接取后收服一只毒属性野生伙伴，只记录可观察到的栖地变化；野生伙伴不是指认货物的证物。",
         "objective": {
           "kind": "catch-type",
           "type": "Poison",
@@ -260,7 +220,7 @@
       },
       {
         "title": "决定证据去向",
-        "description": "在取得下一枚道馆徽章后回来处理这项调查。",
+        "description": "取得下一枚道馆徽章后回来处理调查；集齐八枚时，可带完整徽章记录回访复盘。",
         "objective": {
           "kind": "badges",
           "target": 1
@@ -274,21 +234,22 @@
         "cost": {
           "coins": 500
         },
-        "echo": "正式记录进入档案，线索来源与交货时间一并留存；队员接受警方问询，但货单仍须由受影响者补充核验。"
+        "echo": "女队员把货单翻到背面，路线记号与紫苑镇的记录一一对上。她压低声音：“正式记录会把来源和交货时间留全。我愿意接受问询，可货单仍须由受影响者核验。”另一条路则是封存她的姓名，让她在调查员在场时辨认笔迹，保密不能换取免责。"
       },
       {
         "id": "protect",
         "label": "不公开证人身份，保留内部副本（不花钱）",
         "cost": {},
-        "echo": "证人姓名被封存，货物流向仍可追查；他答应在调查员在场时辨认签收笔迹，不以保密换取免责。"
+        "echo": "证人姓名被封存，货物流向仍可追查；她答应在调查员在场时辨认签收笔迹，不以保密换取免责。"
       }
     ],
     "reward": {
       "gadget": "fieldRadarPlus"
     },
-    "rewardPreview": "升级生态雷达：可按属性筛查记录",
-    "afterimage": "空白货单不再只是沉默的纸。莉佳收到受影响栖地的副本；队员仍要面对自己的搬运记录，受害者也不必因他配合调查就原谅他。",
-    "requiresGadget": "fieldRadar"
+    "rewardPreview": "并入「rocket-celadon-ledger」，只结算一次",
+    "afterimage": "空白货单不再只是沉默的纸。莉佳收到受影响栖地的副本；女队员仍要面对自己的搬运记录，受害者也不必因她配合就原谅她。",
+    "requiresGadget": "fieldRadar",
+    "mergedInto": "rocket-celadon-ledger"
   },
   {
     "id": "erika-garden-rest",
@@ -296,114 +257,101 @@
     "npcId": "erika",
     "npcName": "莉佳",
     "requiredBadges": 3,
-    "title": "庭园里的安静时刻",
-    "description": "莉佳发现温室外缘的野生伙伴避开了常走的小径。她反对把它们赶回镜头前作展示；庭园若要开放观察，须先给伙伴留出不被追看的休息处。",
+    "title": "花香里的卡陷",
+    "description": "莉佳找不到香囊，庭园里的蔓藤怪却香得反常。它卡在两把椅子之间，急得藤蔓轻轻拍地。莉佳替它挡住伸来的枝叶：“新座位很凉快，可你现在连转身都难。”",
     "stages": [
       {
-        "title": "记录庭园访客",
-        "description": "接取后收服一只草属性伙伴。",
+        "title": "香囊藏在谁身上",
+        "description": "莉佳找不到香囊，蔓藤怪却比平时更香。它卡在两把椅子之间。",
+        "reportNode": "celadon",
         "objective": {
-          "kind": "catch-type",
-          "type": "Grass",
-          "target": 1
-        }
-      },
-      {
-        "title": "留心恢复节奏",
-        "description": "完成一次伙伴休整，记录伙伴主动恢复活动的时机；莉佳不会以训练家的行程替它决定休息多久。",
-        "objective": {
-          "kind": "care",
-          "target": 1
-        }
-      },
-      {
-        "title": "沿外缘巡查",
-        "description": "亲自探访16号道路，确认城市绿地与野外的连接。",
-        "objective": {
-          "kind": "visit",
-          "node": "route16",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "build",
-        "label": "支付350元添置耐候露营工具",
-        "cost": {
-          "coins": 350
-        },
-        "echo": "新工具收进柜子，庭园没有变成训练场；莉佳开放耐候垫给夜间巡护员使用，但不开放受惊伙伴的精确位置。"
-      },
-      {
-        "id": "simple",
-        "label": "沿用庭园旧物（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "旧布垫洗净后继续使用，熟悉的气味让伙伴更放松；莉佳把庭园留作安静区，观察者须从外缘记录。"
+        "echo": "香囊的带子从藤蔓间露出来。莉佳先扶住摇晃的椅背，才替它松开卡住的枝叶：“谢谢。这里的新座位好像更凉快……嗯？我没有睡着。”她说完，耳尖比花瓣还红。"
       }
     ],
     "reward": {
-      "gadget": "campKit"
+      "gadget": "campKit",
+      "items": {
+        "miracleseed": 1,
+        "leafstone": 1
+      }
     },
-    "rewardPreview": "解锁野外营地工具",
-    "afterimage": "离开时庭园恢复安静。莉佳仍会检查外缘小径的脚印；若伙伴继续绕行，她会调整人类路线，不要求它们适应观众。"
+    "rewardPreview": "解锁原有设施、奇迹种子×1、叶之石×1",
+    "afterimage": "离开时庭园恢复安静。莉佳仍会检查外缘小径的脚印；若伙伴继续绕行，她会调整人类路线，而不是要求它们适应观众。",
+    "flowVersion": 3
   },
   {
     "id": "sabrina-focus-ledger",
     "location": "saffron",
     "npcId": "sabrina",
     "npcName": "娜姿",
-    "requiredBadges": 6,
-    "title": "专注，而不是预言",
-    "description": "娜姿提出一组专注训练。记录只看真实发生的交流，不把心灵感应或推测当作伙伴已经同意的事。",
+    "requiredBadges": 4,
+    "title": "风铃响起以前",
+    "description": "娜姿把风铃放到场边，等最后一声余响散尽。她没有急着出招，只问：“你想看防守开场，还是直接进攻？”她的目光停在你身上，却没有催。",
     "stages": [
       {
-        "title": "认识新的观察对象",
-        "description": "接取后收服一只凯西。",
+        "title": "预告过的第一招",
+        "description": "娜姿把风铃放到场边，问你要看防守开场还是直接进攻。",
+        "reportNode": "saffron",
         "objective": {
-          "kind": "catch-species",
-          "species": 63,
-          "target": 1
-        }
-      },
-      {
-        "title": "从日常交流开始",
-        "description": "通过伙伴休整／露营行动增加至少2点信赖；一次露营带来的真实信赖增量会计入，不要求反复刷羁绊。",
-        "objective": {
-          "kind": "bond",
-          "target": 2
-        }
-      },
-      {
-        "title": "用徽章检验判断",
-        "description": "接取后取得一枚新的道馆徽章。",
-        "objective": {
-          "kind": "badges",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付450元整理成公开练习册",
-        "cost": {
-          "coins": 450
-        },
-        "echo": "练习册强调倾听与同意，娜姿把旧预测页留在抽屉里。"
-      },
-      {
-        "id": "private",
-        "label": "只保存个人练习记录（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "记录被收好，没有被包装成任何人都能套用的答案。"
+        "echo": "“第一招是反射壁。”娜姿说完，抬手示意场上的伙伴，“我会照约定做，你也可以临时改主意。”风铃又响了一声，她等到余音落下，才把选择权交还给你。"
       }
     ],
     "reward": {
-      "gadget": "bondLens"
+      "items": {
+        "sitrusberry": 1,
+        "twistedspoon": 1
+      },
+      "gadget": "bondLens",
+      "milestone": {
+        "key": "teaching-sabrina:first",
+        "items": {
+          "mintvoucher": 1
+        }
+      }
     },
-    "rewardPreview": "解锁羁绊观察档案",
-    "afterimage": "练习结束后，房间恢复安静，伙伴的选择仍由它自己表达。"
+    "rewardPreview": "与这位老师的首次教学共用自选薄荷券×1；文柚果×1、弯曲的汤匙×1，解锁羁绊透镜",
+    "afterimage": "练习结束后，房间恢复安静。伙伴的选择仍由它自己表达，娜姿不再替那阵风铃补写结尾。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "娜姿",
+      "team": [
+        64
+      ],
+      "baseLevel": 33,
+      "badges": 4,
+      "theme": "rival",
+      "openings": {
+        "action-a": {
+          "lead": 64,
+          "move": "reflect"
+        },
+        "action-b": {
+          "lead": 64,
+          "move": "psybeam"
+        }
+      },
+      "character": "sabrina"
+    }
   },
   {
     "id": "koga-safari-watch",
@@ -411,117 +359,93 @@
     "npcId": "koga",
     "npcName": "阿桔",
     "requiredBadges": 5,
-    "title": "不惊扰的巡查",
-    "description": "阿桔要求巡查狩猎地带时保持距离：只记录能亲自确认的足迹、地点与伙伴状态。",
+    "title": "墙边翘起的一角",
+    "description": "阿桔说伙伴已经藏好，墙边的影子却被风掀起一角。他没有回头，只把一根手指压在唇边：“看见也别说。它们还没觉得自己暴露。”",
     "stages": [
       {
-        "title": "进入狩猎地带",
-        "description": "亲自探访狩猎地带。",
+        "title": "会漏出纸角的影子",
+        "description": "阿桔说训练伙伴藏好了，墙边的影子却被风吹起一角。",
+        "reportNode": "fuchsia",
         "objective": {
-          "kind": "visit",
-          "node": "safari",
-          "target": 1
-        }
-      },
-      {
-        "title": "确认新的野外样本",
-        "description": "接取后收服一只地面属性伙伴。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Ground",
-          "target": 1
-        }
-      },
-      {
-        "title": "检查伙伴状态",
-        "description": "通过一次伙伴休整确认队伍状态，巡查不以伙伴疲惫为代价。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "reinforce",
-        "label": "支付300元添置结实的帐篷部件",
-        "cost": {
-          "coins": 300
-        },
-        "echo": "修补件收进工具包，下一次露营不必担心突然落雨。"
-      },
-      {
-        "id": "repair",
-        "label": "回收并修补旧部件（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "旧部件经过修补继续使用，没有再增加一份废弃物。"
+        "echo": "阿桔沿着墙根走过去，把露出的纸角压回伙伴的影子里，回头看你：“眼睛很好。忍者也得承认，今天风向不帮我。”他抬手撤掉示意，墙后立刻传来压低的笑声。"
       }
     ],
     "reward": {
-      "gadget": "campKitPlus"
+      "gadget": "campKitPlus",
+      "items": {
+        "evtransfervoucher": 1
+      }
     },
-    "rewardPreview": "升级营地工具：可作更充分的旅途休整",
-    "afterimage": "巡查记录没有留下惊扰野生伙伴的痕迹。",
-    "requiresGadget": "campKit"
+    "rewardPreview": "解锁原有设施、训练调整券×1",
+    "afterimage": "巡查记录没有留下惊扰野生伙伴的痕迹。阿桔仍会在风起时看一眼墙边，看看有没有影子先出卖了主人。",
+    "flowVersion": 3
   },
   {
     "id": "blaine-move-records",
     "location": "cinnabar",
     "npcId": "blaine",
     "npcName": "夏伯",
-    "requiredBadges": 7,
-    "title": "火山实验的安全记录",
-    "description": "夏伯请你用真实的训练经历完善安全记录，避免把冒险误写成鲁莽的勇气。",
+    "requiredBadges": 6,
+    "title": "天气牌翻开以后",
+    "description": "夏伯把两块天气牌摆到记录板旁，火苗映着牌面的晴空。他用杯底压住翘起的纸角：“今天的规则写得明白。我更想知道，天气翻面那一刻，你会怎样读战局。”",
     "stages": [
       {
-        "title": "复查海蚀洞地形",
-        "description": "亲自探访双子岛。",
+        "title": "天气会改变什么",
+        "description": "夏伯把两块天气牌摆到场边，确认今天的天气规则。",
+        "reportNode": "cinnabar",
         "objective": {
-          "kind": "visit",
-          "node": "seafoam",
-          "target": 1
-        }
-      },
-      {
-        "title": "记录适应炎热的伙伴",
-        "description": "接取后收服一只火属性野生伙伴。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Fire",
-          "target": 1
-        }
-      },
-      {
-        "title": "通过下一道实战考核",
-        "description": "接取后取得一枚新的道馆徽章。",
-        "objective": {
-          "kind": "badges",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "archive",
-        "label": "支付500元制作安全档案副本",
-        "cost": {
-          "coins": 500
-        },
-        "echo": "副本标注了风险和撤退条件，火山入口不再只展示成功故事。"
-      },
-      {
-        "id": "notes",
-        "label": "把手写原稿留在实验室（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "原稿留在实验室，页脚有夏伯补上的几条撤退路线。"
+        "echo": "“晴天会增强双方的火系招式，也会影响水系。”夏伯把最后一张牌翻开，没有替你安排顺序，“现在轮到你出招。”他盯着场上的水汽，等你让伙伴先动。"
       }
     ],
     "reward": {
+      "items": {
+        "mintvoucher": 1
+      },
       "gadget": "moveMemory"
     },
-    "rewardPreview": "解锁招式记忆检索",
-    "afterimage": "实验室熄灯后，安全档案还在门边，等下一位训练家先读完再出发。",
-    "requiresGadget": "trainingTerminal"
+    "rewardPreview": "解锁原有设施、自选性格薄荷券×1",
+    "afterimage": "实验室熄灯后，安全档案还在门边。下一位训练家翻开天气记录，会先读到规则，再看到夏伯留出的空白应对栏。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "夏伯",
+      "team": [
+        38
+      ],
+      "baseLevel": 40,
+      "badges": 6,
+      "theme": "rival",
+      "openings": {
+        "action-a": {
+          "lead": 38,
+          "move": "sunnyday"
+        },
+        "action-b": {
+          "lead": 38,
+          "move": "ember"
+        }
+      },
+      "character": "blaine"
+    }
   },
   {
     "id": "blue-league-ledger",
@@ -529,374 +453,241 @@
     "npcId": "rival_late",
     "npcName": "小茂",
     "requiredBadges": 8,
-    "title": "冠军之后的空白页",
-    "description": "小茂把联盟战报摊开，却把自己的冠军签名留在页外：头衔能说明胜负，不能替其他挑战者作证。他要一份能让后来者复核的记录，也要求你把走过的路写回来。",
+    "title": "王牌之外的选择",
+    "description": "小茂收起常用伙伴的球，拿出另一只不常上场的伙伴。球在指间转了半圈，他抬眼看你：“别按名气猜我会派谁。今天就看它真正能做什么。”",
     "stages": [
       {
-        "title": "开始联盟挑战",
-        "description": "接取后完成四天王与冠军的五场联盟对战；小茂只认可实际结算的胜场，不接受练习赛或口头报数。",
+        "title": "换一队也能打",
+        "description": "小茂收起王牌的球，拿出一只平时不常上场的伙伴。",
+        "reportNode": "indigo",
         "objective": {
-          "kind": "league",
-          "target": 5
-        }
-      },
-      {
-        "title": "补上旅途样本",
-        "description": "接取后收服两种新的野生宝可梦。",
-        "objective": {
-          "kind": "dex",
-          "target": 2
-        }
-      },
-      {
-        "title": "回看旧路线",
-        "description": "再次探访23号道路，回到联盟前的最后一段路。",
-        "objective": {
-          "kind": "visit",
-          "node": "route23",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付800元公开印成训练家年鉴",
-        "cost": {
-          "coins": 800
-        },
-        "echo": "年鉴列出每位挑战者的实际赛程和判定依据；小茂的冠军页也列明对手，不再把头衔写成独自抵达的故事。"
-      },
-      {
-        "id": "keep",
-        "label": "不出版，把原稿交给下一位挑战者（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "原稿没有封面，交给下一位挑战者接写；小茂保留可核对的原始战报，不用冠军的名字替别人填空。"
+        "echo": "小茂把球放在地上，没有摆出熟悉的王牌：“旧伙伴、新伙伴都行，选你喜欢的。”他语气仍旧冲，却先让场上那只向前走了一步，等你也亮出选择。"
       }
     ],
     "reward": {
+      "items": {
+        "evtransfervoucher": 1
+      },
       "gadget": "leagueNotes"
     },
-    "rewardPreview": "解锁联盟记录与复盘档案",
-    "afterimage": "联盟的灯光暗下来，空白页仍留给下一段旅程。小茂把复盘终端留在挑战者休息区；再见面时，他会拿自己的失误和你的记录一起复盘。"
+    "rewardPreview": "解锁原有设施、训练调整券×1",
+    "afterimage": "联盟的灯光暗下来，空白页仍留给下一段旅程。小茂把复盘终端留在挑战者休息区；再见面时，他会拿自己的失误和你的记录一起复盘。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "小茂",
+      "team": [
+        133
+      ],
+      "baseLevel": 45,
+      "badges": 8,
+      "theme": "rival",
+      "openings": {},
+      "character": "rival_late"
+    }
   },
   {
     "id": "joy-triage-ledger",
-    "location": "vermilion",
+    "location": "diglett-cave",
     "npcId": "nurse_joy",
     "npcName": "乔伊",
     "requiredBadges": 1,
-    "title": "急救台旁的回访表",
-    "description": "乔伊发现不少训练家只记下治疗结果，却忘了记录伙伴何时愿意重新出发。她请你补完三份真实回访。",
+    "title": "两包药都要找到",
+    "description": "送药车在洞口颠了一下，两个药包分别滚向石边和地鼠面前。乔伊小姐扶住车把，车轮还在晃。她先蹲下来看两只药包的封口：“都在动。你替我判断，哪边更需要先伸手。”",
     "stages": [
       {
-        "title": "找到能协助观察的伙伴",
-        "description": "接取后收服一只波波或其进化形。",
+        "title": "颠散的送药车",
+        "description": "乔伊小姐的送药车在洞口颠簸，两个药包滚到不同方向，地鼠还在追车轮。",
+        "reportNode": "diglett-cave",
         "objective": {
-          "kind": "catch-species",
-          "species": 16,
-          "target": 1
-        }
-      },
-      {
-        "title": "按伙伴的节奏照料",
-        "description": "完成两次伙伴休整，为每位伙伴留下自己的恢复记录，不以战斗胜负替代休息。",
-        "objective": {
-          "kind": "care",
-          "target": 2
-        }
-      },
-      {
-        "title": "核实回访路线",
-        "description": "亲自探访地鼠洞，确认伤患常走的近路。",
-        "objective": {
-          "kind": "visit",
-          "node": "diglett-cave",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "public",
-        "label": "支付250元制作诊所副本",
-        "cost": {
-          "coins": 250
-        },
-        "echo": "公开副本删去了训练家的姓名，却保留了每次重新出发前的停顿。"
-      },
-      {
-        "id": "private",
-        "label": "交回乔伊保管（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "表格被收进诊所抽屉，等待下一次由伙伴自己决定的回访。"
+        "echo": "乔伊小姐把两包药都拢到灯下，逐包检查封口：“都在，没压坏。”她把较重的药箱重新固定好，才抬头笑，“谢谢你，今天这车药能按时送到了。”地鼠围着空了的车辙转了一圈。"
       }
     ],
     "reward": {
       "items": {
         "maxpotion": 2,
-        "ppup": 1
+        "trainingvoucher10": 1
       }
     },
-    "rewardPreview": "获得全满药×2、PP提升剂×1",
-    "afterimage": "治疗室重新安静下来；乔伊没有催任何伙伴立刻上路。"
+    "rewardPreview": "全满药×2、训练券+10×1",
+    "afterimage": "治疗室重新安静下来。乔伊小姐把药箱归回原位，没有催任何伙伴立刻上路；门边的水先留给它们。",
+    "flowVersion": 3
   },
   {
     "id": "gentleman-garden-ecology",
     "location": "celadon",
-    "npcId": "gentleman",
-    "npcName": "园艺收藏家",
+    "npcId": "gardener-ruohua",
+    "npcName": "园艺收藏家·若华",
     "requiredBadges": 2,
-    "title": "花圃里的夜间访客",
-    "description": "收藏家愿意开放温室记录，但不想把野生宝可梦变成展品。你需要用新的生态样本与照护记录说明观察可以有边界。",
+    "title": "被搬走的坏叶",
+    "description": "若华举着捕虫网守了三天，袖口沾满花粉。虫系伙伴终于挪动一片叶子，底下露出的却不是嫩芽被咬的痕迹，而是一副准备护食的姿态。若华把网压低：“我大概……守错人了。”",
     "stages": [
       {
-        "title": "记录夜色中的访客",
-        "description": "接取后收服一只虫属性野生伙伴。",
+        "title": "花圃里的搬运工",
+        "description": "若华拿着捕虫网等在花圃边。小小的虫系伙伴搬走一片叶子，下面却露出完好的嫩芽。",
+        "reportNode": "celadon",
         "objective": {
-          "kind": "catch-type",
-          "type": "Bug",
-          "target": 1
-        }
-      },
-      {
-        "title": "比较两种栖息地",
-        "description": "亲自探访常青森林，核对温室边缘的记录。",
-        "objective": {
-          "kind": "visit",
-          "node": "viridian-forest",
-          "target": 1
-        }
-      },
-      {
-        "title": "不打扰也能照料",
-        "description": "通过一次伙伴休整建立观察者回访记录。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "restore",
-        "label": "支付400元修复温室遮蔽网",
-        "cost": {
-          "coins": 400
-        },
-        "echo": "遮蔽网修好后，访客可以离开，观察者也看不见它们的每一步。"
-      },
-      {
-        "id": "leave",
-        "label": "停止夜间照明并留下记录（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "灯灭了，记录少了几行，却更接近访客原本的生活。"
+        "echo": "若华盯着完好无损的嫩芽，慢慢把捕虫网折起来：“原来它们在替我清理坏叶。”他让开挡住花圃的小路，任那只伙伴把叶子拖走，不再把每一次移动都当成偷窃。"
       }
     ],
     "reward": {
       "items": {
-        "tm12": 1,
-        "rarecandy": 1
+        "sitrusberry": 3
       }
     },
-    "rewardPreview": "获得 TM 12×1、神奇糖果×1",
-    "afterimage": "温室只留下植物的影子，夜间访客不再被灯光围住。"
+    "rewardPreview": "文柚果×3",
+    "afterimage": "温室只留下植物的影子，夜间访客不再被灯光围住。若华后来把捕虫网挂在门外，先问一声，再决定要不要进屋。",
+    "flowVersion": 3
   },
   {
     "id": "scientist-cinnabar-recovery",
     "location": "cinnabar",
-    "npcId": "scientist",
-    "npcName": "红莲研究员",
+    "npcId": "researcher-zhuying",
+    "npcName": "红莲研究员·竹影",
     "requiredBadges": 5,
-    "title": "撤离名单上的空格",
-    "description": "研究员拒绝把火山观测写成英雄故事。他需要一份能查证的撤离名单，也需要有人承认中途撤回同样算作判断。",
+    "title": "门后还有一只爪",
+    "description": "警铃响起时，竹影发现最后一间实验室仍锁着。门缝里伸出一只研究伙伴的爪子，又慢慢缩了回去。她握紧撤离名单：“里面还有谁没出来？先把门打开。”",
     "stages": [
       {
-        "title": "走访安全出口",
-        "description": "亲自探访双子岛，核对撤离路线。",
+        "title": "最后一扇锁着的门",
+        "description": "警铃响了，竹影发现最后一间实验室还锁着。一只研究伙伴正从门缝里伸爪。",
+        "reportNode": "cinnabar",
         "objective": {
-          "kind": "visit",
-          "node": "seafoam",
-          "target": 1
-        }
-      },
-      {
-        "title": "照顾同行伙伴",
-        "description": "完成两次伙伴休整，确认队伍在远行后得到恢复。",
-        "objective": {
-          "kind": "care",
-          "target": 2
-        }
-      },
-      {
-        "title": "收集耐热样本",
-        "description": "接取后收服一只水属性伙伴，作为对照样本。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Water",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "archive",
-        "label": "支付500元制作可公开的撤离图",
-        "cost": {
-          "coins": 500
-        },
-        "echo": "图上先标出口和水源，再标观测点；研究员把撤退路线放在第一页。"
-      },
-      {
-        "id": "hold",
-        "label": "保留内部名单并删除个人信息（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "内部名单少了几个名字，却没有删除那些曾经选择撤回的人。"
+        "echo": "门锁弹开，研究伙伴从里面探出身子。竹影蹲下来检查它的爪垫，才敢松一口气：“出来了！”她扭头看向夏伯，声音提高了一点，“下次出口别写成谜语。”"
       }
     ],
     "reward": {
       "items": {
-        "maxrevive": 1,
-        "maxelixir": 1
+        "evtransfervoucher": 1
       }
     },
-    "rewardPreview": "获得活力块×1、PP多项全补剂×1",
-    "afterimage": "火山边的灯逐盏熄灭，最后一名研究员也按名单安全离开。"
+    "rewardPreview": "训练调整券×1",
+    "afterimage": "火山边的灯逐盏熄灭，最后一名研究员也按名单安全离开。竹影把点名册翻回空白页，又在门口看了一眼那只先出来的爪子。",
+    "flowVersion": 3
   },
   {
     "id": "hiker-mtmoon-footprints",
-    "location": "pewter",
-    "npcId": "hiker",
-    "npcName": "月见山登山者",
+    "location": "mt-moon",
+    "npcId": "hiker-yuesui",
+    "npcName": "月见山登山者·月穗",
     "requiredBadges": 1,
-    "title": "月见山的脚印并不相同",
-    "description": "登山者想区分宝可梦留下的足迹与游客踩出的岔路。他请你带回可核对的样本、路线和照护记录。",
+    "title": "鞋底花纹的证明",
+    "description": "月穗看见自己鞋底的花纹，才明白已经绕回原处。岩壁另一边传来三下敲击，像有人回应他的脚步。他扶着岩壁停住：“这脚印……怎么跟我今天的鞋一模一样？”",
     "stages": [
       {
-        "title": "找到洞窟居民",
-        "description": "接取后收服一只小拳石。",
+        "title": "又走回来的脚印",
+        "description": "月穗看见鞋底花纹，才发现绕回原处。岩壁另一边传来敲击声。",
+        "reportNode": "mt-moon",
         "objective": {
-          "kind": "catch-species",
-          "species": 74,
-          "target": 1
-        }
-      },
-      {
-        "title": "沿洞道复核",
-        "description": "亲自探访月见山。",
-        "objective": {
-          "kind": "visit",
-          "node": "mt-moon",
-          "target": 1
-        }
-      },
-      {
-        "title": "处理长途后的疲惫",
-        "description": "在继续登山前通过伙伴休整照看一位伙伴。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "mark",
-        "label": "支付200元补做安全路标",
-        "cost": {
-          "coins": 200
-        },
-        "echo": "路标画出可绕行的路段，脚印也不再被当成游客留下的箭头。"
-      },
-      {
-        "id": "quiet",
-        "label": "不刻新标记，只交换手绘路线（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "没有新刻痕，手绘路线仍标出了那些需要安静经过的洞室。"
+        "echo": "月穗抬脚，又看向岩壁上的三下敲击，终于笑出声：“刚才一直在追自己的脚印。幸好你发现了！”他指着前方便能看见化石纹的岩层，把回程记号留在转身处。"
       }
     ],
     "reward": {
       "items": {
-        "tm28": 1,
-        "ppmax": 1
+        "superpotion": 2
       }
     },
-    "rewardPreview": "获得 TM 28×1、PP极限提升剂×1",
-    "afterimage": "脚印最终淡进尘土里，登山者没有追着问每一只宝可梦去了哪里。"
+    "rewardPreview": "好伤药×2",
+    "afterimage": "脚印最终淡进尘土里，月穗没有追着问每一只宝可梦去了哪里。他只把看见的纹路记下，把没看清的留给下一趟。",
+    "flowVersion": 3
   },
   {
     "id": "swimmer-fuchsia-tide",
-    "location": "fuchsia",
+    "location": "route19",
     "npcId": "swimmer_f",
     "npcName": "浅红海岸巡护员",
     "requiredBadges": 4,
-    "title": "退潮后留下的浅滩",
-    "description": "巡护员不想把海岸调查变成捕捉竞赛。你需要记录水边生态、伙伴状态和一段亲自走过的潮间路线。",
+    "title": "把缺口留给潮水",
+    "description": "浅滩里的伙伴被困在水洼，回海路的缺口被碎石堵住。巡护员没有先搬石头，而是蹲下来看潮痕：“硬开一条路，下一阵浪未必领情。你帮我看看，潮水会从哪边回来。”",
     "stages": [
       {
-        "title": "收集海岸样本",
-        "description": "接取后收服一只水属性野生伙伴。",
+        "title": "退潮留下的小水洼",
+        "description": "巡护员蹲在浅滩边，一只伙伴困在水洼里，回海里的缺口被碎石堵住。",
+        "reportNode": "route19",
         "objective": {
-          "kind": "catch-type",
-          "type": "Water",
-          "target": 1
-        }
-      },
-      {
-        "title": "照看长途同行者",
-        "description": "完成一次伙伴休整记录。",
-        "objective": {
-          "kind": "care",
-          "target": 1
-        }
-      },
-      {
-        "title": "沿浅滩实地核查",
-        "description": "亲自探访19号道路。",
-        "objective": {
-          "kind": "visit",
-          "node": "route19",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "barrier",
-        "label": "支付300元补充临时隔离绳",
-        "cost": {
-          "coins": 300
-        },
-        "echo": "绳线只挡住游客，不围住栖息地；退潮后便会收走。"
-      },
-      {
-        "id": "observe",
-        "label": "不设绳线，改用远距离观察（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "少了一条醒目的边界，巡护员却更容易看出谁正在靠近。"
+        "echo": "巡护员顺着潮痕把最后的碎石移开，水面很快与海连上。她看着伙伴游回去，才收起工具：“等下一阵浪过去，我们再收剩下的。”她先清点人数，才拧干袖子。"
       }
     ],
     "reward": {
       "items": {
-        "tm03": 1,
-        "maxpotion": 1
+        "trainingvoucher10": 1
       }
     },
-    "rewardPreview": "获得 TM 03×1、全满药×1",
-    "afterimage": "海水涨回浅滩，临时标记也被一并收起。"
+    "rewardPreview": "训练券+10×1",
+    "afterimage": "海水涨回浅滩，临时标记也被一并收起。巡护员在记录上留下潮水回来的时刻，下一次巡护会从那里接上。",
+    "flowVersion": 3
   },
   {
     "id": "rocket-lavender-transparency",
     "location": "lavender",
-    "npcId": "rocket_grunt_m",
+    "npcId": "informant-closed-ledger",
     "npcName": "匿名线人",
     "requiredBadges": 2,
-    "title": "那张没有署名的收据",
-    "description": "线人带来一张证明火箭队曾收购栖息地样本的收据。公开它可能暴露证人；压下它又会让旧交易继续无人负责。",
+    "title": "没有署名的纸",
+    "description": "线人带来的收据没有署名，却能证明火箭队收购过栖息地样本。她把纸推到灯下，又停住手：“公开它，可能暴露我。压下它，旧交易就继续没人负责。你说该怎么办？”",
     "stages": [
       {
         "title": "找回货物经过的地点",
-        "description": "亲自探访宝可梦塔。",
+        "description": "亲自探访宝可梦塔，核对货物曾经经过的地点。",
         "objective": {
           "kind": "visit",
           "node": "pokemon-tower",
@@ -905,7 +696,7 @@
       },
       {
         "title": "核验受影响物种",
-        "description": "接取后收服一只幽灵属性伙伴。",
+        "description": "接取后收服一只幽灵属性伙伴，核验收据涉及的物种。",
         "objective": {
           "kind": "catch-type",
           "type": "Ghost",
@@ -913,8 +704,8 @@
         }
       },
       {
-        "title": "留下照护回访",
-        "description": "通过伙伴休整记录调查后队伍的状态。",
+        "title": "让伙伴休整一次",
+        "description": "让同行伙伴休整一次，看看调查结束后它们是否缓过来了。",
         "objective": {
           "kind": "care",
           "target": 1
@@ -928,7 +719,7 @@
         "cost": {
           "coins": 350
         },
-        "echo": "证据副本进入档案，证人的身份仍被遮去，责任却没有一并消失。"
+        "echo": "线人把收据和塔区记录并排放下，指给你看相同的交易印记：“副本可以进档案，我的身份仍要遮去。”另一条路是把原件交给可信调查员保管；她没有因此松口免责，只要求交易的责任一并追下去。"
       },
       {
         "id": "protect",
@@ -943,9 +734,10 @@
         "tm06": 1
       }
     },
-    "rewardPreview": "升级研修终端：合法兼容TM研究不消耗机器；另获 TM 06×1",
-    "afterimage": "收据上的名字仍然空着，调查却终于有了可以追下去的凭据。",
-    "requiresGadget": "trainingTerminal"
+    "rewardPreview": "并入「lavender-fuji-rescue」，只结算一次",
+    "afterimage": "收据上的名字仍然空着，调查却终于有了可以追下去的凭据。线人把纸收回去时，先确认了封口，而不是数上面的金额。",
+    "requiresGadget": "trainingTerminal",
+    "mergedInto": "lavender-fuji-rescue"
   },
   {
     "id": "ash-silph-rescue",
@@ -953,8 +745,8 @@
     "npcId": "trainer_ash",
     "npcName": "小智",
     "requiredBadges": 4,
-    "title": "电梯停下之后",
-    "description": "小智想整理西尔佛大厦的救援笔记。他不把救出某人当成独自完成的功劳，记录里必须写清伙伴的协助和照护。",
+    "title": "笔记里空白的人",
+    "description": "西尔佛安全撤离后，小智翻到笔记新的一页，笔尖悬了很久。上面只写了自己怎样冲在前面，扶门、引路和照护伙伴的人，他一个名字也没记下。他把笔递给你：“这次……也得问问他们。”",
     "stages": [
       {
         "title": "核实大厦附近路线",
@@ -975,7 +767,7 @@
       },
       {
         "title": "记录新的同行伙伴",
-        "description": "接取后收服一只电属性野生伙伴。",
+        "description": "开始本阶段后，收服一只电属性野生伙伴，记录它自己的回应，不要求它演示供电或招式。",
         "objective": {
           "kind": "catch-type",
           "type": "Electric",
@@ -990,7 +782,7 @@
         "cost": {
           "coins": 500
         },
-        "echo": "手册把每个协助者的名字留在同一页，没有把救援写成一个人的胜利。"
+        "echo": "小智把协助者的名字逐一补进同一页，皮卡丘的爪印还压着一个折角。他摸着后脑勺笑：“手册可以复制，救援可不是一个人的胜利。”若把原稿交给大厦工作人员，那些被沾污的页角也会留在传阅里。"
       },
       {
         "id": "share",
@@ -1005,8 +797,11 @@
         "rarecandy": 2
       }
     },
-    "rewardPreview": "获得 TM 24×1、神奇糖果×2",
-    "afterimage": "人群散去后，小智把笔记留在门边，等下一次真正需要它的人取走。"
+    "rewardPreview": "并入「rocket-silph-rescue」，只结算一次",
+    "afterimage": "人群散去后，小智把笔记留在门边，等下一次真正需要它的人取走。扉页上，协助者的名字并排写着，没有谁被挤到角落。",
+    "requiresFlag": "silphCoSafe",
+    "requiresFlagReason": "先完成西尔佛避难层的救援，再与小智整理回访手册。",
+    "mergedInto": "rocket-silph-rescue"
   },
   {
     "id": "erika-seed-bank",
@@ -1014,60 +809,39 @@
     "npcId": "erika",
     "npcName": "莉佳",
     "requiredBadges": 4,
-    "title": "把种子留给下一个季节",
-    "description": "莉佳准备把庭园种子分给周边训练家，却担心稀少的栖息地只剩下被带走的记录。她请你证明采集与照护可以同时有界限。",
+    "title": "湿土与卷叶",
+    "description": "莉佳的一盆苗迟迟不开，土仍是湿的，叶尖却被午后的太阳晒卷。她把手伸到盆边，迟迟没有浇水：“它现在缺的，可能不是水。替我看看，它想要什么。”",
     "stages": [
       {
-        "title": "记录草木伙伴",
-        "description": "接取后收服一只草属性伙伴。",
+        "title": "迟迟不开的花",
+        "description": "莉佳的一盆苗迟迟不开，土还是湿的，叶尖却被午后太阳晒卷了。",
+        "reportNode": "celadon",
         "objective": {
-          "kind": "catch-type",
-          "type": "Grass",
-          "target": 1
-        }
-      },
-      {
-        "title": "确认种子原生地",
-        "description": "亲自探访常青森林，记录一处不应被翻动的土壤。",
-        "objective": {
-          "kind": "visit",
-          "node": "viridian-forest",
-          "target": 1
-        }
-      },
-      {
-        "title": "照顾而不催促",
-        "description": "完成一次伙伴休整，不催促伙伴立刻继续赶路。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "share",
-        "label": "支付300元制作可交换种子包",
-        "cost": {
-          "coins": 300
-        },
-        "echo": "种子包附上了归还与不采集的说明，莉佳把最后一份留给庭园。"
-      },
-      {
-        "id": "reserve",
-        "label": "只登记、不采走种子（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "没有种子离开原地，名单上却多出一片可以留给未来的空白。"
+        "echo": "莉佳把苗移到阴影里，收回了原本要倒下的水：“先让它适应这里。”她用指尖碰了碰土，仍保留着湿意，“下次经过，我们一起看看它。”花盆边留出一小块空位。"
       }
     ],
     "reward": {
-      "items": {
-        "tm19": 1,
-        "ppmax": 1
+      "items": {},
+      "milestone": {
+        "key": "teaching-erika:first",
+        "items": {
+          "mintvoucher": 1
+        }
       }
     },
-    "rewardPreview": "获得 TM 19×1、PP极限提升剂×1",
-    "afterimage": "下一季的芽还没有出现，庭园已经为它留出位置。"
+    "rewardPreview": "与这位老师的首次教学共用自选薄荷券×1",
+    "afterimage": "下一季的芽还没有出现，庭园已经为它留出位置。莉佳浇水前会先摸土，再抬头看看太阳把影子挪到了哪里。",
+    "flowVersion": 3
   },
   {
     "id": "sabrina-signal-map",
@@ -1075,60 +849,35 @@
     "npcId": "sabrina",
     "npcName": "娜姿",
     "requiredBadges": 5,
-    "title": "信号图上标不出心意",
-    "description": "娜姿让你整理一份异常信号图，并提醒你：它只能记录地点与实际行动，不能替任何伙伴解释沉默。",
+    "title": "窗里的一对耳朵",
+    "description": "娜姿顺着瞬间移动的余波转了几圈，最后停在同一点心店。窗内露出一对耳朵，凯西睡得很沉。她隔着窗看了一会儿，指尖在图纸上画了个圈：“它一动没动，绕城的是我。”",
     "stages": [
       {
-        "title": "找到新的对照样本",
-        "description": "接取后收服一只超能力属性伙伴。",
+        "title": "凯西睡在哪一家",
+        "description": "娜姿顺着瞬间移动的余波找到同一家点心店，窗里有一对露出的耳朵。",
+        "reportNode": "saffron",
         "objective": {
-          "kind": "catch-type",
-          "type": "Psychic",
-          "target": 1
-        }
-      },
-      {
-        "title": "建立双向交流",
-        "description": "通过伙伴休整／露营行动增加至少2点信赖；一次露营带来的真实信赖增量会计入，不要求反复刷羁绊。",
-        "objective": {
-          "kind": "bond",
-          "target": 2
-        }
-      },
-      {
-        "title": "在城市外复核记录",
-        "description": "亲自探访10号道路。",
-        "objective": {
-          "kind": "visit",
-          "node": "route10",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付450元印制不含预测的公开版",
-        "cost": {
-          "coins": 450
-        },
-        "echo": "公开版删去了所谓的预言，只留下能由每个人亲自确认的信号。"
-      },
-      {
-        "id": "private",
-        "label": "不公开，只将原图交还研究者（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "原图回到抽屉，没人再要求它替伙伴说出没有表达的话。"
+        "echo": "娜姿收起图纸，没有再催凯西醒来：“它只是换了个地方睡。我绕城一圈，它一动没动。”她把窗边最亮的位置让给路过的人，自己站在阴影里等它翻身。"
       }
     ],
     "reward": {
       "items": {
-        "tm04": 1,
-        "ppup": 2
+        "evtransfervoucher": 1
       }
     },
-    "rewardPreview": "获得 TM 04×1、PP提升剂×2",
-    "afterimage": "图纸上仍有无法解释的空白，娜姿没有再为它们写下答案。"
+    "rewardPreview": "训练调整券×1",
+    "afterimage": "图纸上仍有无法解释的空白，娜姿没有再为它们写下答案。那张点心店的圈却被保留着，旁边画着一对睡着的耳朵。",
+    "flowVersion": 3
   },
   {
     "id": "blue-champion-rematch",
@@ -1136,58 +885,48 @@
     "npcId": "rival_late",
     "npcName": "小茂",
     "requiredBadges": 8,
-    "title": "把挑战邀请留给后来者",
-    "description": "小茂想为新的挑战者留下正式邀请，同时拒绝用一封信承诺胜利。邀请必须建立在真实联盟记录、旅程样本和伙伴状态上。",
+    "title": "留给新人的一场",
+    "description": "小茂在新人训练日留出一块场地，没有先摆出王牌。他望了望围在栏杆外的新面孔，回头问你：“让他们看见临场怎么选，比只看我赢更有用。今天认真打。”",
     "stages": [
       {
-        "title": "完成一轮联盟挑战",
-        "description": "接取后完成四天王与冠军的五场联盟对战。",
+        "title": "给新人看的一场比赛",
+        "description": "小茂在新人训练日留了一块场地，邀你一起示范真实对战。",
+        "reportNode": "indigo",
         "objective": {
-          "kind": "league",
-          "target": 5
-        }
-      },
-      {
-        "title": "补录新的图鉴样本",
-        "description": "接取后收服三种不同的野生宝可梦。",
-        "objective": {
-          "kind": "dex",
-          "target": 3
-        }
-      },
-      {
-        "title": "确认伙伴的旅后状态",
-        "description": "完成两次伙伴休整，为同行伙伴分别记录旅后的状态。",
-        "objective": {
-          "kind": "care",
-          "target": 2
+          "kind": "scene",
+          "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "formal",
-        "label": "支付1000元制作正式挑战邀请与副本",
-        "cost": {
-          "coins": 1000
-        },
-        "echo": "邀请没有写谁会获胜，只写下接受挑战前可以提出的条件。"
-      },
-      {
-        "id": "personal",
-        "label": "把唯一原件交给下一位挑战者（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "信封没有副本，下一位挑战者可以决定何时拆开。"
+        "echo": "小茂把球扣在腰间，朝场边抬了抬下巴：“别为了教学放水，他们看得出。”他先让伙伴站定，等你回应，才把这场示范变成真正的较量。"
       }
     ],
     "reward": {
       "items": {
-        "ppmax": 2,
-        "rarecandy": 3
+        "silverbottlecap": 1
       }
     },
-    "rewardPreview": "获得 PP极限提升剂×2、神奇糖果×3",
-    "afterimage": "邀请被收进背包，不再替任何人安排挑战的结局。"
+    "rewardPreview": "银色王冠×1",
+    "afterimage": "邀请被收进背包，不再替任何人安排挑战的结局。新人的笔记里记下了那次换人和暂停，结局仍由他们自己写。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "小茂",
+      "team": [
+        18,
+        65,
+        112
+      ],
+      "baseLevel": 50,
+      "badges": 8,
+      "theme": "rival",
+      "openings": {},
+      "character": "rival_late"
+    }
   },
   {
     "id": "oak-custodian-protocol",
@@ -1195,59 +934,35 @@
     "npcId": "oak",
     "npcName": "大木博士",
     "requiredBadges": 3,
-    "title": "研究档案也需要守门人",
-    "description": "大木博士收到一批关于非法捕捉与过度训练的传闻。他请你用新样本、真实访问和伙伴交流来制定一套不伤害观察对象的档案规则。",
+    "title": "由你挑选的照片",
+    "description": "大木博士空出一面墙，桌上放着你的图鉴。他把挑选照片的盒子推过来：“我替你看过很多次风景，可这些瞬间是你的。哪一张值得挂上墙，由你决定。”",
     "stages": [
       {
-        "title": "补充生态样本",
-        "description": "接取后收服两种新的野生宝可梦。",
+        "title": "把真的旅途挂上墙",
+        "description": "博士空出一块墙面，桌上放着你的图鉴。照片里的经历要由你挑。",
+        "reportNode": "pallet",
         "objective": {
-          "kind": "dex",
-          "target": 2
-        }
-      },
-      {
-        "title": "回访森林边界",
-        "description": "亲自探访常青森林，核实档案里标记的边界。",
-        "objective": {
-          "kind": "visit",
-          "node": "viridian-forest",
+          "kind": "scene",
           "target": 1
-        }
-      },
-      {
-        "title": "尊重伙伴的表达",
-        "description": "通过真实的伙伴互动增加至少3点信赖；一次伙伴休整带来的信赖增量会计入，不要求反复刷羁绊。",
-        "objective": {
-          "kind": "bond",
-          "target": 3
         }
       }
     ],
     "choices": [
       {
-        "id": "public",
-        "label": "支付600元公开档案使用原则",
-        "cost": {
-          "coins": 600
-        },
-        "echo": "原则写明记录者也要承担责任，档案没有任何捕捉配额。"
-      },
-      {
-        "id": "limited",
-        "label": "将规则只交给研究室审核（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "规则留在研究室继续审查，尚未准备好的内容没有被匆忙公开。"
+        "echo": "大木博士没有伸手替你选，只把照片在桌上排开：“它的名字我记得。旅行回来再看，普通的小事也很值得留下。”他站到墙边替你扶住相框，等你决定第一张的位置。"
       }
     ],
     "reward": {
       "items": {
-        "tm27": 1,
-        "rarecandy": 1
+        "mintvoucher": 1
       }
     },
-    "rewardPreview": "获得 TM 27×1、神奇糖果×1",
-    "afterimage": "研究室的灯还亮着，大木博士把最后一个签名位置留给伙伴的照护者。"
+    "rewardPreview": "自选性格薄荷券×1",
+    "afterimage": "研究室的灯还亮着。大木博士把最后一个签名位置留给你，也留着伙伴的照护者——墙上的旅途，从来不只是拍照的人走过的。",
+    "flowVersion": 3
   },
   {
     "id": "koga-no-trace-camp",
@@ -1255,69 +970,35 @@
     "npcId": "koga",
     "npcName": "阿桔",
     "requiredBadges": 6,
-    "title": "不留痕的营地演练",
-    "description": "阿桔要求在浅红市附近的15号道路做一次完整的营地演练：不追逐野生伙伴、不把临时营火留给下一位旅人，还要允许队伍决定何时收帐。",
+    "title": "水壶下的细线",
+    "description": "阿桔摆出水壶、绳圈与折叠凳，说其中藏着机关。水壶底下露了一截细线，风一吹，桌角便轻轻作响。他瞥见你的目光：“找到不算赢，别碰断它。”",
     "stages": [
       {
-        "title": "露营并收好营地",
-        "description": "使用现有营地工具完成一次野外露营。阿桔检查火种、垃圾和伙伴的休息空间，不以营地是否热闹评分。",
+        "title": "营地里哪一样会动",
+        "description": "阿桔摆出水壶、绳圈与折叠凳，说其中藏着机关。水壶下面露出一截细线。",
+        "reportNode": "fuchsia",
         "objective": {
-          "kind": "camp",
-          "target": 1
-        }
-      },
-      {
-        "title": "核实营地边界",
-        "description": "亲自探访浅红市附近的15号道路。",
-        "objective": {
-          "kind": "visit",
-          "node": "route15",
-          "target": 1
-        }
-      },
-      {
-        "title": "照料同行伙伴",
-        "description": "完成一次伙伴休整；队伍主动停下时再进行，不把疲惫当作意志薄弱。",
-        "objective": {
-          "kind": "care",
-          "target": 1
-        }
-      },
-      {
-        "title": "建立新的野外观察",
-        "description": "接取后收服一只地面属性野生伙伴。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Ground",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "repair",
-        "label": "支付350元补充可重复使用的营地部件",
-        "cost": {
-          "coins": 350
-        },
-        "echo": "部件按清单收回，营地没有留下标记；阿桔允许护林员沿营地边界巡查，但不许公开野生伙伴的窝点。"
-      },
-      {
-        "id": "reuse",
-        "label": "修好现有工具并复用（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "旧工具修好后继续使用；阿桔将修补方法写进轮值本，不把添置装备当作负责任的证明。"
+        "echo": "阿桔顺着细线拉出铃舌，桌角的响声戛然而止。他把绳圈也收好：“被你反将一手。”随后扔来一截短绳，“很好，下次扎营别把这根线留给路人。”"
       }
     ],
     "reward": {
       "items": {
-        "tm28": 1,
-        "maxelixir": 1
+        "trainingvoucher20": 1
       }
     },
-    "rewardPreview": "获得 TM 28×1、PP多项全补剂×1",
-    "afterimage": "最后一处营火熄灭，地面没有多出东西。阿桔把下一轮检查交给当地巡护员；你若再经过这里，营地边界与伙伴的安静距离都仍按这次约定执行。",
-    "requiresGadget": "campKit"
+    "rewardPreview": "训练券+20×1",
+    "afterimage": "最后一处营火熄灭，地面没有多出东西。阿桔把下一轮检查交给当地巡护员；你若再经过，营地边界与伙伴的安静距离仍按这次约定执行。",
+    "flowVersion": 3
   },
   {
     "id": "blaine-community-lab",
@@ -1325,8 +1006,8 @@
     "npcId": "blaine",
     "npcName": "夏伯",
     "requiredBadges": 6,
-    "title": "研究室的撤退演练",
-    "description": "夏伯把旧实验室的撤离图交给你。他承认过去的记录把坚持写得太像美德；这次要先验证出口、照护方案和停止实验的条件，再讨论研究能否继续。",
+    "title": "出口画在最前面",
+    "description": "夏伯把旧实验室撤离图铺开，用粗笔把出口画得比实验步骤更醒目。他盯着图角沉默片刻：“从前我太强调坚持。你替我跑一趟，这次要先验证照护与停止条件。”",
     "stages": [
       {
         "title": "核对海蚀洞出口",
@@ -1339,7 +1020,7 @@
       },
       {
         "title": "测试队伍照护计划",
-        "description": "完成两次伙伴休整，复核长途实验后的恢复安排；夏伯要求记录每次暂停的理由，不把伙伴的拒绝改写成故障。",
+        "description": "完成两次伙伴休整，复核长途实验后的恢复安排；记录每次暂停的理由，不把伙伴的拒绝改写成故障。",
         "objective": {
           "kind": "care",
           "target": 2
@@ -1347,7 +1028,7 @@
       },
       {
         "title": "找一只新的耐热观察对象",
-        "description": "接取后收服一只火属性伙伴。",
+        "description": "接取后收服一只火属性伙伴，观察它如何适应实验环境。",
         "objective": {
           "kind": "catch-type",
           "type": "Fire",
@@ -1362,7 +1043,7 @@
         "cost": {
           "coins": 700
         },
-        "echo": "流程图把暂停步骤画在最醒目的位置，实验记录注明伙伴可退出；夏伯在副本首页签名承担旧流程的疏漏。"
+        "echo": "夏伯把印好的流程图展开，出口和暂停步骤落在最醒目的位置：“伙伴随时可以退出，旧流程的疏漏我来签名承担。”若只留在实验室，他会一并封存旧记录，让后来者检查他是否照约执行。"
       },
       {
         "id": "keep",
@@ -1377,191 +1058,118 @@
         "ppup": 2
       }
     },
-    "rewardPreview": "获得 TM 38×1、PP提升剂×2",
-    "afterimage": "图纸贴在门内侧，出口比实验结果更醒目。夏伯以后每次开实验前都会先复核撤退流程；若他跳过这一步，值班记录会留下空格供你追问。"
+    "rewardPreview": "并入「scientist-cinnabar-recovery」，只结算一次",
+    "afterimage": "图纸贴在门内侧，出口比实验结果更醒目。夏伯以后每次开实验前都会先复核撤退流程；若他跳过这一步，值班记录会留下空格供你追问。",
+    "mergedInto": "scientist-cinnabar-recovery"
   },
   {
     "id": "viridian-crossing-log",
-    "location": "viridian",
-    "npcId": "gentleman",
-    "npcName": "绅士",
+    "location": "viridian-forest",
+    "npcId": "cartographer-zhiya",
+    "npcName": "林缘绘图员·枝芽",
     "requiredBadges": 0,
-    "title": "林缘的两种脚印",
-    "description": "常青市的绅士每天在城门整理旧路线图；他担心把森林里的伙伴都写成危险。请你比较不同脚印并交回可复核的观察。",
+    "title": "鞋印不是虫印",
+    "description": "枝芽把一排鞋底纹画成虫印，你们脚边恰好留着同样的花纹。他没有擦掉，只在图旁补了一只正在看热闹的步行虫：“等一下，这只虫怎么还有鞋带？”",
     "stages": [
       {
-        "title": "核对林缘路线",
-        "description": "亲自探访常青森林，标出安全的绕行路。",
+        "title": "鞋印也算虫印吗",
+        "description": "枝芽把一排鞋底纹画成了虫印。你们脚边正好留着同样的花纹。",
+        "reportNode": "viridian-forest",
         "objective": {
-          "kind": "visit",
-          "node": "viridian-forest",
-          "target": 1
-        }
-      },
-      {
-        "title": "记录林中访客",
-        "description": "接取后收服一只虫属性伙伴，作为脚印辨认的实际样本。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Bug",
-          "target": 1
-        }
-      },
-      {
-        "title": "检查观察方式",
-        "description": "通过伙伴休整检查队伍伙伴状态，确认记录过程没有让它疲惫。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付200元印制公共路线页",
-        "cost": {
-          "coins": 200
-        },
-        "echo": "路线图新增了避让说明，访客可以选择不进入栖息地。"
-      },
-      {
-        "id": "keep",
-        "label": "把手绘稿还给城门管理员（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "管理员保留了有修改痕迹的原稿，避免把临时路线说成绝对安全。"
+        "echo": "枝芽看看图，又看看你的鞋，耳朵慢慢红了：“原来这只虫有鞋带。”他把错误的箭头划掉，却舍不得擦掉那只看热闹的步行虫，“好啦，找到路就当没看见这幅画。”"
       }
     ],
     "reward": {
       "items": {
-        "tm12": 1,
-        "greatball": 2
+        "pokeball": 3,
+        "oranberry": 2
       }
     },
-    "rewardPreview": "获得 TM 12×1、超级球×2",
-    "afterimage": "城门的地图旁留下了一张空白页，供下一位观察者补记。"
+    "rewardPreview": "精灵球×3、橙橙果×2",
+    "afterimage": "城门的地图旁留下一张空白页，供下一位观察者补记。枝芽在页角画了两只鞋，免得再把鞋印认成虫族。",
+    "flowVersion": 3
   },
   {
     "id": "cerulean-waterline-test",
-    "location": "cerulean",
+    "location": "route24",
     "npcId": "lass",
     "npcName": "少女",
     "requiredBadges": 1,
-    "title": "水道测线与回声",
-    "description": "华蓝市的少女在照看一条常被误报为“捷径”的水道。她需要真实水位与伙伴反应，担心匆忙公开路线会把新人带进急流。",
+    "title": "桥下的第三声",
+    "description": "浮球每次被水流推向桥墩，桥下就响一声。岸边少女数到第三声时，球忽然卡在两根石柱之间不动了。她趴在栏杆上：“刚才还在响，怎么一点动静都没有了？”",
     "stages": [
       {
-        "title": "测量北侧岸线",
-        "description": "亲自探访24号道路，复核岸边可停留处。",
+        "title": "桥底传来的响声",
+        "description": "岸边少女的浮球漂到桥底。每次水流推动它，桥下就响一声。",
+        "reportNode": "route24",
         "objective": {
-          "kind": "visit",
-          "node": "route24",
+          "kind": "scene",
           "target": 1
-        }
-      },
-      {
-        "title": "记录水域伙伴",
-        "description": "接取后收服一只水属性伙伴，观察它如何选择浅水边缘。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Water",
-          "target": 1
-        }
-      },
-      {
-        "title": "让伙伴决定停留时间",
-        "description": "通过伙伴休整／露营行动增加至少2点信赖；一次露营带来的真实信赖增量会计入，不要求反复刷羁绊。",
-        "objective": {
-          "kind": "bond",
-          "target": 2
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付300元制作带潮位注记的地图",
-        "cost": {
-          "coins": 300
-        },
-        "echo": "地图标出不适合通行的时段，测线会公开供训练家避险。"
-      },
-      {
-        "id": "keep",
-        "label": "把原图交给少女继续复核（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "路线暂不公开，少女会先找更多当地人验证急流变化。"
+        "echo": "少女顺着桥缝找准位置，伸长手臂也没敢探身：“就是它！小霞说我这次不用跳下去捞了。”她收回脚，把岸边留给来往的人，只让你从侧面把卡住的球弄松。"
       }
     ],
     "reward": {
       "items": {
-        "tm03": 1,
-        "maxpotion": 1
+        "trainingvoucher10": 1
       }
     },
-    "rewardPreview": "获得 TM 03×1、全满药×1",
-    "afterimage": "岸边的标记只指向安全停留点，没有把水道画成通行承诺。"
+    "rewardPreview": "训练券+10×1",
+    "afterimage": "岸边的标记只指向安全停留点，没有把水道画成通行承诺。少女在标记旁画了桥墩，下一次数到第三声，她会先看球停在哪里。",
+    "flowVersion": 3
   },
   {
     "id": "vermilion-harbor-triage",
     "location": "vermilion",
-    "npcId": "sailor",
-    "npcName": "水手",
+    "npcId": "sailor-lansheng",
+    "npcName": "水手·澜生",
     "requiredBadges": 1,
-    "title": "港口候船区的照护班",
-    "description": "一名水手请你协助港口候船区的乔伊整理长途航行后的照护流程。他怕把“马上恢复”当成标准，反而催促伙伴带伤出发。",
+    "title": "帽子与杯子的归属",
+    "description": "澜生第一次值班，两只伙伴围着帽子与水杯打转。行李上的小图案各不相同，她一边喊名字一边翻标签：“等等，你们是照图案认，还是等我再喊一遍？”",
     "stages": [
       {
-        "title": "核对地面通道",
-        "description": "亲自探访11号道路，检查从港口到诊所的步行路线。",
+        "title": "谁拿错了行李",
+        "description": "澜生第一次值班，两只伙伴围着一顶帽子和一只水杯转圈。行李贴着不同的小图案。",
+        "reportNode": "vermilion",
         "objective": {
-          "kind": "visit",
-          "node": "route11",
-          "target": 1
-        }
-      },
-      {
-        "title": "完成两次回访",
-        "description": "接取后完成两次伙伴休整，为不同伙伴保留自己的休息节奏。",
-        "objective": {
-          "kind": "care",
-          "target": 2
-        }
-      },
-      {
-        "title": "记录返航伙伴",
-        "description": "接取后收服一只飞行属性伙伴，观察它在长途移动后的状态变化。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Flying",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付250元制作候船照护卡",
-        "cost": {
-          "coins": 250
-        },
-        "echo": "卡片列出暂停与求助选项，旅客可自行选择是否公开记录。"
-      },
-      {
-        "id": "keep",
-        "label": "由乔伊保管匿名原表（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "原表只留在诊所，水手不再把个体恢复时间当成旅程指标。"
+        "echo": "澜生把两件行李并排，终于看清各自的小图案：“我刚才一直在喊名字，原来看图案就行。”她朝两只伙伴各指一次，等它们分别认领，才把船票放回口袋，“终于可以开船了。”"
       }
     ],
     "reward": {
       "items": {
-        "maxpotion": 2,
-        "ppmax": 1
+        "superpotion": 2
       }
     },
-    "rewardPreview": "获得全满药×2、PP极限提升剂×1",
-    "afterimage": "港口的流程卡提醒每位旅客：先问伙伴，再决定何时启程。"
+    "rewardPreview": "好伤药×2",
+    "afterimage": "港口的流程卡提醒每位旅客：先问伙伴，再决定何时启程。澜生把第一次值班的混乱写在备注里，图画比文字更容易看懂。",
+    "flowVersion": 3
   },
   {
     "id": "lavender-tower-lanterns",
@@ -1569,130 +1177,80 @@
     "npcId": "nurse_joy",
     "npcName": "乔伊小姐",
     "requiredBadges": 2,
-    "title": "塔外的归途灯",
-    "description": "紫苑镇的乔伊担心夜间离开宝可梦塔的训练家只记得恐惧，不记得安全返回的路。她请你把同伴照护和沿途地标一起核实。",
+    "title": "灯罩后的鬼斯",
+    "description": "塔前灯火迟迟不亮，鬼斯从灯罩后探出头，嘴里衔着失踪的灯芯。它没有逃走，只把灯芯往你眼前送了送。乔伊小姐放轻声音：“它不是要藏起来，是在等你看见。”",
     "stages": [
       {
-        "title": "走完塔内回程",
-        "description": "亲自探访宝可梦塔，记录能够辨认的出口地标。",
+        "title": "鬼斯藏起来的灯芯",
+        "description": "塔前的灯迟迟点不亮，鬼斯从灯罩后探出头，嘴边衔着失踪的灯芯。",
+        "reportNode": "lavender",
         "objective": {
-          "kind": "visit",
-          "node": "pokemon-tower",
-          "target": 1
-        }
-      },
-      {
-        "title": "确认伙伴准备好",
-        "description": "接取后通过伙伴休整检查伙伴是否愿意继续同行。",
-        "objective": {
-          "kind": "care",
-          "target": 1
-        }
-      },
-      {
-        "title": "记录塔区夜间访客",
-        "description": "接取后收服一只幽灵属性伙伴，确认夜间栖息记录。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Ghost",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付350元添置可重复使用的灯罩",
-        "cost": {
-          "coins": 350
-        },
-        "echo": "灯罩让路线标记在夜间更清楚，镇民可取用并归还。"
-      },
-      {
-        "id": "keep",
-        "label": "用乔伊诊所的旧灯罩（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "旧灯罩只放在诊所借用，路线图注明照明不足处。"
+        "echo": "乔伊小姐把灯芯接过来，先让鬼斯退到光外，再装回灯座：“亮起来了。”暖黄的光慢慢铺过塔前石阶，她回头看你，“今晚经过的人能看清这条路。”鬼斯在灯罩后又探了探头。"
       }
     ],
     "reward": {
       "items": {
-        "tm30": 1,
         "revive": 2
       }
     },
-    "rewardPreview": "获得 TM 30×1、活力碎片×2",
-    "afterimage": "灯罩被收回架上，回程地标仍贴在诊所门口。"
+    "rewardPreview": "活力碎片×2",
+    "afterimage": "灯罩被收回架上，回程地标仍贴在诊所门口。乔伊小姐没有把鬼斯藏灯芯的事写成警示，只添了一句：先确认它为什么这么做。",
+    "flowVersion": 3
   },
   {
     "id": "route3-moonstone-ledger",
     "location": "route3",
-    "npcId": "hiker",
-    "npcName": "登山客",
+    "npcId": "hiker-songyue",
+    "npcName": "登山客·松月",
     "requiredBadges": 0,
-    "title": "山前补给账本",
-    "description": "在3号道路等候同行者的登山客发现补给账本总把路线写得太轻松；他想提醒新手月见山的代价，又不想用夸张故事吓退他们。",
+    "title": "背包偏向哪一边",
+    "description": "松月的背包沉得向一边歪，三件物品挤在最上面。一块石头滚进浅缝，露出的月牙纹路让他停住了脚。他扶着背包：“我光顾着赶路，连它滚出去都没听见。”",
     "stages": [
       {
-        "title": "走访山口",
-        "description": "亲自探访月见山，检查入口附近的路况。",
+        "title": "背包重得走不动",
+        "description": "松月的背包向一边歪，三件物品挤在最上面。一块石头滚进浅缝。",
+        "reportNode": "route3",
         "objective": {
-          "kind": "visit",
-          "node": "mt-moon",
-          "target": 1
-        }
-      },
-      {
-        "title": "辨认碎石边的伙伴",
-        "description": "接取后收服一只小拳石，记录它适应碎石路的方式。",
-        "objective": {
-          "kind": "catch-species",
-          "species": 74,
-          "target": 1
-        }
-      },
-      {
-        "title": "整理负重后的照护",
-        "description": "完成一次伙伴休整，把恢复时间写进补给账本。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付250元拓印路况副本",
-        "cost": {
-          "coins": 250
-        },
-        "echo": "副本写明补水点和折返条件，供其他登山者参考。"
-      },
-      {
-        "id": "keep",
-        "label": "把账本留给同行者接着补（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "账本不发布结论，每次同行后都会补上新的路况。"
+        "echo": "松月把三件物品重新分装，背包终于不再往一边坠。他蹲下看浅缝里的月牙纹：“这样好多了。这种纹路在月见山里也有，你进去时留意一下。”他把发现记在账本，而不是凿动岩缝。"
       }
     ],
     "reward": {
       "items": {
-        "tm28": 1,
-        "maxpotion": 3
+        "superpotion": 2
       }
     },
-    "rewardPreview": "获得 TM 28×1、全满药×3",
-    "afterimage": "登山客把折返路线画在账本首页，方便后来者先看到。"
+    "rewardPreview": "好伤药×2",
+    "afterimage": "登山客把折返路线画在账本首页，方便后来者先看到。月牙纹路旁只写了观察位置，没有把发现变成冒险的催促。",
+    "flowVersion": 3
   },
   {
     "id": "mtmoon-fossil-witness",
     "location": "mt-moon",
-    "npcId": "scientist",
-    "npcName": "研究员",
+    "npcId": "researcher-yinwen",
+    "npcName": "化石研究员·砚纹",
     "requiredBadges": 1,
-    "title": "化石不是通行证",
-    "description": "一名研究员在月见山洞口清点化石运输记录；他拒绝把稀有发现当作催促深入洞穴的理由，希望有可验证的样本和撤退安排。",
+    "title": "样本与退路",
+    "description": "砚纹在月见山洞口清点化石运输记录，指尖停在未填的采集人一栏。她拒绝拿稀有发现催促深入：“样本要能核验，退路也要留好。你替我确认外面能安全集合，再谈往里走。”",
     "stages": [
       {
         "title": "复核洞外集合点",
@@ -1714,7 +1272,7 @@
       },
       {
         "title": "完成一次规范考核",
-        "description": "接取后取得一枚新的道馆徽章，证明你能按规则完成挑战。",
+        "description": "接取后取得一枚新的道馆徽章，证明能按规则完成挑战；集齐八枚时，可带完整徽章记录回访复盘。",
         "objective": {
           "kind": "badges",
           "target": 1
@@ -1728,7 +1286,7 @@
         "cost": {
           "coins": 400
         },
-        "echo": "清单隐藏发现者姓名，同时公开路线风险与撤回办法。"
+        "echo": "砚纹把运输清单上的风险与撤回办法逐项补齐：“公开版会隐去发现者姓名，路线风险和撤回方法一并留下。”若副本交给馆方封存，她暂时不公开坐标，等确认运输安全后再决定。"
       },
       {
         "id": "keep",
@@ -1743,8 +1301,9 @@
         "ppup": 1
       }
     },
-    "rewardPreview": "获得神奇糖果×2、PP提升剂×1",
-    "afterimage": "封存副本附上“不得据此深入”的说明，发现本身不构成许可。"
+    "rewardPreview": "并入「field-choose-fossil」，只结算一次",
+    "afterimage": "封存副本附上“不得据此深入”的说明，发现本身不构成许可。砚纹把集合点写进每页页脚，让样本和回来的人都能被核对。",
+    "mergedInto": "field-choose-fossil"
   },
   {
     "id": "route19-tide-rescue",
@@ -1752,8 +1311,8 @@
     "npcId": "swimmer_f",
     "npcName": "泳者",
     "requiredBadges": 4,
-    "title": "退潮线之外的求援绳",
-    "description": "19号水道的泳者曾见到训练家误把退潮线当作安全边界。她请你一起复核水道与双子岛之间的求援位置，并坚持先照护队伍。",
+    "title": "退潮线以外",
+    "description": "泳者曾见训练家把退潮线当成安全边界。她邀你复核19号水道至双子岛的求援位置，出发前先检查同行伙伴：“潮水不会替我们记住谁累了。先照护队伍，再谈能走多远。”",
     "stages": [
       {
         "title": "核实岛外退路",
@@ -1789,7 +1348,7 @@
         "cost": {
           "coins": 500
         },
-        "echo": "图上公开求援点和不宜涉水区，副本放在两端诊所。"
+        "echo": "泳者把求援点和不宜涉水区标在图上，副本分别留在两端诊所：“图上写清位置，但下水和回来仍要看当天水流。”另一条路是先交给泳者小组审核，等不同潮汐下的记录都对上再公开。"
       },
       {
         "id": "keep",
@@ -1804,17 +1363,18 @@
         "maxpotion": 2
       }
     },
-    "rewardPreview": "获得 TM 13×1、全满药×2",
-    "afterimage": "求援绳被收回，地图明确写着不能用它替代判断水流。"
+    "rewardPreview": "并入「seafoam-autonomous-rescue」，只结算一次",
+    "afterimage": "求援绳被收回，地图明确写着不能用它替代判断水流。泳者在每次出发前添上当天的潮时，旧记录不会替新的判断作答。",
+    "mergedInto": "seafoam-autonomous-rescue"
   },
   {
     "id": "powerplant-grid-witness",
     "location": "power-plant",
-    "npcId": "scientist",
-    "npcName": "研究员",
+    "npcId": "technician-huitong",
+    "npcName": "电力研究员·惠桐",
     "requiredBadges": 5,
-    "title": "断电记录的空白格",
-    "description": "发电厂的研究员拒绝用“意外”一词抹去断电后受影响的野生伙伴。他需要查明电力波动与栖息地变化，也担心修复工程再次惊扰它们。",
+    "title": "停电以后",
+    "description": "停电后的发电厂外，惠桐把受影响区域的草图摊在检修灯下，图上圈着几处野生伙伴的活动痕迹。她不肯用“意外”两个字带过：“修复工程也可能再惊扰它们。你替我查清波动前后发生了什么。”",
     "stages": [
       {
         "title": "核对外部电线走向",
@@ -1835,7 +1395,7 @@
         }
       },
       {
-        "title": "完成受惊伙伴回访",
+        "title": "让受惊的伙伴休整一次",
         "description": "接取后完成一次伙伴休整，记录恢复情况而非只报修复结果。",
         "objective": {
           "kind": "care",
@@ -1850,7 +1410,7 @@
         "cost": {
           "coins": 600
         },
-        "echo": "报告公开断电范围和暂缓施工区，工程方必须回应受影响记录。"
+        "echo": "惠桐把断电范围和暂缓施工区标进报告：“公开的不只是结果，工程方也必须回应这些受影响记录。”若原稿交给研究室，她会先藏好精确坐标，请工程方调整施工方案，再考虑公开。"
       },
       {
         "id": "keep",
@@ -1865,8 +1425,9 @@
         "maxelixir": 1
       }
     },
-    "rewardPreview": "获得 TM 24×1、PP多项全补剂×1",
-    "afterimage": "报告附录保留了未解决的问题，修复结束不等于生态调查结束。"
+    "rewardPreview": "并入「rocket-power-plant-intercept」，只结算一次",
+    "afterimage": "报告附录保留了未解决的问题。惠桐没有把恢复供电写成调查结尾，下一次检修前，她仍会去看那些被圈出的活动痕迹。",
+    "mergedInto": "rocket-power-plant-intercept"
   },
   {
     "id": "tower-rocket-receipts",
@@ -1874,8 +1435,8 @@
     "npcId": "rocket_grunt_f",
     "npcName": "火箭队女队员",
     "requiredBadges": 3,
-    "title": "塔内没有署名的药箱",
-    "description": "一名脱离火箭队的女队员在宝可梦塔外发现了被挪用的药箱清单。她愿意协助追查，却不肯让证人姓名再次落入组织手中。",
+    "title": "药箱清单背后",
+    "description": "脱离火箭队的女队员在塔外发现被挪用的药箱清单。她把清单折成小方块，又展开：“药本该送到诊所。我愿意协助追查，但我的姓名不能再落进组织手里。”",
     "stages": [
       {
         "title": "复核交接地点",
@@ -1897,7 +1458,7 @@
       },
       {
         "title": "取得新的道馆凭证",
-        "description": "接取后取得一枚新徽章，以训练家身份继续递交证据。",
+        "description": "接取后取得一枚新徽章，以训练家身份继续递交证据；集齐八枚时，可带完整徽章记录回访复盘。",
         "objective": {
           "kind": "badges",
           "target": 1
@@ -1911,7 +1472,7 @@
         "cost": {
           "coins": 450
         },
-        "echo": "匿名副本交给警方，公开药箱去向但遮蔽证人身份。"
+        "echo": "女队员把匿名副本交给警方，清单上公开的是药箱去向，被遮住的是她的名字。若原件只交诊所保管，乔伊小姐会先封存证人信息，再逐一追回药箱；两种选择都不替她抹去责任。"
       },
       {
         "id": "keep",
@@ -1926,68 +1487,311 @@
         "revive": 2
       }
     },
-    "rewardPreview": "获得高级球×3、活力碎片×2",
-    "afterimage": "证人没有得到赦免，但清单上的药箱终于回到诊所。"
+    "rewardPreview": "并入「lavender-fuji-rescue」，只结算一次",
+    "afterimage": "证人没有得到赦免，但清单上的药箱终于回到诊所。女队员听说药箱编号对上时，先问的是有没有人按时用上药。",
+    "mergedInto": "lavender-fuji-rescue"
   },
   {
     "id": "victoryroad-safety-rope",
     "location": "victory-road",
-    "npcId": "cool_trainer_m",
-    "npcName": "精英训练家",
+    "npcId": "trainer-huifei",
+    "npcName": "精英训练家·回斐",
     "requiredBadges": 7,
-    "title": "冠军之路的回头标记",
-    "description": "冠军之路入口的精英训练家不接受“只要赢下来就值得”的说法。他请你检查回头标记、伙伴状态和新的路线样本，防止联盟挑战把风险包装成荣誉。",
+    "title": "石台后的声音",
+    "description": "回斐的练习伙伴卡在石台后，声音闷闷的。左边石头可以移开，右边窄缝容得下一只手。他蹲在两边都能看见的位置，没有先伸手：“你选稳妥的一边，我替你看着另一头。”",
     "stages": [
       {
-        "title": "核对入口退路",
-        "description": "亲自探访23号道路，确认冠军之路入口外的安全集合点。",
+        "title": "石台后面的求助声",
+        "description": "回斐的练习伙伴卡在石台后。左侧石头可以移开，另一侧留着一条窄缝。",
+        "reportNode": "victory-road",
         "objective": {
-          "kind": "visit",
-          "node": "route23",
-          "target": 1
-        }
-      },
-      {
-        "title": "记录洞内岩地伙伴",
-        "description": "接取后收服一只岩石属性伙伴，补充可识别的洞内生态样本。",
-        "objective": {
-          "kind": "catch-type",
-          "type": "Rock",
-          "target": 1
-        }
-      },
-      {
-        "title": "在继续前完成照护",
-        "description": "通过伙伴休整检查队伍状态，再决定是否继续挑战。",
-        "objective": {
-          "kind": "care",
+          "kind": "scene",
           "target": 1
         }
       }
     ],
     "choices": [
       {
-        "id": "publish",
-        "label": "支付700元添置耐磨回头标记",
-        "cost": {
-          "coins": 700
-        },
-        "echo": "标记设置撤退方向，并要求联盟定期检查是否仍然可见。"
-      },
-      {
-        "id": "keep",
-        "label": "用联盟旧标记重新描绘（不花钱）",
+        "id": "help",
+        "label": "一起看看",
         "cost": {},
-        "echo": "旧标记继续使用，但你会把磨损位置报告给联盟。"
+        "echo": "回斐等你选定一边，才把全身力气压上去。石头挪开，伙伴从另一侧钻出来，他立刻蹲下检查：“出来啦！”他把水壶递过去，先让伙伴喝够，再谈往联盟去。"
       }
     ],
     "reward": {
       "items": {
-        "rarecandy": 2,
-        "fullrestore": 1
+        "evtransfervoucher": 1
       }
     },
-    "rewardPreview": "获得神奇糖果×2、全复药×1",
-    "afterimage": "标记同时指向来路和出口，冠军之路的记录不只记录抵达者。"
+    "rewardPreview": "训练调整券×1",
+    "afterimage": "标记同时指向来路和出口，冠军之路的记录不只记录抵达者。回斐在空白处添上返回所需的时间，让后来的人也能看见退路。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-windows",
+    "location": "treasure-beach",
+    "npcId": "bill",
+    "npcName": "正辉",
+    "requiredBadges": 7,
+    "title": "第三声铃从哪里来",
+    "description": "正辉的接收器被伙伴叼到海滩。每次浪退去，沙堆里便响起第三声铃，比前两声更轻，也更远。正辉顺着声音找了半天，最后举起接收器：“我明明只设了两遍啊。”",
+    "stages": [
+      {
+        "title": "多出来的第三声铃",
+        "description": "正辉的接收器被伙伴叼到海滩。每次浪退去，沙堆里就响起第三声铃。",
+        "reportNode": "treasure-beach",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "正辉把接收器贴近耳边，第三次铃响时终于明白：“接通了！”他点开设置给你看，两遍之外还藏着一遍，“不是海里的神秘声音，是我自己把铃声设了三遍。”他把接收器擦干，重新设成一声。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "maxether": 2,
+        "trainingvoucher20": 1
+      }
+    },
+    "rewardPreview": "PP单项全补剂×2、训练券+20×1",
+    "afterimage": "正辉会问起你给线路起的名字。海边那一夜的安排仍留在值守表上，第三声铃却被删掉了，省得下一位守夜人也去找海。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-afterbeat",
+    "location": "sevii-two",
+    "npcId": "misty",
+    "npcName": "小霞",
+    "requiredBadges": 7,
+    "title": "慢半拍的第二步",
+    "description": "小霞刚举手示意第二步，可达鸭已经先跳进水里。她收了动作，索性等它冒出水面，再重新数拍。可达鸭甩了甩头，把水洒到她记录板上：“它每次都提前，我的拍子也追不上。”",
+    "stages": [
+      {
+        "title": "可达鸭慢了半拍",
+        "description": "小霞想排一个两步水上表演。她刚举手，可达鸭已经先跳了下去。",
+        "reportNode": "sevii-two",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "小霞把记录板举高，躲开又一甩水：“既然它不肯按拍子，就让这个成为开场吧！”她不再把鸭子的提前写成错误，只把第二拍留给玩家接手，让节目从真实的那一步开始。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "trainingvoucher20": 1
+      }
+    },
+    "rewardPreview": "训练券+20×1",
+    "afterimage": "小霞仍会在最后一拍转头找可达鸭。节目单里保留着你选择的那张票，旁边画着一个比音乐先落水的脚印。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-second-step",
+    "location": "bond-bridge",
+    "npcId": "trainer_ash",
+    "npcName": "小智",
+    "requiredBadges": 7,
+    "title": "桥下的小盒子",
+    "description": "孩子的小盒子落到桥边低处，小智趴下去够，皮卡丘在他肩头探脑袋。盒盖松开，滚出几颗彩色玻璃珠。小智屏住呼吸：“等一下，先别让它们滚到木板缝里。”",
+    "stages": [
+      {
+        "title": "桥下滚落的小盒子",
+        "description": "孩子的小盒子落到桥边低处。小智趴下看，皮卡丘在他肩头探脑袋。",
+        "reportNode": "bond-bridge",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "小智把盒口对准滚落的珠子，一颗颗接住：“拿到了！”他把盒子递给孩子，又把自己沾灰的袖子藏到身后，“慢一点，别又把画送进桥下。”皮卡丘从盒缝里偷看一颗玻璃珠。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "trainingvoucher20": 1
+      }
+    },
+    "rewardPreview": "训练券+20×1",
+    "afterimage": "小智会认出你们重走过的那块木板。下一次过桥，他先回头看看，再继续讲新的冒险，手里总把盒子扣紧。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-ice-names",
+    "location": "icefall-back",
+    "npcId": "lorelei",
+    "npcName": "科拿",
+    "requiredBadges": 7,
+    "title": "先叫出它的名字",
+    "description": "科拿听见洞窟后方传来回声。救援通道还被火箭队拦着，她握紧归还册：“它知道有人在等。可在那之前，得先清掉拦路的人，才能把它平安带出来。”",
+    "stages": [
+      {
+        "title": "回声之后叫一声名字",
+        "description": "科拿听见洞窟后方的回声。救援通道还被火箭队拦着，得先真实击退他们，再把受困伙伴带出来。",
+        "reportNode": "icefall-back",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "最后一名拦路者退开，科拿立刻朝洞窟后叫出伙伴的名字。回声里传来熟悉的回应，她等伙伴走到光里才蹲下：“听，它知道有人在等。先送它出去，晚一点再回家喝热茶。”"
+      }
+    ],
+    "reward": {
+      "items": {
+        "silverbottlecap": 1
+      }
+    },
+    "rewardPreview": "银色王冠×1",
+    "afterimage": "科拿会按实际保存的称呼方式谈起那本归还册。名字旁仍留着一行空位，邀请旧照料者继续修订，而不是替伙伴改口。",
+    "flowVersion": 3,
+    "requiresClear": "sevii:TEAM_ROCKET_GRUNT_45"
+  },
+  {
+    "id": "sevii-unsealed",
+    "location": "memorial-pillar",
+    "npcId": "informant-closed-ledger",
+    "npcName": "匿名线人",
+    "requiredBadges": 7,
+    "title": "箱子没有货签",
+    "description": "她换下旧制服，抱着一箱衣物来到纪念之柱。箱子上没有货签，只有一张被边角磨软的旧合照。她抚过照片里熟悉的面孔，又抬头看你：“这次不是搬运清单，是我自己的东西。”",
+    "stages": [
+      {
+        "title": "换下制服以后",
+        "description": "她换下旧制服，抱着一箱自己的衣物来到纪念之柱。箱子里没有货签，只有一张旧合照。",
+        "reportNode": "memorial-pillar",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "她把箱子放在脚边，第一次没有压低帽檐：“谢谢。下次见面，叫我的名字就好。”旧合照被她收回箱里，没有递给任何人传看；她自己决定哪些往事能被问起。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "mintvoucher": 1
+      }
+    },
+    "rewardPreview": "自选性格薄荷券×1",
+    "afterimage": "港口再见时，线人会记得你们的称呼或手势，继续谈她自己选择的新生活。旧制服被收进箱底，货签的位置仍空着。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-unread",
+    "location": "pattern-bush",
+    "npcId": "sabrina",
+    "npcName": "娜姿",
+    "requiredBadges": 7,
+    "title": "石缝与石柱",
+    "description": "娜姿指着石上两个记号。潮声总让她以为有人在回答，直到阳光移来，缺口与岸边石柱恰好对上。她收回了刚要写下的回应：“原来不是暗号，是光找到了这里。”",
+    "stages": [
+      {
+        "title": "石缝里的短暗号",
+        "description": "娜姿指着石上两个记号。潮声总让她以为有人在回答，其实缺口和岸边石柱正好对应。",
+        "reportNode": "pattern-bush",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "娜姿把图纸转过来，让你看石缝与石柱对齐的一刻：“刚才一直回答我的，原来是浪。”她收起笔，沿海边走了几步，又回头问，“要不要到海边坐一会？”这次她没有等一个并不存在的回答。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "evtransfervoucher": 1
+      }
+    },
+    "rewardPreview": "训练调整券×1",
+    "afterimage": "娜姿会记得水边那次相约，也能以普通朋友的方式再见。图纸上的两个记号留着，答案却是那天的潮声与阳光。",
+    "flowVersion": 3
+  },
+  {
+    "id": "sevii-last-round",
+    "location": "sevii-seven",
+    "npcId": "rival_late",
+    "npcName": "小茂",
+    "requiredBadges": 8,
+    "title": "最早同行的伙伴",
+    "description": "小茂在训练塔边等你，手里拿着一张旧照片。他问起最早陪你上路的伙伴，又补了一句：“没有带来也没关系。我更想看看，你现在选择和谁同行。”",
+    "stages": [
+      {
+        "title": "再看一次老伙伴",
+        "description": "小茂在训练塔边等你，问起最早同行的伙伴。没有带来，也可以用新朋友。",
+        "reportNode": "sevii-seven",
+        "objective": {
+          "kind": "scene",
+          "target": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "help",
+        "label": "一起看看",
+        "cost": {},
+        "echo": "小茂把照片夹进记录本，没有催你亮出队伍：“老朋友、新朋友都可以。照片里会写它自己的名字。”他朝场边抬了抬下巴，等你决定先聊，还是先打一场。"
+      }
+    ],
+    "reward": {
+      "items": {
+        "silverbottlecap": 1
+      }
+    },
+    "rewardPreview": "银色王冠×1",
+    "afterimage": "小茂会先问你要去长椅坐坐还是正式对战。两种相见都能从那张旧照片接下去，不会被安排成同一个结局。",
+    "flowVersion": 3,
+    "duel": {
+      "trainer": "小茂",
+      "team": [
+        18,
+        103,
+        130
+      ],
+      "baseLevel": 55,
+      "badges": 8,
+      "theme": "rival",
+      "openings": {},
+      "character": "rival_late"
+    }
   }
 ]

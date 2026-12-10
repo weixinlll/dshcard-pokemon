@@ -12,6 +12,13 @@ const MODES = Object.freeze({
 });
 const MAX_MEMORIES = 12;
 const MAX_CLUES = 36;
+function restScene(node, mon) {
+  const name=mon.昵称;
+  if(node.id==='viridian-forest')return `你在常青森林的树根旁坐下。${name}先听了一阵叶子里的窸窣声，才挨到你身边。`;
+  if(node.kind==='town')return `你在${node.name}找了个能歇脚的街角。${name}朝路过的脚步声望了望，又往你身边挪了一点。`;
+  if(node.kind==='cave')return `在${node.name}，你挑了块干燥的石头坐下。${name}等回声散尽，才在背包旁安顿下来。`;
+  return `你在${node.name}路边摊开垫子。${name}循着风声往前望了一会儿，回过头陪你歇脚。`;
+}
 const TRUST_TIERS = Object.freeze([
   { at: 0, id: 'new', name: '初识', experienceBonusPercent: 0, campHpPercent: 10, campPp: 0 },
   { at: 20, id: 'familiar', name: '熟悉', experienceBonusPercent: 5, campHpPercent: 15, campPp: 1 },
@@ -24,7 +31,7 @@ const clone = value => structuredClone(value);
 
 function tierFor(trust) {
   const value = Number.isInteger(trust) ? Math.max(0, Math.min(100, trust)) : 0;
-  return [...TRUST_TIERS].reverse().find(tier => value >= tier.at) || TRUST_TIERS[0];
+  return TRUST_TIERS.findLast(tier => value >= tier.at);
 }
 
 function ensure(world) {
@@ -70,12 +77,12 @@ function options(world) {
   const party = Array.isArray(world.队伍) ? world.队伍 : [];
   if (!party.length) return [];
   if (!party.some(mon => mon.当前HP > 0)) return [];
-  const outdoor=['route','cave'].includes(node.kind);
+  const outdoor=['route','cave','coast'].includes(node.kind);
   return [{id:'camp',label:outdoor?'与伙伴露营':'与伙伴休憩',enabled:true,payload:{mode:'rest'}}];
 }
 
-function appendMemory(record, storyTurn, event) {
-  record.共同记忆.push({故事轮次:storyTurn,事件:String(event).slice(0, 240)});
+function appendMemory(record, storyTurn, event, source = {}) {
+  record.共同记忆.push({故事轮次:storyTurn,事件:String(event).slice(0, 240),...source});
   if (record.共同记忆.length > MAX_MEMORIES) record.共同记忆.splice(0, record.共同记忆.length - MAX_MEMORIES);
 }
 
@@ -85,15 +92,16 @@ function addClue(bond, uid, storyTurn, text) {
   if(bond.短期线索.length>MAX_CLUES)bond.短期线索.splice(0,bond.短期线索.length-MAX_CLUES);
 }
 
-function gainTrust(world, uid, storyTurn, amount, mood, event, clue) {
+function gainTrust(world, uid, storyTurn, amount, mood, event, clue, action) {
   const bond=world.羁绊;
   if(bond.上次羁绊增长故事轮次===storyTurn)return false;
   const record=bond.伙伴[uid];
   if(!record)return false;
   bond.上次羁绊增长故事轮次=storyTurn;
+  const before=record.信赖;
   record.信赖=Math.min(100,record.信赖+amount);
   record.心情=mood;
-  appendMemory(record,storyTurn,event);
+  appendMemory(record,storyTurn,event,{action,trustGain:record.信赖-before,uid});
   addClue(bond,uid,storyTurn,clue);
   return true;
 }
@@ -106,12 +114,18 @@ function onBattleResult(world, {storyTurn=world?.地图?.轮次, participants=[]
   const living=new Set((world.队伍||[]).filter(mon=>mon.当前HP>0).map(mon=>mon.uid));
   const earned=[...new Set(participants)].filter(uid=>living.has(uid)&&bond.伙伴[uid]);
   if(!earned.length)return world;
-  const resultText=result==='win'?'并肩赢下了这场战斗':result==='lose'?'在战斗中彼此照应并平安退下':'一起经历了这场战斗';
+  const opponent=world.遭遇;
+  let milestone;
+  if (result === 'win' && opponent?.训练家) {
+    if (opponent.openingDuel) milestone = '第一次和你迎战' + opponent.训练家 + '，我们一起赢了。';
+    else if (opponent.类型 === 'gym') milestone = '在道馆里和你并肩迎战' + opponent.训练家 + '，一起赢下了挑战。';
+    else if (Number.isInteger(opponent.联盟)) milestone = '石英高原的赛场上，我们一起战胜了' + opponent.训练家 + '。';
+  }
   for(const uid of earned){
     const record=bond.伙伴[uid];
     record.信赖=Math.min(100,record.信赖+2);
     record.心情=result==='win'?'勇敢':'安心';
-    appendMemory(record,storyTurn,`${resultText}，记住了彼此的配合。`);
+    if(milestone&&!record.共同记忆.some(memory=>memory.事件===milestone))appendMemory(record,storyTurn,milestone);
     addClue(bond,uid,storyTurn,'战斗中能跟上熟悉的配合节奏');
   }
   bond.上次羁绊增长故事轮次=storyTurn;
@@ -131,13 +145,13 @@ function benefitsFor(record) {
 
 function view(world) {
   ensure(world);
+  const party=new Set((world.队伍||[]).map(mon=>mon.uid));
   const members=new Map([...(world.队伍||[]),...(world.电脑||[])].map(mon=>[mon.uid,mon]));
-  const companions=Object.entries(world.羁绊.伙伴).map(([uid,record])=>{
+  const companions=Object.entries(world.羁绊.伙伴).filter(([uid,record])=>party.has(uid)||record.信赖>0||record.共同记忆.length).map(([uid,record])=>{
     const mon=members.get(uid),benefits=benefitsFor(record);
-    return {uid,name:mon?.昵称||`伙伴 ${uid}`,inParty:(world.队伍||[]).some(item=>item.uid===uid),
-      ...benefits,mood:record.心情,memories:record.共同记忆.slice(-3).map(memory=>({storyTurn:memory.故事轮次,text:memory.事件}))};
-  }).filter(entry=>entry.inParty||entry.trust>0||entry.memories.length)
-    .sort((a,b)=>b.trust-a.trust||a.name.localeCompare(b.name,'zh-CN'));
+    return {uid,name:mon?.昵称||`伙伴 ${uid}`,inParty:party.has(uid),
+      ...benefits,mood:record.心情,memories:record.共同记忆.slice(-3).map(memory=>({storyTurn:memory.故事轮次,text:memory.事件,action:memory.action,restored:memory.restored}))};
+  }).sort((a,b)=>b.trust-a.trust||a.name.localeCompare(b.name,'zh-CN'));
   return {trustIsCustom:true,friendshipField:'亲密度（原版0—255，独立于0—100羁绊信赖）',
     tiers:TRUST_TIERS.map(tier=>({...tier})),benefits:companions,
     campActions:[{id:'rest',label:'与伙伴露营',description:'每故事轮次一次；按信赖档位恢复同行存活伙伴HP和招式PP，并增加信赖。'}],
@@ -169,6 +183,7 @@ function apply(world, action, payload = {}) {
     for(const mon of next.队伍){
       if(mon.当前HP<=0)continue;
       const tier=tierFor(bond.伙伴[mon.uid]?.信赖);
+      const beforeHp=mon.当前HP, beforePp=mon.招式.reduce((sum,move)=>sum+move.PP,0),beforeStatus=mon.状态;
       if(campMode==='rest'){
         const unlocked=next.机制奖励.已解锁||[];
         const enhanced=unlocked.includes('campKitPlus'),basic=unlocked.includes('campKit');
@@ -180,10 +195,9 @@ function apply(world, action, payload = {}) {
         if(enhanced)mon.状态='';
       }
       const record=bond.伙伴[mon.uid];record.心情='安心';
-      const event='一起在营火旁休息，熟悉了夜里的动静和彼此的习惯。';
-      const clue='夜里休息后显得安心，能留意周围细微动静';
-      appendMemory(record,storyTurn,event);
-      addClue(bond,mon.uid,storyTurn,clue);
+      const restored={hp:mon.当前HP-beforeHp,pp:mon.招式.reduce((sum,move)=>sum+move.PP,0)-beforePp,cured:Boolean(beforeStatus&&!mon.状态)};
+      appendMemory(record,storyTurn,restScene(node,mon),{action:'camp',restored});
+      addClue(bond,mon.uid,storyTurn,'在'+node.name+'歇过脚，重新上路时显得安心');
     }
     if(bond.上次羁绊增长故事轮次!==storyTurn){
       for(const mon of next.队伍.filter(item=>item.当前HP>0))bond.伙伴[mon.uid].信赖=Math.min(100,bond.伙伴[mon.uid].信赖+5);
@@ -199,7 +213,7 @@ function apply(world, action, payload = {}) {
   const mode=MODES[action]?.[payload.mode];
   if(!mode)throw new Error('未知的伙伴互动方式。');
   const record=bond.伙伴[mon.uid];
-  if(!gainTrust(next,mon.uid,storyTurn,mode.gain,mode.mood,mode.memory,mode.clue))throw new Error('本故事回合已经增加过羁绊。');
+  if(!gainTrust(next,mon.uid,storyTurn,mode.gain,mode.mood,mode.memory,mode.clue,action))throw new Error('本故事回合已经增加过羁绊。');
   return next;
 }
 

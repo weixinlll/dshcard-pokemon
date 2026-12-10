@@ -1,0 +1,53 @@
+[
+  {
+    "id": "four-island-lorelei-blank-page",
+    "title": "回家后的两杯热茶",
+    "node": "sevii-four",
+    "sceneTag": "lorelei-home",
+    "requires": {
+      "completedDeepQuest": "sevii-ice-names"
+    },
+    "speaker": "科拿",
+    "portraitId": "lorelei",
+    "conversation": {
+      "focus": "科拿收好救援装备，乘龙从窗外探头。桌上刚倒好两杯热茶。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "page-at-window",
+        "text": "科拿收好救援装备，乘龙从窗外探头。桌上刚倒好两杯热茶。",
+        "stageLines": [],
+        "choices": [
+          {
+            "id": "leave-whole-page",
+            "label": "接过热茶，说说刚才冷不冷",
+            "intentPhrases": [
+              "接过热茶，说说刚才冷不冷"
+            ],
+            "success": true,
+            "text": "你捧住热茶，科拿把毯子往你这边推了推。乘龙探头看杯子，差点把窗帘带下来。",
+            "relationship": {
+              "stage": "trust",
+              "label": "你们在真实冰窟救援后一起回家喝过热茶。"
+            }
+          },
+          {
+            "id": "write-change-note",
+            "label": "先替窗外的乘龙留一碟点心",
+            "intentPhrases": [
+              "先替窗外的乘龙留一碟点心"
+            ],
+            "success": true,
+            "text": "你给乘龙留好点心，科拿笑着扶住窗帘。两人坐下喝茶，救援终于有了暖和的结尾。",
+            "relationship": {
+              "stage": "trust",
+              "label": "你们在真实冰窟救援后一起回家喝过热茶。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

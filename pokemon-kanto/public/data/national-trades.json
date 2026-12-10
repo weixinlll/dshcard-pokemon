@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "authored-national-visitor-trades",
+  "description": "全国图鉴开放后的原创访客交换；不是火红叶绿原版NPC交换。每位访客仅交换一次。",
+  "trades": [
+    {
+      "id": "johto-leaf-visitor",
+      "location": "pallet",
+      "place": "真新镇·大木研究所外",
+      "title": "研究笔记里的夜班",
+      "speaker": "访学研究员·澄叶",
+      "portraitId": "scientist",
+      "requested": 163,
+      "species": 152,
+      "level": 10,
+      "ot": "澄叶",
+      "otId": 54152,
+      "otGender": "male",
+      "text": "澄叶把两本作息表摊在研究所外的长凳上：“我来向大木博士请教夜间观察。我的菊草叶一到傍晚就把叶子收起来，我却总把记录做到半夜，彼此都睡不好。你愿意带它走白天的路吗？我想接一只咕咕，和它一起重新安排夜班。先挑一位你愿意托付的伙伴，我会记下它原来的作息。”",
+      "receivedText": "澄叶收好咕咕的作息记录，把菊草叶的精灵球交给你：“它喜欢早晨先晒一会儿叶子。夜里的表，我以后自己慢慢补。”",
+      "lines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"澄叶把两本作息表摊在研究所外的长凳上。"},
+        {"speaker":"访学研究员·澄叶","portraitId":"scientist","emotion":"neutral","text":"我来向大木博士请教夜间观察。我的菊草叶一到傍晚就把叶子收起来，我却总把记录做到半夜，彼此都睡不好。"},
+        {"speaker":"访学研究员·澄叶","portraitId":"scientist","emotion":"neutral","text":"你愿意带它走白天的路吗？我想接一只咕咕，和它一起重新安排夜班。先挑一位你愿意托付的伙伴，我会记下它原来的作息。"}
+      ],
+      "receivedLines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"澄叶收好咕咕的作息记录，把菊草叶的精灵球交给你。"},
+        {"speaker":"访学研究员·澄叶","portraitId":"scientist","emotion":"joy","text":"它喜欢早晨先晒一会儿叶子。夜里的表，我以后自己慢慢补。"}
+      ]
+    },
+    {
+      "id": "johto-flame-visitor",
+      "location": "vermilion",
+      "place": "枯叶市·港口值班棚",
+      "title": "别把火种锁进机舱",
+      "speaker": "水手·行舟",
+      "portraitId": "sailor",
+      "requested": 179,
+      "species": 155,
+      "level": 10,
+      "ot": "行舟",
+      "otId": 54155,
+      "otGender": "male",
+      "text": "行舟把机舱钥匙挂回墙上，蹲下来等火球鼠从木箱后探头：“我原想让它陪我守夜，可发动机一响，它就往最窄的地方躲。它该去看看不只有铁板的路。我想接一只咩利羊，先在岸上的值班棚练习给信号灯供电，等它习惯了声音再谈上船。愿意交换的话，先选好你愿意托付的那一只。”",
+      "receivedText": "行舟给咩利羊留出远离机舱的空地，将火球鼠的球递过来：“别催它点火。它肯从箱子后走出来，就已经走了很远。”",
+      "lines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"行舟把机舱钥匙挂回墙上，蹲下来等火球鼠从木箱后探头。"},
+        {"speaker":"水手·行舟","portraitId":"sailor","emotion":"neutral","text":"我原想让它陪我守夜，可发动机一响，它就往最窄的地方躲。它该去看看不只有铁板的路。"},
+        {"speaker":"水手·行舟","portraitId":"sailor","emotion":"neutral","text":"我想接一只咩利羊，先在岸上的值班棚练习给信号灯供电，等它习惯了声音再谈上船。愿意交换的话，先选好你愿意托付的那一只。"}
+      ],
+      "receivedLines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"行舟给咩利羊留出远离机舱的空地，将火球鼠的球递过来。"},
+        {"speaker":"水手·行舟","portraitId":"sailor","emotion":"neutral","text":"别催它点火。它肯从箱子后走出来，就已经走了很远。"}
+      ]
+    },
+    {
+      "id": "johto-water-visitor",
+      "location": "cerulean",
+      "place": "华蓝市·水边步道",
+      "title": "亮灯的水线",
+      "speaker": "老渔夫·芦翁",
+      "portraitId": "elder-fisherman",
+      "requested": 170,
+      "species": 158,
+      "level": 10,
+      "ot": "芦翁",
+      "otId": 54158,
+      "otGender": "male",
+      "text": "芦翁把一只咬出缺口的浮漂塞回口袋，小锯鳄还追着晃动的鱼线转头：“它不是捣乱，是我坐得太久，它想往前走。我这双腿如今只够沿水线慢慢记潮，想和一只灯笼鱼搭伴，用它的光看清桥下的水位。你若能带小锯鳄走远些，我愿意交换；灯笼鱼也请你亲自挑，别把还没准备好的伙伴交出来。”",
+      "receivedText": "芦翁把记潮的位置指给灯笼鱼看，再将小锯鳄的球交到你手里：“走累了就歇，别学我把一整天都坐成同一个姿势。”",
+      "lines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"芦翁把一只咬出缺口的浮漂塞回口袋，小锯鳄还追着晃动的鱼线转头。"},
+        {"speaker":"老渔夫·芦翁","portraitId":"elder-fisherman","emotion":"neutral","text":"它不是捣乱，是我坐得太久，它想往前走。我这双腿如今只够沿水线慢慢记潮，想和一只灯笼鱼搭伴，用它的光看清桥下的水位。"},
+        {"speaker":"老渔夫·芦翁","portraitId":"elder-fisherman","emotion":"neutral","text":"你若能带小锯鳄走远些，我愿意交换；灯笼鱼也请你亲自挑，别把还没准备好的伙伴交出来。"}
+      ],
+      "receivedLines": [
+        {"speaker":"","portraitId":"","emotion":"neutral","text":"芦翁把记潮的位置指给灯笼鱼看，再将小锯鳄的球交到你手里。"},
+        {"speaker":"老渔夫·芦翁","portraitId":"elder-fisherman","emotion":"joy","text":"走累了就歇，别学我把一整天都坐成同一个姿势。"}
+      ]
+    },
+    {
+      "id": "johto-sun-visitor",
+      "location": "celadon",
+      "place": "玉虹市·公寓外的日照长廊",
+      "title": "把晴天带到别处",
+      "speaker": "城都访客·晴川",
+      "portraitId": "gentleman",
+      "requested": 133,
+      "species": 196,
+      "level": 25,
+      "ot": "晴川",
+      "otId": 54196,
+      "otGender": "male",
+      "text": "晴川在长廊上收起晒干的画纸：“这只太阳伊布在城都时便进化了。它喜欢跟着人看远处，而我接下来要回去照顾行动不便的家人，恐怕常常只能留在屋里。我想陪一只伊布慢慢适应安静的日子；如果你愿意，选一位你准备好托付的伙伴，与我交换。”",
+      "receivedText": "晴川仔细记下伊布的习惯，递来太阳伊布的精灵球：“它是我在城都的伙伴，往后的风景就请你们一起看。”",
+      "lines": [
+        {
+          "speaker": "",
+          "portraitId": "",
+          "emotion": "neutral",
+          "text": "晴川在长廊上收起晒干的画纸，太阳伊布安静地坐在一旁。"
+        },
+        {
+          "speaker": "城都访客·晴川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "它在城都时便进化了，喜欢跟着人看远处。我接下来要回去照顾行动不便的家人，恐怕常常只能留在屋里。"
+        },
+        {
+          "speaker": "城都访客·晴川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "我想陪一只伊布慢慢适应安静的日子。如果你愿意，选一位你准备好托付的伙伴，与我交换。"
+        }
+      ],
+      "receivedLines": [
+        {
+          "speaker": "",
+          "portraitId": "",
+          "emotion": "neutral",
+          "text": "晴川记下伊布的习惯，把太阳伊布的精灵球递过来。"
+        },
+        {
+          "speaker": "城都访客·晴川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "它是我在城都的伙伴，往后的风景就请你们一起看。"
+        }
+      ]
+    },
+    {
+      "id": "johto-moon-visitor",
+      "location": "celadon",
+      "place": "玉虹市·公寓旁的树荫",
+      "title": "留一盏归途的灯",
+      "speaker": "城都访客·静川",
+      "portraitId": "gentleman",
+      "requested": 133,
+      "species": 197,
+      "level": 25,
+      "ot": "静川",
+      "otId": 54197,
+      "otGender": "male",
+      "text": "静川把一盏小灯挂在树下：“月亮伊布在城都时就进化了，一直陪我走夜路。如今我打算留在这里修复一间旧屋，它却总想继续旅行。我希望有只伊布陪我安顿新家；如果你愿意，请挑一位能够放心托付的伙伴和我交换。”",
+      "receivedText": "静川将月亮伊布的精灵球交给你，又把灯往伊布面前挪了挪：“它认得这盏灯。你们启程之后，我会再点一盏，让新伙伴熟悉回家的路。”",
+      "lines": [
+        {
+          "speaker": "",
+          "portraitId": "",
+          "emotion": "neutral",
+          "text": "静川把一盏小灯挂在树下，月亮伊布抬头望着远处的路。"
+        },
+        {
+          "speaker": "城都访客·静川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "它在城都时就进化了，一直陪我走夜路。如今我打算留在这里修复一间旧屋，它却总想继续旅行。"
+        },
+        {
+          "speaker": "城都访客·静川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "我希望有只伊布陪我安顿新家；如果你愿意，请挑一位能够放心托付的伙伴和我交换。"
+        }
+      ],
+      "receivedLines": [
+        {
+          "speaker": "",
+          "portraitId": "",
+          "emotion": "neutral",
+          "text": "静川交出月亮伊布的精灵球，又把小灯往伊布面前挪了挪。"
+        },
+        {
+          "speaker": "城都访客·静川",
+          "portraitId": "gentleman",
+          "emotion": "neutral",
+          "text": "它认得这盏灯。你们启程之后，我会再点一盏，让新伙伴熟悉回家的路。"
+        }
+      ]
+    }
+  ]
+}

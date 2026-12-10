@@ -1,0 +1,251 @@
+<style>
+  :root{color-scheme:light;font:100%/1.45 system-ui,"Microsoft YaHei",sans-serif;color:#232326;background:#f0efed;--ink:#232326;--paper:#fff;--edge:#d5d1cf;--accent:#a52d24;--tint:#f8ecea;--target:2.75rem}
+  *{box-sizing:border-box}
+  body{margin:0}
+  main{max-inline-size:68rem;margin-inline:auto;padding:clamp(.65rem,2.5vw,1.75rem);container:opening / inline-size}
+  header{display:flex;justify-content:space-between;align-items:center;gap:.625rem;margin-block-end:.75rem;padding:.55rem .7rem .55rem 1.05rem;background:linear-gradient(122deg,var(--ink) 87%,#3c2526 87%);color:#fff;border-block-end:4px solid var(--accent);border-radius:.65rem .65rem 0 0}
+  header button{background:transparent;border-color:#c3b9b8;color:#fff;flex:none}
+  h1{margin:0;font-size:clamp(1.375rem,3.5vw,2rem)}
+  form,.sheet,.group{display:grid;gap:.75rem;align-content:start;min-width:0}
+  .sheet{grid-template-columns:minmax(0,4fr) minmax(0,5fr)}
+  .group{border:1px solid var(--edge);border-radius:.55rem;background:var(--paper);padding:.8rem .9rem}
+  fieldset{min-width:0;margin:0;border:0;padding:0}
+  fieldset+fieldset{border-top:1px solid var(--edge);padding-top:.7rem}
+  legend{float:inline-start;width:100%;margin-bottom:.4rem;padding-inline-start:.5rem;border-inline-start:3px solid var(--accent);font-weight:750}
+  legend+div{clear:both}
+  #routes button{justify-self:start;text-align:start;font-weight:750}
+  #lab-error:empty{display:none}
+  label{display:grid;gap:.25rem;min-width:0}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+  .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
+  .row button{min-width:0;padding:.3rem .25rem;white-space:normal}
+  .row .starter{display:grid;justify-items:center;align-content:center;gap:.1rem;min-height:5rem;background:var(--paper)}
+  .row img{display:block;inline-size:2.75rem;block-size:2.75rem;object-fit:contain;image-rendering:pixelated}
+  .row button:last-child{grid-column:1/-1;justify-self:start;padding-inline:.75rem}
+  .partner-extra{margin-top:.55rem;align-items:end}
+  .check{display:flex;align-items:center;min-block-size:var(--target);gap:.5rem}
+  input:not([type=checkbox],[type=radio]),textarea,select,button{min-block-size:var(--target);color:inherit;background:#fff;border:1px solid #857d7b;border-radius:.35rem;padding:.4rem .6rem;font:inherit}
+  input:not([type=checkbox],[type=radio]),textarea,select{width:100%;min-width:0}
+  input[type=checkbox]{accent-color:var(--accent)}
+  textarea{resize:vertical}
+  .scene{font-weight:720}
+  .scene textarea{font-weight:400}
+  .opening-actions{display:flex;justify-content:flex-end;gap:.5rem;flex-wrap:wrap;align-items:center;background:var(--paper);padding:.55rem .7rem;border:1px solid var(--edge);border-block-start:2px solid var(--accent);border-radius:0 0 .5rem .5rem}
+  button{cursor:pointer}
+  .row button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);box-shadow:inset 0 -3px var(--accent);font-weight:750}
+  button[type=submit]{background:var(--accent);color:#fff;font-weight:700;border-color:var(--accent)}
+  button[type=submit]:hover:enabled{background:#862720}
+  :is(button,input,select,textarea,summary):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  header button:focus-visible{outline-color:#ffb0a7}
+  button:disabled{cursor:wait;opacity:.65}
+  small,summary{color:#515259}
+  details.group{padding-block:.35rem}
+  details[open] .grid{padding-block:.25rem .55rem}
+  summary{cursor:pointer;min-block-size:var(--target);padding-block:.55rem;font-weight:700}
+  [role=alert]{margin:0;color:#942c24}
+  [role=alert]:empty{display:none}
+  [hidden]{display:none!important}
+  @container opening (max-width:44rem){.sheet{grid-template-columns:minmax(0,1fr)}.group{gap:.55rem;padding-inline:.7rem}}
+  @container opening (max-width:27rem){
+    header{margin-block-end:.55rem;padding:.35rem .55rem .35rem .7rem}
+    form,.sheet{gap:.55rem}
+    .row{grid-template-columns:repeat(5,minmax(2.75rem,1fr))}
+    .row button{font-size:.875rem;overflow-wrap:anywhere}
+    .row .starter{min-height:4.5rem}
+    .row img{inline-size:2.3rem;block-size:2.3rem}
+    .row button:last-child{grid-column:auto;justify-self:stretch;padding-inline:.2rem}
+    .opening-actions{position:sticky;inset-block-end:0;z-index:1;padding-block-end:max(.5rem,env(safe-area-inset-bottom,0px))}
+    .opening-actions button{flex:1 1 auto}
+  }
+  @media(max-width:29rem){:root{scroll-padding-block-end:calc(4.5rem + env(safe-area-inset-bottom,0px))}}
+  @media(pointer:coarse){:root{--target:3rem;-webkit-tap-highlight-color:transparent}}
+</style>
+<main>
+  <header><h1 id="opening-title">旅程的第一页</h1><button type="button" id="exit" data-dsh-sound>退出</button></header>
+  <section id="routes" class="group" aria-label="开局路线">
+    <div class="grid">
+      <button type="button" id="lab" data-dsh-sound>大木研究所 · 选择御三家</button>
+      <button type="button" id="custom" data-dsh-sound>自定义开局</button>
+    </div>
+    <p id="lab-error" role="alert"></p>
+  </section>
+  <form id="opening" aria-labelledby="opening-title" hidden>
+    <div class="sheet">
+    <div class="group">
+    <fieldset>
+      <legend>你是谁</legend>
+      <div class="grid">
+        <label>姓名<input name="hero" maxlength="24" placeholder="训练家"></label>
+        <label>身份<input name="identity" maxlength="40" placeholder="例如 港口见习船员"></label>
+      </div>
+    </fieldset>
+    <fieldset id="starting-place">
+      <legend>从哪里出发</legend>
+      <div class="grid">
+        <label>关都城镇<select name="town"></select></label>
+        <label>自定义地点名<input name="alias" maxlength="40" placeholder="可留空，沿用关都城镇名"></label>
+      </div>
+    </fieldset>
+    </div>
+    <div class="group">
+    <fieldset id="starting-partner">
+      <legend>和谁同行</legend>
+      <div class="row" id="choices" aria-label="选择开局伙伴"></div>
+      <div class="grid partner-extra" id="species" hidden>
+        <label>图鉴名称或编号<input type="search" id="search" name="species-query" placeholder="例如 皮卡丘、25" autocomplete="off" autocorrect="off" spellcheck="false"></label>
+        <label>选择伙伴<select name="partner"></select></label>
+      </div>
+      <div class="grid partner-extra" id="partner-extra" hidden>
+        <label>伙伴昵称<input name="nickname" maxlength="12"></label>
+        <label class="check"><input type="checkbox" name="shiny">闪光个体</label>
+      </div>
+    </fieldset>
+    <label class="scene">第一幕<textarea name="scene" rows="2" maxlength="600" placeholder="选填。写下旅程从什么场景开始。"></textarea></label>
+    </div>
+    </div>
+    <details class="group">
+      <summary>补充人物设定</summary>
+      <div class="grid">
+        <label>性别<select name="gender"><option value="">不指定</option><option value="male">男</option><option value="female">女</option><option value="other">其他</option></select></label>
+        <label>年龄<input type="number" name="age" min="18" max="100" placeholder="可留空"></label>
+        <label>来自<input name="origin" maxlength="80"></label>
+        <label>外貌或气质<input name="appearance" maxlength="160"></label>
+        <label>旅行动机<input name="motivation" maxlength="240"></label>
+        <label>说话风格<input name="speech" maxlength="160"></label>
+        <label>对战偏好<select name="battle"><option value="">随场景</option><option value="singles">单打</option><option value="doubles">双打</option></select></label>
+      </div>
+    </details>
+    <footer class="opening-actions"><button type="button" id="choose-route" data-dsh-sound>返回开局路线</button><button type="button" id="free" data-dsh-sound>直接写开局</button><button type="submit" data-dsh-sound>预览开局输入</button></footer>
+  </form>
+  <form id="draft" aria-labelledby="draft-title" hidden>
+    <div class="group">
+      <label><strong id="draft-title">开局输入</strong><textarea name="input" rows="10" maxlength="1200" required aria-describedby="draft-hint error"></textarea></label>
+      <small id="draft-hint">可直接改写。舞台用这条输入展开第一幕。</small>
+      <p role="alert" id="error"></p>
+    </div>
+    <footer class="opening-actions"><button type="button" id="edit" data-dsh-sound>返回修改</button><button type="submit" data-dsh-sound>发送并开始</button></footer>
+  </form>
+</main>
+<script>
+  const page=window.DshCardPage, catalogue=__KANTO_OPENING_DATA__;
+  const routes=document.querySelector('#routes'), customButton=document.querySelector('#custom');
+  const opening=document.querySelector('#opening'), draft=document.querySelector('#draft');
+  const error=document.querySelector('#error'), search=document.querySelector('#search'), choices=document.querySelector('#choices');
+  const {hero,identity,town,alias,partner,nickname,shiny,scene,origin,appearance,motivation,speech,gender,age,battle}=opening.elements;
+  const input=draft.elements.input;
+  const {towns,species,starterIcons}=catalogue;
+  let selection='solo', loading=false;
+  customButton.addEventListener('click',()=>{routes.hidden=true;opening.hidden=false;hero.focus();});
+  document.querySelector('#choose-route').addEventListener('click',()=>{opening.hidden=true;routes.hidden=false;customButton.focus();});
+  const currentPartner=()=>species.find(row=>String(row.id)===(selection==='search'?partner.value:selection));
+  function refreshPartner(){
+    const searching=selection==='search';
+    document.querySelector('#species').hidden=!searching;
+    partner.required=searching;
+    document.querySelector('#partner-extra').hidden=!currentPartner();
+    for(const control of choices.children)control.setAttribute('aria-pressed',String(control.value===selection));
+  }
+  function searchSpecies(){
+    const selected=currentPartner(), term=search.value.trim().toLowerCase();
+    const matches=(term?species.filter(row=>row.name.includes(term)||row.english.toLowerCase().includes(term)||String(row.id)===term):[]).slice(0,20);
+    if(selected&&!matches.includes(selected))matches.unshift(selected);
+    partner.replaceChildren(new Option(term&&!matches.length?'没有找到伙伴':'请选择', ''),...matches.map(row=>new Option(row.name+' #'+row.id,String(row.id))));
+    if(selected)partner.value=String(selected.id);
+    refreshPartner();
+  }
+  for(const [id,label] of [['solo','独自出发'],['1','妙蛙种子'],['4','小火龙'],['7','杰尼龟'],['search','搜索图鉴']]){
+    const button=document.createElement('button');
+    button.type='button';
+    button.dataset.dshSound='';
+    button.value=id;
+    if(id!=='search')button.className='starter';
+    if(starterIcons[id]){
+      const icon=document.createElement('img');
+      icon.src=starterIcons[id];
+      icon.alt='';
+      button.append(icon);
+    }
+    button.append(label);
+    button.addEventListener('click',()=>{
+      if(id!==selection){nickname.value='';shiny.checked=false;}
+      selection=id;
+      refreshPartner();
+      if(id==='search')search.focus();
+    });
+    choices.append(button);
+  }
+  town.replaceChildren(...towns.map(row=>new Option(row.name,row.id)));
+  partner.addEventListener('change',()=>{nickname.value='';shiny.checked=false;refreshPartner();});
+  search.addEventListener('input',searchSpecies);
+  searchSpecies();
+  function displayDraft(value){
+    input.value=value;
+    opening.hidden=true;
+    draft.hidden=false;
+    error.textContent=value.length>input.maxLength?'开局超过 1200 字，请删减后开始。':'';
+    input.focus();
+  }
+  const line=(label,value)=>value.trim()?label+'：'+value.trim().replace(/[\r\n]+/g,' '):'';
+  opening.addEventListener('submit',event=>{
+    event.preventDefault();
+    const city=towns.find(row=>row.id===town.value), mon=currentPartner();
+    const place=alias.value.trim();
+    const firstScene=[line('地点',place||city.name),
+      place&&line('地图落点',city.name),line('伙伴',mon?.name||'无'),line('昵称',mon?nickname.value:''),mon&&shiny.checked?'闪光：是':''];
+    displayDraft([...firstScene,line('姓名',hero.value),line('身份',identity.value),line('来自',origin.value),line('外貌',appearance.value),
+      line('动机',motivation.value),line('说话风格',speech.value),line('性别',gender.selectedOptions[0].value&&gender.selectedOptions[0].text),
+      line('年龄',age.value),line('对战',battle.selectedOptions[0].value&&battle.selectedOptions[0].text),
+      line('场景',scene.value)].filter(Boolean).join('\n'));
+  });
+  document.querySelector('#free').addEventListener('click',()=>displayDraft(input.value||scene.value));
+  input.addEventListener('input',()=>{if(input.value.length<=input.maxLength)error.textContent='';});
+  document.querySelector('#edit').addEventListener('click',()=>{
+    draft.hidden=true;
+    opening.hidden=false;
+    error.textContent='';
+    hero.focus();
+  });
+  const exit=()=>{if(!loading)page.exit();};
+  document.querySelector('#exit').addEventListener('click',exit);
+  page.onCloseRequest?.(exit);
+  async function beginGame(options,button,status){
+    if(loading)return;
+    loading=true;
+    const label=button.textContent;
+    const enabled=[...document.querySelectorAll('button:enabled')];
+    for(const control of enabled)control.disabled=true;
+    button.textContent='正在进入舞台…';
+    status.textContent='';
+    try{await page.startGame(options);}
+    catch(issue){status.textContent=issue.message||'开局未完成，请重试。';}
+    finally{
+      loading=false;
+      for(const control of enabled)control.disabled=false;
+      button.textContent=label;
+    }
+  }
+  const labButton=document.querySelector('#lab');
+  labButton.addEventListener('click',()=>beginGame({openingId:catalogue.labOpeningId,values:{draft:'路线：大木研究所'}},labButton,document.querySelector('#lab-error')));
+  draft.addEventListener('submit',async event=>{
+    event.preventDefault();
+    if(loading)return;
+    const content=input.value.trim().replace(/^(?:【(?:自定义)?开局】|(?:自定义)?开局\s*[:：])\s*/u,'');
+    if(!content){error.textContent='请写下你的开局。';return;}
+    if(content.length>input.maxLength){error.textContent='开局超过 1200 字，请删减后开始。';return;}
+    const cityLine=/(?:^|[\n；])\s*(?:地图落点|地点)\s*[:：]\s*([^\n；]+)/u;
+    const designated=/(?:^|[\n；])\s*地图落点\s*[:：]\s*([^\n；]+)/u.exec(content)?.[1]?.trim()||cityLine.exec(content)?.[1]?.trim();
+    const from=/(?:从|在)([^，。；\n]{1,32}?)(?:出发|开始|醒来|开局)/u.exec(content)?.[1];
+    const lab=/(?:^\s*|[\n；]\s*路线\s*[:：]\s*)(?:路线\s*[:：]\s*)?(?:走|选择|选)?(?:经典)?大木研究所(?:路线)?(?:$|[，。；\s])/u.test(content)||
+      /^(?:真新镇的?)?大木(?:博士的?)?研究所$/u.test(designated||from||'');
+    const city=(lab&&towns.find(row=>row.id==='pallet'))||towns.find(row=>row.name===designated||row.id===designated)||
+      towns.find(row=>!designated&&((from||content).includes(row.name)))||(!designated&&!from?towns.find(row=>row.id==='pallet'):null);
+    if(!city){error.textContent='请为自定义地点写明地图落点，例如「地图落点：华蓝市」。';return;}
+    const wanted=/(?:^|[\n；])\s*伙伴\s*[:：]\s*([^\n；]+)\s*/u.exec(content)?.[1]?.trim();
+    if(!lab&&wanted&&!/^(?:无|没有|空手|独自|暂无|无伙伴|无宝可梦)$/u.test(wanted)&&
+        !species.some(row=>[row.name,row.english.toLowerCase(),String(row.id)].includes(wanted.replace(/^(?:闪光的?|异色的?|一只)+/u,'').trim().toLowerCase()))){
+      error.textContent='图鉴里找不到「'+wanted+'」。可填种族名、编号或「无」。';
+      return;
+    }
+    await beginGame({openingId:city.openingId,values:{draft:content},withoutGreeting:true},draft.querySelector('[type=submit]'),error);
+  });
+</script>

@@ -37,7 +37,7 @@
 .kanto-important-battle.is-entering { animation: kanto-important-fade var(--important-duration) ease-out both; }
 .kanto-important-battle.is-entering::after { animation: kanto-important-slash var(--important-duration) cubic-bezier(.2,.8,.2,1) both; }
 .kanto-important-visual { position: absolute; inset: 17% 5% 0; }
-.kanto-important-visual img {
+.kanto-important-visual :is(img, canvas) {
   position: absolute;
   bottom: 0;
   width: min(41%, 310px);
@@ -130,6 +130,52 @@
 .kanto-important-skip:hover { background: #263b43; }
 .kanto-important-battle.is-idle .kanto-important-skip { visibility: hidden; }
 
+/* Mid-battle replies share the existing layer while leaving the field visible. */
+.kanto-important-battle.is-reaction::before,
+.kanto-important-battle.is-reaction::after,
+.kanto-important-battle.is-reaction .kanto-important-player,
+.kanto-important-battle.is-reaction .kanto-important-crest,
+.kanto-important-battle.is-reaction .kanto-important-beat-line { display: none; }
+.kanto-important-battle.is-reaction {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 410px) auto;
+  justify-content: center;
+  align-items: end;
+  gap: 8px;
+  padding: 6px 8px;
+}
+.kanto-important-battle.is-reaction .kanto-important-visual { inset:auto auto 22% 3%; width:clamp(210px,28vw,370px); height:68%; }
+.kanto-important-battle.is-reaction .kanto-important-opponent { width: 100%; height: 100%; max-width: none; right: 0; }
+.kanto-important-battle.is-reaction .kanto-important-copy {
+  position: absolute;
+  inset:auto auto 27% 31%;
+  width:min(39%,480px);
+  max-height:30%;
+  overflow: auto;
+  pointer-events: auto;
+  padding:15px 18px;
+  box-sizing:border-box;
+  border:1px solid #ffffffb3;
+  border-left:4px solid #a2385b;
+  border-radius:6px;
+  background:#f7f8fbf5;
+  color:#252c39;
+  box-shadow:0 10px 26px #11182638;
+  cursor:pointer;
+  text-align: left;
+  transform: none;
+}
+.kanto-important-battle.is-reaction .kanto-important-eyebrow { display: none; }
+.kanto-important-battle.is-reaction .kanto-important-title { margin-top:0;color:#933453;font-size:16px;line-height:1.4;text-shadow:none }
+.kanto-important-battle.is-reaction .kanto-important-detail { margin-top:6px;color:#252c39;font-size:clamp(16px,1.5vw,21px);line-height:1.65;overflow-wrap:anywhere }
+.kanto-important-battle.is-reaction .kanto-important-skip { position:absolute;left:31%;right:auto;top:auto;bottom:calc(27% - 38px);z-index:1;min-height:30px;padding:4px 12px;border-radius:4px;white-space:nowrap }
+@media(max-width:680px){
+  .kanto-important-battle.is-reaction .kanto-important-visual{left:1%;bottom:39%;width:48%;height:47%}
+  .kanto-important-battle.is-reaction .kanto-important-copy{left:44%;bottom:49%;width:54%;padding:10px;max-height:29%}
+  .kanto-important-battle.is-reaction .kanto-important-detail{font-size:15px;line-height:1.55}
+  .kanto-important-battle.is-reaction .kanto-important-skip{left:44%;bottom:calc(49% - 35px)}
+}
+
 /* Gym badge seals and the elemental floor use CSS so each leader stays distinct. */
 .kanto-important-battle[data-kind="gym"]::before {
   background: radial-gradient(ellipse at 50% 88%, color-mix(in srgb, var(--important-accent) 43%, transparent), transparent 54%),
@@ -169,7 +215,7 @@
 @keyframes kanto-important-line { 0%, 30% { opacity: 0; transform: translateX(-50%) scaleX(.05); } 60%, 82% { opacity: .85; transform: translateX(-50%) scaleX(1); } 100% { opacity: .25; transform: translateX(-50%) scaleX(.6); } }
 @media (max-width: 620px) {
   .kanto-important-visual { inset: 25% 2% 4%; }
-  .kanto-important-visual img { width: 48%; height: min(48%, 300px); }
+  .kanto-important-visual :is(img, canvas) { width: 48%; height: min(48%, 300px); }
   .kanto-important-copy { top: 10%; width: min(88%, 520px); padding: 10px 12px; }
   .kanto-important-crest { top: 38%; min-width: 44px; height: 44px; font-size: 11px; }
 }

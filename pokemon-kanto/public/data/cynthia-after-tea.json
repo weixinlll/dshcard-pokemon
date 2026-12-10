@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cynthia-second-cup",
+    "title": "推荐的那家点心店",
+    "followupLabel": "聊聊附近的点心（可选）",
+    "node": "sevii-seven",
+    "sceneTag": "stage-grass",
+    "speaker": "竹兰",
+    "portraitId": "cynthia",
+    "requires": {
+      "deliveredCharacterDuel": {
+        "questId": "cynthia-sevii-reading",
+        "label": "竹兰的伙伴对战"
+      }
+    },
+    "conversation": {
+      "focus": "竹兰收好战术笔记，突然认真问起附近哪家冰淇淋好吃。她说自己刚才找错了两条街。",
+      "beats": [],
+      "questions": []
+    },
+    "stages": [
+      {
+        "id": "cup-at-the-table",
+        "text": "竹兰收好战术笔记，突然认真问起附近哪家冰淇淋好吃。她说自己刚才找错了两条街。",
+        "stageLines": [],
+        "performance": {
+          "emotion": "平静",
+          "poseIntent": "合上战术笔记，摊开街区地图，听玩家推荐点心",
+          "camera": "遗迹旁平视中景，保留地图与两人的距离",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "take-a-seat",
+            "label": "推荐附近的冰淇淋店",
+            "intentPhrases": [
+              "推荐冰淇淋",
+              "告诉竹兰点心店在哪"
+            ],
+            "success": true,
+            "text": "你指给竹兰附近冰淇淋店的方向。她把地图转正，笑着记下路口：“原来我刚才一直走反了。下次有空，一起去看看吧。”",
+            "relationship": {
+              "stage": "familiar",
+              "label": "你给竹兰推荐了附近的冰淇淋店；尚未表达彼此的好感。"
+            }
+          },
+          {
+            "id": "say-goodbye",
+            "label": "道别，先陪伙伴休息",
+            "intentPhrases": [
+              "先陪伙伴休息",
+              "这次先道别"
+            ],
+            "success": true,
+            "text": "你说先陪伙伴休息。竹兰收起地图：“好，下次碰见，再告诉我你们过得怎样。”你们在遗迹旁道别。"
+          },
+          {
+            "id": "another-time",
+            "label": "下次再聊点心",
+            "intentPhrases": [
+              "下次再聊点心",
+              "以后再推荐"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说下次再聊。竹兰点点头，把地图夹回笔记里：“那我先自己找找。希望这次别再转错路口。”之后仍可回来继续聊。"
+          }
+        ]
+      }
+    ]
+  }
+]

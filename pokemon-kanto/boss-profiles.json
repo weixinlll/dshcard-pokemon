@@ -792,7 +792,45 @@
       "items": {
         "potion": 1
       },
-      "tactic": "以毒伤和账本情报拖住对手，战胜后可追回转运清单。"
+      "tactic": "以毒伤和账本情报拖住对手，战胜后可追回转运清单。",
+      "sets": {
+        "24": [
+          "glare",
+          "sludgebomb",
+          "earthquake",
+          "protect"
+        ],
+        "109": [
+          "toxic",
+          "sludgebomb",
+          "protect",
+          "flamethrower"
+        ],
+        "42": [
+          "wingattack",
+          "confuseray",
+          "sludgebomb",
+          "taunt"
+        ],
+        "89": [
+          "curse",
+          "sludgebomb",
+          "flamethrower",
+          "rest"
+        ],
+        "49": [
+          "sleeppowder",
+          "psychic",
+          "gigadrain",
+          "sludgebomb"
+        ],
+        "94": [
+          "hypnosis",
+          "psychic",
+          "thunderbolt",
+          "gigadrain"
+        ]
+      }
     },
     {
       "id": "athena",
@@ -816,15 +854,15 @@
       ],
       "reserve": [
         [
-          53,
+          94,
           46
         ],
         [
-          45,
+          49,
           50
         ],
         [
-          49,
+          31,
           54
         ],
         [
@@ -843,7 +881,45 @@
       "items": {
         "superpotion": 1
       },
-      "tactic": "假动作、催眠与毒覆盖交错，迫使对手保护证据而分散资源。"
+      "tactic": "假动作、催眠与毒覆盖交错，迫使对手保护证据而分散资源。",
+      "sets": {
+        "53": [
+          "fakeout",
+          "taunt",
+          "shadowball",
+          "bite"
+        ],
+        "44": [
+          "sleeppowder",
+          "gigadrain",
+          "sludgebomb",
+          "moonlight"
+        ],
+        "110": [
+          "willowisp",
+          "sludgebomb",
+          "flamethrower",
+          "haze"
+        ],
+        "94": [
+          "hypnosis",
+          "thunderbolt",
+          "psychic",
+          "dreameater"
+        ],
+        "49": [
+          "sleeppowder",
+          "silverwind",
+          "psychic",
+          "gigadrain"
+        ],
+        "31": [
+          "earthquake",
+          "sludgebomb",
+          "icebeam",
+          "protect"
+        ]
+      }
     },
     {
       "id": "lance_rocket",
@@ -875,7 +951,7 @@
           55
         ],
         [
-          42,
+          82,
           59
         ],
         [
@@ -894,7 +970,45 @@
       "items": {
         "superpotion": 1
       },
-      "tactic": "挑衅与追击封锁证人退路；胜利将阻断跨城联络网。"
+      "tactic": "挑衅与追击封锁证人退路；胜利将阻断跨城联络网。",
+      "sets": {
+        "42": [
+          "meanlook",
+          "toxic",
+          "protect",
+          "wingattack"
+        ],
+        "109": [
+          "smokescreen",
+          "sludgebomb",
+          "thunderbolt",
+          "explosion"
+        ],
+        "97": [
+          "hypnosis",
+          "psychic",
+          "shadowball",
+          "reflect"
+        ],
+        "94": [
+          "meanlook",
+          "hypnosis",
+          "dreameater",
+          "thunderbolt"
+        ],
+        "110": [
+          "willowisp",
+          "sludgebomb",
+          "thunderbolt",
+          "haze"
+        ],
+        "82": [
+          "thunderbolt",
+          "thunderwave",
+          "reflect",
+          "sonicboom"
+        ]
+      }
     },
     {
       "id": "lambda",
@@ -918,15 +1032,15 @@
       ],
       "reserve": [
         [
-          20,
+          97,
           55
         ],
         [
-          89,
+          94,
           59
         ],
         [
-          115,
+          53,
           62
         ],
         [
@@ -945,7 +1059,45 @@
       "items": {
         "superpotion": 1
       },
-      "tactic": "诱饵、替身与反击拖延救援；胜利后可解救被转移的伙伴。"
+      "tactic": "诱饵、替身与反击拖延救援；胜利后可解救被转移的伙伴。",
+      "sets": {
+        "20": [
+          "substitute",
+          "superfang",
+          "shadowball",
+          "quickattack"
+        ],
+        "89": [
+          "minimize",
+          "sludgebomb",
+          "protect",
+          "explosion"
+        ],
+        "115": [
+          "fakeout",
+          "substitute",
+          "return",
+          "earthquake"
+        ],
+        "97": [
+          "hypnosis",
+          "psychic",
+          "reflect",
+          "thunderwave"
+        ],
+        "94": [
+          "substitute",
+          "counter",
+          "thunderbolt",
+          "destinybond"
+        ],
+        "53": [
+          "fakeout",
+          "taunt",
+          "slash",
+          "shadowball"
+        ]
+      }
     },
     {
       "id": "rocket_viridian",
@@ -997,7 +1149,45 @@
         "superpotion": 1,
         "fullheal": 1
       },
-      "tactic": "以沙暴和地面核心掩护多阶段撤退；需真实赢下对战才能关闭火箭队据点。"
+      "tactic": "以沙暴和地面核心掩护多阶段撤退；需真实赢下对战才能关闭火箭队据点。",
+      "sets": {
+        "53": [
+          "fakeout",
+          "slash",
+          "shadowball",
+          "taunt"
+        ],
+        "111": [
+          "earthquake",
+          "rockslide",
+          "megahorn",
+          "scaryface"
+        ],
+        "34": [
+          "earthquake",
+          "sludgebomb",
+          "icebeam",
+          "thunderbolt"
+        ],
+        "112": [
+          "earthquake",
+          "rockslide",
+          "megahorn",
+          "substitute"
+        ],
+        "31": [
+          "earthquake",
+          "sludgebomb",
+          "icebeam",
+          "protect"
+        ],
+        "51": [
+          "earthquake",
+          "rockslide",
+          "slash",
+          "rocktomb"
+        ]
+      }
     }
   ]
 }

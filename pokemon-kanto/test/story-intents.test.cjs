@@ -2,160 +2,143 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const locations = require('../public/data/map.json');
-const {catalog} = require('../engine.cjs');
-const {parseStoryIntent} = require('../story-intents.cjs');
+const intents = require('../story-intents.cjs');
+const campaign = require('../story-campaign.cjs');
+const mvu = require('../mvu.cjs');
+const runtime = require('../story-runtime.cjs');
+const data = require('../public/data/kanto-campaign.json');
+const badges = require('../scenes.cjs').gyms.map(row => row.badge);
 
-function worldAt(id, {status = 'finished', starter = true, badges = []} = {}) {
-  const node = locations.find(location => location.id === id);
-  return {
-    地图: {节点: id},
-    战斗: {状态: status},
-    剧情: {初始御三家已选: starter},
-    训练家: {徽章: badges},
-  };
+function fixture(chapter) {
+  const variables = mvu.chooseStarter(mvu.createInitialMvu(4), 4);
+  const world = variables.stat_data.宝可梦;
+  world.战斗.状态 = 'finished';
+  world.遭遇 = null;
+  world.剧情.关都主线.prologueSeen = true;
+  world.地图.节点 = chapter.location;
+  world.训练家.徽章 = badges.slice(0, chapter.badgeCount);
+  return {variables, world};
 }
-const parse = (input, world) => parseStoryIntent(input, world, {locations, catalog});
 
-test('ordinary grass exploration phrases prepare an encounter without requiring a button phrase',()=>{
- for(const text of ['我走进草丛。','我在草丛里找宝可梦。','钻进长草转转。','去草丛看看。'])assert.equal(parse(text,worldAt('route1'))?.action,'explore',text);
- assert.equal(parse('我不去草丛。',worldAt('route1')),null);
- assert.equal(parse('听说有人在草丛找宝可梦。',worldAt('route1')),null);
- assert.equal(parse('去草丛看看。',worldAt('pallet')),null);
- assert.equal(parse('去草丛看看。',worldAt('route1',{status:'active'})),null);
+function button(world, choice) {
+  return campaign.options(world).find(option => option.id === 'campaign-choice');
+}
+
+function expectedPayload(world, choice) {
+  return {...button(world, choice).payload, choiceId: choice.id};
+}
+
+test('all sixteen chapter choices accept exact text, 我选择 and 我决定 with the button payload', () => {
+  assert.equal(data.chapters.length, 8);
+  assert.equal(data.chapters.flatMap(chapter => chapter.choices).length, 16);
+  for (const chapter of data.chapters) for (const choice of chapter.choices) {
+    const {world} = fixture(chapter);
+    const expected = expectedPayload(world, choice);
+    for (const prefix of ['', '我选择', '我决定']) {
+      const text = prefix + choice.label;
+      const intent = intents.parseStoryIntent(text, world);
+      assert.equal(intent?.action, 'campaign-choice', text);
+      assert.deepEqual(intent.payload, expected, text);
+      assert.deepEqual(intents.actionClauses(text, world), [text], text);
+    }
+  }
 });
 
-test('explicit field action starts a requested legal wild encounter using longest canonical species match', () => {
-  const forest = worldAt('viridian-forest');
-  const caterpie = parse('在常青森林遇到一只绿毛虫', forest);
-  assert.equal(caterpie.action, 'wild');
-  assert.deepEqual(caterpie.payload, {speciesId: 10, scripted: true, start: true});
-  assert.equal(caterpie.requestedSpecies, 10);
-
-  const pika = parse('我走进草丛遇到 Pikachu，开始战斗', worldAt('viridian-forest'));
-  assert.equal(pika.action, 'wild');
-  assert.equal(pika.payload.speciesId, 25);
-  assert.equal(parse('在常青森林遇到 #0025，开始对战', worldAt('viridian-forest')).payload.speciesId, 25);
+test('negated, hypothetical and reported chapter choices never execute', () => {
+  for (const chapter of data.chapters) for (const choice of chapter.choices) {
+    const {world} = fixture(chapter);
+    const before = structuredClone(world);
+    for (const prefix of ['我不', '我选择不', '我决定不', '如果', '假如我选择', '听说', '据说我决定', '他说']) {
+      const text = prefix + choice.label;
+      // Reported speech is clause-scoped in nonAction, but still cannot bind
+      // a chapter choice: its label is not an exact request after the prefix.
+      if (!/^(?:听说|据说|他说)/u.test(prefix)) assert.equal(intents.nonAction(text), true, text);
+      assert.equal(intents.parseStoryIntent(text, world), null, text);
+      assert.deepEqual(world, before, text);
+    }
+  }
 });
 
-test('encounter targets exclude the trainer’s own named partner', () => {
-  const world = worldAt('viridian-forest');
-  assert.equal(parse('我带着妙蛙种子在草丛遇到皮卡丘，开始战斗', world).payload.speciesId, 25);
-  assert.equal(parse('我带着妙蛙种子在草丛遇到野生精灵，开始战斗', world).payload.speciesId, undefined);
+test('a hypothetical or reported prefix is not stripped from a matching option label', () => {
+  const chapter = data.chapters[0];
+  const {world} = fixture(chapter);
+  for (const choice of chapter.choices) {
+    for (const text of [`如果${choice.label}`, `听说${choice.label}`, `据说${choice.label}`, `他说${choice.label}`]) {
+      assert.equal(intents.parseStoryIntent(text, world), null, text);
+    }
+  }
 });
 
-test('species mentions alone do not create encounters; named ordinary species are scripted without habitat substitution', () => {
-  assert.equal(parse('皮卡丘很可爱', worldAt('route2')), null);
-  assert.equal(parse('我在草地看见漂亮的皮卡丘', worldAt('route2')), null, 'a scene cue without an encounter or battle verb is not an action');
-  const mismatch = parse('在常青森林遇到小火龙并开始战斗', worldAt('viridian-forest'));
-  assert.equal(mismatch.action, 'wild');
-  assert.equal(mismatch.payload.scripted, true);
-  assert.equal(mismatch.requestedSpecies, 4);
-  const legendary = parse('在洞窟遇到 #150，开始战斗', worldAt('cerulean-cave'));
-  assert.equal(legendary.action, null);
-  assert.equal(legendary.requestedSpecies, 150);
-  assert.match(legendary.reason, /传说宝可梦/);
+test('an intact option is protected from comma splitting without recursive parsing', () => {
+  const chapter = data.chapters[0];
+  const choice = chapter.choices[0];
+  const {world} = fixture(chapter);
+  for (const text of [choice.label, `我选择${choice.label}`, `我决定${choice.label}`]) {
+    assert.doesNotThrow(() => intents.nonAction(text), text);
+    assert.deepEqual(intents.actionClauses(text, world), [text], text);
+  }
 });
 
-test('quoted, negated, hypothetical, remembered and reported actions never trigger', () => {
-  const world = worldAt('route2');
-  for (const input of [
-    '“前往常青市”',
-    '不要去常青市',
-    '如果遇到皮卡丘，就开始战斗',
-    '希望以后挑战小刚',
-    '听说有人在常青森林遇到了绿毛虫',
-    '我刚才说过前往常青市',
-  ]) assert.equal(parse(input, world), null, input);
+test('the parsed choice and the button choice commit the same branch and one reward', () => {
+  const chapter = data.chapters[0];
+  for (const choice of chapter.choices) {
+    const parsedFixture = fixture(chapter), clickedFixture = fixture(chapter);
+    const parsed = intents.parseStoryIntent(`我决定${choice.label}`, parsedFixture.world);
+    const clicked = expectedPayload(clickedFixture.world, choice);
+    const fromText = campaign.apply(parsedFixture.world, parsed.action, parsed.payload);
+    const fromButton = campaign.apply(clickedFixture.world, 'campaign-choice', clicked);
+    assert.deepEqual(fromText.剧情.关都主线.choices, fromButton.剧情.关都主线.choices);
+    assert.deepEqual(fromText.背包, fromButton.背包);
+    assert.equal(fromText.剧情.关都主线.choices[chapter.id], choice.id);
+
+    const claimed = fromText.剧情.关都主线.rewardClaims[chapter.id];
+    assert.deepEqual(claimed.items, choice.reward?.items || {});
+    assert.throws(() => campaign.apply(fromText, 'campaign-choice', clicked), /已经选择过分支/);
+    assert.deepEqual(fromText.背包, fromButton.背包);
+  }
 });
 
-test('ordinary RP quotes do not block an explicit first-person commitment',()=>{
- const world=worldAt('route1');
- assert.equal(parse('我说“去常青市吧”然后出发',world).payload.node,'viridian');
- assert.equal(parse('小刚说“去常青市吧”',world),null);
+test('the common runtime commits all sixteen choices from exact text, 我选择 and 我决定', () => {
+  for (const chapter of data.chapters) for (const choice of chapter.choices) {
+    const clickedFixture = fixture(chapter);
+    const clicked = expectedPayload(clickedFixture.world, choice);
+    const fromButton = runtime.applyAction(clickedFixture.variables, 'campaign-choice', clicked, 2);
+    assert.deepEqual(fromButton.stat_data.宝可梦.剧情.关都主线.choices, {[chapter.id]: choice.id}, choice.id);
+    for (const prefix of ['', '我选择', '我决定']) {
+      const text = prefix + choice.label;
+      const {variables} = fixture(chapter);
+      const fromText = runtime.finishStoryAction(variables, text, 2);
+      const world = fromText.stat_data.宝可梦;
+      assert.deepEqual(world.剧情.关都主线.choices, fromButton.stat_data.宝可梦.剧情.关都主线.choices, text);
+      assert.deepEqual(world.背包, fromButton.stat_data.宝可梦.背包, text);
+      assert.deepEqual(world.剧情.关都主线.rewardClaims, fromButton.stat_data.宝可梦.剧情.关都主线.rewardClaims, text);
+      const repeated = runtime.finishStoryAction(fromText, text, 3);
+      assert.deepEqual(repeated.stat_data.宝可梦.剧情.关都主线.choices, fromButton.stat_data.宝可梦.剧情.关都主线.choices, text);
+      assert.deepEqual(repeated.stat_data.宝可梦.背包, fromButton.stat_data.宝可梦.背包, text);
+    }
+  }
 });
 
-test('a route plus explicit species in one sentence produces ordered travel and scripted encounter actions',()=>{
- const plan=parse('我带着伙伴去常青森林遇到皮卡丘',worldAt('route1'));
- assert.equal(plan.action,'sequence');
- assert.deepEqual(plan.payload.actions,[
-  {action:'travel',payload:{node:'viridian-forest'}},
-  {action:'wild',payload:{speciesId:25,scripted:true,start:true},requestedSpecies:25},
- ]);
+test('the common runtime never commits negated, hypothetical or reported choices', () => {
+  for (const chapter of data.chapters) for (const choice of chapter.choices) {
+    for (const prefix of ['我不', '我选择不', '我决定不', '如果', '假如我选择', '听说', '据说我决定', '他说']) {
+      const {variables} = fixture(chapter);
+      const before = structuredClone(variables);
+      const result = runtime.finishStoryAction(variables, prefix + choice.label, 2);
+      assert.deepEqual(result.stat_data.宝可梦.剧情.关都主线.choices, {}, prefix + choice.label);
+      assert.deepEqual(result.stat_data.宝可梦.背包, before.stat_data.宝可梦.背包, prefix + choice.label);
+    }
+  }
 });
 
-test('travel parses natural destinations, spelling aliases, and valid non-adjacent journeys', () => {
-  const onOne = worldAt('route1');
-  assert.deepEqual(parse('前往常青市', onOne), {
-    action: 'travel', payload: {node: 'viridian'}, playerText: '前往常青市',
-  });
-  assert.equal(parse('我想抵达长青市', onOne).payload.node,'viridian');
-  assert.equal(parse('我想前往长青森林', onOne).payload.node,'viridian-forest');
-  assert.equal(parse('来到常青市', onOne).payload.node,'viridian');
-  assert.equal(parse('前往尼比市', onOne).payload.node,'pewter','non-adjacent destinations are delegated to legal route settlement');
-  const locked = parse('前往石英高原', worldAt('victory-road', {badges: ['岩石徽章','蓝色徽章','橙色徽章','彩虹徽章','粉红徽章','金色徽章','深红徽章']}));
-  assert.equal(locked.action, null);
-  assert.match(locked.reason, /需要更多徽章/);
-});
-
-test('reported NPC directions and negated or remembered travel are not player movement',()=>{
- const world=worldAt('route1');
- for(const input of ['小刚说去常青市','NPC说我们应该前往尼比市','不要去常青市','我回忆起抵达长青市的那天'])assert.equal(parse(input,world),null,input);
-});
-
-test('clause-local negation, past narration and present wishes keep the committed movement',()=>{
- const world=worldAt('route1');
- for(const input of [
-  '不要去真新镇，去尼比市',
-  '去尼比市，不要去真新镇',
-  '去尼比市看看，不打道馆',
-  '昨天在常青市休息，今天去尼比市',
-  '我希望现在去尼比市',
- ]){
-  const plan=parse(input,world);
-  assert.equal(plan?.action,'travel',input);
-  assert.equal(plan.payload.node,'pewter',input);
- }
- // A negated gym clause must not turn the same turn into a badge challenge.
- assert.equal(parse('去尼比市看看，不打道馆',worldAt('pewter')),null);
- assert.equal(parse('去尼比市看看，不挑战小刚',worldAt('pewter')),null);
-});
-
-test('clause-local parsing still suppresses hypotheses, past-only, quotes and negation',()=>{
- const world=worldAt('route1');
- for(const input of [
-  '如果去尼比市',
-  '希望以后挑战小刚',
-  '昨天在常青市休息',
-  '“去尼比市”',
-  '不要去尼比市',
-  '小刚说去尼比市',
- ]) assert.equal(parse(input,world),null,input);
-});
-
-test('natural friendly trainer invitations resolve without a battle keyword',()=>{
- assert.equal(parse('来一场',worldAt('viridian-forest')).action,'trainer-battle');
- assert.equal(parse('我想和捕虫少年切磋',worldAt('viridian-forest')).action,'trainer-battle');
- assert.deepEqual(parse('我和捕虫少年打一场',worldAt('pallet')).payload,{trainerName:'捕虫少年'});
- assert.deepEqual(parse('接受捕虫少年挑战',worldAt('pallet')).payload,{trainerName:'捕虫少年'});
- assert.equal(parse('我想和捕虫少年切磋',worldAt('viridian-forest',{starter:false})),null);
- assert.equal(parse('不要来一场',worldAt('viridian-forest')),null);
-});
-
-test('travel resolves the destination after the verb instead of the longer origin name', () => {
-  assert.equal(parse('我从常青森林出发，前往2号道路', worldAt('viridian-forest')).payload.node, 'route2');
-});
-
-test('gym, healing, shop and pending battle intents respect current scene and state', () => {
-  const gym = parse('我向小刚挑战道馆', worldAt('pewter'));
-  assert.deepEqual(gym, {action:'challenge-gym', payload:{gym:0}, playerText:'我向小刚挑战道馆'});
-  assert.equal(parse('我向小霞挑战道馆', worldAt('pewter')), null);
-  assert.equal(parse('去宝可梦中心治疗', worldAt('route1')), null);
-  assert.equal(parse('进入商店', worldAt('route1')), null);
-  assert.equal(parse('去宝可梦中心治疗', worldAt('pallet', {starter:false})), null);
-  assert.equal(parse('去宝可梦中心治疗', worldAt('pallet')).action, 'heal');
-  assert.equal(parse('进入商店', worldAt('celadon')).action, 'visit-shop');
-  assert.equal(parse('应战', worldAt('route1', {status:'pending'})).action, 'start-battle');
-  assert.equal(parse('去常青市', worldAt('route1', {status:'active'})), null);
-  assert.equal(parse('开始战斗', worldAt('route1', {status:'active'})), null);
+test('the scene interface preserves explicit choice ids and the legacy button payload', () => {
+  const scenes = require('../scenes.cjs');
+  for (const chapter of data.chapters) for (const choice of chapter.choices) {
+    const {world} = fixture(chapter);
+    const option = button(world, choice);
+    const selected = scenes.applyTheaterChoice(world, 'campaign-choice', {...option.payload, choiceId: choice.id});
+    assert.deepEqual(selected.payload, expectedPayload(world, choice));
+    assert.deepEqual(scenes.applyTheaterChoice(world, 'campaign-choice', option.payload).payload, option.payload);
+    assert.throws(() => scenes.applyTheaterChoice(world, 'campaign-choice', {...option.payload, choiceId: 'unknown'}), /当前场景不允许/);
+  }
 });

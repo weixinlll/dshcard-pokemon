@@ -1,12 +1,142 @@
 {
   "version": 1,
+  "ceruleanPostgame": {
+    "contract": "仅由插件按 world 状态选择 authored 步骤；模型只演绎当前候选，不创造任务、条件或奖励。每步奖励仅领取一次，完成后随时可返回正常冒险。",
+    "sourceChapter": "cerulean-crossing",
+    "tracks": [
+      {
+        "id": "community-knot",
+        "choices": ["clear-the-bank"],
+        "steps": ["cerulean-knot-review", "pallet-knot-archive"],
+        "evidence": "玩家把绳扣交给小蓝辨认，记住了两圈一扣的收尾。"
+      },
+      {
+        "id": "waterline",
+        "choices": ["settle-by-match"],
+        "steps": ["cerulean-waterline-review", "pallet-waterline-archive"],
+        "evidence": "玩家向小霞确认水流，描出水线并圈出靠水的货位。"
+      },
+      {
+        "id": "legacy-survey",
+        "steps": ["legacy-cerulean-survey", "legacy-pallet-archive"],
+        "evidence": "旧存档没有华蓝章的有效分支记录；不补写当年经历，只记录冠军回访当天的新观察。"
+      }
+    ],
+    "steps": [
+      {
+        "id": "cerulean-knot-review",
+        "trackId": "community-knot",
+        "title": "冠军回访：把绳结画准",
+        "location": "cerulean",
+        "locationName": "华蓝市",
+        "sceneTag": "gym:cerulean",
+        "musicEvent": "surfing",
+        "prerequisites": ["石英大会冠军", "至少八枚徽章", "当前位于华蓝市", "当前战斗已结束", "至少一只伙伴仍有体力"],
+        "requiresParty": true,
+        "speakers": [{"id": "misty", "name": "小霞", "portraitId": "misty"}],
+        "summary": "小霞把冠军横幅挂在道馆外，却先把旧记录簿放到池边。",
+        "lines": [
+          {"speaker": "小霞", "portraitId": "misty", "text": "你把那幅横幅挂歪了。先别急着纠正，当年你交给小蓝的那个结，我今天想自己认一次。"},
+          {"speaker": "小霞", "portraitId": "misty", "text": "我只核对两圈一扣的收尾，不替搬运人猜别的。认完就把记录簿收好，你照常去旅行。"}
+        ],
+        "reward": {"items": {"superpotion": 1}}
+      },
+      {
+        "id": "cerulean-waterline-review",
+        "trackId": "waterline",
+        "title": "冠军回访：再画一次水线",
+        "location": "cerulean",
+        "locationName": "华蓝市",
+        "sceneTag": "gym:cerulean",
+        "musicEvent": "surfing",
+        "prerequisites": ["石英大会冠军", "至少八枚徽章", "当前位于华蓝市", "当前战斗已结束", "至少一只伙伴仍有体力"],
+        "requiresParty": true,
+        "speakers": [{"id": "misty", "name": "小霞", "portraitId": "misty"}],
+        "summary": "池边的水位退回了旧刻线，小霞等你确认当年描下的那一道。",
+        "lines": [
+          {"speaker": "小霞", "portraitId": "misty", "text": "你现在是冠军了，可别只记得终点。那次你问我水从哪边来，我们才找到靠水的货位。"},
+          {"speaker": "小霞", "portraitId": "misty", "text": "再描一遍今天的水线就好，不追查新线索。画完就收起本子，你想去哪就去哪。"}
+        ],
+        "reward": {"items": {"superpotion": 1}}
+      },
+      {
+        "id": "pallet-knot-archive",
+        "trackId": "community-knot",
+        "title": "华蓝之后：给绳结留一页",
+        "location": "pallet",
+        "locationName": "真新镇",
+        "sceneTag": "oak-lab",
+        "musicEvent": "quietReflection",
+        "prerequisites": ["已完成 cerulean-knot-review", "当前位于真新镇", "当前战斗已结束"],
+        "speakers": [{"id": "oak", "name": "大木博士", "portraitId": "oak"}],
+        "summary": "大木博士把华蓝送来的记录簿翻到空白页，没有追加新的调查。",
+        "lines": [
+          {"speaker": "大木博士", "portraitId": "oak", "text": "小霞说你今天亲自认了那个结。那就把两圈一扣画在最后一页，旁边写清是谁认的。"},
+          {"speaker": "大木博士", "portraitId": "oak", "text": "这一页归档，华蓝这件事就到这里。带上补给，继续你正常的旅行吧。"}
+        ],
+        "reward": {"items": {"superpotion": 1}}
+      },
+      {
+        "id": "pallet-waterline-archive",
+        "trackId": "waterline",
+        "title": "华蓝之后：给水线留一页",
+        "location": "pallet",
+        "locationName": "真新镇",
+        "sceneTag": "oak-lab",
+        "musicEvent": "quietReflection",
+        "prerequisites": ["已完成 cerulean-waterline-review", "当前位于真新镇", "当前战斗已结束"],
+        "speakers": [{"id": "oak", "name": "大木博士", "portraitId": "oak"}],
+        "summary": "大木博士把旧水线图和新描的图并排放在桌上，让玩家自己决定归档的文字。",
+        "lines": [
+          {"speaker": "大木博士", "portraitId": "oak", "text": "小霞说你今天又去看了水。旧图留着，新的也留着，日期可别写错。"},
+          {"speaker": "大木博士", "portraitId": "oak", "text": "归档不是再去查箱子。把这一页收好，后面的路由你自己决定。"}
+        ],
+        "reward": {"items": {"superpotion": 1}}
+      },
+      {
+        "id": "legacy-cerulean-survey",
+        "trackId": "legacy-survey",
+        "title": "冠军回访：重画今日水线",
+        "location": "cerulean",
+        "locationName": "华蓝市",
+        "sceneTag": "gym:cerulean",
+        "musicEvent": "surfing",
+        "prerequisites": ["石英大会冠军", "至少八枚徽章", "当前位于华蓝市", "当前战斗已结束", "至少一只伙伴仍有体力"],
+        "requiresParty": true,
+        "speakers": [{"id": "misty", "name": "小霞", "portraitId": "misty"}],
+        "summary": "旧记录簿没有可核对的华蓝页，小霞只邀请玩家观察今天的池边。",
+        "lines": [
+          {"speaker": "小霞", "portraitId": "misty", "text": "这页空着，我就不替你补当年的事了。今天冠军回来，先和我看看现在的水线。"},
+          {"speaker": "小霞", "portraitId": "misty", "text": "只画今天看到的。看完就收本子，冠军也有随时离开的权利。"}
+        ],
+        "reward": {"items": {"superpotion": 1}}
+      },
+      {
+        "id": "legacy-pallet-archive",
+        "trackId": "legacy-survey",
+        "title": "华蓝之后：新的岸边记录",
+        "location": "pallet",
+        "locationName": "真新镇",
+        "sceneTag": "oak-lab",
+        "musicEvent": "quietReflection",
+        "prerequisites": ["已完成 legacy-cerulean-survey", "当前位于真新镇", "当前战斗已结束"],
+        "speakers": [{"id": "oak", "name": "大木博士", "portraitId": "oak"}],
+        "summary": "大木博士收下今天的观察记录，不追问缺失的过去。",
+        "lines": [
+          {"speaker": "大木博士", "portraitId": "oak", "text": "今天的就写今天。以前那页空着也可靠，不必为了完整去猜。"},
+          {"speaker": "大木博士", "portraitId": "oak", "text": "记录收好了。这两瓶好伤药带上，后面的冒险照常继续。"}
+        ],
+        "reward": {"items": {"superpotion": 2}}
+      }
+    ]
+  },
   "id": "kanto-original-campaign",
   "title": "关都：路还很长",
   "prologue": {
     "id": "departure",
-    "title": "同一本图鉴，不同的路线",
+    "title": "出门前的球盒",
     "location": "pallet",
-    "sceneTag": "village",
+    "sceneTag": "oak-lab",
     "musicEvent": "oakSpeaks",
     "speakers": [
       {
@@ -15,48 +145,56 @@
         "portraitId": "oak"
       },
       {
-        "id": "ash",
-        "name": "小智",
-        "portraitId": "trainer_ash"
-      },
-      {
         "id": "gary",
         "name": "小茂",
         "portraitId": "rival_early"
       }
     ],
-    "summary": "大木博士把一册新的栖境记录簿交给玩家：除图鉴编号外，还要留下发现地点、伙伴状态和可复核的环境线索。小智想边旅行边补记，小茂觉得徽章和胜负才是更可靠的成长刻度。博士提到另有三位特别篇改编训练家正在关都做独立观察，彼此交换记录但不混为同一段旧旅程。",
-    "trigger": "首次选择伙伴后开启；博士刚收到常青森林的分散目击记录。",
-    "conflict": "记录越精确越能保护栖息地，也越容易被人拿去定位和捕捉。",
+    "summary": "刚选好的伙伴碰倒了桌上的旅行用品。大木赶紧扶住球盒，小茂抱着手臂等你出门。",
+    "trigger": "选择第一位伙伴后。",
+    "conflict": "收拾好旅行用品就能上路。",
     "continuity": {
       "threadId": "kanto-habitat-ledger",
-      "evidence": "博士的路线本中有几条重复的采样编号，尚未证明彼此相关。",
-      "next": "尼比的岩层样本将检验这些编号是不是同一批采样留下的。"
+      "evidence": "刚选好的伙伴碰倒旅行用品，玩家和大木一起收拾，小茂等着第一次对战。",
+      "next": "出门后从1号道路开始旅行；有空回来让博士看看真实结伴的伙伴。"
     },
     "conversation": {
-      "focus": "大木博士想让图鉴同时保护生态与留下可核查证据，却不愿把精确坐标公开成捕捉指南。小智相信并肩旅行本身能补足记录；小茂把徽章和胜负看作更可靠的刻度，担心温和说法掩盖失败。小茂是小智的劲敌，青绿（特别篇）是另一位独立观察者。",
+      "focus": "大木和玩家一起收拾用品，小茂提出第一次挑战。输赢都不影响出发。",
       "beats": [
-        "博士交给玩家的路线簿有一页被折起，折痕旁重复写着常青森林的采样编号。",
-        "小智想马上去看目击地点，小茂先问记录是否能被另一位训练家复核；博士没有替两人裁决。",
-        "小黄抱着一卷地图在门口等人，地图上标着她认为不该打扰的林缘。"
+        "伙伴碰倒球盒，大木伸手扶住，先问玩家准备带谁上路。"
       ],
-      "questions": [
-        "谁能查看完整坐标，谁只需要安全范围？",
-        "一条路线的价值由胜负证明，还是由后来者能否安全复查证明？"
-      ],
-      "revisit": "尼比会对照本章留下的样本公开范围；如果玩家愿意，小黄会解释她在地图上留下空白的原因。"
+      "questions": [],
+      "revisit": "只在真实返回研究所时回顾。"
     },
     "reward": {
       "items": {
         "potion": 2
       }
-    }
+    },
+    "stageLines": [
+      {
+        "speaker": "",
+        "text": "啪嗒。球盒滚到了桌沿，你伸手托住底下，大木博士按住盖子。最初的伙伴凑过来，鼻尖正抵在盒扣上。"
+      },
+      {
+        "speaker": "大木博士",
+        "portraitId": "oak",
+        "emotion": "joy",
+        "text": "原来你是想帮忙呀。来，这两瓶伤药放外袋，在路上用得着。"
+      },
+      {
+        "speaker": "小茂",
+        "portraitId": "rival_early",
+        "emotion": "determined",
+        "text": "你慢慢收。门我替你扶着。下次见面，我可要看看它还记不记得我。"
+      }
+    ]
   },
   "chapters": [
     {
       "id": "pewter-afterglow",
       "badgeCount": 1,
-      "title": "石阶下的编号",
+      "title": "石阶缝里的封条",
       "location": "pewter",
       "sceneTag": "gym:pewter",
       "musicEvent": "quietReflection",
@@ -65,36 +203,26 @@
           "id": "brock",
           "name": "小刚",
           "portraitId": "brock"
-        },
-        {
-          "id": "ash",
-          "name": "小智",
-          "portraitId": "trainer_ash"
-        },
-        {
-          "id": "manga-red",
-          "name": "赤红（特别篇）",
-          "portraitId": "manga-red"
         }
       ],
-      "trigger": "刚取得岩石徽章，常青森林和月见山的图鉴记录都出现相同的三角形采样记号；特别篇赤红带来另一册独立路线观察，记号笔迹与博士收到的拓片相似。",
-      "conflict": "小刚认为先确认洞口岩层与伙伴足迹，避免调查打扰野生栖地；小智想立刻沿记号追下去。赤红指出两边都还缺能够复核的样本。",
-      "summary": "小刚在道馆石阶下找到一枚嵌进矿粉里的采样封条，编号不属于道馆或研究室。赤红把记录本合上，要求先辨认样本再谈地点；小智看着封条上的新泥，担心采样者还在附近。小刚坚持先让同行伙伴休息，再核对岩层与足迹。你必须决定样本与坐标怎样进入记录簿。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "矿粉正在从封条上脱落。要留下编号，还是先辨它从哪一层矿脉沾来？",
+      "summary": "徽章到手后，你的伙伴从石阶缝里弄出一枚带矿粉的封条。小刚认出那是月见山化石箱用的。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "月见山封条编号与常青森林的重复目击标记同源，但样本去向未知。",
-        "next": "小霞和小蓝会用水道记录检查标记是否追随宝可梦迁徙。"
+        "evidence": "你们把封条带到亮处，上面印着月见山运输箱的编号。小刚指向通往山里的路。",
+        "next": "到了月见山，留意同样的箱子。先祝你旅行顺利！"
       },
       "choices": [
         {
           "id": "listen-first",
-          "label": "发布带风险说明的岩层与足迹记录",
-          "tradeoff": "公开后能请更多训练家核对编号，但精确洞口也可能被采样者再次找到。",
-          "consequence": "小刚负责加上避让条件，赤红把样本编号抄入独立副本。",
-          "echo": "尼比公开页列出三处可复核的岩层特征，洞口坐标被改成安全范围。",
+          "label": "斜着拿封条，抄下压印",
+          "tradeoff": "湿矿粉会蹭到手上",
+          "consequence": "你把封条斜过来。小刚用手挡住直射的光，你在记录簿上写下箱号末两位：十七。",
+          "echo": "转过来，对着石阶反的光。看，末两位是十七。先抄下来，跑一趟路纸可容易湿。",
           "followup": {
             "chapterId": "cerulean-crossing",
-            "text": "小霞收到公开的三处岩层范围，却发现同号记号也出现在华蓝水位记录；小刚坚持先对照环境，不能据此追捕任何宝可梦。"
+            "text": "小刚托人把你抄的末两位带来了。你看，我从浮标上拆下的货签也写着十七。"
           },
           "bonds": {
             "brock": 1,
@@ -105,25 +233,20 @@
             "pewter-public-range"
           ],
           "reward": {
-            "gadgetIds": [
-              "trainingTerminal"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "softsand": 1
-              }
+            "items": {
+              "potion": 1
             }
           }
         },
         {
           "id": "keep-moving",
-          "label": "封存坐标，只交出编号和样本",
-          "tradeoff": "保护洞口免受围观，但少了外部观察者，验证结果会更慢。",
-          "consequence": "赤红保管封存坐标，小刚只发布能安全复查的岩层编号。",
-          "echo": "尼比档案没有公布洞口位置；样本编号仍可供研究室比对。",
+          "label": "和小刚对照封条上的矿粉",
+          "tradeoff": "得回道馆柜台取石样",
+          "consequence": "小刚把白瓷盘推到窗下。温湿的矿粉化开，留下一道灰蓝色的细带，你们把颜色记在记录簿里。",
+          "echo": "这道灰蓝是月见山那批箱子沾上的。别擦，拿干纸垫着。冲过水还能不能认出来，就看这一道了。",
           "followup": {
             "chapterId": "cerulean-crossing",
-            "text": "小霞拿到匿名编号，却缺少能直接对应的地点。她不催你公开坐标，而是安排一次由水道居民陪同的现场测量。"
+            "text": "小刚说你们认出了灰蓝的粉。货签泡烂了，你摸摸这个绳扣内侧，干了以后也有一条灰蓝色带。"
           },
           "bonds": {
             "brock": 1,
@@ -133,35 +256,34 @@
             "pewter-redacted-coordinates"
           ],
           "reward": {
-            "gadgetIds": [
-              "trainingTerminal"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "softsand": 1
-              }
+            "items": {
+              "potion": 1
             }
           }
         }
       ],
       "conversation": {
-        "focus": "小刚不想让调查惊扰栖地，小智怕采样者已经离开；赤红（特别篇）习惯分开保存现场记录和推测，三人的意见不是同一条路线。小刚把伙伴休息当成调查前提。",
+        "focus": "矿粉正在从封条上脱落。要留下编号，还是先辨它从哪一层矿脉沾来？",
         "beats": [
-          "矿粉里压着一枚不属于道馆的封条，旁边的爪印在岩壁前折返。",
-          "赤红先问封条能否复核，小刚要求记下足迹而不继续追进洞口。",
-          "记录簿留有空格：公开安全范围，或封存坐标并留下取阅规则。"
+          "徽章到手后，你的伙伴从石阶缝里弄出一枚带矿粉的封条。小刚认出那是月见山化石箱用的。",
+          "别用指甲抠。我小时候替弟弟找化石，也这样抠坏过一行字。把它斜过来试试？"
         ],
-        "questions": [
-          "怎样让别人复核编号而不暴露洞口？",
-          "你要先追采样者，还是先确认伙伴没有受惊？"
-        ],
-        "revisit": "华蓝会检验同号记号是否跟随水道变化；公开范围或封存坐标都会改变小霞和小蓝能拿到的证据。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "小刚",
+          "portraitId": "brock",
+          "emotion": "认真",
+          "text": "别用指甲抠。我小时候替弟弟找化石，也这样抠坏过一行字。把它斜过来试试？"
+        }
+      ]
     },
     {
       "id": "cerulean-crossing",
       "badgeCount": 2,
-      "title": "桥下的水位线",
+      "title": "浮标上的绳扣",
       "location": "cerulean",
       "sceneTag": "gym:cerulean",
       "musicEvent": "surfing",
@@ -170,36 +292,26 @@
           "id": "misty",
           "name": "小霞",
           "portraitId": "misty"
-        },
-        {
-          "id": "ash",
-          "name": "小智",
-          "portraitId": "trainer_ash"
-        },
-        {
-          "id": "manga-blue",
-          "name": "小蓝（特别篇）",
-          "portraitId": "manga-blue"
         }
       ],
-      "trigger": "水道巡查员在桥墩发现与月见山相同的采样编号；如你公开了尼比坐标，小霞已有三处待核对范围；若封存，她只能从居民报来的水位变化开始。",
-      "conflict": "小霞担心追编号会让迁徙中的水系伙伴再次受惊；小智觉得必须尽快确认编号是否对应同一批试验。特别篇小蓝愿意追查器材来源，但反对把观察到的伙伴位置直接写进公开图。",
-      "summary": "小霞把水位线与图鉴目击记录叠在一起，发现编号出现后，几种水边伙伴改变了活动时段。她先把桥边临时通行时间写给居民；小蓝辨认出封条材质，并提醒公开目击位置会把伙伴再次推回人群视线。要查明原因，就得在沿岸居民的安全和追查器材来源之间分配时间。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "水已经浸软了货签，小蓝认得绳结，小霞记得昨天的水位。",
+      "summary": "小霞捞回的浮标上挂着一只货箱绳扣，小蓝认出了枯叶港的船运记号。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "水道编号与岩层封条同批；有未授权采样发生过，但暂不能证明采样伤害了伙伴。",
-        "next": "枯叶停电记录与货运清单可验证器材由谁运送。"
+        "evidence": "绳扣的记号与港口货箱相同，你们把要找的线索留在旅程记录里。",
+        "next": "去枯叶时留意一下吧。浮标回来了，今天先收工。"
       },
       "choices": [
         {
           "id": "clear-the-bank",
-          "label": "让水道居民参与测线并共享安全范围",
-          "tradeoff": "居民能补齐潮位证据，但临时封闭浅滩会打乱渡口与训练安排。",
-          "consequence": "小霞组织轮班测量，小蓝把伙伴的具体出现点从副本中删去。",
-          "echo": "水位记录把采样时间锁定到两次异常波动之间，沿岸通道短暂改道。",
+          "label": "把绳扣交给小蓝辨认",
+          "tradeoff": "要先解开缠住的湿绳",
+          "consequence": "小蓝从绳扣背面挑出一截短头。她把绳结打给你看，你画下两圈一扣的收尾。",
+          "echo": "小蓝给我看过，枯叶的搬运人收尾会反扣一圈。你把那个结画下来，到港口让人认认。",
           "followup": {
             "chapterId": "vermilion-current",
-            "text": "马志士看到你们愿意调整通道以保护水道，也看到那两次异常波动都发生在供电切换之后；他愿意先给你查维修日志。"
+            "text": "先把华蓝记下的两圈一扣给搬运人看。他手上的湿绳也这样收尾，正好可以问问他。"
           },
           "bonds": {
             "misty": 1,
@@ -208,30 +320,17 @@
           "flags": [
             "cerulean-community-survey"
           ],
-          "reward": {
-            "gadgetIds": [
-              "trainingTerminal",
-              "terminalArchive"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "tm13": 1
-              },
-              "terminalArchive": {
-                "nevermeltice": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "settle-by-match",
-          "label": "先取器材封条比对，再补公开水位图",
-          "tradeoff": "追设备能更快找到责任人，但居民暂时拿不到完整避让图。",
-          "consequence": "小蓝保留封条副本，小霞坚持先把每日安全通行时段贴在桥边。",
-          "echo": "器材批次对上了旧电力维护记录；公开水位图只标注可以通行的时段。",
+          "label": "问小霞从哪段水流漂来",
+          "tradeoff": "沿池边走到入水口",
+          "consequence": "小霞顺着湿痕带你走到入水口。你描出绳扣漂过的水线，在记录簿里圈出靠水的货位。",
+          "echo": "刮风那晚水都往这面推。去枯叶先看靠水的货位，最里边那排箱子离潮线最近。",
           "followup": {
             "chapterId": "vermilion-current",
-            "text": "马志士从器材批次认出枯叶港口的维护格式；小霞要求他先证明供电切换与采样时间相关，而不是凭印象指向火箭队。"
+            "text": "你沿华蓝记下的水线走到靠水的货位，最里排的木箱底边留着一道潮痕。"
           },
           "bonds": {
             "ash": 1,
@@ -240,40 +339,31 @@
           "flags": [
             "cerulean-seal-trace"
           ],
-          "reward": {
-            "gadgetIds": [
-              "trainingTerminal",
-              "terminalArchive"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "tm13": 1
-              },
-              "terminalArchive": {
-                "nevermeltice": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "小霞把居民与迁徙伙伴的安全放在追查速度前；小智怕线索消失；小蓝（特别篇）擅长从器材来源追踪，却不愿公布野外位置。水位记录还不能证明谁造成变化。",
+        "focus": "水已经浸软了货签，小蓝认得绳结，小霞记得昨天的水位。",
         "beats": [
-          "桥墩水线比居民的旧记录低了一指，旁边的采样封条却没有被水浸过。",
-          "小霞先把临时通行时段告诉居民，小蓝确认封条和尼比同批，却拒绝从编号推断伤害。",
-          "巡查员提出陪同测量，代价是错过下一班货运记录的交接。"
+          "小霞捞回的浮标上挂着一只货箱绳扣，小蓝认出了枯叶港的船运记号。",
+          "我把浮标拖上来时，鱼线还在底下走。小蓝说看结就行，可我总觉得那段水也有话说。"
         ],
-        "questions": [
-          "你们应当先测水位，还是追问谁运来了器材？",
-          "能否把目击时段公开而隐去伙伴的具体位置？"
-        ],
-        "revisit": "枯叶港的停电记录会与此处的批次交叉；居民测线的分支保留更多水位对照，封存分支则需要现场陪同。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "小霞",
+          "portraitId": "misty",
+          "emotion": "认真",
+          "text": "我把浮标拖上来时，鱼线还在底下走。小蓝说看结就行，可我总觉得那段水也有话说。"
+        }
+      ]
     },
     {
       "id": "vermilion-current",
       "badgeCount": 3,
-      "title": "港口断电的七分钟",
+      "title": "港口熄灯的七分钟",
       "location": "vermilion",
       "sceneTag": "city",
       "musicEvent": "rocketAppears",
@@ -282,36 +372,26 @@
           "id": "lt_surge",
           "name": "马志士",
           "portraitId": "lt_surge"
-        },
-        {
-          "id": "ash",
-          "name": "小智",
-          "portraitId": "trainer_ash"
-        },
-        {
-          "id": "manga-red",
-          "name": "赤红（特别篇）",
-          "portraitId": "manga-red"
         }
       ],
-      "trigger": "华蓝封条批次与枯叶维修目录吻合；若上一章选择居民测线，马志士已收到异常时段表；若优先比对封条，他先从器材编号认出维护格式。",
-      "conflict": "港口短暂停电时，一组没有市政许可的采样箱被移走。马志士要先隔离电路，避免伙伴受伤；小智想沿搬运路线追踪，小赤要求留下能证明箱子内容的证据链。",
-      "summary": "港务复核确认批号遭改写；原始日志保存下来，但采样箱已不在港区。马志士先封住仍带电的检修段，小智按他划出的安全边界追问搬运路线，赤红逐页登记交接记录。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "吊在半空的货箱晃了一下，箱里原本杂乱的抓挠声突然停了。",
+      "summary": "港口的灯灭了，移动货梯停在半空。马志士扶稳货箱，里面传来活体伙伴的叫声。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "港口电力切换、华蓝封条批次和一份改写货单指向同一段运输；货物内容未明。",
-        "next": "玉虹温室与仓库记录能证实货运目的地，不能只凭一张编号定罪。"
+        "evidence": "你们固定货梯，将货箱送到平地，再接回松脱的插头。码头的灯重新亮起。",
+        "next": "都站稳了！箱里的小家伙也没事。船还没开，先去喘口气。"
       },
       "choices": [
         {
           "id": "inspect-grid",
-          "label": "先封存维修日志并交由港务复核",
-          "tradeoff": "留下正式证据链会给采样者时间转移设备，也会让港口短时停运。",
-          "consequence": "马志士保证原始日志不可覆盖，赤红负责把水道批号交叉登记。",
-          "echo": "港务复核确认批号遭改写；原始日志保存下来，但采样箱已不在港区。",
+          "label": "先固定货梯再检查电源",
+          "tradeoff": "箱子得在平台上多等一会儿",
+          "consequence": "你用止退楔卡住平台。马志士拔下半松的插头，露出被撬弯的一脚。货梯落地后，他把插头装进证物袋。",
+          "echo": "灯复位了。你看插头上这道撬痕，跟海风没关系。把袋子口系紧，交给下一站验证。",
           "followup": {
             "chapterId": "celadon-greenhouse",
-            "text": "莉佳拿到的是经过认证的原始批号，不是采样箱本体。她因此要求在温室现场先盘点损坏与植物记录，再谈谁该负责。"
+            "text": "马志士托人送来插头，还把你们固定货梯的顺序写在袋上。我这里的箱扣也有一道同样宽的撬痕。"
           },
           "bonds": {
             "surge": 1,
@@ -320,26 +400,17 @@
           "flags": [
             "vermilion-preserved-log"
           ],
-          "reward": {
-            "gadgetIds": [
-              "campKit"
-            ],
-            "fallbackItemsByGadget": {
-              "campKit": {
-                "quickclaw": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "scout-together",
-          "label": "在马志士隔离线路后沿搬运痕迹追查",
-          "tradeoff": "你可能找到箱子，却要承担追踪途中失去原始监控副本的风险。",
-          "consequence": "小智与赤红按安全手势分段行动，马志士留下断电原始记录。",
-          "echo": "路线留下玉虹的仓库转运号，同行伙伴没有进入带电隔离区。",
+          "label": "帮忙把活体货箱送到地面",
+          "tradeoff": "得请码头师傅稍后再查线路",
+          "consequence": "你们把箱子平着抬过护栏。马志士举灯，你从气孔旁慢慢敲了两下，箱里的撞击声停了。",
+          "echo": "刚才这两下，它听进去了。我让下一站的看护也用你的办法。电源交给我。",
           "followup": {
             "chapterId": "celadon-greenhouse",
-            "text": "莉佳先看到转运号而非正式货单；她担心这是把仓库工人当成替罪羊的捷径，坚持核对温室损失和签收记录。"
+            "text": "枯叶的看护说你敲两下，箱里就安静了。你听，这一只刚才也回了一下。我们把声音放轻一点。"
           },
           "bonds": {
             "ash": 1,
@@ -348,36 +419,31 @@
           "flags": [
             "vermilion-traced-cargo"
           ],
-          "reward": {
-            "gadgetIds": [
-              "campKit"
-            ],
-            "fallbackItemsByGadget": {
-              "campKit": {
-                "quickclaw": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "马志士把电路隔离和救人放在追踪之前；小智愿意沿路线追问；赤红需要保持签收链。港口职员担心断电会影响生计，不能被写成阻挠调查的反派。",
+        "focus": "吊在半空的货箱晃了一下，箱里原本杂乱的抓挠声突然停了。",
         "beats": [
-          "港灯熄灭七分钟，备用电源切换记录却显示有人提前打开检修门。",
-          "马志士先拉开带电区，小智等到边界确认才追问货箱去向。",
-          "值班员拿出两本不同的交接簿，其中一本被雨水泡软，签名仍可辨认。"
+          "港口的灯灭了，移动货梯停在半空。马志士扶稳货箱，里面传来活体伙伴的叫声。",
+          "我托得住。里面那只刚才还在抓木板，你听，现在怎么一点声都没有？你先顾一头，我接另一头。"
         ],
-        "questions": [
-          "你愿意为保存交接簿停下追踪吗？",
-          "断电是意外、违规搬运的掩护，还是两者同时发生？"
-        ],
-        "revisit": "玉虹仓库可以核对批号；若枯叶分支选择公开维修目录，莉佳会更快找到货单第二联。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "马志士",
+          "portraitId": "lt_surge",
+          "emotion": "认真",
+          "text": "我托得住。里面那只刚才还在抓木板，你听，现在怎么一点声都没有？你先顾一头，我接另一头。"
+        }
+      ]
     },
     {
       "id": "celadon-greenhouse",
       "badgeCount": 4,
-      "title": "温室货单的第二联",
+      "title": "盆栽箱里有动静",
       "location": "celadon",
       "sceneTag": "city",
       "musicEvent": "rocketAppears",
@@ -386,41 +452,26 @@
           "id": "erika",
           "name": "莉佳",
           "portraitId": "erika"
-        },
-        {
-          "id": "jessie",
-          "name": "武藏",
-          "portraitId": "trainer_jessie"
-        },
-        {
-          "id": "james",
-          "name": "小次郎",
-          "portraitId": "trainer_james"
-        },
-        {
-          "id": "manga-green",
-          "name": "青绿（特别篇）",
-          "portraitId": "manga-green"
         }
       ],
-      "trigger": "枯叶的日志或转运号都落到玉虹温室的仓库。特别篇青绿明确说明自己不是小茂；他从独立图鉴的采样标签中认出一组重复编号，但没有权限读取公司档案。",
-      "conflict": "温室有一批植物被移出记录，武藏和小次郎承认替人搬过封箱，却说自己以为里面是实验器材。莉佳要先修复损坏的温室；青绿希望保留签收凭证，免得线索只剩口供。",
-      "summary": "盘点记录证实采样箱经过温室，签收副本把旧代码指向西尔佛。莉佳将受损苗床划为修复区，拒绝把它改作临时陈列；青绿坚持代码必须能让外部复查，不能只靠两名队员的口供。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "送货车就要转过街角，受惊的伙伴却缩在盆栽箱底，只要有人靠近就不再出声。",
+      "summary": "莉佳收到的盆栽箱里传来轻响。盖子下藏着一只受惊的伙伴，送货车正往游戏厅走。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "玉虹温室、枯叶港口批号与西尔佛旧仓代码形成三段可核验链；货物用途仍被涂掉。",
-        "next": "浅红的保管箱和采访记录会确认武藏、小次郎的说法，并提供西尔佛门禁线索。"
+        "evidence": "受惊的伙伴走到花盆旁，莉佳留在原地照看它。游戏厅车轮的印记还在门外。",
+        "next": "它留在这里就好。你若想查那辆车，往游戏厅后门看看。"
       },
       "choices": [
         {
           "id": "check-evidence",
-          "label": "先核对温室损伤、第二联与签收时间",
-          "tradeoff": "莉佳要暂停一部分培育工作作盘点；武藏和小次郎必须等证据核对，不能立刻离开。",
-          "consequence": "青绿把公司代码抄入特别篇图鉴副本，莉佳确认损失后才决定谁负责修复。",
-          "echo": "盘点记录证实采样箱经过温室，签收副本把旧代码指向西尔佛。",
+          "label": "轻轻打开箱盖",
+          "tradeoff": "盖响之前请莉佳先挡住光",
+          "consequence": "你掀开一道缝，莉佳把布垂下来遮光。箱扣的内侧留有三个偏斜的凿点，你把位置拓在纸上。",
+          "echo": "它退到布后了，我会在这里陪它。那三个凿点请留好，能凭它们认出同一批箱子。",
           "followup": {
             "chapterId": "fuchsia-traces",
-            "text": "阿桔得到的是经过莉佳盘点的签收副本；他仍要确认浅红保管箱中的物证与武藏、小次郎的口供一致。"
+            "text": "让我看看莉佳送来的拓印。保管柜里留着的空箱扣上也有三个斜点，去找带这道记号的箱子。"
           },
           "bonds": {
             "erika": 1,
@@ -431,30 +482,17 @@
           "flags": [
             "celadon-verified-copy"
           ],
-          "reward": {
-            "gadgetIds": [
-              "fieldRadar",
-              "fieldRadarPlus"
-            ],
-            "fallbackItemsByGadget": {
-              "fieldRadar": {
-                "sitrusberry": 1
-              },
-              "fieldRadarPlus": {
-                "hardstone": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "protect-the-greenhouse",
-          "label": "先修复温室，再让武藏、小次郎陪同追问",
-          "tradeoff": "恢复工作会占用调查时间；两人继续参与意味着要在现场行为中检验他们的说法。",
-          "consequence": "青绿只记录能公开复查的代码，莉佳把温室修复责任写进约定。",
-          "echo": "温室恢复供种，武藏和小次郎带你找到一张指向浅红保管柜的临时收条。",
+          "label": "请莉佳用花香引它出来",
+          "tradeoff": "要等它自己靠近花盆",
+          "consequence": "莉佳把带清香的花盆放低。伙伴从掀起的纸板边探出来，碰了碰叶片，随后伏在盆边。",
+          "echo": "记住它先探头、再碰叶子的顺序。这盆花我请人送去浅红，或许能帮同一批伙伴安静下来。",
           "followup": {
             "chapterId": "fuchsia-traces",
-            "text": "阿桔看到武藏和小次郎兑现了修复约定，但收条尚未证明箱内物证。他先让两人指出保管柜，不接受口头保证作结论。"
+            "text": "我把莉佳送的花放到失踪箱子原来的位置。刚救出的那只也探出头碰了叶子，它认得这个气味。"
           },
           "bonds": {
             "erika": 1,
@@ -464,78 +502,59 @@
           "flags": [
             "celadon-repaired-first"
           ],
-          "reward": {
-            "gadgetIds": [
-              "fieldRadar",
-              "fieldRadarPlus"
-            ],
-            "fallbackItemsByGadget": {
-              "fieldRadar": {
-                "sitrusberry": 1
-              },
-              "fieldRadarPlus": {
-                "hardstone": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "莉佳要修复受损苗床，不让植物变成证据布景；武藏和小次郎承认搬过封箱，但他们的解释不能替代凭证；青绿（特别篇）要求外部复核，不等于小茂的竞争逻辑。",
+        "focus": "送货车就要转过街角，受惊的伙伴却缩在盆栽箱底，只要有人靠近就不再出声。",
         "beats": [
-          "温室里一排幼苗的叶面朝向不一致，像是被箱体挡光后重新转向。",
-          "莉佳先划出修复区，拒绝让调查者踩入苗床；武藏只记得货箱很轻，小次郎记得签收时钟停过。",
-          "仓库第二联能证明批次经过这里，但目的栏被擦掉，青绿要求保留擦除痕迹。"
+          "莉佳收到的盆栽箱里传来轻响。盖子下藏着一只受惊的伙伴，送货车正往游戏厅走。",
+          "它刚抓了我一下。没事，我只是手伸得太快了。车轮还在响……你说，该怎样让它知道这里可以出来？"
         ],
-        "questions": [
-          "你先修复苗床，还是核对货箱签名？",
-          "两名队员的口供能否和一张有缺口的收条相互印证？"
-        ],
-        "revisit": "浅红保管柜将确认设备序号；若温室修复优先，阿桔会先看到环境变化，若证据优先则先看到签收链。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "莉佳",
+          "portraitId": "erika",
+          "emotion": "认真",
+          "text": "它刚抓了我一下。没事，我只是手伸得太快了。车轮还在响……你说，该怎样让它知道这里可以出来？"
+        }
+      ]
     },
     {
       "id": "fuchsia-traces",
       "badgeCount": 5,
-      "title": "保管柜里的样本壳",
+      "title": "被挪动的运输箱",
       "location": "fuchsia",
       "sceneTag": "city",
       "musicEvent": "rocketAppears",
       "speakers": [
-        {
-          "id": "koga",
-          "name": "阿桔",
-          "portraitId": "koga"
-        },
-        {
-          "id": "james",
-          "name": "小次郎",
-          "portraitId": "trainer_james"
-        },
         {
           "id": "manga-blue",
           "name": "小蓝（特别篇）",
           "portraitId": "manga-blue"
         }
       ],
-      "trigger": "玉虹第二联指向浅红的一只旧保管柜。若上一章先盘点，阿桔已有签收副本；若先修复温室，他得先验证武藏、小次郎指认的收条和位置。",
-      "conflict": "样本壳留下非致伤的环境数据探头，但记录显示有人用强光和噪声逼迫伙伴改变活动路线。阿桔主张先保护目击伙伴；小蓝认为必须保住设备序号，才能证明这不是一次偶发的野外观察。",
-      "summary": "柜内没有宝可梦，只有拆过的定位环和记录采样强度的薄片。小次郎承认组织曾要求他们寻找反应明显的个体，却不知道数据送往哪里；阿桔先把目击伙伴带离柜房，小蓝则要求把设备序号封存。你要选择先公开保护范围，还是先保全能追到买家的证据。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "看守以为空箱意味着伙伴已经走失，小蓝却知道，有一张假货签是她自己贴的。",
+      "summary": "看守发现保管柜旁少了一只运输箱，小蓝贴在假箱上的货签倒还挂着。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "定位环与华蓝编号同源；强光/噪声记录表明采样已改变伙伴行为，买家仍未确认。",
-        "next": "西尔佛的访问日志和研究索引能把设备买家与实验目的连接起来。"
+        "evidence": "你们排除空箱，找到通往浅红港的拖痕。看守守住剩余伙伴，小蓝跑去通知巡护员。",
+        "next": "这次可不是我的恶作剧。去港边查查，里面的伙伴还等着出来。"
       },
       "choices": [
         {
           "id": "share-clue",
-          "label": "先公布受影响范围并让阿桔保护目击点",
-          "tradeoff": "公开避让区能马上减少干扰，但设备序号暂不公开，追查买家的速度会下降。",
-          "consequence": "小蓝拿走脱敏设备副本，阿桔派巡查员守住不公开的核心栖息点。",
-          "echo": "浅红发布的是避让范围，不是宝可梦坐标；栖息点当晚停止了新的采样。",
+          "label": "沿地上的拖痕找真正的箱子",
+          "tradeoff": "得绕开还在搬货的主道",
+          "consequence": "拖痕贴着墙绕过磅秤，从窄坡下到港边。你在示意图上描出箱子离开时绕行的三个拐角。",
+          "echo": "磅秤旁边有三个拐角。他们连登记处都没经过。你把走法记好，我去叫巡护员。",
           "followup": {
             "chapterId": "saffron-reflection",
-            "text": "娜姿收到保护范围和脱敏编号。西尔佛档案中的访问号若要公开，仍需说明它不会泄露被保护的栖息点。"
+            "text": "小蓝把你画的三个拐角给我看了。西尔佛的卸货道也这样绕开门卫，我守着楼梯，你看那条坡。"
           },
           "bonds": {
             "koga": 1,
@@ -544,30 +563,17 @@
           "flags": [
             "fuchsia-protected-range"
           ],
-          "reward": {
-            "gadgetIds": [
-              "campKit",
-              "campKitPlus"
-            ],
-            "fallbackItemsByGadget": {
-              "campKit": {
-                "rawstberry": 1
-              },
-              "campKitPlus": {
-                "laxincense": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "follow-the-marks",
-          "label": "先封存完整设备序号，延后公布具体范围",
-          "tradeoff": "完整编号可追到买家，却让当地训练家暂时不知道哪里应当绕行。",
-          "consequence": "阿桔设置临时巡查，小蓝保留原始设备副本并标记未验证部分。",
-          "echo": "原始序号与西尔佛访客通行格式一致；浅红巡查只能暂用临时边界。",
+          "label": "翻看小蓝贴错的假货签",
+          "tradeoff": "得等黏胶松开，留住签角",
+          "consequence": "你沿折角揭起假签，露出底下反着贴的蓝色签尾。小蓝把两层纸压在玻璃板下，保留叠贴的次序。",
+          "echo": "正面的字想写什么都行。签尾反着贴，还藏在第二层，到了下站就找这两条。",
           "followup": {
             "chapterId": "saffron-reflection",
-            "text": "娜姿拿到完整通行格式，因此能定位一段西尔佛访问记录；她要求你先遮蔽对应栖息点，再讨论公开公司名称。"
+            "text": "我照巡护员送来的样子揭了门禁贴纸。你看，底下又有反着贴的蓝签尾，这扇是他们用过的。"
           },
           "bonds": {
             "koga": 1,
@@ -576,83 +582,59 @@
           "flags": [
             "fuchsia-full-serial"
           ],
-          "reward": {
-            "gadgetIds": [
-              "campKit",
-              "campKitPlus"
-            ],
-            "fallbackItemsByGadget": {
-              "campKit": {
-                "rawstberry": 1
-              },
-              "campKitPlus": {
-                "laxincense": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "阿桔优先保护受惊伙伴，小蓝（特别篇）必须保全设备序号，武藏和小次郎面对自己曾执行的命令。样本壳测到的是环境数据，不应被描述成致伤装置；强光和噪声记录显示后来的使用越界。",
+        "focus": "看守以为空箱意味着伙伴已经走失，小蓝却知道，有一张假货签是她自己贴的。",
         "beats": [
-          "保管柜打开后没有宝可梦，只有拆过的定位环和一片被折弯的薄膜。",
-          "小次郎承认组织让他们找反应明显的个体，却没有被告知数据的买家。",
-          "阿桔先带伙伴离开柜房，小蓝把序号抄进独立副本，两人对是否立即公开保护范围意见不同。"
+          "看守发现保管柜旁少了一只运输箱，小蓝贴在假箱上的货签倒还挂着。",
+          "那张歪的是我贴的。先别夸我聪明，我刚才真以为能把换箱子的人骗回来。你看地上，我来把这张揭开。"
         ],
-        "questions": [
-          "保护范围公开得越具体，是否越可能再次暴露伙伴？",
-          "先拿序号追买家，会不会让受惊的伙伴继续等待帮助？"
-        ],
-        "revisit": "西尔佛访问日志将确认设备去向；公开保护范围会让娜姿先收到求助，封存序号则让青绿先追权限。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "小蓝（特别篇）",
+          "portraitId": "manga-blue",
+          "emotion": "认真",
+          "text": "那张歪的是我贴的。先别夸我聪明，我刚才真以为能把换箱子的人骗回来。你看地上，我来把这张揭开。"
+        }
+      ]
     },
     {
       "id": "saffron-reflection",
       "badgeCount": 6,
-      "title": "西尔佛访问日志",
+      "title": "刷不开的那张门卡",
       "location": "saffron",
       "sceneTag": "city",
       "musicEvent": "silphCo",
       "speakers": [
         {
-          "id": "sabrina",
-          "name": "娜姿",
-          "portraitId": "sabrina"
-        },
-        {
-          "id": "gary",
-          "name": "小茂",
-          "portraitId": "rival_late"
-        },
-        {
-          "id": "manga-green",
-          "name": "青绿（特别篇）",
-          "portraitId": "manga-green"
-        },
-        {
-          "id": "manga-blue",
-          "name": "小蓝（特别篇）",
-          "portraitId": "manga-blue"
+          "id": "trainer_ash",
+          "name": "小智",
+          "portraitId": "trainer_ash"
         }
       ],
-      "trigger": "浅红的保护范围或完整序号为西尔佛访问日志提供索引。小茂（动画/游戏线）独自追查竞争者名单；青绿（特别篇）则带来独立图鉴中的代码对照，两人不是同一个人。",
-      "conflict": "娜姿可以调阅一次门禁记录，但公开员工身份会影响无关职员；小茂不愿让火箭队借“保护隐私”继续抹掉证据。小蓝希望先确定访问日志覆盖哪段采样时间。",
-      "summary": "西尔佛日志显示，有人用研发部旧权限下载栖境适应试验索引。文件没有宝可梦名字，却把样本号、运输批次和红莲研究室连在一起。小茂把空白处视为可能被抹去的责任，要求留住完整日志；青绿坚持先验证授权记录，娜姿提醒公开整段门禁会牵连无关职员。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "门禁连续报错，避难层有人敲门。电梯侧门与楼梯只能先照看一处。",
+      "summary": "西尔佛入口刷卡失败。熟悉的运输编号印在门禁上，小智已经守到楼梯口。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "西尔佛门禁、玉虹货单和红莲档案编号相连；目前能证明未授权访问，尚不能确定谁批准了试验。",
-        "next": "夏伯的旧档案解释试验最初目的，并判断后来如何改了用途。"
+        "evidence": "你们找到能打开的通道。小智留下看守，前方避难层的灯还亮着，雅典娜堵在交叉口。",
+        "next": "这边我看着。先让避难层的人出来！"
       },
       "choices": [
         {
           "id": "name-the-fear",
-          "label": "交出完整日志，由西尔佛与警方共同调查",
-          "tradeoff": "全量日志能最快锁定权限滥用者，也会暴露同一时段所有进出员工。",
-          "consequence": "小茂要求名单不得直接公开，青绿留存哈希与访问时间供外部复核。",
-          "echo": "完整日志锁定了红莲档案的访问日期，职员姓名暂交独立调查组保管。",
+          "label": "沿电梯旁的侧门进入",
+          "tradeoff": "要和小智分头看住出口",
+          "consequence": "你绕到侧门，擦掉被鞋底带上门框的灰，抄下门牌 B-17；小智用扶手边的对讲机接应避难者。",
+          "echo": "B-17，我报给救援队了。你留一份，去旧研究所也许能查到是哪批设备。",
           "followup": {
             "chapterId": "cinnabar-records",
-            "text": "夏伯看到准确访问日期后承认旧档案曾被调阅；小茂要求他解释当年授权范围，不能只交一份删节摘要。"
+            "text": "救援队的登记里有你抄的 B-17。旧研究所这排门边也挂着 B 系铭牌，我带你看那块松动的。"
           },
           "bonds": {
             "sabrina": 1,
@@ -662,26 +644,17 @@
           "flags": [
             "silph-full-audit"
           ],
-          "reward": {
-            "gadgetIds": [
-              "bondLens"
-            ],
-            "fallbackItemsByGadget": {
-              "bondLens": {
-                "brightpowder": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "choose-the-next-step",
-          "label": "先由娜姿和青绿交叉验证，公开权限异常不公开姓名",
-          "tradeoff": "先做脱敏核验保护无关职员，但调查组需要额外时间才能取得完整日志。",
-          "consequence": "小蓝用采样时间验证访问号，青绿保留独立副本；小茂暂时接受延迟。",
-          "echo": "脱敏日志确认了红莲访问日期，却仍留下一个未解释的授权空档。",
+          "label": "跟小智从楼梯进入避难层",
+          "tradeoff": "要随撤离的人慢慢下楼",
+          "consequence": "你们扶着一名腿软的管理员下楼。她站稳后说，旧研究所亮灯前有三声短响，搬箱人每次都在那时开门。",
+          "echo": "我记住她说的三声了。让她先歇一下，我把原话写给夏伯，请他认认这是什么设备。",
           "followup": {
             "chapterId": "cinnabar-records",
-            "text": "夏伯只能看到被核对过的日期而看不到授权者姓名；他先交出完整研究原册，供你判断删去姓名是否会抹掉自己的责任。"
+            "text": "小智把管理员的话抄给我了。你等一等，三声短响就是卸压提示。响过以后才往设备后面走。"
           },
           "bonds": {
             "sabrina": 1,
@@ -691,36 +664,31 @@
           "flags": [
             "silph-redacted-audit"
           ],
-          "reward": {
-            "gadgetIds": [
-              "bondLens"
-            ],
-            "fallbackItemsByGadget": {
-              "bondLens": {
-                "brightpowder": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "小茂（劲敌）追问谁批准了访问，不等同于青绿（特别篇）的权限核验；小蓝关注名单覆盖范围；娜姿只愿调阅一次，不能替职员承担公开身份的后果。",
+        "focus": "门禁连续报错，避难层有人敲门。电梯侧门与楼梯只能先照看一处。",
         "beats": [
-          "门禁日志只显示旧权限下载了栖境索引，没有出现宝可梦名字。",
-          "小茂把空白处当作被抹去的责任，青绿坚持先比对授权时间，小蓝查日志覆盖的日期边界。",
-          "娜姿把可调阅的单次授权放在桌上，要求先说明需要哪一段，不会重开整层档案。"
+          "西尔佛入口刷卡失败。熟悉的运输编号印在门禁上，小智已经守到楼梯口。",
+          "听到了吗？敲三下，停一下，又敲三下。里面还有人在等。你走前面，我保证身后这道门开着。"
         ],
-        "questions": [
-          "先查完整时间线，还是先核对谁有权访问？",
-          "公开门禁记录时，如何避免把无关员工变成调查对象？"
-        ],
-        "revisit": "红莲档案解释索引用途；完整名单会让夏伯先面对签名责任，脱敏记录则要由研究室另行确认时间线。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "小智",
+          "portraitId": "trainer_ash",
+          "emotion": "认真",
+          "text": "听到了吗？敲三下，停一下，又敲三下。里面还有人在等。你走前面，我保证身后这道门开着。"
+        }
+      ]
     },
     {
       "id": "cinnabar-records",
       "badgeCount": 7,
-      "title": "红莲档案的前后两页",
+      "title": "旧机器不该再响",
       "location": "cinnabar",
       "sceneTag": "coast",
       "musicEvent": "pokemonMansion",
@@ -729,36 +697,26 @@
           "id": "blaine",
           "name": "夏伯",
           "portraitId": "blaine"
-        },
-        {
-          "id": "manga-red",
-          "name": "赤红（特别篇）",
-          "portraitId": "manga-red"
-        },
-        {
-          "id": "jessie",
-          "name": "武藏",
-          "portraitId": "trainer_jessie"
         }
       ],
-      "trigger": "西尔佛日志把采样索引连到红莲研究室。完整名单或脱敏日志会决定夏伯先看到访问者身份，还是先看到被改写的试验时间线。",
-      "conflict": "夏伯承认早期项目原意是研究迁徙压力与安全转移，后来有人删掉休息与同意流程，把恢复数据改作筛选“服从性”的指标。赤红要求同时保留研究者责任和后来篡改记录；武藏担心公开完整姓名会让受胁迫的临时雇员承担全部后果。",
-      "summary": "研究室保存着被拆开的原始记录：前页是夏伯设计的观察指标，后页换成火箭队采样表，签名栏被刮掉，删改日期仍在。夏伯没有为旧流程辩解，主动把两版并排交出；赤红要求责任与篡改同时留档，武藏指出受胁迫的雇员不该替真正下令者承担全部后果。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "设备在无人操作时自行转动，一声提示响过，出口旁的架子跟着颤动。",
+      "summary": "夏伯听见旧研究所里一台设备异常转动。钥匙柜在机器后方，出口还被一只架子挡住。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "红莲原册证实合法观察项目被改成压力测试；火箭队样本与西尔佛权限记录属于后续篡改。",
-        "next": "常青公开会上将决定研究档案和比赛数据以什么条件留给公众。"
+        "evidence": "你们切断设备电源并清出通路。柜里的钥匙和残页都取了出来，残页提到一个叫超梦的研究对象。",
+        "next": "钥匙拿好。那段研究还有后话，今天先让这里安全下来。"
       },
       "choices": [
         {
           "id": "rebuild-record",
-          "label": "公开完整时间线并由夏伯署名承担早期疏漏",
-          "tradeoff": "完整公开最有利于审计，也会使夏伯的早期流程缺陷无法回避。",
-          "consequence": "赤红把改写页与原始页并列保存，武藏交出自己的任务批次记录。",
-          "echo": "红莲报告没有删去夏伯的签名，也明确区分了早期疏漏和后来的强迫试验。",
+          "label": "先关掉失控设备",
+          "tradeoff": "出口要再等一阵才能清开",
+          "consequence": "夏伯用手电照住仪表，你抄下断电前最后一行读数和出车时刻。转盘停住，他才把挡在出口的架子拖开。",
+          "echo": "把这个时刻记在读数旁。常青的人只要对一对出车钟，就能知道该盯哪辆车。",
           "followup": {
             "chapterId": "viridian-cedar",
-            "text": "小茂看见夏伯署名承担早期疏漏，便不再要求公开无关员工名单；他转而要求大会也公开裁判与伙伴休息规则。"
+            "text": "夏伯发来的断电读数我拿去对过出车钟了。最后这辆出发的时刻能接上，我们去把车认准。"
           },
           "bonds": {
             "blaine": 1,
@@ -768,34 +726,17 @@
           "flags": [
             "cinnabar-full-timeline"
           ],
-          "reward": {
-            "gadgetIds": [
-              "trainingTerminal",
-              "terminalArchive",
-              "moveMemory"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "tm22": 1
-              },
-              "terminalArchive": {
-                "mentalherb": 1
-              },
-              "moveMemory": {
-                "scopelens": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "protect-private-data",
-          "label": "公开试验链条，封存受胁迫雇员姓名",
-          "tradeoff": "保护姓名能降低报复风险，但读者暂时无法独立确认每一笔交接的经手人。",
-          "consequence": "夏伯署名确认流程责任，青绿的独立副本记录封存编号和复核期限。",
-          "echo": "红莲公开页保留了全部实验改写过程；姓名被封存并设定复核日期。",
+          "label": "移开出口旁的架子",
+          "tradeoff": "仪表可能在搬动时归零",
+          "consequence": "你和夏伯拖开架子，一名研究员终于能从门后挤出来。仪表熄了。研究员扶着门框，指出刚开走的车挂着一只松动的右后灯。",
+          "echo": "读数没来得及抄。先给她点水，我把右后灯的说法送给常青的巡护员。",
           "followup": {
             "chapterId": "viridian-cedar",
-            "text": "小茂接受姓名封存，但要求大会数据公开复核期限；青绿愿意以独立副本监督封存没有变成永久遮掩。"
+            "text": "那位从旧研究所出来的研究员说右后灯松了。你看路口那辆，转弯时只有右后灯在晃。"
           },
           "bonds": {
             "blaine": 1,
@@ -804,87 +745,59 @@
           "flags": [
             "cinnabar-sealed-names"
           ],
-          "reward": {
-            "gadgetIds": [
-              "trainingTerminal",
-              "terminalArchive",
-              "moveMemory"
-            ],
-            "fallbackItemsByGadget": {
-              "trainingTerminal": {
-                "tm22": 1
-              },
-              "terminalArchive": {
-                "mentalherb": 1
-              },
-              "moveMemory": {
-                "scopelens": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "夏伯承认早期观察流程被改写，不以原意替后果免责；赤红要求同时保留设计与篡改证据；武藏担心受胁迫的临时雇员承受全部处分。",
+        "focus": "设备在无人操作时自行转动，一声提示响过，出口旁的架子跟着颤动。",
         "beats": [
-          "前页写着休息与同意，后页删去两项流程，签名栏被刮掉但日期仍留在纸纤维里。",
-          "夏伯将两版并排交出，没有要求你先听他的解释；赤红坚持把设计者责任和后续篡改分开写。",
-          "武藏想从名单里划掉临时雇员，青绿提醒这样会抹掉是谁命令他们搬运。"
+          "夏伯听见旧研究所里一台设备异常转动。钥匙柜在机器后方，出口还被一只架子挡住。",
+          "我年轻时嫌这台机器太吵，闭着眼都想得起它的声音。它今天慢了半拍。先看指针，还是先给门后的人腾地方？"
         ],
-        "questions": [
-          "如何同时承认最初研究的目的和后来的伤害？",
-          "完整公开姓名能追责，封存姓名又会不会保护真正下令者？"
-        ],
-        "revisit": "常青公开会上将引用这份档案；你保留的字段决定报告能否说明改写责任而不泄露无关员工。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "夏伯",
+          "portraitId": "blaine",
+          "emotion": "认真",
+          "text": "我年轻时嫌这台机器太吵，闭着眼都想得起它的声音。它今天慢了半拍。先看指针，还是先给门后的人腾地方？"
+        }
+      ]
     },
     {
       "id": "viridian-cedar",
       "badgeCount": 8,
-      "title": "常青树下的公开规则",
+      "title": "回到最早的路口",
       "location": "viridian",
       "sceneTag": "village",
       "musicEvent": "tournament",
       "speakers": [
         {
-          "id": "giovanni",
-          "name": "坂木",
-          "portraitId": "giovanni"
-        },
-        {
           "id": "gary",
           "name": "小茂",
           "portraitId": "rival_late"
-        },
-        {
-          "id": "ash",
-          "name": "小智",
-          "portraitId": "trainer_ash"
-        },
-        {
-          "id": "manga-green",
-          "name": "青绿（特别篇）",
-          "portraitId": "manga-green"
         }
       ],
-      "trigger": "八枚徽章齐全，博士提议在报名大会前公开栖境记录簿。红莲原册的完整时间线或封存姓名方案，连同七地证据，成为公开条款的基础。",
-      "conflict": "坂木主张把资料改成短时表演，借大会展示火箭队的“管理效率”；小茂想用公平赛程证明实力；小智要求不把同行伙伴当宣传道具。青绿坚持公布数据更正流程，但提醒精确栖息点不能成为观众地图。",
-      "summary": "常青研究所准备发布采样、运输和试验改写报告。坂木提议把证据剪成宣传短片，小茂要求赛程和判分仍可复核，小智拒绝让伙伴成为大会布景；青绿补上栖息地使用规则。你可以发布含原始地点的完整副本，或先发脱敏结论并登记解封期限。石英大会照常报名，选择不会决定参赛资格。",
+      "trigger": "取得本章徽章后，旅途中自然遇见。",
+      "conflict": "最后一车正在驶远，安置点的点名却还差一个回应。小茂攥着联络器，等你决定先顾哪头。",
+      "summary": "回到常青，先前获救的伙伴正在安置点活动。最后一批运输车却又朝道馆方向开去。",
       "continuity": {
         "threadId": "kanto-habitat-ledger",
-        "evidence": "七地编号、玉虹货单、西尔佛访问日志和红莲原册形成一条可审计证据链；剩余争议是公开的边界。",
-        "next": "无论选择哪种公开方式，六轮大会都按现有规则独立进行；分支只改变人物对公开责任的看法。"
+        "evidence": "你认清了伙伴们所在的安全位置，也找到了通往最后拦截的道路。坂木的胜负仍要在真正的对战中决定。",
+        "next": "路就在前面。这一次，把最后还没回来的伙伴带回来。"
       },
       "choices": [
         {
           "id": "set-clear-terms",
-          "label": "发布完整证据和原始地点，附加栖息地使用规则",
-          "tradeoff": "最高透明度让研究者可立即复核，也会让敏感地点暴露给不负责任的观察者。",
-          "consequence": "小智与青绿共同公布禁止捕捉/骚扰的使用条款，小茂要求大会裁判公开判分依据。",
-          "echo": "报告连同坐标公开，但坐标页附上访问约束和持续巡查承诺。",
+          "label": "先去安置点确认伙伴平安",
+          "tradeoff": "运输车会先绕出街口",
+          "consequence": "你和小茂在安置点逐一核对腕牌。名单上的两处重复划掉以后，巡护员知道还有哪只需要找。",
+          "echo": "我刚才只顾着看车。你一划，才知道哪只已经回来。我把清单留给看护，到大会再见。",
           "followup": {
             "chapterId": "tournament",
-            "text": "大会开幕时，小茂会要求所有参赛记录按公开规则登记；小智提醒观众，坐标公开不代表可以闯入栖息地。"
+            "text": "报到桌压着常青寄来的安置清单。重复的两处还留着划线，最后一栏补上了看护的签名。"
           },
           "bonds": {
             "giovanni": 1,
@@ -895,26 +808,17 @@
           "flags": [
             "ledger-open-with-terms"
           ],
-          "reward": {
-            "gadgetIds": [
-              "leagueNotes"
-            ],
-            "fallbackItemsByGadget": {
-              "leagueNotes": {
-                "berryjuice": 1
-              }
-            }
-          }
+          "reward": {}
         },
         {
           "id": "refuse-the-spectacle",
-          "label": "先发布脱敏摘要，设置独立复核与解封期限",
-          "tradeoff": "保护栖息地和证人，但公众不能立刻查看全部原始地点与姓名。",
-          "consequence": "青绿负责监督解封期限，小茂同意在大会公开赛程和裁判标准，不把胜负替代调查。",
-          "echo": "脱敏摘要先行发布；封存清单、监督人和解封日期同步登记，不能无限期搁置。",
+          "label": "跟着运输车留下的轮印走",
+          "tradeoff": "安置清单得交给看护核对",
+          "consequence": "你们沿着新轮印找到了岔口。朝道馆的印记很浅，深轮印拐向旧卸货门。小茂把这一处折返标在纸上。",
+          "echo": "还好你让我先看轮印。我们把岔口报给巡护员，再去安置点等消息。",
           "followup": {
             "chapterId": "tournament",
-            "text": "大会开幕时，青绿会提醒观众复核期限已经登记；小茂依据公开判分争胜，小智则关注伙伴是否按约定休息。"
+            "text": "报到桌旁贴着巡护员的回信。他们沿你和小茂标出的岔口找到旧卸货门，车已被拦下。"
           },
           "bonds": {
             "ash": 1,
@@ -924,31 +828,26 @@
           "flags": [
             "ledger-redacted-with-review"
           ],
-          "reward": {
-            "gadgetIds": [
-              "leagueNotes"
-            ],
-            "fallbackItemsByGadget": {
-              "leagueNotes": {
-                "berryjuice": 1
-              }
-            }
-          }
+          "reward": {}
         }
       ],
       "conversation": {
-        "focus": "坂木试图把证据包装成效率宣传，小茂希望公开规则证明竞赛公平，小智拒绝让伙伴成为布景；青绿（特别篇）要求纠错流程并保护精确栖息点。大会资格和支线选择彼此独立。",
+        "focus": "最后一车正在驶远，安置点的点名却还差一个回应。小茂攥着联络器，等你决定先顾哪头。",
         "beats": [
-          "研究所外的常青树下摆着两份报告：完整地点副本和脱敏结论，均未附上伙伴姓名。",
-          "坂木提议把材料剪成短片，小茂要求保留可复核原档，小智把宣传牌从伙伴休息区移开。",
-          "青绿补上更正入口，研究员提醒公众：提交异议不等于能立即公开敏感坐标。"
+          "回到常青，先前获救的伙伴正在安置点活动。最后一批运输车却又朝道馆方向开去。",
+          "我从前只会问你是不是比我慢。今天我倒巴不得你喊我等一等。点名差最后一声，车也快过弯了。"
         ],
-        "questions": [
-          "可以公开结论，却不公开原始地点吗？",
-          "若报告留有解封期限，谁负责在期限到来时复核？"
-        ],
-        "revisit": "无论选择完整副本还是脱敏结论，石英大会仍按原赛程进行；大会之后人物会回来回应公众质疑和档案复核。"
-      }
+        "questions": [],
+        "revisit": "只引用玩家已经完成的行动与真实伙伴。"
+      },
+      "stageLines": [
+        {
+          "speaker": "小茂",
+          "portraitId": "rival_late",
+          "emotion": "认真",
+          "text": "我从前只会问你是不是比我慢。今天我倒巴不得你喊我等一等。点名差最后一声，车也快过弯了。"
+        }
+      ]
     }
   ],
   "tournament": {
@@ -971,12 +870,27 @@
         "trainer": "矢岛",
         "portraitId": "cool_trainer_m",
         "levels": [
-          38,
-          39
+          47,
+          49
         ],
         "species": [
-          16,
-          19
+          18,
+          20
+        ],
+        "sceneTag": "tournament:qualifier",
+        "openingLines": [
+          {
+            "speaker": "矢岛",
+            "portraitId": "cool_trainer_m",
+            "emotion": "认真",
+            "text": "刚才还以为又是一位新人。能走过八座道馆，你们一定有自己的打法。"
+          },
+          {
+            "speaker": "矢岛",
+            "portraitId": "cool_trainer_m",
+            "emotion": "坚定",
+            "text": "我已经准备好了。轮到我们上场。"
+          }
         ]
       },
       {
@@ -985,14 +899,29 @@
         "trainer": "小霞",
         "portraitId": "misty",
         "levels": [
-          41,
-          42,
-          43
+          50,
+          51,
+          52
         ],
         "species": [
           120,
           54,
           121
+        ],
+        "sceneTag": "tournament:grass",
+        "openingLines": [
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "期待",
+            "text": "这回是草地场，水系也得先找准立足点。你可别按道馆那一战记我。"
+          },
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "坚定",
+            "text": "胜负在这里分，路还可以一起走。开始吧！"
+          }
         ]
       },
       {
@@ -1001,16 +930,31 @@
         "trainer": "小刚",
         "portraitId": "brock",
         "levels": [
-          44,
-          45,
-          45,
-          46
+          53,
+          54,
+          54,
+          55
         ],
         "species": [
           95,
           74,
           111,
           95
+        ],
+        "sceneTag": "tournament:rock",
+        "openingLines": [
+          {
+            "speaker": "小刚",
+            "portraitId": "brock",
+            "emotion": "认真",
+            "text": "石板有缝。别只盯着招式，看它每次落脚会不会犹豫。"
+          },
+          {
+            "speaker": "小刚",
+            "portraitId": "brock",
+            "emotion": "坚定",
+            "text": "这一次我站在你对面。让伙伴把一路练出来的东西使出来。"
+          }
         ]
       },
       {
@@ -1019,11 +963,11 @@
         "trainer": "小智",
         "portraitId": "trainer_ash",
         "levels": [
-          47,
-          47,
-          48,
-          48,
-          49
+          55,
+          56,
+          56,
+          57,
+          58
         ],
         "species": [
           25,
@@ -1031,19 +975,48 @@
           7,
           6,
           58
+        ],
+        "shortTeam": [
+          {
+            "speciesId": 25,
+            "level": 55
+          },
+          {
+            "speciesId": 1,
+            "level": 56
+          },
+          {
+            "speciesId": 6,
+            "level": 57
+          }
+        ],
+        "sceneTag": "tournament:main",
+        "openingLines": [
+          {
+            "speaker": "小智",
+            "portraitId": "trainer_ash",
+            "emotion": "期待",
+            "text": "走到八强啦。今天我们都全力以赴，皮卡丘，准备！"
+          },
+          {
+            "speaker": "小智",
+            "portraitId": "trainer_ash",
+            "emotion": "坚定",
+            "text": "现在让我看看，你们认真争胜是什么样子。皮卡丘，我们上！"
+          }
         ]
       },
       {
         "number": 5,
         "label": "半决赛",
-        "trainer": "小茂",
-        "portraitId": "rival_late",
+        "trainer": "青绿（特别篇）",
+        "portraitId": "manga-green",
         "levels": [
-          53,
-          54,
-          54,
-          55,
-          56
+          58,
+          59,
+          59,
+          60,
+          61
         ],
         "species": [
           18,
@@ -1051,6 +1024,35 @@
           112,
           103,
           130
+        ],
+        "shortTeam": [
+          {
+            "speciesId": 18,
+            "level": 58
+          },
+          {
+            "speciesId": 65,
+            "level": 59
+          },
+          {
+            "speciesId": 112,
+            "level": 60
+          }
+        ],
+        "sceneTag": "tournament:semi",
+        "openingLines": [
+          {
+            "speaker": "青绿（特别篇）",
+            "portraitId": "manga-green",
+            "emotion": "认真",
+            "text": "我会认真看你的换人和判断。场上有什么变化，就当场应对。"
+          },
+          {
+            "speaker": "青绿（特别篇）",
+            "portraitId": "manga-green",
+            "emotion": "坚定",
+            "text": "不用向任何人证明你像谁。给出你自己的指挥。"
+          }
         ]
       },
       {
@@ -1059,11 +1061,11 @@
         "trainer": "小茂",
         "portraitId": "rival_late",
         "levels": [
-          59,
-          57,
-          59,
-          59,
+          60,
+          60,
           61,
+          61,
+          62,
           63
         ],
         "species": [
@@ -1073,9 +1075,92 @@
           103,
           130,
           6
+        ],
+        "shortTeam": [
+          {
+            "speciesId": 130,
+            "level": 60
+          },
+          {
+            "speciesId": 103,
+            "level": 61
+          },
+          {
+            "level": 63
+          }
+        ],
+        "sceneTag": "tournament:final",
+        "openingLines": [
+          {
+            "speaker": "小茂",
+            "portraitId": "rival_late",
+            "emotion": "期待",
+            "text": "最初那场对战，好像已经很远了。今天这边只有你和我。"
+          },
+          {
+            "speaker": "小茂",
+            "portraitId": "rival_late",
+            "emotion": "坚定",
+            "text": "我想赢，也知道你为什么走到了这里。把最后一场打好吧。"
+          }
         ]
       }
-    ]
+    ],
+    "sceneTag": "tournament-lobby",
+    "musicEvent": "tournament",
+    "summary": "检录后从八强打到决赛，每场可带三只伙伴。小智、青绿和小茂已在出场通道等你。",
+    "trigger": "取得八枚徽章后在石英高原检录。报名与每轮出战均由实际赛程确认。",
+    "conflict": "想证明一路的成长，也要接受一场失利就会止步。伙伴的选择和状态比赛前宣言更重要。",
+    "speakers": [
+      {
+        "id": "oak",
+        "name": "大木博士",
+        "portraitId": "oak"
+      },
+      {
+        "id": "ash",
+        "name": "小智",
+        "portraitId": "trainer_ash"
+      },
+      {
+        "id": "gary",
+        "name": "小茂",
+        "portraitId": "rival_late"
+      }
+    ],
+    "stageLines": [
+      {
+        "speaker": "大木博士",
+        "portraitId": "oak",
+        "emotion": "关心",
+        "text": "检录口就在前面。八枚徽章能证明资格，把最想先出战的三只伙伴排在队伍前面。上场后，能用的只有招式和携带物。"
+      },
+      {
+        "speaker": "小智",
+        "portraitId": "trainer_ash",
+        "emotion": "期待",
+        "text": "在场外我给你加油。真站到对面，我和皮卡丘可会拼到底！"
+      },
+      {
+        "speaker": "小茂",
+        "portraitId": "rival_late",
+        "emotion": "坚定",
+        "text": "调查的事，我会接着盯。进了赛场，就先把眼前这一场打好。"
+      }
+    ],
+    "conversation": {
+      "focus": "石英大会有独立赛程；新报名从八强打到决赛。熟人能互相支持，也能在场上争胜。火箭队调查只呼应实际公开或封存记录，不临时绑架赛程。天王挑战与大会独立，获得大会冠军后再开放，不把两种冠军称号混为一谈。",
+      "beats": [
+        "检录处核对徽章与伙伴状态，只在报名成功后发放实际赛程。",
+        "一位熟人走过出场通道，先说自己的打法与顾虑，不预告胜负。",
+        "败者可以为伙伴停下来，胜者也要听见对手最后一句。"
+      ],
+      "questions": [
+        "如果下一场正是一路同行的人，你最想提醒自己什么？",
+        "想证明自己时，你怎样判断伙伴真的准备好了？"
+      ],
+      "revisit": "每轮只引用已结束的真实赛果与出战名单。落败后可重新报名，不改写旧轮战果。"
+    }
   },
   "leagueUnlock": {
     "requiresTournamentChampion": true,
@@ -1109,5 +1194,77 @@
       "continuity": "threadId、evidence、next；scene.trigger / scene.conflict 描述前因和立场冲突",
       "branch": "branchEchoes 仅包含已选分支针对当前章/大会的后续回响；选择由 campaign-choice API 原样校验。"
     }
+  },
+  "battleScenes": {
+    "elite:lorelei": [
+      {
+        "speaker": "科拿",
+        "portraitId": "lorelei",
+        "emotion": "平静",
+        "text": "脚下很滑，先让伙伴站稳。紧张的时候，你会不会听见它想换个位置？"
+      },
+      {
+        "speaker": "科拿",
+        "portraitId": "lorelei",
+        "emotion": "坚定",
+        "text": "现在，给我看你在压力下仍能做出的判断。"
+      }
+    ],
+    "elite:bruno": [
+      {
+        "speaker": "希巴",
+        "portraitId": "bruno",
+        "emotion": "认真",
+        "text": "我和伙伴每天练的，不只是力量。受了一击后还能稳住脚步，靠的是互相信任。"
+      },
+      {
+        "speaker": "希巴",
+        "portraitId": "bruno",
+        "emotion": "坚定",
+        "text": "站到场上来。把你们练过的东西交给这一场。"
+      }
+    ],
+    "elite:agatha": [
+      {
+        "speaker": "菊子",
+        "portraitId": "agatha",
+        "emotion": "平静",
+        "text": "大木总爱先看记录。我看人，先看他输了半步会怎么做。"
+      },
+      {
+        "speaker": "菊子",
+        "portraitId": "agatha",
+        "emotion": "期待",
+        "text": "别急着给自己写结论。你面前这场，还没开始呢。"
+      }
+    ],
+    "elite:lance": [
+      {
+        "speaker": "阿渡",
+        "portraitId": "lance",
+        "emotion": "认真",
+        "text": "走到这里，足够说明你的实力。可力量越大，越要听得见伙伴的停顿。"
+      },
+      {
+        "speaker": "阿渡",
+        "portraitId": "lance",
+        "emotion": "坚定",
+        "text": "让我看看，你能否在想赢的时候仍把它看清。"
+      }
+    ],
+    "elite:champion": [
+      {
+        "speaker": "小茂",
+        "portraitId": "rival_late",
+        "emotion": "期待",
+        "text": "大会那一场我记得。可冠军的席位，要在这里重新争一次。"
+      },
+      {
+        "speaker": "小茂",
+        "portraitId": "rival_late",
+        "emotion": "坚定",
+        "text": "一路调查、旅行、训练，现在都站在你身后。向我走过来吧。"
+      }
+    ]
   }
 }

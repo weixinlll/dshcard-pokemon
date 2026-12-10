@@ -79,7 +79,8 @@ class Battle {
     this.add("t:", Math.floor(Date.now() / 1e3));
     const format = options.format || import_dex.Dex.formats.get(options.formatid, true);
     this.format = format;
-    this.dex = import_dex.Dex.forFormat(format);
+    const formatDex = import_dex.Dex.forFormat(format);
+    this.dex = options.frlgDex ? options.frlgDex(formatDex) : formatDex;
     this.gen = this.dex.gen;
     this.ruleTable = this.dex.formats.getRuleTable(format);
     this.trunc = this.dex.trunc;
@@ -187,8 +188,8 @@ class Battle {
   toJSON() {
     return import_state.State.serializeBattle(this);
   }
-  static fromJSON(serialized) {
-    return import_state.State.deserializeBattle(serialized);
+  static fromJSON(serialized, frlgDex) {
+    return import_state.State.deserializeBattle(serialized, frlgDex);
   }
   get p1() {
     return this.sides[0];

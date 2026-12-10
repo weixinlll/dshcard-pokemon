@@ -1,0 +1,749 @@
+/* A clear field, thin status plates and one command area for both formats. */
+body.native-mode.battle-focus .main-column {
+  --battle-ink:#18333d;
+  --battle-paper:#f0f2e7;
+  --battle-red:#a8544b;
+  --battle-bright:#d88875;
+  --battle-line:#a6bab2;
+  --battle-control-width:clamp(310px,31%,430px);
+  container:battle-field / inline-size;
+  font-family:"Instrument Sans",system-ui,"Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab] {
+  position:absolute;
+  left:auto;
+  right:clamp(16px,3%,48px);
+  bottom:clamp(14px,3%,38px);
+  width:var(--battle-control-width);
+  height:auto;
+  max-height:calc(100% - 94px);
+  min-width:0;
+  gap:8px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:none;
+  backdrop-filter:none;
+  box-shadow:none;
+  color:var(--battle-ink);
+}
+/* Crisp, die-cut controls over an unobstructed field. */
+body.native-mode.battle-focus .main-column .action-card[data-result=""]::before { content:none; }
+body.native-mode.battle-focus .main-column .arena::after {
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,#0814271c,transparent 36%,transparent 60%,#09152453);
+}
+body.native-mode.battle-focus .main-column .action-card .battle-command-bar {
+  display:flex;justify-content:flex-start;gap:8px;margin:0;padding:0;background:none;
+}
+body.native-mode.battle-focus .main-column .action-card .battle-command-bar button {
+  --command-color:#ef4968;display:flex;align-items:center;gap:15px;min-width:44px;min-height:44px;
+  padding:0;border:1px solid #a5bfba85;border-radius:50%;background:#193340f5;color:#f8f1e3;box-shadow:0 5px 18px #09182348;
+  font-size:20px;font-weight:800;text-align:left;
+}
+body.native-mode.battle-focus .main-column [data-battle-tab=pokemon] { --command-color:#39ba8b!important; }
+body.native-mode.battle-focus .main-column [data-battle-tab=bag] { --command-color:#e6b43d!important; }
+body.native-mode.battle-focus .main-column [data-battle-tab=run] { --command-color:#50a8d6!important; }
+body.native-mode.battle-focus .main-column .battle-action-icon {
+  display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;
+  background:var(--command-color);color:#fff;
+}
+body.native-mode.battle-focus .main-column .battle-action-icon svg { display:block;width:25px;height:25px; }
+body.native-mode.battle-focus .main-column .action-card .battle-command-bar .battle-action-label { display:none; }
+body.native-mode.battle-focus .main-column .action-card .battle-command-bar button:is(:hover,[aria-selected=true]):not(:disabled) {
+  background:#31545e;color:#fff;border-color:#d0e1d9;
+}
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] { width:clamp(230px,22%,310px); }
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] .battle-command-bar { flex-direction:column;gap:9px; }
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] .battle-command-bar button {
+  min-height:54px;justify-content:flex-start;padding:5px 20px 5px 9px;border-radius:7px;
+}
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] .battle-action-icon { width:36px;height:36px; }
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] .battle-action-label { display:block; }
+body.native-mode.battle-focus .main-column .action-card .battle-menu-bar {
+  display:flex;position:absolute;top:6px;right:0;z-index:2;justify-content:flex-end;min-height:0;padding:0;background:none;border:0;
+}
+body.native-mode.battle-focus .main-column .action-card .battle-menu-bar strong { display:none; }
+body.native-mode.battle-focus .main-column .action-card .battle-menu-back {
+  display:block;min-height:36px;padding:4px 13px;border:1px solid #b4cbc27d;border-radius:5px;background:#183440f2;color:#f8f1e3;
+  font-weight:650;
+}
+body.native-mode.battle-focus .main-column .action-card[data-result=""] .action-body {
+  background:none;border:0;padding:0;border-radius:0;
+}
+body.native-mode.battle-focus .main-column .action-card[data-tab=moves] .move-grid,
+body.native-mode.battle-focus .main-column .doubles-commands .doubles-picks { grid-template-columns:minmax(0,1fr);gap:8px; }
+body.native-mode.battle-focus .main-column .action-card .move-button {
+  position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) 78px;
+  grid-template-areas:"type name pp" "type effect pp";align-items:center;gap:0 12px;
+  min-width:0;min-height:61px;padding:0 0 0 9px;border:0;border-radius:32px 12px 32px 32px;
+  background:color-mix(in srgb,var(--move-accent,#9098a2) 72%,#fff);box-shadow:2px 3px 0 #11161d;color:#15171d;text-shadow:none;text-align:left;
+}
+body.native-mode.battle-focus .main-column .action-card .move-button:hover:not(:disabled),
+body.native-mode.battle-focus .main-column .action-card .move-button:focus-visible {
+  background:#191b20;color:#fff;box-shadow:2px 3px 0 #ffffffc0;
+}
+body.native-mode.battle-focus .main-column .action-card .move-button:disabled { opacity:.55; }
+body.native-mode.battle-focus .main-column .action-card .move-button .move-name { color:inherit; }
+body.native-mode.battle-focus .main-column .action-card .move-button :is(.move-top,strong) {
+  grid-area:name;align-self:end;min-width:0;font-size:19px;font-weight:800;line-height:1.25;
+}
+body.native-mode.battle-focus .main-column .action-card .move-button :is(.move-bottom,small) {
+  grid-area:effect;align-self:start;min-width:0;margin:2px 0 6px;font-size:11px;line-height:1.2;color:#30363f;
+}
+body.native-mode.battle-focus .main-column .action-card .move-button:is(:hover,:focus-visible):not(:disabled) :is(.move-bottom,small) { color:#d5d8df; }
+body.native-mode.battle-focus .main-column .action-card .move-button .type-pill {
+  grid-area:type;display:grid;place-items:center;width:38px;height:38px;padding:0;border:0;border-radius:50%;
+  background:var(--move-accent,#9098a2);box-shadow:none;font-size:0;text-shadow:none;
+}
+body.native-mode.battle-focus .main-column .type-pill::before {
+  content:"";width:66%;height:66%;background:#fff;mask:var(--type-symbol) center/contain no-repeat;
+}
+body.native-mode.battle-focus .main-column .move-pp {
+  grid-area:pp;align-self:stretch;display:grid;place-items:center;padding-left:8px;
+  clip-path:polygon(16px 0,100% 0,100% 100%,0 100%);border-radius:0 12px 32px 0;
+  background:#191b20;color:#fff;font-size:14px;font-weight:750;white-space:nowrap;
+}
+body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] .battle-command-bar:not(:has(button:hover)) button[data-battle-tab=moves] { background:#31545e;color:#fff;border-color:#d0e1d9; }
+body.native-mode.battle-focus.double-battle .main-column .action-card[data-double=true] .battle-menu-bar { display:flex; }
+body.native-mode.battle-focus .main-column .action-card .battle-item-choice .bag-item-thumb { display:grid;place-items:center; }
+body.native-mode.battle-focus .main-column .action-card .battle-item-choice .bag-item-thumb img { width:32px;height:32px; }
+body.native-mode.battle-focus .main-column .battle-item-detail { display:flex;gap:12px;align-items:center;grid-column:1/-1;margin-bottom:8px; }
+body.native-mode.battle-focus .main-column .battle-item-detail-art { display:grid;place-items:center;flex:none;width:44px;height:44px;background:#efdca9;border-radius:4px; }
+body.native-mode.battle-focus .main-column .battle-item-detail-art img { width:36px;height:36px;object-fit:contain;image-rendering:pixelated; }
+body.native-mode.battle-focus .main-column .battle-item-detail p { margin:3px 0 0;color:#616671;font-size:12px;line-height:1.4; }
+/* Each command opens its own compact game menu within the field. */
+body.native-mode.battle-focus .main-column .action-card[data-result]:is([data-tab=bag],[data-tab=pokemon]) { width:min(520px,48%); }
+body.native-mode.battle-focus .main-column .action-card :is(#battleBagPanel,#battlePokemonPanel,#battleRunPanel) {
+  --menu-accent:#e3b43b;position:relative;padding:16px;background:#f8f9fa;border:0;border-top:7px solid var(--menu-accent);
+  border-radius:4px 4px 18px 4px;box-shadow:4px 5px 0 #151a21;color:#232730;
+}
+body.native-mode.battle-focus .main-column .action-card #battlePokemonPanel { --menu-accent:#e74b64; }
+body.native-mode.battle-focus .main-column .action-card #battleRunPanel { --menu-accent:#50a8d6; }
+body.native-mode.battle-focus .main-column .action-card .battle-panel-hint { margin:0 0 10px;color:#636771;font-size:12px; }
+body.native-mode.battle-focus .main-column .action-card #battlePokemonPanel>.tool-button { display:none; }
+body.native-mode.battle-focus .main-column .action-card .switch-tray {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0;background:none;border:0;max-height:none;
+}
+body.native-mode.battle-focus .main-column .action-card .switch-option {
+  display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:5px;min-height:72px;min-width:0;
+  padding:8px 7px;border:0;border-radius:4px 4px 14px 4px;background:#e7ebee;color:#1f2430;
+}
+body.native-mode.battle-focus .main-column .action-card .switch-option img { width:44px;height:44px;object-fit:contain; }
+body.native-mode.battle-focus .main-column .switch-option :is(strong,small) { display:block; }
+body.native-mode.battle-focus .main-column .switch-option strong { font-size:13px;color:inherit; }
+body.native-mode.battle-focus .main-column .switch-option small { font-size:10px;color:#606773; }
+body.native-mode.battle-focus .main-column .action-card .switch-option[data-active=true] { background:#e34a64;color:#fff;opacity:1; }
+body.native-mode.battle-focus .main-column .action-card .switch-option[data-active=true] small { color:#fff; }
+body.native-mode.battle-focus .main-column .action-card .switch-option[data-fainted=true] { opacity:.48; }
+body.native-mode.battle-focus .main-column .switch-option .switch-hp { display:block;height:4px;margin-top:6px;background:linear-gradient(90deg,#31bb97 var(--hp),#bcc2cb var(--hp)); }
+body.native-mode.battle-focus .main-column .action-card .switch-option:hover:not(:disabled) { background:#232730;color:#fff; }
+body.native-mode.battle-focus .main-column .action-card .battle-bag-items { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px; }
+body.native-mode.battle-focus .main-column .action-card .battle-item-choice {
+  display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:6px;min-height:62px;
+  min-width:0;padding:8px;border:0;border-radius:4px 4px 14px 4px;background:#e7ebee;color:#232730;
+}
+body.native-mode.battle-focus .main-column .battle-item-choice .bag-item-thumb { width:32px;height:32px;object-fit:contain; }
+body.native-mode.battle-focus .main-column .battle-item-choice strong { font-size:13px; }
+body.native-mode.battle-focus .main-column .battle-item-choice span { font-size:11px; }
+body.native-mode.battle-focus .main-column .action-card .battle-item-choice[aria-pressed=true] { background:#232730;color:#fff; }
+body.native-mode.battle-focus .main-column .action-card .battle-item-confirm { margin-top:12px;padding:12px 0 0;border:0;border-top:1px solid #d1d5dc;background:none; }
+body.native-mode.battle-focus .main-column .battle-item-confirm :is(select,button),
+body.native-mode.battle-focus .main-column .action-card .run-button { min-height:40px;border-radius:3px;border:1px solid #c8ccd4;background:#fff;color:#232730; }
+body.native-mode.battle-focus .main-column .battle-item-confirm #battleItemUse,
+body.native-mode.battle-focus .main-column .action-card .run-button { background:#232730;color:#fff;border:0; }
+body.native-mode.battle-focus .main-column .action-card .bag-pages { grid-column:1/-1; }
+
+
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=normal] { --move-accent:#9fa19f; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=fire] { --move-accent:#ee8130; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=water] { --move-accent:#6390f0; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=electric] { --move-accent:#f7d02c; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=grass] { --move-accent:#7ac74c; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=ice] { --move-accent:#96d9d6; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=fighting] { --move-accent:#c22e28; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=poison] { --move-accent:#a33ea1; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=ground] { --move-accent:#e2bf65; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=flying] { --move-accent:#a98ff3; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=psychic] { --move-accent:#f95587; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=bug] { --move-accent:#a6b91a; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=rock] { --move-accent:#b6a136; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=ghost] { --move-accent:#735797; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=dragon] { --move-accent:#6f35fc; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=dark] { --move-accent:#705746; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=steel] { --move-accent:#b7b7ce; }
+body.native-mode.battle-focus .main-column .action-card .move-button[data-type=fairy] { --move-accent:#d685ad; }
+/* A visible cursor and a common die-cut edge tie the menus together. */
+body.native-mode.battle-focus .main-column .action-card .move-button { box-shadow:0 0 0 2px #161b22,3px 4px 0 #0a152a55; }
+body.native-mode.battle-focus .main-column .action-card .move-button:is(:hover,:focus-visible):not(:disabled)::after {
+  content:"";position:absolute;left:-15px;top:calc(50% - 7px);border-block:7px solid transparent;border-left:10px solid #fff;filter:drop-shadow(-2px 0 #171b22);pointer-events:none;
+}
+body.native-mode.battle-focus .main-column .action-card:not([data-tab=main]) .battle-command-bar button[aria-selected=true] {
+  padding:4px;background:#191b20;outline:1px solid #fff;outline-offset:1px;
+}
+body.native-mode.battle-focus .main-column .action-card:not([data-tab=main]) .battle-command-bar button[aria-selected=true] .battle-action-icon { width:36px;height:36px; }
+body.native-mode.battle-focus .main-column .battle-pocket-header { display:flex;align-items:center;gap:9px;margin:0 0 12px; }
+body.native-mode.battle-focus .main-column .battle-pocket-header .battle-action-icon { width:31px;height:31px;background:var(--menu-accent); }
+body.native-mode.battle-focus .main-column .battle-pocket-header svg { width:19px;height:19px; }
+body.native-mode.battle-focus .main-column .battle-pocket-header strong { font-size:17px; }
+body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status { width:min(92%,260px);padding:10px 16px 8px; }
+body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status strong { font-size:17px; }
+body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status small { font-size:12px; }
+@container battle-field (width <= 680px) {
+  body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status { width:min(95%,162px);padding:7px 12px 6px; }
+  body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status strong { font-size:13px; }
+  body.native-mode.battle-focus .main-column .arena.is-doubles .double-active-status small { font-size:10px; }
+}
+/* Type symbols from duiker101/pokemon-type-svg-icons, credited in THIRD_PARTY_NOTICES.md. */
+.move-button[data-type=normal] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M481%20256C481%20380.264%20380.264%20481%20256%20481C131.736%20481%2031%20380.264%2031%20256C31%20131.736%20131.736%2031%20256%2031C380.264%2031%20481%20131.736%20481%20256ZM384.571%20256C384.571%20327.008%20327.008%20384.571%20256%20384.571C184.992%20384.571%20127.429%20327.008%20127.429%20256C127.429%20184.992%20184.992%20127.429%20256%20127.429C327.008%20127.429%20384.571%20184.992%20384.571%20256Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=fire] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M352.258%20395.394C358.584%20372.263%20346.305%20324.71%20346.305%20324.71C346.305%20324.71%20337.399%20363.449%20323.483%20377.767C311.611%20389.98%20297.066%20398.451%20276.206%20400.677C293.261%20392.393%20304.99%20375.12%20304.99%20355.155C304.99%20327.129%20281.878%20304.409%20253.368%20304.409C224.858%20304.409%20201.745%20327.129%20201.745%20355.155C201.745%20362.809%20203.47%20370.068%20206.557%20376.576C188.725%20362.37%20185.921%20339.594%20185.921%20339.594C185.921%20339.594%20166.009%20422.264%20220.875%20461.152C275.74%20500.04%20383.219%20466.614%20383.219%20466.614C383.219%20466.614%20229.41%20574.837%20115.436%20457.05C17.2568%20355.584%2089.8111%20222.003%2089.8111%20222.003C89.8111%20222.003%2086.6777%20234.395%2086.6777%20248.78C86.6777%20263.165%2094.477%20274.11%2094.477%20274.11C94.477%20274.11%20117.742%20225.071%20135.848%20205.128C152.984%20186.254%20174.465%20170.946%20193.019%20157.724C207.301%20147.546%20219.849%20138.604%20227.343%20130.223C268.62%2084.0687%20243.311%200%20243.311%200C243.311%200%20289.841%2041.02%20302.831%2093.9978C307.783%20114.192%20304.597%20137.169%20301.749%20157.716C297.125%20191.072%20293.388%20218.025%20326.793%20216.276C380.775%20213.449%20333.866%20130.223%20333.866%20130.223C333.866%20130.223%20456.318%20194.583%20447.17%20307.145C438.021%20419.707%20313.324%20445.297%20313.324%20445.297C313.324%20445.297%20345.931%20418.525%20352.258%20395.394Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=water] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M422.172%20346.515C422.172%20437.897%20347.813%20511.977%20256.086%20511.977C164.359%20511.977%2090%20437.897%2090%20346.515C90%20257.639%20247.102%2013.5479%20255.718%200.22781C255.915%20-0.0759384%20256.258%20-0.0759358%20256.454%200.227813C265.07%2013.5479%20422.172%20257.639%20422.172%20346.515ZM228.4%20458.931C144.12%20440.49%20158.542%20347.13%20158.542%20347.13C158.542%20347.13%20181.556%20403.488%20237.405%20421.744C293.253%20439.999%20360.745%20413.225%20360.745%20413.225C360.745%20413.225%20312.68%20477.371%20228.4%20458.931Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=electric] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M152.56%200.583659C152.461%200.29796%20152.674%200%20152.976%200H332.805C332.998%200%20333.169%200.125587%20333.226%200.309782L415.824%20267.171C415.911%20267.454%20415.7%20267.741%20415.403%20267.741H295.684C295.538%20267.741%20295.433%20267.88%20295.473%20268.021L364.135%20509.726C364.269%20510.195%20363.654%20510.501%20363.361%20510.111L96.5295%20155.267C96.3115%20154.977%2096.5184%20154.563%2096.881%20154.563H205.536C205.687%20154.563%20205.793%20154.414%20205.743%20154.271L152.56%200.583659Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=grass] { --type-symbol:url("data:image/svg+xml,%3Csvg%20fill%3D%22none%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20clip-rule%3D%22evenodd%22%20d%3D%22m97.4121%20440.649c-1.7574-1.653-3.4954-3.338-5.2132-5.056-90.68455-90.684-90.68453-237.713%200-328.397%2090.6841-90.6849%20379.6401-96.7516%20379.6401-96.7516s39.442%20334.4646-51.242%20425.1486c-80.54%2080.54-205.522%2089.55-296.005%2027.031l72.908-89.471%20116.55-25.163-95.139-9.511%2060.462-61.562%2068.824-15.077-54.422-16.117%2054.422-98.176-77.41%2086.828-29.893-42.183%2010.523%2069.648-53.917%2060.782-24.993-76.9v102.268z%22%20fill%3D%22%23fff%22%20fill-rule%3D%22evenodd%22%2F%3E%3C%2Fsvg%3E"); }
+.move-button[data-type=ice] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M384.304%2039.0418L385.879%20177.392L265.209%20235.319L263.721%20104.69L384.304%2039.0418Z%22%20fill%3D%22white%22%2F%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M505.269%20257.047L385.814%20325.374L266.288%20256.939L385.752%20194.187L505.269%20257.047Z%22%20fill%3D%22white%22%2F%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M245.04%20257.047L125.585%20325.374L6.05861%20256.939L125.523%20194.187L245.04%20257.047Z%22%20fill%3D%22white%22%2F%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124.243%2038.4753L248.229%2099.881L245.059%20233.697L127.993%20175.719L124.243%2038.4753Z%22%20fill%3D%22white%22%2F%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M387.678%20473.525L263.692%20412.119L266.862%20278.302L383.928%20336.281L387.678%20473.525Z%22%20fill%3D%22white%22%2F%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M128.525%20474.77L126.949%20336.42L247.62%20278.493L249.108%20409.121L128.525%20474.77Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=fighting] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M88.2336%2042.5656C94.4299%2018.1014%20116.593%200%20142.983%200C162.778%200%20180.195%2010.1847%20190.279%2025.6H206.792C217.051%2015.0716%20231.384%208.53333%20247.245%208.53333C270.499%208.53333%20290.471%2022.5882%20299.129%2042.6667H312.954C321.617%2037.2585%20331.853%2034.1333%20342.818%2034.1333C366.073%2034.1333%20386.044%2048.1882%20394.702%2068.2667H432.297C432.618%2068.2667%20432.919%2068.3532%20433.178%2068.5041C434.895%2068.347%20436.634%2068.2667%20438.391%2068.2667C469.582%2068.2667%20494.866%2093.5514%20494.866%20124.742V294.086L494.867%20294.4L494.866%20294.714V297.153C494.866%20298.186%20494.838%20299.215%20494.782%20300.239C491.384%20417.717%20385.749%20512%20255.933%20512C123.974%20512%2017%20414.577%2017%20294.4C17%20236.391%2041.9249%20183.683%2082.5535%20144.675C82.4522%20201.228%2083.4074%20259.694%2087.8107%20258.691C99.6011%20256.003%2090.3891%2080.8395%2088.2336%2042.5656Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=poison] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M427.821%20393.449C479.524%20352.108%20512%20292.376%20512%20225.95C512%20101.161%20397.385%200%20256%200C114.615%200%200%20101.161%200%20225.95C0%20289.978%2030.1737%20347.786%2078.6553%20388.901C75.7171%20399.046%2074.1052%20410.081%2074.1052%20421.62C74.1052%20471.535%20104.267%20512%20141.474%20512C165.65%20512%20186.852%20494.915%20198.737%20469.254C210.622%20494.915%20231.824%20512%20256%20512C278.038%20512%20297.604%20497.804%20309.895%20475.857C322.186%20497.804%20341.752%20512%20363.789%20512C400.996%20512%20431.158%20471.535%20431.158%20421.62C431.158%20411.784%20429.986%20402.314%20427.821%20393.449ZM404.211%20230.431C404.211%20293.785%20336.346%20345.144%20252.632%20345.144C168.917%20345.144%20101.053%20293.785%20101.053%20230.431C101.053%20167.077%20168.917%20115.718%20252.632%20115.718C336.346%20115.718%20404.211%20167.077%20404.211%20230.431Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=ground] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M112.764%20439.754C112.625%20439.754%20112.528%20439.617%20112.574%20439.486L243.289%2070.134C243.318%2070.0537%20243.394%2070%20243.479%2070H383.021C383.106%2070%20383.183%2070.0541%20383.211%2070.1349L511.987%20439.487C512.032%20439.618%20511.935%20439.754%20511.797%20439.754H116.692H112.764ZM0.201306%20441.199C0.0609122%20441.199%20-0.0362852%20441.059%200.0129607%20440.928L97.3526%20181.056C97.3821%20180.977%2097.4571%20180.925%2097.541%20180.925H182.118C182.258%20180.925%20182.355%20181.064%20182.307%20181.195L88.1823%20441.067C88.1535%20441.146%2088.0779%20441.199%2087.9932%20441.199H0.201306Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=flying] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M178.712%20477.733C253.715%20477.733%20317.927%20436.048%20344.436%20376.956C344.76%20376.235%20238.007%20404.699%20241.411%20394.637C242.931%20390.144%20308.371%20366.238%20356.048%20338.354C383.451%20322.327%20396.07%20288.4%20396.07%20288.4C396.07%20288.4%20349.903%20310.815%20326.564%20316.501C279.532%20327.961%20238.131%20326.727%20238.131%20325.533C238.131%20322.951%20306.876%20309.889%20402.424%20251.664C447.367%20224.277%20459.574%20177.103%20459.574%20177.103C459.574%20177.103%20410.163%20206.535%20380.293%20216.252C309.457%20239.295%20244.815%20246.239%20244.815%20243.121C244.815%20236.445%20301.702%20220.802%20362.016%20191.577C393.376%20176.382%20420.535%20156.53%20452.008%20134.453C503.506%2098.332%20511.999%2034%20511.999%2034C511.999%2034%20461.207%2066.7601%20436.42%2077.6394C334.141%20122.531%20243.829%20146.079%20178.712%20151.177C80.416%20158.873%200%20227.456%200%20316.501C0%20405.547%2080.0119%20477.733%20178.712%20477.733Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=psychic] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M455.925%20425.184C455.925%20425.184%20391.365%20476.963%20262.893%20455.536C165.423%20439.279%20113.437%20331.833%20113.437%20274.079C113.437%20137.149%20214.783%20105.988%20283.3%20105.988C351.816%20105.988%20396.513%20172.788%20396.513%20224.508C396.513%20276.228%20359.933%20321.466%20303.006%20321.466C246.08%20321.466%20229.22%20281.501%20229.22%20244.758C229.22%20208.016%20258.947%20195.071%20286.058%20195.071C313.169%20195.071%20322.452%20218.217%20322.452%20238.11C322.452%20258.004%20307.017%20265.128%20294.143%20265.128C281.269%20265.128%20279.996%20258.633%20275.069%20251.807C270.141%20244.982%20281.353%20219.146%20262.893%20219.146C244.433%20219.146%20240.992%20248.847%20240.992%20248.847C240.992%20248.847%20247.722%20306.18%20303.006%20305.191C358.291%20304.201%20384.518%20261.461%20376.896%20219.146C369.274%20176.83%20328.207%20131.865%20256.133%20140.951C184.059%20150.037%20154.632%20222.861%20167.603%20300.685C180.574%20378.51%20273.807%20423.602%20347.112%20407.379C420.418%20391.156%20493.429%20338.086%20493.429%20203.533C493.429%2068.9789%20376.896%20-11.9002%20237.941%201.42913C98.9859%2014.7584%2012.729%20136.242%2018.2502%20282.207C23.7714%20428.172%20162.275%20507.669%20279.394%20511.766C396.513%20515.864%20468.312%20448.067%20468.312%20448.067C468.312%20448.067%20484.459%20433.668%20478.128%20422.424C471.798%20411.18%20455.925%20425.184%20455.925%20425.184Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=bug] { --type-symbol:url("data:image/svg+xml,%3Csvg%20fill%3D%22none%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20clip-rule%3D%22evenodd%22%20d%3D%22m342.198.501279c.373-.5317158%201.105-.660937%201.637-.288625l36.354%2025.455546c.532.3723.661%201.1051.289%201.6368l-50.599%2072.2623c24.599%207.8587%2041.358%2016.3357%2041.358%2016.3357s-40.964%2070.462-110.443%2070.462-118.85-65.672-118.85-65.672%2017.506-11.172%2043.456-20.7539l-55.5-66.1415c-.417-.4973-.352-1.2386.145-1.6558l33.997-28.52715c.498-.41723%201.239-.35238%201.656.14487l70.272%2083.74688c6.017-.6806%2012.147-1.061%2018.333-1.061%208.891%200%2017.771.6759%2026.44%201.8229zm13.746%20189.200721c18.541-13.242%2046.597-47.804%2046.597-47.804s71.664%2056.79%2071.664%20177.206c0%20120.415-123.896%20192.888-123.896%20192.888s-59.195-59.781-73.727-135.562c-14.531-75.781%2021.496-159.927%2021.496-159.927s39.324-13.559%2057.866-26.801zm-199.683%200c-18.541-13.242-46.597-47.804-46.597-47.804s-71.664%2056.79-71.664%20177.206c0%20120.415%20123.896%20192.888%20123.896%20192.888s59.195-59.781%2073.727-135.562c14.531-75.781-21.496-159.927-21.496-159.927s-39.324-13.559-57.866-26.801z%22%20fill%3D%22%23fff%22%20fill-rule%3D%22evenodd%22%2F%3E%3C%2Fsvg%3E"); }
+.move-button[data-type=rock] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M395.138%20244.757C395.109%20244.717%20395.097%20244.667%20395.105%20244.618L427.769%2054.1518C427.784%2054.0641%20427.861%2054%20427.949%2054H438.287C438.367%2054%20438.437%2054.0517%20438.461%2054.1277L512.051%20287.131C512.074%20287.203%20512.049%20287.283%20511.989%20287.33L457.73%20329.693C457.649%20329.756%20457.532%20329.74%20457.471%20329.657L395.138%20244.757ZM-1%20371.022C-1%20371.101%20-0.949204%20371.171%20-0.874109%20371.196L110.975%20407.767C111.029%20407.785%20111.089%20407.776%20111.136%20407.744L361.145%20235.144C361.187%20235.115%20361.215%20235.07%20361.222%20235.02L388.032%2055.1284C388.049%2055.018%20387.963%2054.9188%20387.852%2054.9188H166.406C166.351%2054.9188%20166.3%2054.943%20166.265%2054.9849L-0.957974%20256.714C-0.98514%20256.747%20-1%20256.788%20-1%20256.831V371.022ZM157.583%20417.085L279.776%20457.112C279.831%20457.13%20279.892%20457.121%20279.939%20457.087L425.418%20352.734C425.499%20352.677%20425.519%20352.566%20425.464%20352.484L370.928%20271.329C370.871%20271.244%20370.757%20271.222%20370.673%20271.28L157.583%20417.085Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=ghost] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M368.952%20510.227C322.769%20512.591%20269.896%20512.591%20251.928%20510.227C111.77%20491.788%200%20389.313%200%20250.8C0%20112.287%20114.615%200%20256%200C397.385%200%20512%20112.287%20512%20250.8C512%20315.221%20487.207%20373.969%20446.46%20418.387C435.395%20430.448%20450.577%20438.908%20466.002%20447.504C481.13%20455.935%20496.492%20464.496%20487.564%20476.712C477.726%20490.173%20424.392%20507.389%20368.952%20510.227ZM220%20219.45C220%20241.092%20202.091%20258.637%20180%20258.637C157.909%20258.637%20140%20241.092%20140%20219.45C140%20204.935%20148.055%20192.264%20160.024%20185.491C160.713%20204.362%20176.229%20219.449%20195.269%20219.449H220C220%20219.449%20220%20219.45%20220%20219.45ZM343.976%20185.491C343.287%20204.362%20327.771%20219.449%20308.731%20219.449H284C284%20219.449%20284%20219.45%20284%20219.45C284%20241.092%20301.909%20258.637%20324%20258.637C346.091%20258.637%20364%20241.092%20364%20219.45C364%20204.935%20355.945%20192.264%20343.976%20185.491Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=dragon] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M280.702%20254.881C284.172%20252.765%20287.116%20248.331%20289.49%20243.403C320.735%20256.173%20342.692%20286.349%20342.692%20321.54C342.692%20368.29%20303.942%20406.189%20256.142%20406.189C236.52%20406.189%20218.423%20399.802%20203.906%20389.039C199.144%20386.784%20195.226%20384.618%20192.02%20382.845C187.047%20380.096%20183.786%20378.293%20181.744%20378.575C175.775%20379.398%20177.508%20384.89%20179.083%20389.879C180.152%20393.268%20181.149%20396.425%20179.606%20397.727C177.992%20399.091%20172.764%20394.106%20166.655%20388.282C158.339%20380.353%20148.391%20370.868%20143.7%20373.717C139.991%20375.97%20143.592%20382.081%20148%20389.561L148.327%20390.116C150.189%20393.278%20152.347%20396.498%20154.316%20399.436C158.319%20405.407%20161.543%20410.219%20159.93%20411.033C157.98%20412.017%20144.394%20402.847%20132.945%20390.116C128.526%20385.203%20124.246%20379.877%20120.268%20374.928L120.268%20374.927C111.561%20364.093%20104.307%20355.068%20100.235%20356.137C95.3365%20357.423%2099.0421%20367.527%20104.487%20377.25C107.033%20381.797%20110.028%20386.427%20112.621%20390.436L112.621%20390.437C116.654%20396.671%20119.715%20401.402%20118.605%20401.984C117.107%20402.767%20103.926%20389.914%2094.9734%20373.717C89.6559%20364.096%2085.1909%20353.464%2081.5761%20344.857C77.656%20335.522%2074.7359%20328.569%2072.8131%20327.869C66.1325%20325.438%2066.1325%20339.059%2068.8119%20358.718C69.1614%20361.283%2069.6819%20363.973%2070.3228%20366.712C96.307%20450.785%20176.128%20512%20270.567%20512C386.084%20512%20479.728%20420.412%20479.728%20307.432C479.728%20199.9%20394.899%20111.747%20287.12%20103.494C287.256%2098.4284%20289.9%2088.383%20289.9%2088.383C289.9%2088.383%20308.927%2042.3472%20309.933%2032.5099C309.999%2031.857%20310.078%2031.1475%20310.163%2030.3919C311.348%2019.7629%20313.553%200%20296.551%200C287.471%200%20283.249%206.75464%20278.42%2014.4799L278.42%2014.48C276.566%2017.4457%20274.622%2020.5545%20272.28%2023.479C255.412%2044.5436%20227.048%2070.8488%20210.965%2084.8631C176.971%20114.484%20143.619%20138.828%20124.167%20153.026L124.167%20153.026L124.166%20153.027C115.319%20159.484%20109.348%20163.843%20107.5%20165.644C93.574%20179.22%2043.6418%20269.286%2043.6418%20269.286C43.6418%20269.286%2027.4943%20298.182%2033.2338%20304.043C38.9733%20309.903%2052.8141%20308.56%2052.8141%20308.56C52.8141%20308.56%20238.755%20265.903%20255.402%20262.539C259.884%20261.633%20263.048%20261.11%20265.477%20260.709C272.072%20259.62%20273.256%20259.424%20280.702%20254.881ZM149.235%20200.064C139.254%20209.551%20122.701%20232.196%20122.701%20232.196C122.701%20232.196%20153.465%20234.091%20170.408%20217.986C187.352%20201.88%20183.47%20174.433%20183.47%20174.433C183.47%20174.433%20159.215%20190.577%20149.235%20200.064Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=dark] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M229.379%20452.85C239.106%20454.339%20249.068%20455.111%20259.212%20455.111C367.214%20455.111%20454.767%20367.558%20454.767%20259.556C454.767%20151.553%20367.214%2064%20259.212%2064C251.966%2064%20244.811%2064.3941%20237.77%2065.1621C291.345%20105.751%20326.767%20176.062%20326.767%20256C326.767%20340.04%20287.616%20413.44%20229.379%20452.85ZM255.656%20512C397.041%20512%20511.656%20397.385%20511.656%20256C511.656%20114.615%20397.041%200%20255.656%200C114.271%200%20-0.34375%20114.615%20-0.34375%20256C-0.34375%20397.385%20114.271%20512%20255.656%20512Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=steel] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0.0511107%20254.527C-0.0170046%20254.411%20-0.0170388%20254.267%200.0510196%20254.15L128.795%2034.1843C128.862%2034.0702%20128.985%2034%20129.117%2034H384.294C384.427%2034%20384.55%2034.0708%20384.617%2034.1859L511.949%20254.152C512.016%20254.267%20512.016%20254.41%20511.949%20254.525L384.617%20474.244C384.55%20474.359%20384.427%20474.43%20384.294%20474.43H129.117C128.985%20474.43%20128.862%20474.36%20128.795%20474.246L0.0511107%20254.527ZM374.617%20254.215C374.617%20319.703%20321.528%20372.792%20256.04%20372.792C190.552%20372.792%20137.463%20319.703%20137.463%20254.215C137.463%20188.726%20190.552%20135.638%20256.04%20135.638C321.528%20135.638%20374.617%20188.726%20374.617%20254.215Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+.move-button[data-type=fairy] { --type-symbol:url("data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M102.726%20405.978L184.848%20382.166L255.778%20511.857C255.871%20512.025%20256.112%20512.025%20256.204%20511.857L327.134%20382.166L409.257%20405.978C409.441%20406.031%20409.612%20405.86%20409.557%20405.676L385.741%20325.179L511.856%20256.204C512.025%20256.112%20512.025%20255.871%20511.857%20255.779L384.702%20186.235L409.557%20102.225C409.612%20102.041%20409.441%20101.87%20409.257%20101.923L325.208%20126.294L256.204%200.126188C256.112%20-0.0420597%20255.871%20-0.0420644%20255.779%200.126184L186.775%20126.294L102.726%20101.923C102.542%20101.87%20102.371%20102.041%20102.426%20102.225L127.281%20186.235L0.126188%20255.779C-0.0420597%20255.871%20-0.0420644%20256.112%200.126184%20256.204L126.241%20325.179L102.426%20405.676C102.371%20405.86%20102.542%20406.031%20102.726%20405.978ZM166.452%20256.876L224.631%20288.695L256.45%20346.873C256.542%20347.042%20256.784%20347.042%20256.876%20346.873L288.695%20288.695L346.873%20256.876C347.041%20256.784%20347.041%20256.542%20346.873%20256.45L288.695%20224.631L256.876%20166.453C256.784%20166.284%20256.542%20166.284%20256.45%20166.453L224.631%20224.631L166.452%20256.45C166.284%20256.542%20166.284%20256.784%20166.452%20256.876Z%22%20fill%3D%22white%22%2F%3E%20%3C%2Fsvg%3E"); }
+
+body.native-mode.battle-focus .main-column .battle-meta {
+  min-height:34px;
+  gap:8px;
+  padding:5px 11px;
+  background:#171921ed;
+  border:0;
+  border-radius:3px;
+  color:#f9f9fc;
+}
+body.native-mode.battle-focus .main-column .battle-meta #turnLabel {
+  margin:0;
+  padding-inline-start:7px;
+  border-inline-start:1px solid #ffffff49;
+  color:#e2e1e7;
+  white-space:nowrap;
+}
+body.native-mode.battle-focus .main-column .battle-tools-panel .battle-scenery-toggle {
+  justify-self:start;
+  min-height:30px;
+  padding:4px 9px;
+}
+body.native-mode.battle-focus .main-column .dialogue {
+  left:clamp(10px,4%,64px);
+  bottom:clamp(14px,3%,38px);
+  top:auto;
+  translate:none;
+  width:min(47%,640px);
+  padding:9px 17px;
+  border:0;
+  border-inline-start:4px solid var(--battle-bright);
+  border-radius:3px;
+  background:#191a21ed;
+  color:#fff;
+  pointer-events:none;
+}
+body.native-mode.battle-focus .main-column .dialogue p { font-size:14px; }
+
+body.native-mode.battle-focus .main-column :is(.status-card,.double-active-status) {
+  isolation:isolate;
+  background:none;
+  border:0;
+  border-radius:0;
+  backdrop-filter:none;
+  box-shadow:none;
+  color:var(--battle-ink);
+  padding:12px 19px 9px;
+  text-shadow:none;
+}
+body.native-mode.battle-focus .main-column :is(.status-card,.double-active-status)::before,
+body.native-mode.battle-focus .main-column :is(.status-card,.double-active-status)::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%);
+}
+body.native-mode.battle-focus .main-column :is(.status-card,.double-active-status)::before {
+  background:#171821;
+  transform:translate(3px,4px);
+}
+body.native-mode.battle-focus .main-column :is(.status-card,.double-active-status)::after {
+  background:linear-gradient(165deg,#fff 11%,#edf3f6);
+  border-bottom:2px solid var(--plate-accent,#55b5b1);
+}
+body.native-mode.battle-focus .main-column .double-active-card[data-side=foe] { --plate-accent:#5da5c8; }
+body.native-mode.battle-focus .main-column .foe-status { --plate-accent:#5da5c8; }
+body.native-mode.battle-focus .main-column :is(.is-commanding,.is-target) .double-active-status {
+  outline:0;
+}
+body.native-mode.battle-focus .main-column .is-commanding .double-active-status::after {
+  background:#fff1f2;
+  border-bottom:3px solid var(--battle-red);
+}
+body.native-mode.battle-focus .main-column .is-target .double-active-status::after {
+  background:#fff2cb;
+  border-bottom:3px solid #df9b22;
+}
+body.native-mode.battle-focus .main-column .status-card { width:min(29%,310px); }
+body.native-mode.battle-focus .main-column .player-status { bottom:24%;left:7%; }
+body.native-mode.battle-focus .main-column .foe-status { top:14%;right:9%; }
+body.native-mode.battle-focus .main-column .player-sprite { left:13%;bottom:30%;height:43%;width:32%; }
+body.native-mode.battle-focus .main-column .foe-sprite { right:17%;top:24%;height:32%;width:27%; }
+body.native-mode.battle-focus .main-column .status-name strong { font-size:19px;color:var(--battle-ink); }
+body.native-mode.battle-focus .main-column :is(.hp-track,.double-active-hp) { height:6px;background:#d6d7d8; }
+body.native-mode.battle-focus .main-column .mon-condition[data-status=""] { display:none; }
+body.native-mode.battle-focus .main-column .battle-lineup-markers { position:absolute;inset:0;z-index:8;pointer-events:none; }
+body.native-mode.battle-focus .main-column .battle-lineup-side { position:absolute;display:flex;gap:5px; }
+body.native-mode.battle-focus .main-column .battle-lineup-side.is-player { left:8%;bottom:20%; }
+body.native-mode.battle-focus .main-column .battle-lineup-side.is-opponent { right:10%;top:11.5%; }
+body.native-mode.battle-focus.double-battle .main-column .battle-lineup-side.is-player { left:8%;bottom:16%; }
+body.native-mode.battle-focus.double-battle .main-column .battle-lineup-side.is-opponent { right:12%;top:16%; }
+body.native-mode.battle-focus .main-column .battle-lineup-side i {
+  display:block;
+  width:11px;
+  height:11px;
+  border:1px solid #343541;
+  border-radius:50%;
+  background:linear-gradient(#f05460 0 44%,#363645 44% 56%,#fff 56%);
+  box-shadow:0 1px 2px #1014248c;
+}
+body.native-mode.battle-focus .main-column .battle-lineup-side i[data-state=active] {
+  outline:1px solid #fff;
+}
+body.native-mode.battle-focus .main-column .battle-lineup-side i[data-state=out] {
+  opacity:.65;
+  background:#80808b;
+}
+
+body.native-mode.battle-focus .main-column .doubles-game-controls:is([data-phase=switch],[data-phase=item],[data-phase=item-target],[data-phase=item-move],[data-phase=target]) {
+  --choice-accent:#91bbc8;padding:9px;background:#183440f5;border:1px solid var(--choice-accent);border-radius:6px;box-shadow:0 5px 18px #09182348;
+}
+body.native-mode.battle-focus .main-column .doubles-game-controls[data-phase=switch] { --choice-accent:#d88875; }
+body.native-mode.battle-focus .main-column .doubles-game-controls:is([data-phase=item],[data-phase=item-target],[data-phase=item-move]) { --choice-accent:#d1ad6d; }
+body.native-mode.battle-focus .main-column .doubles-game-controls:not([data-phase=move]) .doubles-command-heading strong { color:#f8f1e3; }
+body.native-mode.battle-focus .main-column .doubles-game-controls .doubles-choice-art { display:grid;place-items:center;float:left;width:40px;height:40px;margin-right:7px;object-fit:contain;image-rendering:pixelated; }
+body.native-mode.battle-focus .main-column .doubles-choice-art img { width:32px;height:32px;object-fit:contain; }
+body.native-mode.battle-focus .main-column .doubles-pick:has(.doubles-choice-art):not(.move-button) { display:block;min-height:68px;background:#e7ebee; }
+body.native-mode.battle-focus .main-column .doubles-pick:has(.doubles-choice-art) :is(strong,small) { display:block;font-size:12px; }
+body.native-mode.battle-focus .main-column .doubles-commands { padding:0;border:0;background:none;color:inherit; }
+body.native-mode.battle-focus .main-column .doubles-commands .doubles-partner-tabs { gap:5px;margin:0 0 5px; }
+body.native-mode.battle-focus .main-column .doubles-partner-tabs button {
+  min-height:30px;
+  border:1px solid #a6bab2;
+  border-radius:5px;
+  background:var(--battle-paper);
+  color:var(--battle-ink);
+}
+body.native-mode.battle-focus .main-column .doubles-partner-tabs button[aria-pressed=true] {
+  background:var(--battle-ink);
+  color:#fff;
+}
+body.native-mode.battle-focus .main-column .doubles-command-heading {
+  margin:0 0 4px;
+  padding-inline:6px;
+}
+body.native-mode.battle-focus .main-column .doubles-command-heading strong { color:#fff;font-size:13px; }
+body.native-mode.battle-focus .main-column .doubles-command-heading button {
+  min-height:34px;
+  border:0;
+  border-radius:5px;
+  background:var(--battle-paper);
+  color:var(--battle-ink);
+}
+body.native-mode.battle-focus .main-column .doubles-commands .doubles-picks:has([data-field=target]) {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+body.native-mode.battle-focus .main-column .doubles-picks .doubles-pick:not(.move-button) {
+  min-width:0;
+  border:0;
+  border-radius:8px;
+  background:var(--battle-paper);
+  color:var(--battle-ink);
+}
+body.native-mode.battle-focus .main-column .doubles-commands :is(.doubles-field,.doubles-plan,.doubles-feedback:not(:empty)) {
+  margin:4px 0 0;
+  padding:4px 9px;
+  border:0;
+  border-radius:5px;
+  background:#213d48f5;
+  color:#f8f1e3;
+}
+body.native-mode.battle-focus .main-column .doubles-commands .doubles-confirm,
+body.native-mode.battle-focus .main-column .return-story-result {
+  background:var(--battle-ink);
+  border-radius:5px;
+  color:#fff;
+}
+
+body.native-mode.battle-focus .main-column .action-card[data-result]:not([data-result=""])[data-tab] {
+  width:min(440px,calc(100% - 24px));
+  padding:0;
+  border-radius:7px;
+  background:transparent;
+  box-shadow:none;
+}
+body.native-mode.battle-focus .main-column .battle-result {
+  gap:6px 13px;
+  padding:12px 14px;
+  border:0;
+  border-radius:2px;
+  background:var(--battle-paper);
+  color:var(--battle-ink);
+}
+body.native-mode.battle-focus .main-column .battle-result>strong { flex-basis:100%;font-size:17px; }
+body.native-mode.battle-focus .main-column .battle-result .battle-growth-detail { color:#494b56; }
+body.native-mode.battle-focus .main-column :is(button,input,select,summary):focus-visible {
+  outline:2px solid #f6bc45;
+  outline-offset:2px;
+}
+
+@container battle-field (width <= 680px) {
+  body.native-mode.battle-focus .main-column .action-card[data-result][data-tab] {
+    left:auto;
+    width:calc(100% - 16px);
+    right:8px;
+    bottom:8px;
+  }
+  body.native-mode.battle-focus .main-column .action-card[data-result=""][data-tab] {
+    gap:5px;
+    padding:7px 8px;
+  }
+  body.native-mode.battle-focus .main-column .action-card[data-result=""]::before {
+    content:none;
+  }
+  body.native-mode.battle-focus .main-column .action-card[data-tab=moves] .move-grid,
+  body.native-mode.battle-focus .main-column :is(.doubles-commands .doubles-picks,.doubles-picks:has([data-field=target])) {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  body.native-mode.battle-focus .main-column .action-card .move-button {
+    min-height:56px;
+    grid-template-columns:26px minmax(0,1fr) 49px;
+    padding:0 0 0 7px;
+    gap:0 6px;
+  }
+  body.native-mode.battle-focus .main-column .action-card .move-button :is(.move-top,strong) {
+    font-size:13px;
+  }
+  body.native-mode.battle-focus .main-column .action-card .move-button .type-pill {
+    width:26px;
+    height:26px;
+  }
+  body.native-mode.battle-focus .main-column .move-pp { font-size:10px;padding-left:4px; }
+  body.native-mode.battle-focus .main-column .action-card[data-result]:is([data-tab=bag],[data-tab=pokemon]) { width:calc(100% - 16px); }
+  body.native-mode.battle-focus .main-column .action-card[data-result][data-tab=main] { width:210px; }
+  body.native-mode.battle-focus .main-column .status-name strong { font-size:15px; }
+  body.native-mode.battle-focus .main-column .action-card :is(#battleBagPanel,#battlePokemonPanel,#battleRunPanel) { padding:10px; }
+  body.native-mode.battle-focus .main-column .dialogue {
+    bottom:calc(var(--battle-menu-height,186px) + 11px);
+    width:calc(100% - 20px);
+    padding:6px 12px;
+  }
+  body.native-mode.battle-focus .main-column .status-card { width:43%;min-width:0; }
+  body.native-mode.battle-focus .main-column .player-status {
+    left:5%;
+    top:auto;
+    bottom:calc(var(--battle-menu-height,155px) + 28px);
+  }
+  body.native-mode.battle-focus .main-column .foe-status { top:16%;right:5%; }
+  body.native-mode.battle-focus .main-column .player-sprite {
+    left:6%;
+    top:auto;
+    bottom:calc(var(--battle-menu-height,155px) + 82px);
+    height:26%;
+    width:42%;
+  }
+  body.native-mode.battle-focus .main-column .foe-sprite { top:24%;right:5%;height:30%;width:39%; }
+  body.native-mode.battle-focus .main-column .battle-lineup-side.is-opponent { right:7%;top:13%; }
+  body.native-mode.battle-focus .main-column .battle-lineup-side.is-player {
+    left:7%;
+    bottom:calc(var(--battle-menu-height,155px) + 23px);
+  }
+  body.native-mode.battle-focus.double-battle .main-column .battle-lineup-side.is-opponent { right:7%;top:12%; }
+  body.native-mode.battle-focus.double-battle .main-column .battle-lineup-side.is-player {
+    left:7%;
+    bottom:calc(var(--battle-menu-height,230px) + 17px);
+  }
+}
+@media (pointer:coarse) {
+  body.native-mode.battle-focus .main-column .action-card .battle-command-bar button {
+    min-height:44px;
+  }
+}
+
+/* Feet and their contact shadows share the field coordinates. HUD plates stay readable around them. */
+.battle-single-shadow { display:none; }
+.arena.field-footing { background:#83c7a1; }
+.arena.field-footing::before { display:none; }
+.arena.field-footing .arena-backdrop {
+  display:block;
+  z-index:0;
+  opacity:1;
+  background-position:center;
+  background-size:cover;
+  image-rendering:pixelated;
+  mix-blend-mode:normal;
+}
+.arena.field-footing :is(.battle-terrain,.arena-sun,.arena-cloud,.arena-hills) { display:none; }
+.arena.field-footing .platform {
+  display:block;
+  inset:var(--platform-y) auto auto var(--platform-x);
+  width:var(--platform-width);
+  height:var(--platform-height);
+  translate:-50% -50%;
+  border:0;
+  border-radius:0;
+  opacity:1;
+  box-shadow:none;
+  background:var(--field-platform-image) center / 100% 100% no-repeat;
+  image-rendering:pixelated;
+}
+.arena.field-footing .platform-player {
+  --platform-x:var(--field-near-x);
+  --platform-y:var(--field-near-y);
+  --platform-width:var(--field-near-platform-width);
+  --platform-height:var(--field-near-platform-height);
+}
+.arena.field-footing .platform-foe {
+  --platform-x:var(--field-far-x);
+  --platform-y:var(--field-far-y);
+  --platform-width:var(--field-far-platform-width);
+  --platform-height:var(--field-far-platform-height);
+}
+.arena.field-footing #doubleActiveStatus { z-index:7; }
+.arena.field-footing .double-active-grid[hidden] { display:none; }
+.arena.field-footing :is(.player-sprite,.battle-single-shadow.is-player,.player-status,.double-active-card[data-side=player]) {
+  --actor-x:var(--field-near-x);
+  --actor-y:var(--field-near-y);
+  --actor-size:var(--field-near-size);
+}
+.arena.field-footing :is(.foe-sprite,.battle-single-shadow.is-opponent,.foe-status,.double-active-card[data-side=foe]) {
+  --actor-x:var(--field-far-x);
+  --actor-y:var(--field-far-y);
+  --actor-size:var(--field-far-size);
+}
+.arena.field-footing .double-active-card[data-side=player][data-slot="0"] {
+  --actor-x:var(--field-near-x-0);
+  --actor-y:var(--field-near-y-0);
+}
+.arena.field-footing .double-active-card[data-side=player][data-slot="1"] {
+  --actor-x:var(--field-near-x-1);
+  --actor-y:var(--field-near-y-1);
+}
+.arena.field-footing .double-active-card[data-side=foe][data-slot="0"] {
+  --actor-x:var(--field-far-x-0);
+  --actor-y:var(--field-far-y-0);
+}
+.arena.field-footing .double-active-card[data-side=foe][data-slot="1"] {
+  --actor-x:var(--field-far-x-1);
+  --actor-y:var(--field-far-y-1);
+}
+.arena.field-footing.is-doubles .double-active-grid { inset:0; }
+.arena.field-footing.is-doubles .double-active-card {
+  inset:var(--actor-y) auto auto var(--actor-x);
+  translate:-50% 0;
+  width:var(--actor-size);
+  min-width:0;
+  height:0;
+}
+.arena.field-footing :is(.pokemon-sprite,.double-active-card .double-active-sprite) {
+  position:absolute;
+  width:var(--actor-size);
+  height:var(--actor-size);
+  object-fit:contain;
+  object-position:center bottom;
+  translate:calc(-50% + var(--sprite-padding-x,0%) + var(--frlg-dx,0px)) calc(var(--sprite-padding-y,0%) - var(--sprite-lift,0%) + var(--frlg-dy,0px));
+  --sprite-scale:calc(var(--sprite-pixel-scale,1) * var(--sprite-species-scale,1));
+  transform-origin:calc(50% - var(--sprite-padding-x,0%)) calc(100% - var(--sprite-padding-y,0%));
+  image-rendering:pixelated;
+  scale:calc(var(--sprite-scale) * var(--frlg-scale-x,1)) calc(var(--sprite-scale) * var(--frlg-scale-y,1));
+  filter:drop-shadow(0 2px 1px #101a2555);
+}
+.arena.field-footing :is(.pokemon-sprite,.double-active-sprite).faces-right { scale:calc(-1 * var(--sprite-scale) * var(--frlg-scale-x,1)) calc(var(--sprite-scale) * var(--frlg-scale-y,1)); }
+.arena.field-footing .field-airborne { --sprite-lift:7%; }
+.arena.field-footing :is(.pokemon-sprite,.double-active-sprite)[data-foot-ready]:not([hidden],.enter-in,.recall-out,.faint-out,.lunge-vector,.lunge-forward,.lunge-back,.hit-flash,.capture-absorb,.capture-release,.volatile-confusion) {
+  animation:kanto-grounded-idle 2.7s ease-in-out infinite;
+}
+.arena.field-footing :is(.pokemon-sprite,.double-active-sprite).field-airborne[data-foot-ready]:not([hidden],.enter-in,.recall-out,.faint-out,.lunge-vector,.lunge-forward,.lunge-back,.hit-flash,.capture-absorb,.capture-release,.volatile-confusion) {
+  animation:kanto-airborne-idle 2.25s steps(2,end) infinite;
+}
+.arena.field-footing .double-active-card[data-slot="1"] .double-active-sprite { animation-delay:-.8s; }
+@keyframes kanto-grounded-idle { 50% { transform:scaleY(1.024); } }
+@keyframes kanto-airborne-idle { 50% { transform:translateY(-4px); } }
+body.reduce-effects .arena.field-footing :is(.pokemon-sprite,.double-active-sprite)[data-foot-ready] { animation:none!important; }
+@media (prefers-reduced-motion:reduce) {
+  .arena.field-footing :is(.pokemon-sprite,.double-active-sprite)[data-foot-ready] { animation:none!important; }
+}
+.arena.field-footing :is(.pokemon-sprite,.double-active-card .double-active-sprite):not([data-foot-ready]) { visibility:hidden; }
+.arena.field-footing.is-doubles .double-active-card .double-active-sprite {
+  inset:auto auto 0 50%;
+  width:var(--actor-size);
+  height:var(--actor-size);
+}
+body.native-mode.battle-focus .main-column .arena.field-footing .pokemon-sprite,
+.arena.field-footing .pokemon-sprite {
+  inset:calc(var(--actor-y) - var(--actor-size)) auto auto var(--actor-x);
+  width:var(--actor-size);
+  height:var(--actor-size);
+}
+.arena.field-footing .battle-single-shadow,
+.arena.field-footing.is-doubles .double-active-card::before {
+  position:absolute;
+  content:"";
+  width:calc(var(--actor-size) * var(--sprite-shadow-width,.56));
+  height:calc(var(--actor-size) * .10);
+  translate:-50% -50%;
+  border-radius:50%;
+  background:#2437284f;
+  pointer-events:none;
+}
+.arena.field-footing .battle-single-shadow { inset:var(--actor-y) auto auto var(--actor-x); }
+.arena.field-footing.is-doubles .double-active-card::before { top:0;left:50%;display:none; }
+.arena.field-footing.is-doubles .double-active-card:has(.double-active-sprite[data-foot-ready]:not([hidden]))::before,
+.arena.field-footing:not(.is-doubles) .battle-single-shadow.is-player:has(~ .player-sprite[data-foot-ready]:not([hidden])),
+.arena.field-footing:not(.is-doubles) .battle-single-shadow.is-opponent:has(~ .foe-sprite[data-foot-ready]:not([hidden])) { display:block; }
+.arena.field-footing.field-water .battle-single-shadow,
+.arena.field-footing.field-water.is-doubles .double-active-card::before {
+  background:radial-gradient(ellipse,#0b46657d 0 42%,#b9f8f5ad 53%,#49aec55c 66%,transparent 75%);
+  height:calc(var(--actor-size) * .14);
+}
+body.native-mode.battle-focus .main-column .arena.field-footing .status-card {
+  left:var(--actor-x);
+  width:clamp(130px,23%,290px);
+  right:auto;
+  bottom:auto;
+  translate:-50% 0;
+}
+body.native-mode.battle-focus .main-column .arena.field-footing .player-status { top:min(calc(var(--actor-y) + 14px), calc(100% - 75px)); }
+body.native-mode.battle-focus .main-column .arena.field-footing .foe-status { top:max(43px,calc(var(--actor-y) - var(--actor-size) - 52px)); }
+.arena.field-footing.is-doubles .double-active-status {
+  top:9px;
+  width:clamp(102px,100%,166px);
+  z-index:2;
+}
+.arena.field-footing.is-doubles .double-active-card[data-side=foe] .double-active-status {
+  top:auto;
+  bottom:calc(var(--actor-size) - 4px);
+}
+body.native-mode.battle-focus .main-column .arena.field-footing.is-doubles .double-active-status { padding:6px 12px; }
+body.native-mode.battle-focus .main-column .arena.field-footing.field-narrow .status-card {
+  width:min(43%,190px);
+  padding:7px 11px;
+}
+body.native-mode.battle-focus .main-column .arena.field-footing.field-narrow .foe-status {
+  top:max(68px,calc(var(--actor-y) - var(--actor-size) - 42px));
+}
+body.native-mode.battle-focus .main-column .arena.field-footing.field-narrow.is-doubles .double-active-status {
+  width:min(42cqi,148px);
+  padding:4px 9px;
+}
+/* Keep the ally plates above commands even as the submenu height changes. */
+body.native-mode.battle-focus .main-column .arena.field-narrow.is-doubles #doubleActiveStatus .double-active-card[data-side=player] {
+  top:0;
+  height:100%;
+}
+body.native-mode.battle-focus .main-column .arena.field-narrow.is-doubles #doubleActiveStatus .double-active-card[data-side=player] .double-active-status {
+  top:auto;
+  bottom:max(calc(100% - var(--actor-y) - 58px),calc(var(--battle-menu-height,0px) + 22px));
+}
+body.native-mode.battle-focus .main-column .arena.field-footing.field-compact .foe-status {
+  top:calc(var(--actor-y) + 8px);
+}
+.arena.field-footing.field-compact.is-doubles .double-active-card[data-side=foe] .double-active-status {
+  top:8px;
+  bottom:auto;
+}
+body.native-mode.battle-focus .main-column .arena.field-footing.field-narrow .battle-lineup-side.is-player {
+  top:var(--field-near-y);
+  bottom:auto;
+  left:50%;
+  translate:-50% 0;
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab]:not([data-tab=main]) {
+  width:calc(100% - 16px);
+}
+@media (prefers-reduced-motion:no-preference) {
+  body.native-mode.battle-focus:not(.reduce-effects) .main-column .move-button {
+    transition:transform 130ms cubic-bezier(.22,.65,.28,1),color 120ms;
+  }
+  body.native-mode.battle-focus:not(.reduce-effects) .main-column .move-button:hover:not(:disabled) {
+    transform:translateX(-3px);
+  }
+}
+
+body.native-mode.battle-focus .battle-meta #battleMusicResume:not([hidden]) {
+  display:inline-flex;
+  align-items:center;
+  align-self:center;
+  flex:0 0 auto;
+  min-height:27px;
+  padding:2px 9px;
+  border:1px solid #ffffff55;
+  border-radius:5px;
+  color:#f6fff8;
+  background:#153834;
+  font:600 12px/1.3 system-ui;
+}
+body.native-mode.battle-focus .battle-meta #battleMusicResume[aria-pressed=false] {
+  background:#1c252d;
+}
+
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab=main] {
+  right:12px;
+  bottom:14px;
+  width:calc(100% - 24px);
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab=main] .battle-command-bar {
+  flex-direction:row;
+  gap:6px;
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab=main] .battle-command-bar button {
+  flex:1 1 0;
+  min-height:51px;
+  gap:3px;
+  justify-content:center;
+  padding:5px 2px;
+  border-radius:12px;
+  font-size:12px;
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab=main] .battle-action-icon {
+  width:22px;
+  height:22px;
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .action-card[data-result=""][data-tab=main] .battle-action-icon svg {
+  width:15px;
+  height:15px;
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .dialogue {
+  left:12px;
+  top:auto;
+  bottom:79px;
+  width:calc(100% - 24px);
+}
+body.native-mode.battle-focus .main-column:has(.arena.field-narrow) .battle-presentation-skip {
+  bottom:calc(100% + 45px);
+}
+
+body.native-mode .battle-menu-bar {gap:5px}
+body.native-mode .battle-menu-bar button[hidden],body.native-mode .battle-move-guide[hidden]{display:none!important}
+body.native-mode .battle-move-guide{max-height:min(38vh,320px);overflow:auto;overscroll-behavior:contain;padding:10px 14px;background:#f0f2e7;color:#18333d;border-radius:8px;line-height:1.45}
+.battle-move-guide article+article,.battle-move-guide h3:not(:first-child){border-top:1px solid #bccbc1;margin-top:8px;padding-top:8px}
+.battle-move-guide strong,.battle-move-guide small{display:block}
+.battle-move-guide p{margin:4px 0 0;font-size:14px}
+
+body.native-mode.battle-focus .main-column .action-card:is([data-tab=moves],[data-tab=guide]) .battle-menu-bar{position:relative;top:auto;right:auto;align-self:stretch;justify-content:flex-end;z-index:3;gap:6px}
+body.native-mode.battle-focus .main-column .action-card:is([data-tab=moves],[data-tab=guide]) .battle-menu-bar button{min-height:40px}
+
+body.native-mode.battle-focus .battle-command-back:not([hidden]) {
+  display:block;margin:0 0 5px auto;padding:5px 12px;min-height:32px;
+  background:#162434ed;color:#fff;border:1px solid #8a99aa;border-radius:4px;
+  font:600 14px/1.3 system-ui;cursor:pointer;
+}

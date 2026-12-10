@@ -1,0 +1,76 @@
+/* Handheld summary panels. Loaded after shared interface styles. */
+body.native-mode .mvu-mon-card{ --party-navy:#203b58; --party-line:#c8d3de; --party-gold:#caa45c; color:var(--party-navy); }
+body.native-mode .mvu-mon-card .mvu-mon-summary{ cursor:pointer; list-style:none; }
+body.native-mode .mvu-mon-card .mvu-mon-summary::-webkit-details-marker{ display:none; }
+body.native-mode .mvu-mon-card .mvu-mon-portrait{ object-fit:contain; image-rendering:pixelated; background:#eaf0f7; border-color:#c6d4e1; }
+body.native-mode .mvu-mon-card .mvu-mon-detail{ clear:both; margin-top:10px; border-top:1px solid var(--party-line); padding-top:10px; }
+body.native-mode .mvu-mon-card .party-types{ display:flex; flex-wrap:wrap; gap:4px; margin-top:3px; }
+body.native-mode .mvu-mon-card .party-type{ display:inline-block; padding:2px 8px; border-radius:4px; color:#fff; background:var(--type-color,#758395); font-size:11px; font-weight:800; }
+body.native-mode .mvu-mon-card [data-type="normal"]{ --type-color:#85888b; }
+body.native-mode .mvu-mon-card [data-type="fire"]{ --type-color:#c65b42; }
+body.native-mode .mvu-mon-card [data-type="water"]{ --type-color:#417eb4; }
+body.native-mode .mvu-mon-card [data-type="grass"]{ --type-color:#55925b; }
+body.native-mode .mvu-mon-card [data-type="electric"]{ --type-color:#a67c1a; }
+body.native-mode .mvu-mon-card [data-type="ice"]{ --type-color:#47899c; }
+body.native-mode .mvu-mon-card [data-type="fighting"]{ --type-color:#a44f46; }
+body.native-mode .mvu-mon-card [data-type="poison"]{ --type-color:#875d9a; }
+body.native-mode .mvu-mon-card [data-type="ground"]{ --type-color:#927348; }
+body.native-mode .mvu-mon-card [data-type="flying"]{ --type-color:#747fb1; }
+body.native-mode .mvu-mon-card [data-type="psychic"]{ --type-color:#ae5c82; }
+body.native-mode .mvu-mon-card [data-type="bug"]{ --type-color:#78883d; }
+body.native-mode .mvu-mon-card [data-type="rock"]{ --type-color:#8b7957; }
+body.native-mode .mvu-mon-card [data-type="ghost"]{ --type-color:#665b8d; }
+body.native-mode .mvu-mon-card [data-type="dragon"]{ --type-color:#5e64a2; }
+body.native-mode .mvu-mon-card [data-type="steel"]{ --type-color:#6f8290; }
+body.native-mode .mvu-mon-card [data-type="dark"]{ --type-color:#655f64; }
+body.native-mode .mvu-mon-card [data-type="fairy"]{ --type-color:#a8668b; }
+body.native-mode .mvu-mon-card .party-tabs{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:3px; padding:4px; border-radius:7px; background:#e4ebf2; }
+body.native-mode .mvu-mon-card .party-tab{ min-height:40px; border:0; border-radius:5px; color:#50667c; background:transparent; font-weight:800; cursor:pointer; }
+body.native-mode .mvu-mon-card .party-tab[aria-selected="true"]{ color:#fff; background:#254562; box-shadow:inset 0 -3px 0 var(--party-gold); }
+body.native-mode .mvu-mon-card .party-tab:focus-visible{ outline:3px solid var(--party-gold); outline-offset:1px; }
+body.native-mode .mvu-mon-card .party-page{ padding:12px 2px 2px; }
+body.native-mode .mvu-mon-card .party-page[hidden]{ display:none!important; }
+body.native-mode .mvu-mon-card .party-page p{ line-height:1.5; }
+body.native-mode .mvu-mon-card .party-radar{ display:block; width:min(180px, 100%); margin:0 auto 8px; }
+body.native-mode .mvu-mon-card .party-radar-ring{ fill:none; stroke:#becbd8; stroke-width:1; }
+body.native-mode .mvu-mon-card .party-radar-value{ fill:#3f72986b; stroke:#315f84; stroke-width:2; }
+body.native-mode .mvu-mon-card .mvu-stats-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; }
+body.native-mode .mvu-mon-card .mvu-stat{ border:1px solid var(--party-line); border-radius:5px; background:#f7f9fc; }
+body.native-mode .mvu-mon-card .mvu-moves{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move{ display:block; min-width:0; padding:6px 9px; border:1px solid var(--party-line); border-left:5px solid var(--type-color,#758395); border-radius:5px; background:#f8fafc; color:var(--party-navy); }
+body.native-mode .mvu-mon-card .mvu-moves .party-move summary{ cursor:pointer; line-height:1.5; overflow-wrap:anywhere; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move p{ margin:5px 0 0; padding:8px; border-radius:4px; color:#354d63; background:#eaf0f6; }
+body.native-mode .mvu-mon-card .mvu-moves .empty{ color:#7a8793; border-left-color:#c7d2dd; }
+body.native-mode .mvu-mon-card .mon-management{ margin-top:0; }
+
+@media(max-width:600px) { body.native-mode .mvu-mon-card .mvu-moves { grid-template-columns:1fr; }
+body.native-mode .mvu-mon-card .mvu-stats-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+ }
+body.native-mode .mvu-mon-card[open]{ grid-column:1 / -1; }
+body.native-mode .mvu-mon-card .party-radar-axis{ stroke:#cbd6e0; stroke-width:1; }
+body.native-mode .mvu-mon-card .party-radar-label{ fill:#36516b; font:700 8px system-ui,sans-serif; }
+body.native-mode .mvu-mon-card .party-radar-note{ margin:0 0 10px; color:#60748a; text-align:center; font-size:12px; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move summary{ display:flex; align-items:center; gap:7px; list-style:none; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move summary::-webkit-details-marker{ display:none; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move summary strong{ flex:1; min-width:0; overflow-wrap:anywhere; }
+body.native-mode .mvu-mon-card .party-move-type{ flex:none; padding:2px 6px; border-radius:4px; background:var(--type-color,#758395); color:#fff; font-size:11px; font-weight:800; }
+body.native-mode .mvu-mon-card .party-move-pp{ flex:none; color:#526b80; font-size:12px; white-space:nowrap; }
+
+@media(min-width:701px) {
+  body.native-mode .team-slots .mvu-mon-card[open] { display:grid; grid-template-columns:200px minmax(0,1fr); align-items:start; gap:18px; padding:18px; }
+body.native-mode .mvu-mon-card[open] .mvu-mon-summary,body.native-mode.roster-mode .mvu-mon-card[open] .mvu-mon-summary{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; }
+body.native-mode .mvu-mon-card[open] .mvu-mon-portrait,body.native-mode.roster-mode .mvu-mon-card[open] .mvu-mon-portrait{ width:160px; height:160px; padding:10px; border-radius:12px; background:radial-gradient(circle,#fff 0%,#e7eef6 75%); }
+body.native-mode .mvu-mon-card[open] .mvu-mon-identity{ align-items:center; }
+body.native-mode .mvu-mon-card[open] .party-types,body.native-mode .mvu-mon-card[open] .mvu-summary-meta{ justify-content:center; }
+body.native-mode .mvu-mon-card[open] .mvu-mon-detail{ min-width:0; margin:0; padding:0 0 0 18px; border-top:0; border-left:1px solid var(--party-line); }
+
+}
+
+@media(max-width:700px) {
+  .mvu-mon-card[open] .mvu-mon-detail { min-width:0; }
+body.native-mode .mvu-mon-card .mvu-moves .party-move summary{ flex-wrap:wrap; }
+
+}
+
+
+body.native-mode .mvu-mon-card .party-radar{width:min(220px,100%)}

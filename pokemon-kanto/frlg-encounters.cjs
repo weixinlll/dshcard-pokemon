@@ -3,12 +3,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/frlg-encounters.json'), 'utf8').replace(/^\uFEFF/, ''));
-const versions = new Set(['firered', 'leafgreen']);
+const versions = new Set(['firered', 'leafgreen', 'fusion']);
 const methods = new Set(['auto', 'land', 'water', 'oldrod', 'goodrod', 'superrod']);
 const rodGroups = data.weights.rods;
+const sevii=require('./public/data/frlg-sevii-world.json');
+const safariAreas=require('./public/data/frlg-safari-areas.json').areas;
 
 function selectPool(nodeId, version, method) {
-  const location = data.nodes[nodeId]?.[version];
+  const location = sevii.wild[nodeId]?.[version] || data.nodes[nodeId]?.[version];
   if (!location) return null;
   let actualMethod = method;
   let table;
@@ -36,10 +38,24 @@ function selectPool(nodeId, version, method) {
   };
 }
 
-function pool(node, { version = 'firered', method = 'auto' } = {}) {
+function pool(node, { version = 'firered', method = 'auto', area = 'center' } = {}) {
   if (typeof node !== 'string') throw new TypeError('地图节点必须是字符串。');
-  if (!versions.has(version)) throw new RangeError('版本只能是firered或leafgreen。');
+  if (!versions.has(version)) throw new RangeError('版本只能是firered或leafgreen，或融合版本fusion。');
   if (!methods.has(method)) throw new RangeError('方法只能是auto、land、water、oldrod、goodrod或superrod。');
+  if (version === 'fusion') {
+    const tables = ['firered', 'leafgreen'].map(source => pool(node, {version:source, method, area})).filter(Boolean);
+    const primary = tables[0];
+    if (!primary) return null;
+    const matching = tables.filter(table => table.method === primary.method);
+    const slots = matching.flatMap(table => table.slots);
+    const rate = Math.round(matching.reduce((sum, table) => sum + table.rate, 0) / matching.length);
+    return {...primary, rate, slots, species:[...new Set(slots.map(slot => slot.id))]};
+  }
+  if (node==='safari' && area!=='center' && ['auto','land'].includes(method)) {
+    const source=safariAreas[area]?.[version];
+    if (!source) throw new RangeError('狩猎地带区域无效。');
+    return {sourceMap:source.sourceMap,method:'land',rate:source.rate,slots:source.slots.map(slot=>({...slot})),species:[...new Set(source.slots.map(slot=>slot.id))]};
+  }
   return selectPool(node, version, method);
 }
 
@@ -59,16 +75,16 @@ function seedRandom(seed, context) {
   };
 }
 
-function roll(node, { version = 'firered', method = 'auto', speciesId, seed = 0 } = {}) {
+function roll(node, { version = 'firered', method = 'auto', area = 'center', speciesId, seed = 0 } = {}) {
   if (typeof seed !== 'string' && (!Number.isSafeInteger(seed))) throw new TypeError('seed必须是字符串或安全整数。');
-  if (speciesId !== undefined && (!Number.isInteger(speciesId) || speciesId < 1 || speciesId > 151)) throw new RangeError('speciesId必须是1到151之间的整数。');
-  const selected = pool(node, { version, method });
+  if (speciesId !== undefined && (!Number.isInteger(speciesId) || speciesId < 1 || speciesId > 386)) throw new RangeError('speciesId必须是1到386之间的整数。');
+  const selected = pool(node, { version, method, area });
   if (!selected) return null;
   const slots = speciesId === undefined ? selected.slots : selected.slots.filter(slot => slot.id === speciesId);
   if (!slots.length) throw new RangeError('指定宝可梦不在该版本与方法的遭遇池中。');
   const totalWeight = slots.reduce((sum, slot) => sum + slot.weight, 0);
   if (!Number.isSafeInteger(totalWeight) || totalWeight <= 0) throw new Error('遭遇权重数据无效。');
-  const random = seedRandom(seed, `${node}|${version}|${selected.method}|${speciesId ?? 'any'}`);
+  const random = seedRandom(seed, `${node}|${version}|${selected.method}|${speciesId ?? 'any'}${area==='center'?'':'|'+area}`);
   let point = random() * totalWeight;
   let chosen = slots[slots.length - 1];
   for (const slot of slots) {

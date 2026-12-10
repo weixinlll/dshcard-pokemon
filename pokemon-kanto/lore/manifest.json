@@ -1,0 +1,12 @@
+{
+  "format": "dsh-kanto-lore-manifest/1",
+  "generatedAt": "2026-12-10T16:23:58.816Z",
+  "counts": {
+    "species": 392,
+    "move": 354,
+    "item": 298,
+    "person": 413
+  },
+  "total": 1457,
+  "sourceHashes": {}
+}

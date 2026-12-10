@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "legendary-articuno-last-rope",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "急冻鸟：把回程系好",
+    "speciesId": 144,
+    "level": 50,
+    "contact": {
+      "node": "fuchsia",
+      "npcName": "科拿",
+      "npcId": "lorelei"
+    },
+    "encounterNode": "seafoam",
+    "existingEncounter": {
+      "id": "legendary",
+      "payload": {
+        "key": "articuno"
+      }
+    },
+    "gates": {
+      "badges": 8
+    },
+    "opening": "绳结总朝逆风方向偏，冰壁深处有一点反光。科拿提到双子岛，先系好回程的绳，再决定要不要靠近。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "seafoam",
+        "speaker": "科拿",
+        "npcId": "lorelei",
+        "emotion": "neutral",
+        "text": "绳结总朝逆风方向偏，冰壁深处有一点反光。科拿提到双子岛，先系好回程的绳，再决定要不要靠近。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "把绳索固定在反光旁的岩钉",
+            "intentPhrases": [
+              "把绳索固定在反光旁的岩钉",
+              "把绳索固",
+              "旁的岩钉"
+            ],
+            "text": "你把绳索扣进岩钉，试着压了压重量。冰层上的反光随绳子晃动，露出藏在冰棱后的入口。科拿接住绳端，让你先过。",
+            "reply": "扣得很稳。我在这里看着绳子，你慢慢走。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿冰壁外侧放出备用绳",
+            "intentPhrases": [
+              "沿冰壁外侧放出备用绳",
+              "沿冰壁外",
+              "出备用绳"
+            ],
+            "text": "你沿冰壁铺下备用绳，绕开最薄的一片冰。科拿跟着你的脚印走到侧面的石台，冰蓝色羽毛从台下缓缓升起。",
+            "reply": "这条路绕一点，却不用踩那层薄冰。记住回来的落脚点。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "绳结总朝逆风方向偏，冰壁深处有一点反光。科拿提到双子岛，先系好回程的绳，再决定要不要靠近。",
+      "text": "你在眼前看见了急冻鸟。是否交战、观察或退开，由你决定。",
+      "observeText": "急冻鸟收起翅膀停在冰柱上，呼出的白雾顺着羽缘散开。你留在石台另一端，没有惊动它。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的急冻鸟与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了急冻鸟。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，急冻鸟仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true
+  },
+  {
+    "id": "legendary-zapdos-open-circuit",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "闪电鸟：缺一拍的电",
+    "speciesId": 145,
+    "level": 50,
+    "contact": {
+      "node": "vermilion",
+      "npcName": "马志士",
+      "npcId": "lt_surge"
+    },
+    "encounterNode": "power-plant",
+    "existingEncounter": {
+      "id": "legendary",
+      "payload": {
+        "key": "zapdos"
+      }
+    },
+    "gates": {
+      "badges": 8
+    },
+    "opening": "停机的仪表仍一格格亮起，最后一盏灯照向空荡大厅。马志士提到发电厂，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "power-plant",
+        "speaker": "马志士",
+        "npcId": "lt_surge",
+        "emotion": "neutral",
+        "text": "停机的仪表仍一格格亮起，最后一盏灯照向空荡大厅。马志士提到发电厂，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "顺着亮灯次序走到大厅",
+            "intentPhrases": [
+              "顺着亮灯次序走到大厅",
+              "顺着亮灯",
+              "走到大厅"
+            ],
+            "text": "你顺着依次亮起的仪表穿过大厅。最后一排灯骤然熄灭，高处却展开两道金色的翅膀；马志士抬手，示意你停在干燥的台阶上。",
+            "reply": "站稳，别碰金属扶手。先看看它会往哪边落。"
+          },
+          {
+            "id": "approach-b",
+            "label": "关掉手电，找最后亮起的表针",
+            "intentPhrases": [
+              "关掉手电，找最后亮起的表针",
+              "关掉手电",
+              "起的表针"
+            ],
+            "text": "你关掉手电，等眼睛适应黑暗。最后摆动的表针指向一条侧廊，你从那里看清闪电鸟的栖架，也避开了大厅积水。",
+            "reply": "看表针，比跟着最亮的地方跑管用。就从这里观察。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了闪电鸟。是否交战、观察或退开，由你决定。",
+      "observeText": "闪电鸟用喙梳过翅尖，细小的电火花依次跳向栖架，仪表便跟着亮起。那些灯没有坏，只是在回应它。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "停机的仪表仍一格格亮起，最后一盏灯照向空荡大厅。马志士提到发电厂，你可以准备好再去。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的闪电鸟与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了闪电鸟。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，闪电鸟仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-moltres-fire-to-bring-home",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "火焰鸟：把火带回去",
+    "speciesId": 146,
+    "level": 50,
+    "contact": {
+      "node": "sevii-one",
+      "npcName": "夏伯",
+      "npcId": "blaine"
+    },
+    "encounterNode": "mt-ember-summit",
+    "existingEncounter": {
+      "id": "field-sevii-battle",
+      "payload": {
+        "encounterId": "sevii:moltres"
+      }
+    },
+    "gates": {
+      "badges": 8
+    },
+    "opening": "熄灭的登山灯忽然亮起，温热气流绕过最后一级石阶。夏伯提到灯火山山顶，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "mt-ember-summit",
+        "speaker": "夏伯",
+        "npcId": "blaine",
+        "emotion": "neutral",
+        "text": "熄灭的登山灯忽然亮起，温热气流绕过最后一级石阶。夏伯提到灯火山山顶，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "提起空灯沿暖风登阶",
+            "intentPhrases": [
+              "提起空灯沿暖风登阶",
+              "提起空灯",
+              "暖风登阶"
+            ],
+            "text": "你提着空灯迎向暖风。灯芯没有点燃，灯罩却映出一片橙红；你抬起头，火焰鸟正从石阶上方滑翔而过。",
+            "reply": "别追那团光，抬头看看。它已经看见你了。"
+          },
+          {
+            "id": "approach-b",
+            "label": "贴着避风石壁走上山顶",
+            "intentPhrases": [
+              "贴着避风石壁走上山顶",
+              "贴着避风",
+              "走上山顶"
+            ],
+            "text": "你贴着石壁走过最后一段坡道，把扬起的火山灰挡在身后。山顶的背风处暖得像炉边，火焰鸟落在前方的岩台上。",
+            "reply": "这边能站稳，也不会吃一嘴灰。我的另一盏灯就留在回程路上。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了火焰鸟。是否交战、观察或退开，由你决定。",
+      "observeText": "火焰鸟掠过山脊，翅膀上的火光随气流拖出细长的弧线。山口的雾短暂散去，远处的海面亮了起来。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "熄灭的登山灯忽然亮起，温热气流绕过最后一级石阶。夏伯提到灯火山山顶，你可以准备好再去。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的火焰鸟与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了火焰鸟。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，火焰鸟仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-mewtwo-an-unasked-question",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "超梦：不必先问出口",
+    "speciesId": 150,
+    "level": 70,
+    "contact": {
+      "node": "saffron",
+      "npcName": "娜姿",
+      "npcId": "sabrina"
+    },
+    "encounterNode": "cerulean-cave",
+    "existingEncounter": {
+      "id": "legendary",
+      "payload": {
+        "key": "mewtwo"
+      }
+    },
+    "gates": {
+      "badges": 8,
+      "league": 5
+    },
+    "opening": "华蓝洞窟里几块石头短暂悬空，旧研究所残页无风翻动。娜姿提到这里，答案也许要见面才知道。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "cerulean-cave",
+        "speaker": "娜姿",
+        "npcId": "sabrina",
+        "emotion": "neutral",
+        "text": "华蓝洞窟里几块石头短暂悬空，旧研究所残页无风翻动。娜姿提到这里，答案也许要见面才知道。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "绕水路避开浮石",
+            "intentPhrases": [
+              "绕水路避开浮石",
+              "绕水路避",
+              "避开浮石"
+            ],
+            "text": "你绕到水边，等浮石移开再跨过浅滩。没有人喊话；超梦只是偏过头，看了一眼你留在岸上的背包。",
+            "reply": "它已经注意到了你。接下来，不必急着证明什么。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿石台之间的空隙靠近",
+            "intentPhrases": [
+              "沿石台之间的空隙靠近",
+              "沿石台之",
+              "空隙靠近"
+            ],
+            "text": "你看准石台间的空隙，一步步靠近。最后一块浮石停在半空，为你留出落脚处；超梦的目光始终没有移开。",
+            "reply": "别把这当成邀请，也别当成驱赶。先留出距离。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了超梦。是否交战、观察或退开，由你决定。",
+      "observeText": "超梦放下悬着的石块，闭眼听着洞中的水声。旧研究纸页落回地面，没有谁替它回答那些问题。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "华蓝洞窟里几块石头短暂悬空，旧研究所残页无风翻动。娜姿提到这里，答案也许要见面才知道。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的超梦与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了超梦。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，超梦仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-lugia-a-safe-return",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "openingEmotion": "nervous",
+    "reportEmotion": "neutral",
+    "aftermathEmotions": {
+      "caught": "joy",
+      "defeated": "determined",
+      "observed": "joy",
+      "fled": "nervous",
+      "lost": "nervous"
+    },
+    "title": "洛奇亚：先保证归航",
+    "speciesId": 249,
+    "level": 70,
+    "contact": {
+      "node": "vermilion",
+      "npcName": "水手·澜生",
+      "npcId": "sailor-lansheng"
+    },
+    "encounterNode": "navel-rock",
+    "existingEncounter": {
+      "id": "field-sevii-battle",
+      "payload": {
+        "encounterId": "sevii:lugia"
+      }
+    },
+    "gates": {
+      "badges": 8
+    },
+    "opening": "海声每次低落，就露出一道向下台阶。澜生提到肚脐岩，她更关心怎样让船平安回来。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "navel-rock",
+        "speaker": "水手·澜生",
+        "npcId": "sailor-lansheng",
+        "emotion": "neutral",
+        "text": "海声每次低落，就露出一道向下台阶。澜生提到肚脐岩，她更关心怎样让船平安回来。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "趁海声落下沿台阶前进",
+            "intentPhrases": [
+              "趁海声落下沿台阶前进",
+              "趁海声落",
+              "台阶前进"
+            ],
+            "text": "你等到海声落下，沿露出的台阶走过水线。澜生举灯数着你的脚步；下一次浪涌上来时，你们已站在宽阔的下层石台。",
+            "reply": "就是这个节奏。回程也等浪退了再走，我记着呢。"
+          },
+          {
+            "id": "approach-b",
+            "label": "把回程绳系好再下台阶",
+            "intentPhrases": [
+              "把回程绳系好再下台阶",
+              "把回程绳",
+              "再下台阶"
+            ],
+            "text": "你先把回程绳系在岸桩，和澜生各拉了一次才往下走。海水漫过旧脚印，绳子仍清楚地连着上层的灯。",
+            "reply": "这样就算雾起来，也找得到回去的方向。下边的光，我陪你去看。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了洛奇亚。是否交战、观察或退开，由你决定。",
+      "observeText": "洛奇亚伏在幽暗的水边，胸口随呼吸缓慢起伏。每次它抬头，台阶边的海水便退下一小截。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "海声每次低落，就露出一道向下台阶。澜生提到肚脐岩，她更关心怎样让船平安回来。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的洛奇亚与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了洛奇亚。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，洛奇亚仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-ho-oh-colors-to-keep",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "title": "凤王：留下一种颜色",
+    "speciesId": 250,
+    "level": 70,
+    "contact": {
+      "node": "lavender",
+      "npcName": "富士老人",
+      "npcId": "fuji"
+    },
+    "encounterNode": "navel-rock",
+    "existingEncounter": {
+      "id": "field-sevii-battle",
+      "payload": {
+        "encounterId": "sevii:ho-oh"
+      }
+    },
+    "gates": {
+      "badges": 8
+    },
+    "opening": "富士带来的旧画缺了一种颜色，晨光却在岩壁映出相同空白。他提到肚脐岩，你可以准备好再去。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "navel-rock",
+        "speaker": "富士老人",
+        "npcId": "fuji",
+        "emotion": "neutral",
+        "text": "富士带来的旧画缺了一种颜色，晨光却在岩壁映出相同空白。他提到肚脐岩，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "换到能接上虹光的位置",
+            "intentPhrases": [
+              "换到能接上虹光的位置",
+              "换到能接",
+              "光的位置"
+            ],
+            "text": "你挪过两步，让岩壁上的虹光落在旧画缺色的地方。富士老人举着画，笑得忘了说话；清亮的鸣声从头顶传来。",
+            "reply": "就是这个颜色。那孩子以前总说，我画得还不够亮。"
+          },
+          {
+            "id": "approach-b",
+            "label": "举起旧画对准晨光",
+            "intentPhrases": [
+              "举起旧画对准晨光",
+              "举起旧画",
+              "对准晨光"
+            ],
+            "text": "你把旧画举向晨光，纸上的留白透出明亮的金色。富士老人伸手替你扶住画角，岩顶一根长羽轻轻晃动。",
+            "reply": "别放下，光正好。我想再记住一会儿。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "text": "你在眼前看见了凤王。是否交战、观察或退开，由你决定。",
+      "observeText": "凤王在岩顶收拢尾羽，晨光从羽间透下来。富士老人没有拿笔，只把旧画抱在胸前看着它。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "approachText": "富士带来的旧画缺了一种颜色，晨光却在岩壁映出相同空白。他提到肚脐岩，你可以准备好再去。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的凤王与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了凤王。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，凤王仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-raikou-silent-signal",
+    "title": "雷公：等第三声响",
+    "speciesId": 243,
+    "level": 50,
+    "contact": {
+      "node": "vermilion",
+      "npcName": "马志士",
+      "npcId": "lt_surge"
+    },
+    "encounterNode": "route10",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "第三盏路灯没有亮，雨水里却闪过一道金色脚印。马志士提到10号道路，你可以准备好再去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "route10",
+        "speaker": "马志士",
+        "npcId": "lt_surge",
+        "emotion": "neutral",
+        "text": "第三盏路灯没有亮，雨水里却闪过一道金色脚印。马志士提到10号道路，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "沿金色脚印追光",
+            "intentPhrases": [
+              "沿金色脚印追光",
+              "沿金色脚",
+              "脚印追光"
+            ],
+            "text": "你沿雨水中的金色足迹走出灯下。每到一处岔口，前方就闪过短促的电光；坡顶的雷公终于停下来回望。",
+            "reply": "它没跑远。别光看灯，脚下也要看清。"
+          },
+          {
+            "id": "approach-b",
+            "label": "从短坡抄近路到前方",
+            "intentPhrases": [
+              "从短坡抄近路到前方",
+              "从短坡抄",
+              "路到前方"
+            ],
+            "text": "你从短坡绕到前方，没有踩进那串脚印。雷公跃上坡顶时与你隔着一段草地停住，马志士在远处吹了声口哨。",
+            "reply": "截到了，但别再往前逼。给它留条能走的路。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "第三盏路灯没有亮，雨水里却闪过一道金色脚印。马志士提到10号道路，你可以准备好再去。",
+      "text": "你在眼前看见了雷公。是否交战、观察或退开，由你决定。",
+      "observeText": "雷公抖落鬃毛上的雨珠，低伏的云中响起一声闷雷。它把头转向未亮的路灯，灯丝短暂闪了一下。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的雷公与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了雷公。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，雷公仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-entei-blanket-watch",
+    "title": "炎帝：给晚归的人留火",
+    "speciesId": 244,
+    "level": 50,
+    "contact": {
+      "node": "ember-spa",
+      "npcName": "船工·照岸",
+      "npcId": "shipwright-zhaoan"
+    },
+    "encounterNode": "mt-ember-summit",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "泉水重新温热，灰里的脚印逆风伸向山脊。照岸提到灯火山，那点火也许该留给晚归者。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "mt-ember-summit",
+        "speaker": "船工·照岸",
+        "npcId": "shipwright-zhaoan",
+        "emotion": "neutral",
+        "text": "泉水重新温热，灰里的脚印逆风伸向山脊。照岸提到灯火山，那点火也许该留给晚归者。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "沿余温中的脚印上山",
+            "intentPhrases": [
+              "沿余温中的脚印上山",
+              "沿余温中",
+              "脚印上山"
+            ],
+            "text": "你循着余温向上走，灰里的脚印比想象中大得多。越过最后一道坡，炎帝正站在冒着白汽的岩缝旁。",
+            "reply": "装备我替你看着。要是那边太烫，就原路回来。"
+          },
+          {
+            "id": "approach-b",
+            "label": "贴着山脊避开扬灰",
+            "intentPhrases": [
+              "贴着山脊避开扬灰",
+              "贴着山脊",
+              "避开扬灰"
+            ],
+            "text": "你贴着山脊绕开扬灰，把脸藏进围巾。风停的一刻，炎帝的身影从灰幕后显出来；你脚下仍是凉些的硬岩。",
+            "reply": "这条路好走些。别急着靠近，先试试脚下的温度。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "泉水重新温热，灰里的脚印逆风伸向山脊。照岸提到灯火山，那点火也许该留给晚归者。",
+      "text": "你在眼前看见了炎帝。是否交战、观察或退开，由你决定。",
+      "observeText": "炎帝低下头，鼻息吹开一小片浮灰。岩缝中的热汽升起，远处温泉边的石头也渐渐干了。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的炎帝与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了炎帝。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，炎帝仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-suicune-two-water-marks",
+    "title": "水君：清线穿过浑水",
+    "speciesId": 245,
+    "level": 50,
+    "contact": {
+      "node": "bond-bridge",
+      "npcName": "渡水向导·汀兰",
+      "npcId": "guide-tinglan"
+    },
+    "encounterNode": "berry-forest",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "混浊的水湾里，一道清澈细线慢慢展开。木尺在另一端碰岸，汀兰提到树果森林；等你想好怎样接近，再循线而去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "berry-forest",
+        "speaker": "渡水向导·汀兰",
+        "npcId": "guide-tinglan",
+        "emotion": "neutral",
+        "text": "混浊的水湾里，一道清澈细线慢慢展开。木尺在另一端碰岸，汀兰提到树果森林；等你想好怎样接近，再循线而去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "沿清澈水纹找路",
+            "intentPhrases": [
+              "沿清澈水纹找路",
+              "沿清澈水",
+              "水纹找路"
+            ],
+            "text": "你沿那道清澈水纹绕过泥岸，蓝色鬃毛在前方一闪而过。水君踏过的浅滩已能看见水底的圆石。",
+            "reply": "看见了吗？跟着清水走就好，别踩进旁边的软泥。"
+          },
+          {
+            "id": "approach-b",
+            "label": "捡回木尺再沿岸前进",
+            "intentPhrases": [
+              "捡回木尺再沿岸前进",
+              "捡回木尺",
+              "沿岸前进"
+            ],
+            "text": "你先捡回岸边的木尺，把上面的泥轻轻抹掉。汀兰认出妹妹画的小鱼，指着木尺另一端：水君正停在对岸。",
+            "reply": "谢谢，我以为再也找不到它了。它好像一直在等我们捡回来。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "混浊的水湾里，一道清澈细线慢慢展开。木尺在另一端碰岸，汀兰提到树果森林；等你想好怎样接近，再循线而去。",
+      "text": "你在眼前看见了水君。是否交战、观察或退开，由你决定。",
+      "observeText": "水君在水面停下，轻轻碰了碰岸边的叶子。散开的涟漪越过木尺，浑浊的水慢慢露出底色。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的水君与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了水君。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，水君仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-regirock-the-unmarked-stone",
+    "title": "雷吉洛克：图外那块石",
+    "speciesId": 377,
+    "level": 50,
+    "contact": {
+      "node": "sevii-six",
+      "npcName": "修路人·阿垣",
+      "npcId": "roadworker-ayuan"
+    },
+    "encounterNode": "ruin-valley",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "阿垣刚挪开的石头又回到路中央，断面上少一块石屑。他提到遗迹山谷，等你准备好再找答案。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "ruin-valley",
+        "speaker": "修路人·阿垣",
+        "npcId": "roadworker-ayuan",
+        "emotion": "neutral",
+        "text": "阿垣刚挪开的石头又回到路中央，断面上少一块石屑。他提到遗迹山谷，等你准备好再找答案。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "把石屑对回断面",
+            "intentPhrases": [
+              "把石屑对回断面",
+              "把石屑对",
+              "对回断面"
+            ],
+            "text": "你把石屑一块块对回断面，最后一条裂缝吻合时，巨石发出低沉的摩擦声，向旁边挪出足够药车通过的空隙。",
+            "reply": "原来它一直想把这里补好。车能过了，咱们也别再碰坏它。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿石头拖动的浅沟看墙后",
+            "intentPhrases": [
+              "沿石头拖动的浅沟看墙后",
+              "沿石头拖",
+              "沟看墙后"
+            ],
+            "text": "你蹲下沿拖痕找过去，在墙后发现一道被碎石堵住的窄门。阿垣和你挪开门口的散石，里面传来比车轮更沉的脚步。",
+            "reply": "先找到门也行。药车走外侧，我留在这儿看着，别让它拐进来。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "阿垣刚挪开的石头又回到路中央，断面上少一块石屑。他提到遗迹山谷，等你准备好再找答案。",
+      "text": "你在眼前看见了雷吉洛克。是否交战、观察或退开，由你决定。",
+      "observeText": "雷吉洛克捡起地上的一小块岩石，按在手臂缺口处。纹路亮了一瞬，随后它安静地立在门边。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "那道白痕从坡后的阴影里慢慢转出来。雷吉洛克这次顺着你们留出的宽道走，经过木桩时，把肩膀收了一点。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的雷吉洛克与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了雷吉洛克。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，雷吉洛克仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-regice-below-the-chalk-line",
+    "title": "雷吉艾斯：敲到墙的深处",
+    "speciesId": 378,
+    "level": 50,
+    "contact": {
+      "node": "sevii-four",
+      "npcName": "科拿",
+      "npcId": "lorelei"
+    },
+    "encounterNode": "icefall-back",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "冰墙凹点回应科拿的敲击，最后一声总慢半拍。她提到冻瀑洞窟深处，等你准备好，再听那声迟来的回响。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "icefall-back",
+        "speaker": "科拿",
+        "npcId": "lorelei",
+        "emotion": "neutral",
+        "text": "冰墙凹点回应科拿的敲击，最后一声总慢半拍。她提到冻瀑洞窟深处，等你准备好，再听那声迟来的回响。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "照着两短一长的节奏敲冰",
+            "intentPhrases": [
+              "照着两短一长的节奏敲冰",
+              "照着两短",
+              "节奏敲冰"
+            ],
+            "text": "你依照两短一长敲下三次，指节都震得发麻。冰墙深处以同样的节奏回应，科拿把手轻轻按上墙面。",
+            "reply": "回应了。下一次轻一点，它听得见。"
+          },
+          {
+            "id": "approach-b",
+            "label": "先听回声再补最后一拍",
+            "intentPhrases": [
+              "先听回声再补最后一拍",
+              "先听回声",
+              "最后一拍"
+            ],
+            "text": "你没有立刻敲下去，而是听完最后那段拖长的回声，再补上一下。两道声音恰好相接，冰墙后慢慢浮出一个轮廓。",
+            "reply": "接得真准。像有人终于把话听完，才回了它一句。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "冰墙凹点回应科拿的敲击，最后一声总慢半拍。她提到冻瀑洞窟深处，等你准备好，再听那声迟来的回响。",
+      "text": "你在眼前看见了雷吉艾斯。是否交战、观察或退开，由你决定。",
+      "observeText": "雷吉艾斯身周飘着细碎冰晶，胸前的光点依次亮起。你安静等了一会儿，刚才的敲击节奏又响了一遍。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "你沿上次留下的脚印回到瀑布后。雷吉艾斯在滴水线内轻轻挪了一步，露出原来那块干燥的岩面。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的雷吉艾斯与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了雷吉艾斯。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，雷吉艾斯仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-registeel-the-eighth-sound",
+    "title": "雷吉斯奇鲁：第八声在哪里",
+    "speciesId": 379,
+    "level": 50,
+    "contact": {
+      "node": "sevii-seven",
+      "npcName": "修钟师·绢",
+      "npcId": "scientist"
+    },
+    "encounterNode": "tanoby-monean",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "七块石头音色各异，钟声却少最后一拍。绢提到遗迹·Monean石室，等你准备好再去听。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "tanoby-monean",
+        "speaker": "修钟师·绢",
+        "npcId": "scientist",
+        "emotion": "neutral",
+        "text": "七块石头音色各异，钟声却少最后一拍。绢提到遗迹·Monean石室，等你准备好再去听。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "敲出低高低的最后一拍",
+            "intentPhrases": [
+              "敲出低高低的最后一拍",
+              "敲出低高",
+              "最后一拍"
+            ],
+            "text": "你敲出低、高、低的三声，七块石头的余音汇成一声悠长的鸣响。绢把小钟捧在手心，忘了继续计拍。",
+            "reply": "祖父说的第八声……不是多一块石头，是它们一起响。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿余音最短的石头补响",
+            "intentPhrases": [
+              "沿余音最短的石头补响",
+              "沿余音最",
+              "石头补响"
+            ],
+            "text": "你沿余音最短的石头找过去，在声音断开的地方轻轻补了一下。绢随即摇响小钟，石壁后传来一声厚重的回应。",
+            "reply": "这里漏了一拍。谢谢你，没有把声音敲得更响，而是补到了地方。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "七块石头音色各异，钟声却少最后一拍。绢提到遗迹·Monean石室，等你准备好再去听。",
+      "text": "你在眼前看见了雷吉斯奇鲁。是否交战、观察或退开，由你决定。",
+      "observeText": "雷吉斯奇鲁缓缓转过身，金属表面映着绢手中的钟。钟声停下很久，它胸口的光点才跟着熄灭。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "你在石室外等过一阵海浪。雷吉斯奇鲁认出了你的脚步，抬手碰了一下石柱，低音顺着门槛传出来。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的雷吉斯奇鲁与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了雷吉斯奇鲁。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，雷吉斯奇鲁仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-latias-the-return-lantern",
+    "title": "拉帝亚斯：为归船留灯",
+    "speciesId": 380,
+    "level": 50,
+    "contact": {
+      "node": "sevii-five",
+      "npcName": "摆渡人·阿绘",
+      "npcId": "sailor"
+    },
+    "encounterNode": "lost-cave",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "空船上闪过像姐姐的影子，熟悉的举灯动作映在水面。阿绘提到迷失洞窟入口，你可以准备好再去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "lost-cave",
+        "speaker": "摆渡人·阿绘",
+        "npcId": "sailor",
+        "emotion": "neutral",
+        "text": "空船上闪过像姐姐的影子，熟悉的举灯动作映在水面。阿绘提到迷失洞窟入口，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "举灯回应水面的影子",
+            "intentPhrases": [
+              "举灯回应水面的影子",
+              "举灯回应",
+              "面的影子"
+            ],
+            "text": "你把灯举到水面上，照着那个熟悉的姿势晃了一下。影子也晃了晃，随后变成一双红色的翅膀，绕着船头转圈。",
+            "reply": "原来是你在学她呀。这个举灯的习惯，我认错不了。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿灯影追到洞口",
+            "intentPhrases": [
+              "沿灯影追到洞口",
+              "沿灯影追",
+              "追到洞口"
+            ],
+            "text": "你沿灯影走向洞口，发现每当你停步，那道影子也会等一等。阿绘跟过来举高灯，红色身影终于从水面升起。",
+            "reply": "她以前也总在前面等我。这次我们一起跟上，好不好？"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "空船上闪过像姐姐的影子，熟悉的举灯动作映在水面。阿绘提到迷失洞窟入口，你可以准备好再去。",
+      "text": "你在眼前看见了拉帝亚斯。是否交战、观察或退开，由你决定。",
+      "observeText": "拉帝亚斯绕过灯，短暂变成一个举手告别的影子，又恢复原样。阿绘笑着朝它挥手，没有再追问那是谁。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "木桩上的灯还是上次的高度。拉帝亚斯掠过它的倒影，放慢了速度，在你当时留出的那一级石阶旁停住。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的拉帝亚斯与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了拉帝亚斯。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，拉帝亚斯仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-latios-the-blue-map",
+    "title": "拉帝欧斯：画不出的蓝",
+    "speciesId": 381,
+    "level": 50,
+    "contact": {
+      "node": "sevii-six",
+      "npcName": "测绘员·澄文",
+      "npcId": "scientist"
+    },
+    "encounterNode": "altering-cave",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "两棵一样的树并排立着，只有一棵在地上留下影子。澄文提到变化洞窟，这抹蓝等他画完。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "altering-cave",
+        "speaker": "测绘员·澄文",
+        "npcId": "scientist",
+        "emotion": "neutral",
+        "text": "两棵一样的树并排立着，只有一棵在地上留下影子。澄文提到变化洞窟，这抹蓝等他画完。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "换个角度看没有影子的树",
+            "intentPhrases": [
+              "换个角度看没有影子的树",
+              "换个角度",
+              "影子的树"
+            ],
+            "text": "你换到侧光下看树，树干的轮廓像水面一样晃开，露出一条窄窄的洞口。澄文在地图上留下一枚小小的铅笔记号。",
+            "reply": "正面看太像了。得把光照的方向也画进去，才不会把后来的人带错路。"
+          },
+          {
+            "id": "approach-b",
+            "label": "绕到树后找蓝色反光",
+            "intentPhrases": [
+              "绕到树后找蓝色反光",
+              "绕到树后",
+              "蓝色反光"
+            ],
+            "text": "你绕到树后，蓝色反光在岩壁上滑动。你顺着反光抬头，才发现拉帝欧斯停在幻象背后，替洞口挡住了视线。",
+            "reply": "先别急着记洞口。它把这里藏起来，也许有它的理由。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "两棵一样的树并排立着，只有一棵在地上留下影子。澄文提到变化洞窟，这抹蓝等他画完。",
+      "text": "你在眼前看见了拉帝欧斯。是否交战、观察或退开，由你决定。",
+      "observeText": "拉帝欧斯缓缓移开，树的幻象随之散去。澄文合上地图，只在封面贴了张提醒绕行的纸条。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "白桩还露在水外。拉帝欧斯先让你看见真实的洞壁，才把另一条路映在积水上；你站在原地就能看清。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的拉帝欧斯与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了拉帝欧斯。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，拉帝欧斯仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-kyogre-below-the-tide-mark",
+    "title": "盖欧卡：海面低于旧刻线",
+    "speciesId": 382,
+    "level": 55,
+    "contact": {
+      "node": "sevii-one",
+      "npcName": "值潮员·阿汀",
+      "npcId": "sailor"
+    },
+    "encounterNode": "treasure-beach",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "海水退到旧刻线以下，系船绳却向海里绷紧。阿汀提到宝藏海滩，你可以准备好再去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "treasure-beach",
+        "speaker": "值潮员·阿汀",
+        "npcId": "sailor",
+        "emotion": "neutral",
+        "text": "海水退到旧刻线以下，系船绳却向海里绷紧。阿汀提到宝藏海滩，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "上高岸寻找水下巨影",
+            "intentPhrases": [
+              "上高岸寻找水下巨影",
+              "上高岸寻",
+              "水下巨影"
+            ],
+            "text": "你登上高岸，俯身看清水下宽阔的深色轮廓。阿汀与绫汐留在低处拉住船，等你确认安全后才往上收绳。",
+            "reply": "别往岸沿站。能在这儿看清，就已经够近了。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿旧刻线找最深的水色",
+            "intentPhrases": [
+              "沿旧刻线找最深的水色",
+              "沿旧刻线",
+              "深的水色"
+            ],
+            "text": "你沿旧刻线找到了最深的水色，在安全的石阶上停下。海水的颜色渐渐翻转，一只巨大的眼睛从水下望过来。",
+            "reply": "你找对地方了。退半步，我把缆绳再放长一点。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "海水退到旧刻线以下，系船绳却向海里绷紧。阿汀提到宝藏海滩，你可以准备好再去。",
+      "text": "你在眼前看见了盖欧卡。是否交战、观察或退开，由你决定。",
+      "observeText": "盖欧卡贴着深水处游过，鳍边的纹路在水下缓缓发亮。浪没有扑上高岸，只把旧刻线重新浸湿。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "潮尺还插在石坎里。熟悉的胸鳍从外侧水道抬起，盖欧卡沿上一次的转弯处露出了背。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的盖欧卡与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了盖欧卡。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，盖欧卡仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-groudon-the-names-under-the-well",
+    "title": "固拉多：井壁上的名字",
+    "speciesId": 383,
+    "level": 55,
+    "contact": {
+      "node": "sevii-seven",
+      "npcName": "护林员·岚岑",
+      "npcId": "ranger-lancen"
+    },
+    "encounterNode": "tanoby-viapois",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "干井石壁发热，旧水痕越过地面伸进遗迹。岚岑提到遗迹·Viapois石室，你可以准备好再去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "tanoby-viapois",
+        "speaker": "护林员·岚岑",
+        "npcId": "ranger-lancen",
+        "emotion": "neutral",
+        "text": "干井石壁发热，旧水痕越过地面伸进遗迹。岚岑提到遗迹·Viapois石室，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "沿旧水痕打开石门",
+            "intentPhrases": [
+              "沿旧水痕打开石门",
+              "沿旧水痕",
+              "打开石门"
+            ],
+            "text": "你沿旧水痕拂去石门上的尘土，找到卡住门轴的碎石。岚岑帮你把它撬开，石门松动，侧渠先渗出一道清水。",
+            "reply": "先让大家喝上水。门后的热气，我陪你看看再决定。"
+          },
+          {
+            "id": "approach-b",
+            "label": "从井壁暖处找门的接缝",
+            "intentPhrases": [
+              "从井壁暖处找门的接缝",
+              "从井壁暖",
+              "门的接缝"
+            ],
+            "text": "你沿井壁的暖处摸到门缝，听见里面沉重的呼吸。岚岑让居民退开，和你一道从侧面推动门板，热风贴着地面涌出。",
+            "reply": "能开，但不站在正前方。等热风过去，我们再往里看。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "干井石壁发热，旧水痕越过地面伸进遗迹。岚岑提到遗迹·Viapois石室，你可以准备好再去。",
+      "text": "你在眼前看见了固拉多。是否交战、观察或退开，由你决定。",
+      "observeText": "固拉多伏在热岩上，背脊的缝隙像将熄的炭火。侧渠的清水穿过较凉的石缝，没有流到它脚下。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "原有标桩已经后撤了一步。固拉多伏在上次隆起的岩层旁，刚刚改道的细水绕开了它的前爪。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的固拉多与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了固拉多。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，固拉多仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  },
+  {
+    "id": "legendary-rayquaza-the-stopped-wind",
+    "title": "烈空坐：风停以前",
+    "speciesId": 384,
+    "level": 70,
+    "contact": {
+      "node": "sevii-seven",
+      "npcName": "气象研究员·晴彦",
+      "npcId": "scientist"
+    },
+    "encounterNode": "trainer-tower",
+    "gates": {
+      "nationalDex": true,
+      "league": 5
+    },
+    "opening": "训练家之塔的旗忽然同时垂下，天空出现一道长影。晴彦提到塔外，你可以准备好再去。",
+    "reportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。",
+    "stages": [
+      {
+        "id": "field-action",
+        "node": "trainer-tower",
+        "speaker": "气象研究员·晴彦",
+        "npcId": "scientist",
+        "emotion": "neutral",
+        "text": "训练家之塔的旗忽然同时垂下，天空出现一道长影。晴彦提到塔外，你可以准备好再去。",
+        "choices": [
+          {
+            "id": "approach-a",
+            "label": "登上塔顶观测点",
+            "intentPhrases": [
+              "登上塔顶观测点",
+              "登上塔顶",
+              "顶观测点"
+            ],
+            "text": "你登上观测台，晴彦把风速表递给你看：指针停在零。云层上方，一道长影沿塔顶缓缓盘旋。",
+            "reply": "先看天空，再看仪器。今天这两件事，难得不一样。"
+          },
+          {
+            "id": "approach-b",
+            "label": "沿背风阶梯到塔顶",
+            "intentPhrases": [
+              "沿背风阶梯到塔顶",
+              "沿背风阶",
+              "梯到塔顶"
+            ],
+            "text": "你沿背风阶梯来到塔顶，旗绳不再敲打栏杆，连自己的脚步声都显得清楚。晴彦收好仪器，和你一起抬头。",
+            "reply": "赛程已经停了。这会儿不用赶，我们好好看一眼。"
+          }
+        ]
+      }
+    ],
+    "encounter": {
+      "approachText": "训练家之塔的旗忽然同时垂下，天空出现一道长影。晴彦提到塔外，你可以准备好再去。",
+      "text": "你在眼前看见了烈空坐。是否交战、观察或退开，由你决定。",
+      "observeText": "烈空坐穿过薄云，长长的尾部绕过塔顶。它没有落下；等身影远去，旗角才重新抖动起来。",
+      "leaveText": "你收起队伍，沿来路退开。这次相遇已经记进旅行册。谜面无需重做，再次接近遵循此处原有遭遇规则。",
+      "returnText": "停赛铃已翻回平时的位置。烈空坐却还是沿原来的云缝出现，你认得它尾端绕过旗杆时的那道弧。"
+    },
+    "aftermath": {
+      "caught": "旅行册记下真实捕获的烈空坐与它的伙伴身份。今天的相遇到这里告一段落。",
+      "defeated": "你在真实对战中击败了烈空坐。伙伴先休息，这次战果已经记下。",
+      "fled": "你退离了这次相遇。已经走通的路和看见的身影都留在旅行册里。",
+      "observed": "你观察后留出了距离，烈空坐仍属于眼前的环境。旅行册保存这次相遇。"
+    },
+    "provenance": "original-addition",
+    "flowVersion": 3,
+    "autoComplete": true,
+    "fieldReportPrompt": "这次相遇已自动记在旅行册里；回来看望只是可选聊天。"
+  }
+]

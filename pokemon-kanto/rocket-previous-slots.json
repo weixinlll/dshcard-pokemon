@@ -1,0 +1,142 @@
+{
+  "apollo": {
+    "enhanced": {
+      "slot": 1,
+      "row": {
+        "speciesId": 109,
+        "level": 30,
+        "moves": [
+          "sludgebomb",
+          "smokescreen",
+          "toxic",
+          "flamethrower"
+        ]
+      }
+    },
+    "extreme": {
+      "slot": 1,
+      "row": {
+        "speciesId": 109,
+        "level": 31,
+        "moves": [
+          "sludgebomb",
+          "smokescreen",
+          "toxic",
+          "flamethrower"
+        ]
+      }
+    }
+  },
+  "athena": {
+    "enhanced": {
+      "slot": 1,
+      "row": {
+        "speciesId": 44,
+        "level": 36,
+        "moves": [
+          "sleeppowder",
+          "gigadrain",
+          "sludgebomb",
+          "moonlight"
+        ]
+      }
+    },
+    "extreme": {
+      "slot": 1,
+      "row": {
+        "speciesId": 44,
+        "level": 37,
+        "moves": [
+          "sleeppowder",
+          "gigadrain",
+          "sludgebomb",
+          "moonlight"
+        ]
+      }
+    }
+  },
+  "lance_rocket": {
+    "enhanced": {
+      "slot": 1,
+      "row": {
+        "speciesId": 109,
+        "level": 41,
+        "moves": [
+          "sludgebomb",
+          "smokescreen",
+          "toxic",
+          "flamethrower"
+        ]
+      }
+    },
+    "extreme": {
+      "slot": 1,
+      "row": {
+        "speciesId": 109,
+        "level": 42,
+        "moves": [
+          "sludgebomb",
+          "smokescreen",
+          "toxic",
+          "flamethrower"
+        ]
+      }
+    }
+  },
+  "lambda": {
+    "enhanced": {
+      "slot": 1,
+      "row": {
+        "speciesId": 89,
+        "level": 46,
+        "moves": [
+          "sludgebomb",
+          "flamethrower",
+          "protect",
+          "curse"
+        ]
+      }
+    },
+    "extreme": {
+      "slot": 1,
+      "row": {
+        "speciesId": 89,
+        "level": 47,
+        "moves": [
+          "sludgebomb",
+          "flamethrower",
+          "protect",
+          "curse"
+        ]
+      }
+    }
+  },
+  "rocket_viridian": {
+    "enhanced": {
+      "slot": 2,
+      "row": {
+        "speciesId": 34,
+        "level": 51,
+        "moves": [
+          "earthquake",
+          "sludgebomb",
+          "thunderbolt",
+          "megahorn"
+        ]
+      }
+    },
+    "extreme": {
+      "slot": 2,
+      "row": {
+        "speciesId": 34,
+        "level": 52,
+        "moves": [
+          "earthquake",
+          "sludgebomb",
+          "thunderbolt",
+          "megahorn"
+        ]
+      }
+    }
+  }
+}

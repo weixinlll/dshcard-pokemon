@@ -18,6 +18,7 @@ const FIELD_MOVES = Object.freeze([
   {id: 'strength', name: '怪力', optional: false, contextual: true},
   {id: 'flash', name: '闪光', optional: true, contextual: true},
 ]);
+const underpassExit = {route5:'route6',route6:'route5',route7:'route8',route8:'route7'};
 const WATER_NODES = new Set(['route19', 'route20', 'route21', 'seafoam', 'cinnabar']);
 const BIKE_NODES = new Set(['route16', 'route17', 'route18']);
 const FLASH_NODES = new Set(['rock-tunnel', 'seafoam']);
@@ -69,11 +70,21 @@ function validateTravel(input, toNode) {
   if (!target) return baseResult(false, '', '目标地点不在关都地图中。');
   if (!source.links?.includes(target.id)) return baseResult(false, '', '只能前往地图上相邻的地点。');
   if(target.id==='safari')return baseResult(false,'safari','请从浅红市的狩猎地带入口支付500元入园。',{facility:'safari-zone'});
+  const downhill={indigo:'victory-road','victory-road':'route23',route23:'route22'};
+  if(world.角色创建?.起点?.节点==='indigo'&&downhill[from]===toNode)return baseResult(true,'walk','沿联盟的下山通道离开。');
   if ((target.requiresBadges || 0) > (world?.训练家?.徽章?.length || 0)) {
     return baseResult(false, 'walk', `前往${target.name}至少需要${target.requiresBadges}枚徽章。`, {badges: target.requiresBadges});
   }
 
+  if(underpassExit[from]===toNode)return baseResult(true,'underpass','从地下通路绕过金黄市岗亭，走到另一端的道路。');
+  const orangeAccess=require('./orange-route.cjs').routeAccess(world,toNode);
+  if(orangeAccess)return baseResult(orangeAccess.allowed,orangeAccess.method,orangeAccess.reason);
+  const islandAccess=require('./frlg-sevii-world.cjs').travelAccess(world,toNode);
+  if(islandAccess)return baseResult(islandAccess.allowed,islandAccess.method,islandAccess.reason);
   const visited = visitedNodes(world);
+  if(target.id==='cerulean-cave'&&!visited.has(target.id)&&!world?.剧情?.场地服务?.claimed?.['sevii-network']){
+    return baseResult(false,'walk','需要先交付红宝石和蓝宝石，让一之岛的网络机连通丰缘。');
+  }
   if(target.id==='saffron'&&!visited.has('saffron')&&world?.剧情?.关都事件?.标记?.saffronGateOpen!==true){
     const keys=world?.背包?.关键物品,tea=Array.isArray(keys)?keys.some(item=>String(typeof item==='string'?item:item?.id||'').toLowerCase()==='tea'):keys?.tea;
     if(!tea)return baseResult(false,'walk','金黄市守卫尚未放行；可以先从地下通路前往玉虹公馆，取得热茶。',{keyItem:'tea'});
@@ -101,6 +112,25 @@ function validateTravel(input, toNode) {
   return baseResult(true, 'walk', '道路相连，可以前往。');
 }
 
+// Each entry names the preceding stop on a shortest currently open walking route.
+function walkingRoutes(world) {
+  const start = world.地图.节点;
+  const parents = {[start]: null};
+  const solo=require('./free-opening.cjs').empty(world);
+  if ((!solo&&world.战斗.状态!=='finished')||world.城市设施?.safari?.status==='active'||(!solo&&!world.剧情?.初始御三家已选)) return parents;
+  const queue = [start];
+  for (let i = 0; i < queue.length; i++) {
+    const from = queue[i];
+    const at = {...world, 地图: {...world.地图, 节点: from}};
+    for (const next of BY_ID.get(from)?.links || []) {
+      if (Object.hasOwn(parents, next) || !validateTravel(at, next).allowed) continue;
+      parents[next] = from;
+      queue.push(next);
+    }
+  }
+  return parents;
+}
+
 function travelInfo(input, toNode) {
   const world = asWorld(input), result = validateTravel(world, toNode);
   const from = BY_ID.get(world?.地图?.节点), to = BY_ID.get(toNode);
@@ -110,7 +140,11 @@ function travelInfo(input, toNode) {
 function validateFly(input, toNode) {
   const world = asWorld(input), from = BY_ID.get(world?.地图?.节点), target = BY_ID.get(toNode);
   if (!from) return baseResult(false, 'fly', '当前地点不在关都地图中。');
-  if (!target || target.kind !== 'town') return baseResult(false, 'fly', '飞翔只能前往曾经到访过的城镇。');
+  if (target && (from.region==='orange')!==(target.region==='orange')) return baseResult(false,'fly','橘子群岛与其他地区之间须乘联络船。');
+  const island = id => Boolean(BY_ID.get(id)?.seviiIsland);
+  if (target && island(from.id)!==island(target.id)) return baseResult(false,'fly','关都与七岛之间须乘高速船。');
+  if (['navel-rock','birth-island'].includes(from.id)) return baseResult(false,'fly','活动岛须乘船返回枯叶市。');
+  if (!target || !['town','island'].includes(target.kind)) return baseResult(false, 'fly', '飞翔只能前往曾经到访过的城镇。');
   if (target.id === from.id) return baseResult(false, 'fly', '已经在这个城镇。');
   if (from.kind === 'cave' || from.id === 'safari') return baseResult(false, 'fly', '当前地点无法使用飞翔。');
   if (!visitedNodes(world).has(target.id)) return baseResult(false, 'fly', `还没有到访过${target.name}。`);
@@ -127,7 +161,7 @@ function fieldActions(input) {
     if (!owners.length) { action.reason = `队伍中没有学会${def.name}的宝可梦。`; return action; }
     if (!hasBadge(world, def.id)) { action.reason = `需要${BADGE_FOR_MOVE[def.id]}才能在野外使用${def.name}。`; return action; }
     if (def.id === 'fly') {
-      action.destinations = map.filter(node => node.kind === 'town' && node.id !== current?.id && visited.has(node.id)).map(node => ({id: node.id, name: node.name}));
+      action.destinations = map.filter(node => ['town','island'].includes(node.kind) && visited.has(node.id) && validateFly(world,node.id).allowed).map(node => ({id: node.id, name: node.name}));
       action.enabled = Boolean(action.destinations.length) && current?.kind !== 'cave' && current?.id !== 'safari';
       action.reason = action.enabled ? '可飞往已到访城镇。' : '没有可用的已到访城镇，或当前地点不能使用飞翔。';
       return action;
@@ -139,4 +173,4 @@ function fieldActions(input) {
   });
 }
 
-module.exports = {validateTravel, travelInfo, fieldActions, validateFly, FIELD_MOVES, BADGE_FOR_MOVE, WATER_NODES, BIKE_NODES};
+module.exports = {validateTravel, travelInfo, walkingRoutes, fieldActions, validateFly, FIELD_MOVES, BADGE_FOR_MOVE, WATER_NODES, BIKE_NODES};

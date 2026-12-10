@@ -1,0 +1,6322 @@
+{
+  "format": "dsh-frlg-item-gameplay-coverage/1",
+  "source": {
+    "repository": "pret/pokefirered",
+    "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+    "path": "src/data/items.json"
+  },
+  "scope": "307个具名非占位源码条目；逐项区分可操作、适配、源码无此玩法、缺系统和旧目录未再核验。没有修改真实存档。",
+  "counts": {
+    "all": {
+      "effect-backed": 186,
+      "service-mapped": 16,
+      "implemented": 7,
+      "implemented-adapted": 39,
+      "source-inert": 34,
+      "source-inert-battle": 20,
+      "event-data-missing": 1,
+      "not-implemented": 2,
+      "source-compatibility": 2
+    },
+    "reported79": {
+      "implemented": 7,
+      "implemented-adapted": 36,
+      "source-inert": 34,
+      "source-compatibility": 2
+    }
+  },
+  "items": [
+    {
+      "sourceId": "ITEM_MASTER_BALL",
+      "id": "masterball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ULTRA_BALL",
+      "id": "ultraball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GREAT_BALL",
+      "id": "greatball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POKE_BALL",
+      "id": "pokeball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SAFARI_BALL",
+      "id": "safariball",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "狩猎地带付费入场、专用球数量及捕获结算；不等同普通背包捕获球。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "city-facilities.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NET_BALL",
+      "id": "netball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DIVE_BALL",
+      "id": "diveball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NEST_BALL",
+      "id": "nestball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_REPEAT_BALL",
+      "id": "repeatball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TIMER_BALL",
+      "id": "timerball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LUXURY_BALL",
+      "id": "luxuryball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PREMIER_BALL",
+      "id": "premierball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POTION",
+      "id": "potion",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 20,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ANTIDOTE",
+      "id": "antidote",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BURN_HEAL",
+      "id": "burnheal",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ICE_HEAL",
+      "id": "iceheal",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_AWAKENING",
+      "id": "awakening",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PARALYZE_HEAL",
+      "id": "paralyzeheal",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FULL_RESTORE",
+      "id": "fullrestore",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 255,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAX_POTION",
+      "id": "maxpotion",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 255,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HYPER_POTION",
+      "id": "hyperpotion",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 200,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SUPER_POTION",
+      "id": "superpotion",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 50,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FULL_HEAL",
+      "id": "fullheal",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_REVIVE",
+      "id": "revive",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAX_REVIVE",
+      "id": "maxrevive",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FRESH_WATER",
+      "id": "freshwater",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 50,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SODA_POP",
+      "id": "sodapop",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 60,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LEMONADE",
+      "id": "lemonade",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 80,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MOOMOO_MILK",
+      "id": "moomoomilk",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 100,
+      "capabilities": [
+        "battle-use",
+        "field-use"
+      ],
+      "limits": "仅在实际拥有时可使用，不添加商店、掉落或奖励。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ENERGY_POWDER",
+      "id": "energypowder",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ENERGY_ROOT",
+      "id": "energyroot",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HEAL_POWDER",
+      "id": "healpowder",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_REVIVAL_HERB",
+      "id": "revivalherb",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ETHER",
+      "id": "ether",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Ether",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 10,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAX_ETHER",
+      "id": "maxether",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Ether",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 255,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ELIXIR",
+      "id": "elixir",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Ether",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 10,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAX_ELIXIR",
+      "id": "maxelixir",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Ether",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 255,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LAVA_COOKIE",
+      "id": "lavacookie",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-use",
+        "field-use"
+      ],
+      "limits": "仅在实际拥有时可使用，不添加商店、掉落或奖励。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLUE_FLUTE",
+      "id": "blueflute",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition",
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_YELLOW_FLUTE",
+      "id": "yellowflute",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RED_FLUTE",
+      "id": "redflute",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLACK_FLUTE",
+      "id": "blackflute",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_BlackWhiteFlute",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 50,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WHITE_FLUTE",
+      "id": "whiteflute",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_BlackWhiteFlute",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 150,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BERRY_JUICE",
+      "id": "berryjuice",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_RESTORE_HP",
+      "sourceParameter": 20,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SACRED_ASH",
+      "id": "sacredash",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_SacredAsh",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SHOAL_SALT",
+      "id": "shoalsalt",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SHOAL_SHELL",
+      "id": "shoalshell",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RED_SHARD",
+      "id": "redshard",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLUE_SHARD",
+      "id": "blueshard",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_YELLOW_SHARD",
+      "id": "yellowshard",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GREEN_SHARD",
+      "id": "greenshard",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HP_UP",
+      "id": "hpup",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PROTEIN",
+      "id": "protein",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_IRON",
+      "id": "iron",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CARBOS",
+      "id": "carbos",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CALCIUM",
+      "id": "calcium",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RARE_CANDY",
+      "id": "rarecandy",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_RareCandy",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PP_UP",
+      "id": "ppup",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_PpUp",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ZINC",
+      "id": "zinc",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PP_MAX",
+      "id": "ppmax",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_PpUp",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/field-items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GUARD_SPEC",
+      "id": "guardspec",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DIRE_HIT",
+      "id": "direhit",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_X_ATTACK",
+      "id": "xattack",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_X_DEFEND",
+      "id": "xdefend",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_X_SPEED",
+      "id": "xspeed",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_X_ACCURACY",
+      "id": "xaccuracy",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_X_SPECIAL",
+      "id": "xspecial",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POKE_DOLL",
+      "id": "pokedoll",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FLUFFY_TAIL",
+      "id": "fluffytail",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "battle-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SUPER_REPEL",
+      "id": "superrepel",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Repel",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 200,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAX_REPEL",
+      "id": "maxrepel",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Repel",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 250,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ESCAPE_ROPE",
+      "id": "escaperope",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "ItemUseOutOfBattle_EscapeRope",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_REPEL",
+      "id": "repel",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Repel",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 100,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SUN_STONE",
+      "id": "sunstone",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "source-half-price-sale",
+        "national-dex-gated-source-stone-evolution"
+      ],
+      "limits": "臭臭花→美丽花、向日种子→向日花怪；需要全国图鉴，失败不消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs",
+        "public/data/frlg-evolutions.json",
+        "test/national-evolution.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MOON_STONE",
+      "id": "moonstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-stone-use",
+        "compatible-kanto-evolution",
+        "damage-preservation"
+      ],
+      "limits": "仅支持实际151图鉴内的对应进化，石头不适用时不消耗；不伪造交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs:evolvePokemon",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FIRE_STONE",
+      "id": "firestone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-stone-use",
+        "compatible-kanto-evolution",
+        "damage-preservation"
+      ],
+      "limits": "仅支持实际151图鉴内的对应进化，石头不适用时不消耗；不伪造交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs:evolvePokemon",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_THUNDER_STONE",
+      "id": "thunderstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-stone-use",
+        "compatible-kanto-evolution",
+        "damage-preservation"
+      ],
+      "limits": "仅支持实际151图鉴内的对应进化，石头不适用时不消耗；不伪造交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs:evolvePokemon",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WATER_STONE",
+      "id": "waterstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-stone-use",
+        "compatible-kanto-evolution",
+        "damage-preservation"
+      ],
+      "limits": "仅支持实际151图鉴内的对应进化，石头不适用时不消耗；不伪造交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs:evolvePokemon",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LEAF_STONE",
+      "id": "leafstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_EvoItem",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-stone-use",
+        "compatible-kanto-evolution",
+        "damage-preservation"
+      ],
+      "limits": "仅支持实际151图鉴内的对应进化，石头不适用时不消耗；不伪造交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs:evolvePokemon",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TINY_MUSHROOM",
+      "id": "tinymushroom",
+      "wasReportedGap": false,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale"
+      ],
+      "limits": "蘑菇可按源码价格半价出售；二之岛原作招式回忆的蘑菇交换不在当前关都地图范围，自创研修终端不冒充该交换。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BIG_MUSHROOM",
+      "id": "bigmushroom",
+      "wasReportedGap": false,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale"
+      ],
+      "limits": "蘑菇可按源码价格半价出售；二之岛原作招式回忆的蘑菇交换不在当前关都地图范围，自创研修终端不冒充该交换。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PEARL",
+      "id": "pearl",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "source-half-price-sale"
+      ],
+      "limits": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BIG_PEARL",
+      "id": "bigpearl",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "source-half-price-sale"
+      ],
+      "limits": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_STARDUST",
+      "id": "stardust",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "source-half-price-sale"
+      ],
+      "limits": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_STAR_PIECE",
+      "id": "starpiece",
+      "wasReportedGap": true,
+      "status": "implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "source-half-price-sale"
+      ],
+      "limits": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NUGGET",
+      "id": "nugget",
+      "wasReportedGap": false,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale"
+      ],
+      "limits": "金珠无额外战斗效果，可按源码价格半价出售。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HEART_SCALE",
+      "id": "heartscale",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ORANGE_MAIL",
+      "id": "orangemail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HARBOR_MAIL",
+      "id": "harbormail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GLITTER_MAIL",
+      "id": "glittermail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MECH_MAIL",
+      "id": "mechmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WOOD_MAIL",
+      "id": "woodmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WAVE_MAIL",
+      "id": "wavemail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BEAD_MAIL",
+      "id": "beadmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SHADOW_MAIL",
+      "id": "shadowmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TROPIC_MAIL",
+      "id": "tropicmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DREAM_MAIL",
+      "id": "dreammail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FAB_MAIL",
+      "id": "fabmail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RETRO_MAIL",
+      "id": "retromail",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Mail",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "compose-through-party-api",
+        "held-mail",
+        "safe-read",
+        "stored-on-removal"
+      ],
+      "limits": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CHERI_BERRY",
+      "id": "cheriberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_PAR",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CHESTO_BERRY",
+      "id": "chestoberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_SLP",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PECHA_BERRY",
+      "id": "pechaberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_PSN",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RAWST_BERRY",
+      "id": "rawstberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_BRN",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ASPEAR_BERRY",
+      "id": "aspearberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_FRZ",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LEPPA_BERRY",
+      "id": "leppaberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Ether",
+      "sourceHoldEffect": "HOLD_EFFECT_RESTORE_PP",
+      "sourceParameter": 10,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ORAN_BERRY",
+      "id": "oranberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_RESTORE_HP",
+      "sourceParameter": 10,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PERSIM_BERRY",
+      "id": "persimberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_CONFUSION",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LUM_BERRY",
+      "id": "lumberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_STATUS",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SITRUS_BERRY",
+      "id": "sitrusberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_Medicine",
+      "sourceHoldEffect": "HOLD_EFFECT_RESTORE_HP",
+      "sourceParameter": 30,
+      "capabilities": [
+        "field-effect-definition"
+      ],
+      "limits": "已有真实道具效果分支与库存门；本表核对数据和调用路径，不据此宣称每一项数值行为都做过原卡逐帧对照。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "mvu.cjs:useItem",
+        "public/data/items.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FIGY_BERRY",
+      "id": "figyberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CONFUSE_SPICY",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WIKI_BERRY",
+      "id": "wikiberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CONFUSE_DRY",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAGO_BERRY",
+      "id": "magoberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CONFUSE_SWEET",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_AGUAV_BERRY",
+      "id": "aguavberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CONFUSE_BITTER",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_IAPAPA_BERRY",
+      "id": "iapapaberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CONFUSE_SOUR",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RAZZ_BERRY",
+      "id": "razzberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLUK_BERRY",
+      "id": "blukberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NANAB_BERRY",
+      "id": "nanabberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WEPEAR_BERRY",
+      "id": "wepearberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PINAP_BERRY",
+      "id": "pinapberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POMEG_BERRY",
+      "id": "pomegberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_KELPSY_BERRY",
+      "id": "kelpsyberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_QUALOT_BERRY",
+      "id": "qualotberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HONDEW_BERRY",
+      "id": "hondewberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GREPA_BERRY",
+      "id": "grepaberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TAMATO_BERRY",
+      "id": "tamatoberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CORNN_BERRY",
+      "id": "cornnberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAGOST_BERRY",
+      "id": "magostberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RABUTA_BERRY",
+      "id": "rabutaberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NOMEL_BERRY",
+      "id": "nomelberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SPELON_BERRY",
+      "id": "spelonberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PAMTRE_BERRY",
+      "id": "pamtreberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WATMEL_BERRY",
+      "id": "watmelberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DURIN_BERRY",
+      "id": "durinberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BELUE_BERRY",
+      "id": "belueberry",
+      "wasReportedGap": false,
+      "status": "source-inert-battle",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-no-battle-effect",
+        "source-half-price-sale-when-priced"
+      ],
+      "limits": "FRLG携带时没有额外战斗效果，也没有绿宝石EV降低功能。原作联机树果粉碎用途属于未实现系统，不以“源码无战斗效果”假称完整粉末玩法已完成。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "gen3-item-audit.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LIECHI_BERRY",
+      "id": "liechiberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_ATTACK_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GANLON_BERRY",
+      "id": "ganlonberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DEFENSE_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SALAC_BERRY",
+      "id": "salacberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SPEED_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PETAYA_BERRY",
+      "id": "petayaberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SP_ATTACK_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_APICOT_BERRY",
+      "id": "apicotberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SP_DEFENSE_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LANSAT_BERRY",
+      "id": "lansatberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CRITICAL_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_STARF_BERRY",
+      "id": "starfberry",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_RANDOM_STAT_UP",
+      "sourceParameter": 4,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ENIGMA_BERRY",
+      "id": "enigmaberry",
+      "wasReportedGap": false,
+      "status": "event-data-missing",
+      "sourceFieldUseFunc": "ItemUseOutOfBattle_EnigmaBerry",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "held-item"
+      ],
+      "limits": "FRLG的谜芝果依赖活动自定义数据，本版没有该数据；未赋予后世代受到克制攻击回血效果。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "public/data/items.json",
+        "vendor/showdown/data/mods/gen3/items.js"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BRIGHT_POWDER",
+      "id": "brightpowder",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_EVASION_UP",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WHITE_HERB",
+      "id": "whiteherb",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_RESTORE_STATS",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MACHO_BRACE",
+      "id": "machobrace",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_MACHO_BRACE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_EXP_SHARE",
+      "id": "expshare",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_EXP_SHARE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_QUICK_CLAW",
+      "id": "quickclaw",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_QUICK_CLAW",
+      "sourceParameter": 20,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SOOTHE_BELL",
+      "id": "soothebell",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FRIENDSHIP_UP",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MENTAL_HERB",
+      "id": "mentalherb",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CURE_ATTRACT",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CHOICE_BAND",
+      "id": "choiceband",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CHOICE_BAND",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_KINGS_ROCK",
+      "id": "kingsrock",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FLINCH",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SILVER_POWDER",
+      "id": "silverpowder",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_BUG_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_AMULET_COIN",
+      "id": "amuletcoin",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DOUBLE_PRIZE",
+      "sourceParameter": 10,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CLEANSE_TAG",
+      "id": "cleansetag",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_REPEL",
+      "sourceParameter": 0,
+      "capabilities": [
+        "field-service",
+        "inventory-gate"
+      ],
+      "limits": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SOUL_DEW",
+      "id": "souldew",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SOUL_DEW",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "held-item",
+        "safe-return"
+      ],
+      "limits": "全国图鉴目录已包含对应物种，实际第三世代对战验证专属属性加成；深海牙/鳞的交换进化仍需未实现的连接交换。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "test/national-held-items.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DEEP_SEA_TOOTH",
+      "id": "deepseatooth",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DEEP_SEA_TOOTH",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "held-item",
+        "safe-return"
+      ],
+      "limits": "全国图鉴目录已包含对应物种，实际第三世代对战验证专属属性加成；深海牙/鳞的交换进化仍需未实现的连接交换。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "test/national-held-items.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DEEP_SEA_SCALE",
+      "id": "deepseascale",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DEEP_SEA_SCALE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "held-item",
+        "safe-return"
+      ],
+      "limits": "全国图鉴目录已包含对应物种，实际第三世代对战验证专属属性加成；深海牙/鳞的交换进化仍需未实现的连接交换。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs",
+        "test/national-held-items.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SMOKE_BALL",
+      "id": "smokeball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_CAN_ALWAYS_RUN",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_EVERSTONE",
+      "id": "everstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_PREVENT_EVOLVE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FOCUS_BAND",
+      "id": "focusband",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FOCUS_BAND",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LUCKY_EGG",
+      "id": "luckyegg",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_LUCKY_EGG",
+      "sourceParameter": 0,
+      "capabilities": [
+        "held-effect-adapter",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs",
+        "party.cjs",
+        "companionship.cjs",
+        "capture-escape-rules.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SCOPE_LENS",
+      "id": "scopelens",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SCOPE_LENS",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_METAL_COAT",
+      "id": "metalcoat",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_STEEL_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LEFTOVERS",
+      "id": "leftovers",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_LEFTOVERS",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DRAGON_SCALE",
+      "id": "dragonscale",
+      "wasReportedGap": false,
+      "status": "not-implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DRAGON_SCALE",
+      "sourceParameter": 10,
+      "capabilities": [
+        "inventory",
+        "held-item",
+        "safe-return"
+      ],
+      "limits": "对应进化物种现已登记，但单人旅程尚未实现连接交换；仅保留物品，不凭空消耗并完成交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LIGHT_BALL",
+      "id": "lightball",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_LIGHT_BALL",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SOFT_SAND",
+      "id": "softsand",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_GROUND_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HARD_STONE",
+      "id": "hardstone",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_ROCK_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MIRACLE_SEED",
+      "id": "miracleseed",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_GRASS_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLACK_GLASSES",
+      "id": "blackglasses",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DARK_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLACK_BELT",
+      "id": "blackbelt",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FIGHTING_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MAGNET",
+      "id": "magnet",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_ELECTRIC_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MYSTIC_WATER",
+      "id": "mysticwater",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_WATER_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SHARP_BEAK",
+      "id": "sharpbeak",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FLYING_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POISON_BARB",
+      "id": "poisonbarb",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_POISON_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_NEVER_MELT_ICE",
+      "id": "nevermeltice",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_ICE_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SPELL_TAG",
+      "id": "spelltag",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_GHOST_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TWISTED_SPOON",
+      "id": "twistedspoon",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_PSYCHIC_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CHARCOAL",
+      "id": "charcoal",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_FIRE_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DRAGON_FANG",
+      "id": "dragonfang",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_DRAGON_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SILK_SCARF",
+      "id": "silkscarf",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NORMAL_POWER",
+      "sourceParameter": 10,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_UP_GRADE",
+      "id": "upgrade",
+      "wasReportedGap": false,
+      "status": "not-implemented",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_UP_GRADE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "inventory",
+        "held-item",
+        "safe-return"
+      ],
+      "limits": "对应进化物种现已登记，但单人旅程尚未实现连接交换；仅保留物品，不凭空消耗并完成交换进化。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "party.cjs",
+        "engine.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SHELL_BELL",
+      "id": "shellbell",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_SHELL_BELL",
+      "sourceParameter": 8,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SEA_INCENSE",
+      "id": "seaincense",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_WATER_POWER",
+      "sourceParameter": 5,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LAX_INCENSE",
+      "id": "laxincense",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_EVASION_UP",
+      "sourceParameter": 5,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LUCKY_PUNCH",
+      "id": "luckypunch",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_LUCKY_PUNCH",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_METAL_POWDER",
+      "id": "metalpowder",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_METAL_POWDER",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_THICK_CLUB",
+      "id": "thickclub",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_THICK_CLUB",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_STICK",
+      "id": "stick",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_STICK",
+      "sourceParameter": 0,
+      "capabilities": [
+        "gen3-battle-item-handler",
+        "safe-equip-and-return"
+      ],
+      "limits": "已核对第三世代持物处理或显式适配器路径；每件仍受实际持有、物种条件和战斗状态约束。本表路径核对不代替全部原卡数值回归。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "engine.cjs",
+        "vendor/showdown/data/mods/gen3/items.js",
+        "party.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RED_SCARF",
+      "id": "redscarf",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLUE_SCARF",
+      "id": "bluescarf",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_PINK_SCARF",
+      "id": "pinkscarf",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GREEN_SCARF",
+      "id": "greenscarf",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_YELLOW_SCARF",
+      "id": "yellowscarf",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MACH_BIKE",
+      "id": "machbike",
+      "wasReportedGap": true,
+      "status": "source-compatibility",
+      "sourceFieldUseFunc": "FieldUseFunc_Bike",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display"
+      ],
+      "limits": "FRLG源码共用自行车回调，但这两种丰缘车没有本作正常获得渠道；本版未实现它们的专用运动能力，不将其说成完全无函数。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_COIN_CASE",
+      "id": "coincase",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_CoinCase",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "代币盒余额、买币和兑换由城市设施权威记录；旧存档兼容设施标记，不要求重复领盒。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "city-facilities.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ITEMFINDER",
+      "id": "itemfinder",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "ItemUseOutOfBattle_Itemfinder",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "领取与持有条件、隐藏物品发现和拾取；本版地图可视提示不复刻原版探测音效方向动画。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "tile-world.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_OLD_ROD",
+      "id": "oldrod",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Rod",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-rod-gate",
+        "source-version-rod-slots",
+        "pending-encounter"
+      ],
+      "limits": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GOOD_ROD",
+      "id": "goodrod",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Rod",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-rod-gate",
+        "source-version-rod-slots",
+        "pending-encounter"
+      ],
+      "limits": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SUPER_ROD",
+      "id": "superrod",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_Rod",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-rod-gate",
+        "source-version-rod-slots",
+        "pending-encounter"
+      ],
+      "limits": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SS_TICKET",
+      "id": "ssticket",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "圣特安努号剧情服务使用已有事件条件；原版船上逐对象脚本及离港链并未完整复刻。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-story-events.cjs",
+        "public/data/kanto-story-events.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CONTEST_PASS",
+      "id": "contestpass",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_WAILMER_PAIL",
+      "id": "wailmerpail",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DEVON_GOODS",
+      "id": "devongoods",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SOOT_SACK",
+      "id": "sootsack",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BASEMENT_KEY",
+      "id": "basementkey",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ACRO_BIKE",
+      "id": "acrobike",
+      "wasReportedGap": true,
+      "status": "source-compatibility",
+      "sourceFieldUseFunc": "FieldUseFunc_Bike",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display"
+      ],
+      "limits": "FRLG源码共用自行车回调，但这两种丰缘车没有本作正常获得渠道；本版未实现它们的专用运动能力，不将其说成完全无函数。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POKEBLOCK_CASE",
+      "id": "pokeblockcase",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LETTER",
+      "id": "letter",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_EON_TICKET",
+      "id": "eonticket",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RED_ORB",
+      "id": "redorb",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BLUE_ORB",
+      "id": "blueorb",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SCANNER",
+      "id": "scanner",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GO_GOGGLES",
+      "id": "gogoggles",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_METEORITE",
+      "id": "meteorite",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ROOM_1_KEY",
+      "id": "room1key",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ROOM_2_KEY",
+      "id": "room2key",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ROOM_4_KEY",
+      "id": "room4key",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ROOM_6_KEY",
+      "id": "room6key",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_STORAGE_KEY",
+      "id": "storagekey",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_ROOT_FOSSIL",
+      "id": "rootfossil",
+      "wasReportedGap": true,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced",
+        "one-time-pewter-museum-survey",
+        "cinnabar-fossil-revival"
+      ],
+      "limits": "原版FRLG没有对应关都剧情；本项目以原创尼比市博物馆调查取得，并复用红莲研究所服务复活，不代表卡带原作来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "public/data/kanto-field-services.json",
+        "party.cjs",
+        "test/kanto-field-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CLAW_FOSSIL",
+      "id": "clawfossil",
+      "wasReportedGap": true,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced",
+        "one-time-pewter-museum-survey",
+        "cinnabar-fossil-revival"
+      ],
+      "limits": "原版FRLG没有对应关都剧情；本项目以原创尼比市博物馆调查取得，并复用红莲研究所服务复活，不代表卡带原作来源。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "public/data/kanto-field-services.json",
+        "party.cjs",
+        "test/kanto-field-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DEVON_SCOPE",
+      "id": "devonscope",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM01",
+      "id": "tm01",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM02",
+      "id": "tm02",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM03",
+      "id": "tm03",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM04",
+      "id": "tm04",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM05",
+      "id": "tm05",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM06",
+      "id": "tm06",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM07",
+      "id": "tm07",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM08",
+      "id": "tm08",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM09",
+      "id": "tm09",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM10",
+      "id": "tm10",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM11",
+      "id": "tm11",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM12",
+      "id": "tm12",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM13",
+      "id": "tm13",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM14",
+      "id": "tm14",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM15",
+      "id": "tm15",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM16",
+      "id": "tm16",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM17",
+      "id": "tm17",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM18",
+      "id": "tm18",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM19",
+      "id": "tm19",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM20",
+      "id": "tm20",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM21",
+      "id": "tm21",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM22",
+      "id": "tm22",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM23",
+      "id": "tm23",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM24",
+      "id": "tm24",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM25",
+      "id": "tm25",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM26",
+      "id": "tm26",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM27",
+      "id": "tm27",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM28",
+      "id": "tm28",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM29",
+      "id": "tm29",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM30",
+      "id": "tm30",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM31",
+      "id": "tm31",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM32",
+      "id": "tm32",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM33",
+      "id": "tm33",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM34",
+      "id": "tm34",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM35",
+      "id": "tm35",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM36",
+      "id": "tm36",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM37",
+      "id": "tm37",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM38",
+      "id": "tm38",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM39",
+      "id": "tm39",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM40",
+      "id": "tm40",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM41",
+      "id": "tm41",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM42",
+      "id": "tm42",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM43",
+      "id": "tm43",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM44",
+      "id": "tm44",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM45",
+      "id": "tm45",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM46",
+      "id": "tm46",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM47",
+      "id": "tm47",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM48",
+      "id": "tm48",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM49",
+      "id": "tm49",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM50",
+      "id": "tm50",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM01",
+      "id": "hm01",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM02",
+      "id": "hm02",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM03",
+      "id": "hm03",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM04",
+      "id": "hm04",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM05",
+      "id": "hm05",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM06",
+      "id": "hm06",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM07",
+      "id": "hm07",
+      "wasReportedGap": false,
+      "status": "effect-backed",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-machine-use",
+        "source-species-compatibility",
+        "four-move-limit",
+        "hm-replacement-protection"
+      ],
+      "limits": "TM按consumable消耗，HM可复用；兼容性来自FRLG表。秘传野外通行另由field-skills检查徽章和实际招式，不因目录存在解锁。",
+      "previousCoverage": "catalogued",
+      "evidence": [
+        "mvu.cjs:useItem",
+        "growth-mechanics.cjs",
+        "public/data/tmhm.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HM08",
+      "id": "hm08",
+      "wasReportedGap": true,
+      "status": "source-inert",
+      "sourceFieldUseFunc": "NULL",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "display",
+        "source-price-sale-when-priced"
+      ],
+      "limits": "FRLG不开放潜水，源条目fieldUseFunc为NULL；不添加潜水路线。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_OAKS_PARCEL",
+      "id": "oaksparcel",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-parcel-delivery",
+        "pallet-location-gate"
+      ],
+      "limits": "只交付实际持有包裹并记回执，保留已有图鉴/开局奖励；不重演缺失的原作领取链、不重复发物。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POKE_FLUTE",
+      "id": "pokeflute",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_PokeFlute",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "实际取得标记后可唤醒指定挡路卡比兽并进入真实野生战斗；不把笛声当成捕捉成功。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SECRET_KEY",
+      "id": "secretkey",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "既有公馆剧情和地图关键物品/门锁，不宣称原版全部脚本已执行。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-story-events.cjs",
+        "tile-world.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BIKE_VOUCHER",
+      "id": "bikevoucher",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "既有自行车相关剧情条件；原版领取券与换车对话链属于适配，未重复发放已有车。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-story-events.cjs",
+        "public/data/kanto-story-events.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_GOLD_TEETH",
+      "id": "goldteeth",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "既有狩猎金牙与怪力事件链；不把一张道具图当成取得事件。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-story-events.cjs",
+        "public/data/kanto-story-events.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_OLD_AMBER",
+      "id": "oldamber",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "博物馆后门条件、一次性领取、实际交出及次轮复活领取。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_CARD_KEY",
+      "id": "cardkey",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "真实持有门卡与西尔佛门锁相邻格交互。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "tile-world.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_LIFT_KEY",
+      "id": "liftkey",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "真实持有电梯钥匙与已有地图锁定事件；完整原版脚本解释器未实现。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "tile-world.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_HELIX_FOSSIL",
+      "id": "helixfossil",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "研究员战斗胜利后互斥选择、交出复活与次轮领取。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_DOME_FOSSIL",
+      "id": "domefossil",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "研究员战斗胜利后互斥选择、交出复活与次轮领取。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SILPH_SCOPE",
+      "id": "silphscope",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "已有火箭队/宝可梦塔事件条件；尚非原版全部幽灵判定脚本的逐指令复刻。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-story-events.cjs",
+        "public/data/kanto-story-events.json"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BICYCLE",
+      "id": "bicycle",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_Bike",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "自行车实际持有或已取得事件后可通过16—18号道路；没有原版骑行速度/像素动画系统。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "field-skills.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TOWN_MAP",
+      "id": "townmap",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_TownMap",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-key-read-only-view"
+      ],
+      "limits": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_VS_SEEKER",
+      "id": "vsseeker",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_VsSeeker",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-tool-gate",
+        "100-real-tile-step-charge",
+        "local-map-source-trainer-id",
+        "70-percent-response",
+        "source-party-stage-progression",
+        "100-step-response-expiry",
+        "actual-battle-win-record"
+      ],
+      "limits": "145组关都/151可支持路人原再战表与230份队伍；仅实际地图邻近对象，首次真实胜场才可再战。当前7格方形范围近似原屏幕可见范围；宏观通用职业胜场不冒充具名胜场。未逐帧复刻原作跳动响应与移动脚本。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "mvu.cjs",
+        "public/data/frlg-key-item-services.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_FAME_CHECKER",
+      "id": "famechecker",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_FameChecker",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-tool-gate",
+        "16-persons-96-slots",
+        "actual-adjacent-script-observation",
+        "deduplicated-source-entry",
+        "unknown-slots-stay-hidden"
+      ],
+      "limits": "96条中文转述与75个可证明无条件触发的源码标签已登记。只有真实相邻地图交互匹配的安全标签才记入；涉及战斗/剧情条件与七岛的标签未由通用脚本VM执行，不能保证本版收齐96条；原作满页个人赠言/精灵图界面未复刻。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "mvu.cjs",
+        "public/data/frlg-key-item-services.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TM_CASE",
+      "id": "tmcase",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_TmCase",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-key-read-only-view"
+      ],
+      "limits": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_BERRY_POUCH",
+      "id": "berrypouch",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_BerryPouch",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-key-read-only-view"
+      ],
+      "limits": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TEACHY_TV",
+      "id": "teachytv",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_TeachyTv",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "owned-key-text-tutorial"
+      ],
+      "limits": "提供与本项目操作一致的文字说明，未复刻原版电视录像。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "party.cjs",
+        "public/data/field-items.json",
+        "test/frlg-item-completion.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TRI_PASS",
+      "id": "tripass",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "bill-introduction",
+        "ferry-1-to-3",
+        "lostelle-rescue",
+        "meteorite-delivery"
+      ],
+      "limits": "红莲道馆后由正辉带往一之岛。初访中保留救援、陨石和一次性奖励，事件移到剧场选项。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RAINBOW_PASS",
+      "id": "rainbowpass",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "ruby-exchange",
+        "ferry-1-to-7"
+      ],
+      "limits": "冠军、关都已捕获60种及一之岛初访后，交红宝石换证。船舶及岛内移动按剧场选项呈现。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_TEA",
+      "id": "tea",
+      "wasReportedGap": false,
+      "status": "service-mapped",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "existing-authoritative-service"
+      ],
+      "limits": "公馆一次性领取、持有热茶通过金黄入口后消耗并保存开放标记。",
+      "previousCoverage": "native-service-or-story",
+      "evidence": [
+        "kanto-field-services.cjs",
+        "mvu.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_MYSTIC_TICKET",
+      "id": "mysticticket",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "local-distribution",
+        "navel-rock-ferry",
+        "ho-oh-lugia",
+        "sacred-ash"
+      ],
+      "limits": "用七岛通行证在枯叶港领取本地活动票，替代配信。肚脐岩可遇凤王和洛奇亚，有探宝器时可找圣灰。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_AURORA_TICKET",
+      "id": "auroraticket",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "local-distribution",
+        "birth-island-ferry",
+        "triangle-puzzle",
+        "deoxys"
+      ],
+      "limits": "用七岛通行证在枯叶港领取本地活动票。三角石以原版步数上限做路线选择，代欧奇希斯在两版均采用火红攻击形态。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_POWDER_JAR",
+      "id": "powderjar",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_PowderJar",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "cerulean-powder-jar",
+        "berry-to-powder",
+        "eleven-vendor-exchanges"
+      ],
+      "limits": "持树果袋或已有普通树果可在华蓝领取。单人研磨以原作树果基础值结算，保留华蓝原作11种兑换价，替代原作多人按键与加成。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_RUBY",
+      "id": "ruby",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "mt-ember-trainer-battles",
+        "ruby-pickup",
+        "network-delivery"
+      ],
+      "limits": "阿锦委托后与灯火山两名队员交战，从山洞领取并交付。灯火山按剧场场景呈现。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    },
+    {
+      "sourceId": "ITEM_SAPPHIRE",
+      "id": "sapphire",
+      "wasReportedGap": true,
+      "status": "implemented-adapted",
+      "sourceFieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "sourceHoldEffect": "HOLD_EFFECT_NONE",
+      "sourceParameter": 0,
+      "capabilities": [
+        "icefall-cave-trainer",
+        "dotted-hole",
+        "warehouse-trainers",
+        "network-delivery"
+      ],
+      "limits": "协助科拿、点之穴落穴次序、仓库对战及交付。连通丰缘为剧情状态，开放华蓝洞窟；跨版本通信在此卡内没有接入。",
+      "previousCoverage": "reported-gap",
+      "evidence": [
+        "frlg-sevii-services.cjs",
+        "public/data/frlg-sevii-services.json",
+        "test/frlg-sevii-services.test.cjs"
+      ]
+    }
+  ]
+}

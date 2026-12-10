@@ -1,0 +1,795 @@
+[
+  {
+    "id": "roads-that-point-home",
+    "title": "一张路标，两条回程",
+    "node": "viridian",
+    "speaker": "乔伊小姐",
+    "portraitId": "nurse_joy",
+    "journal": true,
+    "requires": {
+      "completedOrdinaryQuest": {
+        "id": "oak-route1-survey",
+        "reason": "先在1号道路帮大木完成并交付返程路标的委托。"
+      }
+    },
+    "stages": [
+      {
+        "id": "clinic",
+        "node": "viridian",
+        "speaker": "乔伊小姐",
+        "portraitId": "nurse_joy",
+        "sceneTag": "pokemon-center",
+        "journal": "到常青市宝可梦中心找乔伊，核对两份返程记录",
+        "text": "柜台上压着两张纸：一张是新手照着1号道路画出的箭头，另一张记录了两位走错的来客。乔伊把日期指给你看：“都在下雨后。你愿意沿排水边找坏掉的标记，还是从行人的角度试走一遍？”",
+        "stageLines": [
+          {
+            "speaker": "乔伊小姐",
+            "portraitId": "nurse_joy",
+            "text": "都在下雨后。你愿意沿排水边找坏掉的标记，还是从行人的角度试走一遍？",
+            "narration": "柜台上压着两张纸：一张是新手照着1号道路画出的箭头，另一张记录了两位走错的来客。乔伊把日期指给你看。"
+          }
+        ],
+        "conversation": {
+          "focus": "到常青市宝可梦中心找乔伊，核对两份返程记录。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "trace-water",
+            "label": "沿排水沟查看雨后受损的标记",
+            "text": "乔伊用铅笔圈出低处的岔路，把旧图折在这段。她请小黄在森林入口等你。",
+            "success": true,
+            "intentGroups": [
+              [
+                "查",
+                "看",
+                "沿着",
+                "循着",
+                "顺着",
+                "找"
+              ],
+              [
+                "排水沟",
+                "水痕",
+                "雨水",
+                "冲坏"
+              ]
+            ],
+            "nextStage": "forest-water",
+            "voiceReply": "沿着我圈的地方找。小黄在森林入口等你，低处的泥地别踩得太深。"
+          },
+          {
+            "id": "walk-the-route",
+            "label": "按来客的方向试走，找容易看反的地方",
+            "text": "乔伊把记录转向离开城市的人。她写下两种站位，让小黄按行人的视线帮你核对。",
+            "success": true,
+            "intentGroups": [
+              [
+                "试走",
+                "走一遍",
+                "重走",
+                "换位",
+                "从行人",
+                "照着走"
+              ],
+              [
+                "路线",
+                "岔路",
+                "来客",
+                "入口",
+                "视线"
+              ]
+            ],
+            "nextStage": "forest-sight",
+            "voiceReply": "把图转过来，从离开城里的方向看。小黄会在林口陪你换一边再走。"
+          }
+        ],
+        "questEchoes": {
+          "action-a": "1号道路上你把歪牌扶起来了。那位新手说，站在你当时的位置看，箭头就清楚多了。",
+          "action-b": "你先帮那位新手在草边找到了球。他把看图时站的位置也画下来了，我就按那点开始问路。",
+          "default": "大木那份旧委托已登记交付。我手头的记录只写了走过这一段，细节我们重新核对。"
+        }
+      },
+      {
+        "id": "forest-water",
+        "node": "viridian-forest",
+        "speaker": "小黄（特别篇）",
+        "portraitId": "manga-yellow",
+        "sceneTag": "stage-grass",
+        "journal": "到常青森林找小黄，核对树根和水痕",
+        "text": "浅沟的泥线上挂着一条旧布，布的另一端还系在树根旁。小黄把手伸到沟边又缩回来：“低处的标记一场雨就看不清了。你想把线索移到高处，还是先留下一个能复查的停步点？”",
+        "stageLines": [
+          {
+            "speaker": "小黄（特别篇）",
+            "portraitId": "manga-yellow",
+            "text": "低处的标记一场雨就看不清了。你想把线索移到高处，还是先留下一个能复查的停步点？",
+            "narration": "浅沟的泥线上挂着一条旧布，布的另一端还系在树根旁。小黄把手伸到沟边又缩回来。"
+          }
+        ],
+        "conversation": {
+          "focus": "到常青森林找小黄，核对树根和水痕。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "mark-high",
+            "label": "在高树上系临时布条，记下水线",
+            "text": "你们用高处的布条指出岔口。小黄把水线上方的位置画给小刚，等他判断能否做成耐雨的标记。",
+            "success": true,
+            "intentGroups": [
+              [
+                "系",
+                "挂",
+                "绑",
+                "移到"
+              ],
+              [
+                "布条",
+                "高树",
+                "高处"
+              ]
+            ],
+            "nextStage": "pewter-weather",
+            "voiceReply": "在树干高一点的地方，两边都能看到。我把这条水线画给小刚。"
+          },
+          {
+            "id": "mark-stop",
+            "label": "在干地标出停步点，请小黄确认视线",
+            "text": "你们站在干地核对两边。小黄写下这里能看清的树根，请小刚来决定怎样让新手知道该停。",
+            "success": true,
+            "intentGroups": [
+              [
+                "标",
+                "画",
+                "留",
+                "圈"
+              ],
+              [
+                "停步",
+                "干地",
+                "树根"
+              ]
+            ],
+            "nextStage": "pewter-sight",
+            "voiceReply": "先站这块干地。你看，两头都有树根能认得出来。"
+          }
+        ]
+      },
+      {
+        "id": "forest-sight",
+        "node": "viridian-forest",
+        "speaker": "小黄（特别篇）",
+        "portraitId": "manga-yellow",
+        "sceneTag": "stage-grass",
+        "journal": "到常青森林找小黄，从岔口两边试看箭头",
+        "text": "从城里走来，旧木牌刚好在树影边；从森林里出来，牌面却被树干挡住。小黄换到另一边朝你挥手：“我在这里才看见你。要留下一个停步的位置，还是做个雨后也醒目的临时记号？”",
+        "stageLines": [
+          {
+            "speaker": "小黄（特别篇）",
+            "portraitId": "manga-yellow",
+            "text": "我在这里才看见你。要留下一个停步的位置，还是做个雨后也醒目的临时记号？",
+            "narration": "从城里走来，旧木牌刚好在树影边；从森林里出来，牌面却被树干挡住。小黄换到另一边朝你挥手。"
+          }
+        ],
+        "conversation": {
+          "focus": "到常青森林找小黄，从岔口两边试看箭头。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "mark-stop",
+            "label": "在干地标出停步点，请小黄确认视线",
+            "text": "小黄在草图画下两个人的站位，也给没走过的路留了空白。你们把这张图留给尼比市的小刚复核。",
+            "success": true,
+            "intentGroups": [
+              [
+                "标",
+                "画",
+                "留",
+                "圈"
+              ],
+              [
+                "停步",
+                "干地",
+                "树根"
+              ]
+            ],
+            "nextStage": "pewter-sight",
+            "voiceReply": "我把我们站过的地方都画下来。还没走过的那段先空着，去找小刚。"
+          },
+          {
+            "id": "mark-high",
+            "label": "在高树上系临时布条，记下雨后的视线",
+            "text": "你换了一棵从两边都看得到的高树。小黄确认布条没有挡住野生伙伴的来路，再写下需要复查的树根。",
+            "success": true,
+            "intentGroups": [
+              [
+                "系",
+                "挂",
+                "绑",
+                "移到"
+              ],
+              [
+                "布条",
+                "高树",
+                "高处"
+              ]
+            ],
+            "nextStage": "pewter-weather",
+            "voiceReply": "就这棵吧。布条避开了野生伙伴过来的路，两边回头也看得见。"
+          }
+        ]
+      },
+      {
+        "id": "pewter-weather",
+        "node": "pewter",
+        "speaker": "小刚",
+        "portraitId": "brock",
+        "sceneTag": "downtown",
+        "journal": "到尼比市找小刚，把森林的临时布标做成可复查的路标",
+        "text": "小刚把一块薄石和一片木板靠在窗边。石头醒目，经得起雨；木板好改，所有人都得知道哪一段还没核实。",
+        "stageLines": [
+          {
+            "speaker": "小刚",
+            "portraitId": "brock",
+            "text": "石头经得起雨，木板方便改。我们只写查清楚的地方。你想给后来的人留哪一种？",
+            "narration": "小刚把一块薄石和一片木板靠在窗边。石头醒目，经得起雨；木板好改，所有人都得知道哪一段还没核实。"
+          }
+        ],
+        "conversation": {
+          "focus": "到尼比市找小刚，把森林的临时布标做成可复查的路标。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "stone-marker",
+            "label": "只在已核对的岔口留下刻着地名的石牌",
+            "text": "小刚在石面刻下地点与停步点。图的下一段仍留白，日后维护的人知道该从哪里重新核查。",
+            "success": true,
+            "intentGroups": [
+              [
+                "刻",
+                "立",
+                "摆",
+                "固定",
+                "用"
+              ],
+              [
+                "石牌",
+                "石标",
+                "薄石"
+              ]
+            ],
+            "items": {
+              "repel": 2
+            },
+            "voiceReply": "刻这一处就够，后面那段留白。等雨停下来，还有人能顺着这块石牌接着查。"
+          },
+          {
+            "id": "open-notes",
+            "label": "把可擦写的路线图留给后来人更新",
+            "text": "小刚把木板留在能停步的位置，加了一栏给后来的行人补记。今天核对过的地名写在最上面。",
+            "success": true,
+            "intentGroups": [
+              [
+                "留",
+                "写",
+                "贴",
+                "用",
+                "改"
+              ],
+              [
+                "木板",
+                "可擦",
+                "路线图",
+                "留白"
+              ]
+            ],
+            "items": {
+              "repel": 2
+            },
+            "voiceReply": "这行写今天核对过的地名，底下留给下次走这段的人。"
+          }
+        ]
+      },
+      {
+        "id": "pewter-sight",
+        "node": "pewter",
+        "speaker": "小刚",
+        "portraitId": "brock",
+        "sceneTag": "downtown",
+        "journal": "到尼比市找小刚，把能看清岔口的位置写入路标",
+        "text": "小刚按小黄的草图挪了两步，发现确实只有停在那里才看全两边。他拿出一片薄石和一片木板，让你选一种留给下一位。",
+        "stageLines": [
+          {
+            "speaker": "小刚",
+            "portraitId": "brock",
+            "text": "我照小黄的图站了一遍，从这里能看清两头。给后来的人刻块石牌，还是留张他们也能改的图？",
+            "narration": "小刚按小黄的草图挪了两步，发现确实只有停在那里才看全两边。他拿出一片薄石和一片木板，让你选一种留给下一位。"
+          }
+        ],
+        "conversation": {
+          "focus": "到尼比市找小刚，把能看清岔口的位置写入路标。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "stone-marker",
+            "label": "只在已核对的岔口留下刻着地名的石牌",
+            "text": "小刚在石上刻出站位与两端地名。只要先走到石牌旁，来回两边都能核对。",
+            "success": true,
+            "intentGroups": [
+              [
+                "刻",
+                "立",
+                "摆",
+                "固定",
+                "用"
+              ],
+              [
+                "石牌",
+                "石标",
+                "薄石"
+              ]
+            ],
+            "items": {
+              "repel": 2
+            },
+            "voiceReply": "你从树林那头回来试试。站在这块牌旁，两边的地名就都对上了。"
+          },
+          {
+            "id": "open-notes",
+            "label": "把可擦写的路线图留给后来人更新",
+            "text": "小刚把两种站位都画进木板。最下面留给后来人写雨后和晴天的差异。",
+            "success": true,
+            "intentGroups": [
+              [
+                "留",
+                "写",
+                "贴",
+                "用",
+                "改"
+              ],
+              [
+                "木板",
+                "可擦",
+                "路线图",
+                "留白"
+              ]
+            ],
+            "items": {
+              "repel": 2
+            },
+            "voiceReply": "我把两个站位都画上。晴天和雨天要是看着不一样，就写在图的下面。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cerulean-changing-water",
+    "title": "水位不会停在地图上",
+    "node": "cerulean",
+    "speaker": "小霞",
+    "portraitId": "misty",
+    "journal": true,
+    "requires": {
+      "completedEventChoices": {
+        "roads-that-point-home": [
+          "stone-marker",
+          "open-notes"
+        ]
+      }
+    },
+    "memorySources": {
+      "events": [
+        "roads-that-point-home"
+      ]
+    },
+    "memoryBoundary": "只回忆林中实际采用的办法。桥下水位需要另作实测。",
+    "eventEchoes": {
+      "roads-that-point-home": {
+        "stone-marker": "我听小刚说，你把石牌只立在实际核过的岔口。我想留住桥柱的位置，水位得另记。",
+        "open-notes": "小刚把你们那块可擦写的板子讲给我听了。桥下要真这么做，得有人愿意天天来读水位。"
+      }
+    },
+    "stages": [
+      {
+        "id": "bridge",
+        "node": "cerulean",
+        "speaker": "小霞",
+        "portraitId": "misty",
+        "sceneTag": "downtown",
+        "journal": "去华蓝桥边找小霞，看看森林路标的办法到了水边怎么用",
+        "text": "小霞从桥栏上摘下一张被水洇开的纸：“听小刚说你们整理过森林的岔路。这里涨水会换地方，你想做一个固定参照，还是让馆里的人每天核对？”",
+        "stageLines": [
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "text": "听小刚说你们整理过森林的岔路。这里涨水会换地方，你想做一个固定参照，还是让馆里的人每天核对？",
+            "narration": "小霞从桥栏上摘下一张被水洇开的纸。"
+          }
+        ],
+        "conversation": {
+          "focus": "去华蓝桥边找小霞，看看森林路标的办法到了水边怎么用。先回应玩家实际说的办法和顾虑；可谈、可搁下，交流本身不算已动手。",
+          "questions": [
+            "你最担心哪种走法出了问题？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "bridge-reference",
+            "label": "把桥柱编号写作固定参照，保留实际水位的记录",
+            "text": "你们写下桥柱编号，再另留水位一栏。小霞带着可达鸭走了一遍，把雨后来复核的地方圈给你看。",
+            "success": true,
+            "intentGroups": [
+              [
+                "记",
+                "标",
+                "写",
+                "用"
+              ],
+              [
+                "桥柱",
+                "固定参照",
+                "编号"
+              ]
+            ],
+            "voiceReply": "认住这根桥柱。下回水涨了，可达鸭和我就从这里开始重新看。"
+          },
+          {
+            "id": "daily-check",
+            "label": "请道馆每天记下水位，标出可停步的位置",
+            "text": "小霞把值日表夹在桶边。可达鸭顶着空桶走到干地，你们决定从桥边这个点开始每天复查。",
+            "success": true,
+            "intentGroups": [
+              [
+                "查",
+                "记",
+                "轮流",
+                "每天",
+                "值日"
+              ],
+              [
+                "水位",
+                "干地",
+                "停步"
+              ]
+            ],
+            "voiceReply": "道馆每天派一个人来吧。可达鸭刚站的那一小块是干的，先从这里记。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harbor-two-ways-home",
+    "title": "换班前还有人没回来",
+    "node": "vermilion",
+    "speaker": "水手·澜生",
+    "portraitId": "sailor-lansheng",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedDeepQuest": "vermilion-harbor-triage"
+    },
+    "stages": [
+      {
+        "id": "harbor-last-ticket",
+        "node": "vermilion",
+        "speaker": "水手·澜生",
+        "portraitId": "sailor-lansheng",
+        "sceneTag": "coast",
+        "journal": "到枯叶港找澜生复核交接",
+        "text": "行李已经交回，澜生把两本交接簿推在一起。接班的人能看见姓名，却未必知道人有没有回来。她问你先试旧号牌，还是问桥上等船的人。",
+        "stageLines": [
+          {
+            "speaker": "水手·澜生",
+            "portraitId": "sailor-lansheng",
+            "text": "姓名都记着，可接班的人一眼看不出谁还没回来。要先拿张旧号牌试试，还是去岸上问等船的人？",
+            "narration": "行李已经交回，澜生把两本交接簿推在一起。接班的人能看见姓名，却未必知道人有没有回来。她问你先试旧号牌，还是问桥上等船的人。"
+          }
+        ],
+        "conversation": {
+          "focus": "行李已经交回，澜生把两本交接簿推在一起。接班的人能看见姓名，却未必知道人有没有回来。她问你先试旧号牌，还是问桥上等船的人。",
+          "questions": [
+            "下一班的人首先得知道什么？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "take-old-tag",
+            "label": "带一张旧号牌去11号道路请阿潮验号",
+            "text": "澜生撕下已经作废的样票，另外圈出一个不会碰到乘客隐私的参考号。",
+            "success": true,
+            "intentGroups": [
+              [
+                "带",
+                "取",
+                "拿",
+                "用",
+                "验"
+              ],
+              [
+                "旧号牌",
+                "样票",
+                "号码"
+              ]
+            ],
+            "nextStage": "harbor-test-tag",
+            "voiceReply": "这张已经作废，我圈了个样号。到十一号道路给阿潮看看，她站的是等船那边。"
+          },
+          {
+            "id": "ask-from-the-shore",
+            "label": "带上空白登记页去11号道路试等船人的视线",
+            "text": "澜生翻到一张尚未填写的纸，专门给你留出能从岸上确认的两项。",
+            "success": true,
+            "intentGroups": [
+              [
+                "试",
+                "等",
+                "带",
+                "看",
+                "问"
+              ],
+              [
+                "视线",
+                "登记页",
+                "从岸上",
+                "等船"
+              ]
+            ],
+            "nextStage": "harbor-test-view",
+            "voiceReply": "把这两格空着，等你们真从岸边看到了再填。阿潮在十一号道路。"
+          }
+        ]
+      },
+      {
+        "id": "harbor-test-tag",
+        "node": "route11",
+        "speaker": "港口训练家·阿潮",
+        "portraitId": "trainer-achao",
+        "journal": "从枯叶港往东到11号道路，把样票交给阿潮验号",
+        "text": "阿潮隔着候船栏只能看清样票的右半，收票时又会被船员的手盖住。她摸到栏杆上可以夹纸的缺口。",
+        "stageLines": [
+          {
+            "speaker": "港口训练家·阿潮",
+            "portraitId": "trainer-achao",
+            "text": "你看，我站在这里就只能瞧见样票的右半。栏杆上倒有个夹纸的口子。我们留个能查的编号，还是用短铃？",
+            "narration": "阿潮隔着候船栏只能看清样票的右半，收票时又会被船员的手盖住。她摸到栏杆上可以夹纸的缺口。"
+          }
+        ],
+        "conversation": {
+          "focus": "阿潮隔着候船栏只能看清样票的右半，收票时又会被船员的手盖住。她摸到栏杆上可以夹纸的缺口。",
+          "questions": [
+            "哪一种提示在换班的时候还能被核对？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "sealed-index",
+            "label": "把可公开的编号留在柜台，原件由值班人封存",
+            "text": "澜生把脱敏的编号装回票夹。索引留给候船人，姓名和住处由值班人查对。",
+            "success": true,
+            "intentGroups": [
+              [
+                "封存",
+                "留",
+                "写",
+                "存",
+                "用"
+              ],
+              [
+                "编号",
+                "索引",
+                "封袋",
+                "柜台"
+              ]
+            ],
+            "voiceReply": "只给等船的人看编号吧。名字那本留着，让交接班的人来核对。"
+          },
+          {
+            "id": "handoff-bell",
+            "label": "保留手写记录，让出航和归航分别报一次短铃",
+            "text": "阿潮试响两回短铃；澜生等远端回应，才把最后一次手写记录翻到来船一面。",
+            "success": true,
+            "intentGroups": [
+              [
+                "响",
+                "敲",
+                "报",
+                "用",
+                "留",
+                "设"
+              ],
+              [
+                "短铃",
+                "铃声",
+                "两次铃"
+              ]
+            ],
+            "voiceReply": "听岔了就再等一下，一出一回各响一次。记得也让澜生把纸翻到来船那边。"
+          }
+        ]
+      },
+      {
+        "id": "harbor-test-view",
+        "node": "route11",
+        "speaker": "港口训练家·阿潮",
+        "portraitId": "trainer-achao",
+        "journal": "去11号道路找阿潮，从等船位置试认归航信号",
+        "text": "站在岸上可以先听见船铃，却会被海鸟盖过第一下。阿潮把登记页托到栏杆前，想先找一个能重复确认的信号。",
+        "stageLines": [
+          {
+            "speaker": "港口训练家·阿潮",
+            "portraitId": "trainer-achao",
+            "text": "海鸟盖得住第一声铃。我把登记页举在这里，你看看是该往纸上留号，还是让船上再响一声？",
+            "narration": "站在岸上可以先听见船铃，却会被海鸟盖过第一下。阿潮把登记页托到栏杆前，想先找一个能重复确认的信号。"
+          }
+        ],
+        "conversation": {
+          "focus": "站在岸上可以先听见船铃，却会被海鸟盖过第一下。阿潮把登记页托到栏杆前，想先找一个能重复确认的信号。",
+          "questions": [
+            "要怎样让暂时看不见船的人也能知道情况？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "handoff-bell",
+            "label": "保留手写记录，让出航和归航分别报一次短铃",
+            "text": "阿潮试响两回短铃；澜生等远端回应，才把最后一次手写记录翻到来船一面。",
+            "success": true,
+            "intentGroups": [
+              [
+                "响",
+                "敲",
+                "报",
+                "用",
+                "留",
+                "设"
+              ],
+              [
+                "短铃",
+                "铃声",
+                "两次铃"
+              ]
+            ],
+            "voiceReply": "你站远点听。这回我敲两声，听见第二声的人也有地方核对。"
+          },
+          {
+            "id": "sealed-index",
+            "label": "把可公开的编号留在柜台，原件由值班人封存",
+            "text": "澜生把脱敏的编号装回票夹。索引留给候船人，姓名和住处由值班人查对。",
+            "success": true,
+            "intentGroups": [
+              [
+                "封存",
+                "留",
+                "写",
+                "存",
+                "用"
+              ],
+              [
+                "编号",
+                "索引",
+                "封袋",
+                "柜台"
+              ]
+            ],
+            "voiceReply": "把编号夹在栏杆外面，站远一点也能认。原件还交给值班人。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "island-last-harbor-signal",
+    "title": "外岛等来的那一声",
+    "node": "treasure-beach",
+    "speaker": "值潮员·阿汀",
+    "portraitId": "tidekeeper-ating",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "seviiAccess": true,
+      "completedEventChoices": {
+        "harbor-two-ways-home": [
+          "sealed-index",
+          "handoff-bell"
+        ]
+      }
+    },
+    "memorySources": {
+      "events": [
+        "harbor-two-ways-home"
+      ]
+    },
+    "memoryBoundary": "只延续枯叶港实际采用的交接方式，现场潮位从当前观察开始。",
+    "eventEchoes": {
+      "harbor-two-ways-home": {
+        "sealed-index": "你们寄来的索引还有一格空着。潮一上来，旧木台上的号牌常常先被浪花盖住。",
+        "handoff-bell": "你们从枯叶港带来的短铃我试过。海滩宽，最远的人只听到第二下，我们把岸上的标记也加上吧。"
+      }
+    },
+    "stages": [
+      {
+        "id": "island-test",
+        "node": "treasure-beach",
+        "speaker": "值潮员·阿汀",
+        "portraitId": "tidekeeper-ating",
+        "sceneTag": "coast",
+        "journal": "到一之岛的宝藏海滩找阿汀，把旧港办法试在退潮后的岸上",
+        "text": "阿汀在潮线以上竖起两根练习木杆，手里各有一片能取下来的牌。她想让回到岸上的人也能核对自己所在的一段。",
+        "stageLines": [
+          {
+            "speaker": "值潮员·阿汀",
+            "portraitId": "tidekeeper-ating",
+            "text": "我在潮线以上立了两根木杆。临时牌挂到高处，还是把能靠岸的那一侧写进值班本？你走近些看看。",
+            "narration": "阿汀在潮线以上竖起两根练习木杆，手里各有一片能取下来的牌。她想让回到岸上的人也能核对自己所在的一段。"
+          }
+        ],
+        "conversation": {
+          "focus": "阿汀在潮线以上竖起两根练习木杆，手里各有一片能取下来的牌。她想让回到岸上的人也能核对自己所在的一段。",
+          "questions": [
+            "要从哪里开始，让后来人能走到正确的岸段？"
+          ]
+        },
+        "choices": [
+          {
+            "id": "keep-high-reference",
+            "label": "先把临时号牌移到潮线以上的参照点",
+            "text": "阿汀站到低处复核，确定从湿沙和干沙上都能看见新位置。她记下旧木台在退潮后仍可用。",
+            "success": true,
+            "intentGroups": [
+              [
+                "挂",
+                "立",
+                "移",
+                "标",
+                "用"
+              ],
+              [
+                "潮线",
+                "号牌",
+                "参照点",
+                "高处"
+              ]
+            ],
+            "voiceReply": "湿沙那边也看得到。旧木台先留着，退潮后从那里回来还是方便。"
+          },
+          {
+            "id": "mark-landing-side",
+            "label": "在换班纸上记清哪一侧实际上能靠岸",
+            "text": "你们在纸上保留风向、潮水和岸段各自的一格。阿汀把值潮本交给下一班，等第一次接力的回报。",
+            "success": true,
+            "intentGroups": [
+              [
+                "记",
+                "写",
+                "标",
+                "换"
+              ],
+              [
+                "靠岸",
+                "岸段",
+                "换班纸",
+                "潮水"
+              ]
+            ],
+            "voiceReply": "我给风、水和能靠岸的那侧都留一格。下一班看完，再用自己的观察补进去。"
+          }
+        ]
+      }
+    ]
+  }
+]

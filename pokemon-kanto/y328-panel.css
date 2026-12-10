@@ -1,0 +1,202 @@
+.kanto-y328-dialog {
+  width:min(690px,calc(100% - 24px));max-width:none;max-height:min(84dvh,760px);padding:0;
+  box-sizing:border-box;overflow:auto;overscroll-behavior:contain;background:#fafafa;color:#202329;
+  border:1px solid #565960;border-radius:6px;box-shadow:0 20px 70px #13141670;
+}
+.kanto-y328-dialog::backdrop {background:#16181e72}
+.kanto-y328-dialog:modal,.kanto-y328-dialog::backdrop {overscroll-behavior:contain}
+.kanto-y328-dialog::backdrop {overflow:hidden}
+.kanto-y328-panel {font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;color:#202329}
+.kanto-y328-panel * {box-sizing:border-box}
+.kanto-y328-top {position:sticky;top:0;z-index:2}
+.kanto-y328-top header {
+  min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:4px 12px 4px 18px;color:#fff;background:#202329;border-bottom:3px solid #a5251d;
+}
+.kanto-y328-top header strong {font-size:17px}
+.kanto-y328-panel button {
+  min-height:42px;padding:6px 12px;border:1px solid #777b83;border-radius:4px;background:#fff;color:#202329;font:inherit;
+}
+.kanto-y328-panel button:not(:disabled) {cursor:pointer}
+.kanto-y328-panel button:hover:enabled {background:#f8e7e5;border-color:#a5251d}
+.kanto-y328-panel button:disabled {opacity:.62}
+.kanto-y328-panel button[type=submit] {background:#a5251d;color:#fff;border-color:#a5251d;font-weight:650}
+.kanto-y328-panel button[type=submit]:hover:enabled {background:#812017;color:#fff}
+.kanto-y328-top header button {min-inline-size:44px;background:none;color:#fff;border-color:#777b83;font-size:21px}
+.kanto-y328-top header button:hover:enabled {background:#353940}
+.kanto-y328-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px 12px;background:#eeeef0;border-bottom:1px solid #d2d2d5}
+.kanto-y328-tabs button {padding-inline:3px;background:transparent;border-color:transparent;white-space:nowrap}
+.kanto-y328-tabs button[aria-pressed=true] {color:#fff;background:#202329;box-shadow:inset 0 -3px #a5251d}
+.kanto-y328-body {padding:14px 18px 18px}
+.kanto-y328-body h3 {font-size:17px;margin:0 0 8px}
+.kanto-y328-body p {margin:7px 0}
+.kanto-y328-muted {color:#53565d;font-size:.875rem}
+.kanto-y328-panel :is(button,input,select,textarea,summary):focus-visible {outline:2px solid #a5251d;outline-offset:1px}
+.kanto-y328-panel :is(input:not([type=checkbox]),select,textarea) {
+  min-height:42px;max-width:100%;width:100%;padding:6px 9px;border:1px solid #777b83;border-radius:4px;
+  background:#fff;color:#202329;font:inherit;font-size:1rem;
+}
+.kanto-y328-panel input[type=checkbox] {accent-color:#a5251d}
+.kanto-y328-panel textarea {min-height:80px;resize:vertical}
+.kanto-y328-panel label:not(.kanto-y328-setting) {display:grid;gap:4px;min-width:0}
+.kanto-y328-search {display:grid;grid-template-columns:minmax(95px,1fr) minmax(0,3fr) auto;gap:8px;align-items:end}
+.kanto-y328-entries,.kanto-y328-proposals {display:grid;gap:5px;list-style:none;padding:0;margin:8px 0}
+.kanto-y328-entries button {text-align:start;width:100%}
+.kanto-y328-entries small,.kanto-y328-contact small {display:block;color:#53565d}
+.kanto-y328-entry pre,.kanto-y328-creator pre {white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+.kanto-y328-proposal+h3 {margin-top:12px}
+.kanto-lore-body {container-type:inline-size}
+.kanto-lore-heading {
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
+  margin-block-start:12px;padding:6px 0;border-block-end:2px solid #a5251d;
+}
+.kanto-lore-heading h3 {margin:0;font-size:1.3rem}
+.kanto-lore-last-team {display:flex;flex-wrap:wrap;gap:4px 12px}
+.kanto-lore-roster {
+  display:grid;grid-template-columns:minmax(0,1fr);margin-block-start:8px;
+  border:1px solid #c7c8cd;background:#fff;
+}
+.kanto-lore-roster h4 {
+  margin:0;padding:6px 10px;border-inline-start:4px solid #a5251d;
+  background:#202329;color:#fff;font-size:.88rem;
+}
+.kanto-lore-team {display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;padding:3px 8px}
+.kanto-lore-team+.kanto-lore-team {border-block-start:1px solid #e1e2e5}
+.kanto-lore-team strong {font-size:.78rem;color:#8f231d}
+.kanto-lore-members {display:flex;flex-wrap:wrap;gap:0 8px;margin:0;padding:0;list-style:none}
+.kanto-lore-members li {display:flex;align-items:center;gap:4px;font-size:.85rem}
+.kanto-lore-members img {flex:none;object-fit:contain;image-rendering:pixelated}
+.kanto-lore-members small {margin-inline-start:4px;color:#53565d}
+.kanto-lore-plan {flex-basis:100%;margin:2px 0 5px;color:#53565d;font-size:.82rem;line-height:1.45}
+.kanto-lore-profile {margin-block-start:12px;border-block-start:1px solid #c7c8cd;padding-block:6px}
+.kanto-lore-profile summary {cursor:pointer;font-weight:650}
+@container (min-width:540px) {
+  .kanto-lore-roster {grid-template-columns:clamp(115px,24cqi,150px) minmax(0,1fr)}
+  .kanto-lore-roster h4 {align-content:center}
+}
+.kanto-y328-pagination,.kanto-y328-proposals li,.kanto-y328-message {display:flex;gap:8px;align-items:center;justify-content:space-between}
+.kanto-y328-proposal {display:grid;gap:8px;margin:10px 0}
+.kanto-y330-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.kanto-y328-phone-tools {display:flex;flex-wrap:wrap;gap:4px}
+.kanto-y328-phone-tools button {padding-inline:8px}
+.kanto-phone-shell {
+  width:min(950px,calc(100% - 28px));max-height:min(88dvh,820px);
+  border:clamp(5px,1vw,12px) solid #a5251d;border-radius:30px 42px 30px 42px;
+  box-shadow:0 0 0 2px #17191d,0 22px 70px #1011168c;
+}
+.kanto-phone-shell .kanto-y328-top header {padding-inline:18px 9px;background:#24252b}
+.kanto-phone-shell .kanto-y328-top strong {display:flex;align-items:center;gap:8px}
+.kanto-phone-shell .kanto-y328-top .kanto-menu-icon,.kanto-phone-app .kanto-menu-icon {width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.kanto-phone-lights {margin-inline-start:auto;width:6px;height:6px;border-radius:50%;background:#fafafa;box-shadow:-10px 0 #ed796d}
+.kanto-phone-shell .kanto-y328-body {padding:0}
+.kanto-phone-shell .kanto-y328-body> :is([role=status],.kanto-y328-message) {margin-inline:12px}
+.kanto-phone-app {container-type:inline-size}
+.kanto-phone-layout {display:grid;grid-template-columns:minmax(0,1fr)}
+.kanto-phone-directory,.kanto-phone-thread,.kanto-phone-settings {min-width:0;padding:12px}
+.kanto-phone-directory {display:grid;align-content:start;gap:9px;background:#efeff1;border-inline-end:1px solid #d1d2d5}
+.kanto-phone-directory-tools {display:flex;align-items:end;gap:6px}
+.kanto-phone-directory-tools label {flex:1;min-width:0}
+.kanto-phone-directory-tools button {white-space:nowrap;min-height:44px}
+.kanto-phone-contacts,.kanto-phone-messages,.kanto-phone-history {max-height:min(43dvh,400px);overflow:auto;overscroll-behavior:contain}
+.kanto-phone-contacts {display:grid;gap:4px}
+.kanto-phone-contacts .kanto-phone-contact {display:grid;grid-template-columns:38px minmax(0,1fr);gap:8px;align-items:center;text-align:start;padding:4px 6px;border-color:#dadadd}
+.kanto-phone-contact[aria-pressed=true] {background:#fbe7e3;border-inline-start:4px solid #a5251d}
+.kanto-phone-contact small {display:block;color:#555962;overflow-wrap:anywhere}
+.kanto-phone-thread-head {display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-radius:8px;background:#24252b;color:#fff;padding:8px 9px;border-inline-start:4px solid #a5251d}
+.kanto-phone-thread-head .kanto-y328-portrait {width:38px}
+.kanto-phone-thread-head .kanto-phone-back {display:none}
+.kanto-phone-person {display:grid;min-width:0;gap:2px;overflow-wrap:anywhere}
+.kanto-phone-person small {color:#ede3e1;font-size:12px}
+.kanto-phone-person-actions {display:flex;flex-wrap:wrap;gap:5px;margin-inline-start:auto}
+.kanto-phone-person-actions button,.kanto-phone-meet {display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px}
+.kanto-phone-person-actions button {color:#fff;background:#393b43;border-color:#62646b}
+.kanto-phone-person-actions button:first-child:enabled {background:#a5251d;border-color:#e27064}
+.kanto-phone-person-actions button:hover:enabled {background:#565962}
+.kanto-phone-rematch {margin-block:6px;padding-inline:8px;border-block-end:1px solid #d1d2d5}
+.kanto-phone-rematch summary {color:#8d221a;font-weight:650}
+.kanto-phone-rematch p {margin:4px 0}
+.kanto-phone-rematch button {margin-block:4px 8px}
+.kanto-phone-thread .kanto-phone-compose {padding:7px;border-radius:7px;background:#24252b}
+.kanto-phone-thread .kanto-phone-meet {flex:none;width:44px;background:#393b43;color:#fff;border-color:#6b6b75}
+.kanto-phone-thread .kanto-phone-meet[aria-pressed=true] {background:#a5251d;border-color:#e27064}
+.kanto-phone-recent ul {list-style:none;padding:0;margin:0}
+.kanto-phone-recent li+li {margin-block-start:6px}
+.kanto-phone-recent li p {font-size:12px;margin:3px 0;overflow-wrap:anywhere}
+.kanto-phone-compose {display:flex;align-items:end;flex-wrap:wrap;gap:8px;padding-block:8px}
+.kanto-phone-compose label {flex:1 1 115px}
+.kanto-phone-message {display:grid;justify-items:start;gap:3px;margin-block:6px;overflow-wrap:anywhere}
+.kanto-phone-message p {max-width:min(88%,62ch);padding:6px 9px;margin:0;border-radius:7px}
+.kanto-phone-message .is-sent {justify-self:end;background:#a5251d;color:#fff}
+.kanto-phone-message .is-reply {background:#ebebee;color:#202329}
+.kanto-phone-call{display:grid;padding:clamp(6px,1vw,12px);background:#fafafa}
+.kanto-phone-video,.kanto-phone-voice{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:14px 14px 0 0;color:#fff}
+.kanto-phone-video{
+  height:clamp(210px,45dvh,450px);
+  background:radial-gradient(ellipse at 50% 26%,#60646b,#22242b 78%);
+}
+.kanto-phone-video-backdrop:not([hidden]){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.68) saturate(.75)}
+.kanto-phone-voice{min-height:160px;background:#323339}
+.kanto-phone-call-bar{position:absolute;z-index:1;inset-block-start:10px;inset-inline-start:10px;display:grid;min-width:82px;gap:1px;padding:7px 10px 8px;border-inline-start:3px solid #dd5447;background:#222328;border-radius:3px}
+.kanto-phone-call-bar strong{font-size:17px}
+.kanto-phone-call-bar small{color:#f6d1ca}
+.kanto-phone-voice .kanto-y328-portrait{width:90px}
+.kanto-phone-video .kanto-y328-portrait{position:relative;align-self:end;width:auto;height:min(86%,330px);max-width:90%;overflow:hidden;border-radius:10px 10px 0 0;color:#24252b}
+.kanto-phone-video .kanto-y328-portrait img{object-fit:cover}
+.kanto-phone-video .is-stage-portrait{height:100%;max-width:100%;aspect-ratio:1;background:none}
+.kanto-phone-video .is-stage-portrait img{object-fit:contain;object-position:center bottom}
+.kanto-phone-call-reply{display:grid;gap:4px;min-height:56px;background:#f6f4f3;color:#232429;padding:9px 12px;border-bottom:2px solid #a5251d;overflow-wrap:anywhere}
+.kanto-phone-call-reply p{margin:0}
+.kanto-phone-call-reply small{color:#773a35}
+.kanto-phone-call-controls{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:flex-end;gap:6px;padding-top:8px}
+.kanto-phone-call-actions{display:flex;justify-content:flex-end;gap:6px}
+.kanto-phone-call-controls .kanto-phone-hangup{white-space:nowrap;color:#fff;background:#a5251d;border-color:#a5251d}
+.kanto-phone-call-controls .kanto-phone-hangup:hover:enabled{background:#812017}
+.kanto-phone-call .kanto-phone-compose{margin:0;padding:0}
+.kanto-phone-call-controls form{flex:1 1 200px;gap:6px}
+.kanto-phone-call-controls form button{color:#fff;background:#25262c;border-color:#25262c}
+.kanto-phone-call-controls form button:hover:enabled{color:#fff;background:#45464c;border-color:#45464c}
+.kanto-phone-call-controls button{min-height:44px;padding-inline:9px}
+.kanto-phone-call .kanto-phone-compose input{min-height:44px}
+@media(max-width:520px){
+  .kanto-phone-video{height:clamp(200px,37dvh,320px)}
+  .kanto-phone-call-controls form,.kanto-phone-call-actions{flex:1 0 100%}
+  .kanto-phone-call-actions button{flex:1}
+}
+.kanto-phone-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (min-width:521px) {
+  .kanto-phone-layout {grid-template-columns:minmax(175px,1fr) minmax(0,2fr);min-height:min(52dvh,450px)}
+}
+@container (max-width:520px) {
+  .kanto-phone-person-actions {flex-basis:100%;margin-inline-start:0}
+  .kanto-phone-person-actions button {flex:1}
+  .kanto-phone-directory {border-inline-end:0}
+  .kanto-phone-layout.has-contact .kanto-phone-directory,.kanto-phone-layout:not(.has-contact) .kanto-phone-thread {display:none}
+  .kanto-phone-thread-head .kanto-phone-back {display:block}
+}
+.kanto-y328-contacts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.kanto-y328-contact {
+  display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:center;
+  background:#fff;border:1px solid #dedee2;border-radius:4px;padding:8px;
+}
+.kanto-y328-contact button {margin-top:4px}
+.kanto-y328-portrait {aspect-ratio:1;display:grid;place-items:center;background:#eeeef0;border-radius:4px;font-size:13px}
+.kanto-y328-portrait img {display:block;width:100%;height:100%;object-fit:contain}
+.kanto-y328-current-call,.kanto-y328-history,.kanto-y328-creator-details {padding:8px 10px;margin:6px 0;border:1px solid #d2d2d5;border-radius:4px}
+.kanto-y328-current-call {border-inline-start:3px solid #a5251d;background:#fff}
+.kanto-y328-current-call button,.kanto-y328-creator article>button {margin:6px 8px 0 0}
+.kanto-y328-setting {display:flex;align-items:center;gap:8px;min-height:44px}
+.kanto-y328-panel summary {cursor:pointer;padding:5px 0}
+.kanto-y328-panel [role=alert] {color:#8c1d18}
+.kanto-y328-copy-buffer {position:fixed;inset-inline-start:-1000px}
+@media(max-width:480px) {
+  .kanto-y328-dialog {max-height:90dvh}
+  .kanto-y328-body {padding:10px 12px 14px}
+  .kanto-y328-panel button,.kanto-y328-panel :is(input:not([type=checkbox]),select,summary) {min-height:48px}
+  .kanto-y328-contact {grid-template-columns:36px minmax(0,1fr);gap:6px}
+  .kanto-y328-contacts {grid-template-columns:1fr}
+}
+@media(max-width:350px) {
+  .kanto-y328-contacts {grid-template-columns:1fr}
+  .kanto-y328-search {grid-template-columns:1fr auto}
+  .kanto-y328-search label:first-child {grid-column:1 / -1}
+}

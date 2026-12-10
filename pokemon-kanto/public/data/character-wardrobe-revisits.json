@@ -1,0 +1,2456 @@
+[
+  {
+    "id": "addon-revisit-leaf",
+    "title": "树影下的第二张地图",
+    "node": "route2",
+    "speaker": "叶子",
+    "portraitId": "leaf",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "leaf-route2-after-the-lab"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "route2",
+        "speaker": "叶子",
+        "portraitId": "leaf",
+        "text": "叶子把一张空白小地图压在石头下：“上次画过路口，我想看看换个方向走的人能不能看懂。你愿意帮我看看吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "叶子把一张空白小地图压在石头下。"
+          },
+          {
+            "speaker": "叶子",
+            "portraitId": "leaf",
+            "emotion": "joy",
+            "text": "上次画过路口，我想看看换个方向走的人能不能看懂。你愿意帮我看看吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "叶子把一张空白小地图压在石头下：“上次画过路口，我想看看换个方向走的人能不能看懂。你愿意帮我看看吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "从另一头走一遍再告诉她",
+            "text": "叶子等你走回来，依照你的描述把树根和出口标得更清楚。她决定留一张空白的位置，给后来的人补充。",
+            "success": true,
+            "intentPhrases": [
+              "从另一头走一遍再告诉她"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先看看她画的图",
+            "text": "你们并肩看了图上的方向；叶子自己发现两棵树画得太像，笑着添了一处树洞。",
+            "success": true,
+            "intentPhrases": [
+              "先看看她画的图"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "叶子尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-yellow",
+    "title": "林间留一段安静",
+    "node": "viridian-forest",
+    "speaker": "小黄（特别篇）",
+    "portraitId": "manga-yellow",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "yellow-forest-listening"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "viridian-forest",
+        "speaker": "小黄（特别篇）",
+        "portraitId": "manga-yellow",
+        "text": "小黄停在林间小路旁，把帽檐抬起一点：“这里有声音，先别急着过去，好吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "小黄停在林间小路旁，把帽檐抬起一点。"
+          },
+          {
+            "speaker": "小黄（特别篇）",
+            "portraitId": "manga-yellow",
+            "emotion": "neutral",
+            "text": "这里有声音，先别急着过去，好吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "小黄停在林间小路旁，把帽檐抬起一点：“这里有声音，先别急着过去，好吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "陪她安静听一会儿",
+            "text": "你们在路边停下。小黄等声音远去才继续走，并把刚才听到的方向记在自己的本子上。",
+            "success": true,
+            "intentPhrases": [
+              "陪她安静听一会儿"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先留在路口等她",
+            "text": "小黄点点头，自己走到能看见路口的地方观察；回来后，她和你分享了听见的鸟鸣。",
+            "success": true,
+            "intentPhrases": [
+              "先留在路口等她"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "小黄（特别篇）尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-janine",
+    "title": "道馆后门的粉笔",
+    "node": "fuchsia",
+    "speaker": "阿杏",
+    "portraitId": "trainer_janine",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "janine-fuchsia-turn"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "阿杏",
+        "portraitId": "trainer_janine",
+        "text": "阿杏收起练习用具，看到学员在门边犹豫：“要不要再想一个提示？答案还是让他们自己找。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "阿杏收起练习用具，看到学员在门边犹豫。"
+          },
+          {
+            "speaker": "阿杏",
+            "portraitId": "trainer_janine",
+            "emotion": "neutral",
+            "text": "要不要再想一个提示？答案还是让他们自己找。",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "阿杏收起练习用具，看到学员在门边犹豫：“要不要再想一个提示？答案还是让他们自己找。” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "画一个指向起点的小标记",
+            "text": "阿杏请学员试着从标记开始；看到他们找到线索，她把粉笔递还给学员，请他们自己修改提示。",
+            "success": true,
+            "intentPhrases": [
+              "画一个指向起点的小标记"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "请学员先说哪里看不明白",
+            "text": "阿杏认真听完学员的说明，改变了提示的位置。她说，解法也该让第一次来的人检验。",
+            "success": true,
+            "intentPhrases": [
+              "请学员先说哪里看不明白"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "阿杏尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-mother",
+    "title": "厨房窗边的晚饭",
+    "node": "pallet",
+    "speaker": "妈妈",
+    "portraitId": "mother",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "mother-window-light"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "pallet",
+        "speaker": "妈妈",
+        "portraitId": "mother",
+        "text": "妈妈正把菜端上桌：“回来了？要是你不赶路，愿意一起吃顿饭吗？也可以先去休息。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "妈妈正把菜端上桌。"
+          },
+          {
+            "speaker": "妈妈",
+            "portraitId": "mother",
+            "emotion": "joy",
+            "text": "回来了？要是你不赶路，愿意一起吃顿饭吗？也可以先去休息。",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "妈妈正把菜端上桌：“回来了？要是你不赶路，愿意一起吃顿饭吗？也可以先去休息。” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "留下来一起吃饭",
+            "text": "你帮忙摆好碗筷。妈妈问起旅途中的近况，听你愿意说多少就听多少，饭后把剩菜收好。",
+            "success": true,
+            "intentPhrases": [
+              "留下来一起吃饭"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先休息，等会儿再聊",
+            "text": "妈妈把饭菜留在锅里，叮嘱你不必赶着说话。等你休息好，窗边仍留着一盏灯。",
+            "success": true,
+            "intentPhrases": [
+              "先休息，等会儿再聊"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "妈妈尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-misty",
+    "title": "桥边的水流课",
+    "node": "cerulean",
+    "speaker": "小霞",
+    "portraitId": "misty",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "misty-cerulean-bridge-ripples"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "cerulean",
+        "speaker": "小霞",
+        "portraitId": "misty",
+        "text": "小霞在桥边整理浮标，看见可达鸭盯着水面：“要不要看看今天水流怎么走？这次先从岸上看。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "小霞在桥边整理浮标，看见可达鸭盯着水面。"
+          },
+          {
+            "speaker": "小霞",
+            "portraitId": "misty",
+            "emotion": "neutral",
+            "text": "要不要看看今天水流怎么走？这次先从岸上看。",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "小霞在桥边整理浮标，看见可达鸭盯着水面：“要不要看看今天水流怎么走？这次先从岸上看。” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "和她一起观察桥柱旁的水流",
+            "text": "小霞指给你看两股水流汇合的位置。可达鸭凑得太近，她赶紧把它拉回岸边，然后和你分享观察。",
+            "success": true,
+            "intentPhrases": [
+              "和她一起观察桥柱旁的水流"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "让可达鸭先离水边远一点",
+            "text": "可达鸭慢吞吞地退回安全的位置。小霞松了口气，和你在岸边找了个能看清水面的地方。",
+            "success": true,
+            "intentPhrases": [
+              "让可达鸭先离水边远一点"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "小霞尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-marnie",
+    "title": "安静路口的练习",
+    "node": "fuchsia",
+    "speaker": "玛俐",
+    "portraitId": "trainer_marnie",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "marnie-after-the-crowd"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "玛俐",
+        "portraitId": "trainer_marnie",
+        "text": "玛俐在浅红市路口停下，莫鲁贝可正翻看空零食袋。她有点不好意思：“我想练习把感谢说清楚。你现在方便听吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "玛俐在浅红市路口停下，莫鲁贝可正翻看空零食袋。她有点不好意思。"
+          },
+          {
+            "speaker": "玛俐",
+            "portraitId": "trainer_marnie",
+            "emotion": "neutral",
+            "text": "我想练习把感谢说清楚。你现在方便听吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "玛俐在浅红市路口停下，莫鲁贝可正翻看空零食袋。她有点不好意思：“我想练习把感谢说清楚。你现在方便听吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "停下来听她说完",
+            "text": "玛俐认真说完感谢，莫鲁贝可也安静了一会儿。她问起你接下来的训练计划，听过后祝你顺利。",
+            "success": true,
+            "intentPhrases": [
+              "停下来听她说完"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "约好下次再聊",
+            "text": "玛俐把袋子收好：“好，下次见。”她没有追问，你们在路口各自照顾伙伴。",
+            "success": true,
+            "intentPhrases": [
+              "约好下次再聊"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "玛俐尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-lillie",
+    "title": "观察笔记的空白页",
+    "node": "pallet",
+    "speaker": "莉莉艾",
+    "portraitId": "trainer_lillie",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "pallet-lillie-care-notes"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "pallet",
+        "speaker": "莉莉艾",
+        "portraitId": "trainer_lillie",
+        "text": "莉莉艾翻开照护笔记，留了一页空白：“如果伙伴今天不想靠近，我们也可以只在远处观察。你觉得呢？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "莉莉艾翻开照护笔记，留了一页空白。"
+          },
+          {
+            "speaker": "莉莉艾",
+            "portraitId": "trainer_lillie",
+            "emotion": "joy",
+            "text": "如果伙伴今天不想靠近，我们也可以只在远处观察。你觉得呢？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "莉莉艾翻开照护笔记，留了一页空白：“如果伙伴今天不想靠近，我们也可以只在远处观察。你觉得呢？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "和她在远处观察",
+            "text": "你们等伙伴自己选择距离。莉莉艾记下它主动靠近的时刻，并说以后也会给它留出空间。",
+            "success": true,
+            "intentPhrases": [
+              "和她在远处观察"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先问伙伴是否愿意接近",
+            "text": "莉莉艾赞同先留出距离；你们放慢动作，看到伙伴的反应后再决定是否靠近。",
+            "success": true,
+            "intentPhrases": [
+              "先问伙伴是否愿意接近"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "莉莉艾尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-blue",
+    "title": "空箱旁的记号",
+    "node": "fuchsia",
+    "speaker": "小蓝（特别篇）",
+    "portraitId": "manga-blue",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "fuchsia-blue-empty-crate"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "小蓝（特别篇）",
+        "portraitId": "manga-blue",
+        "text": "小蓝用指尖敲了敲空箱：“线索有时会被人故意摆出来。你愿意和我分别看看，再交换发现吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "小蓝用指尖敲了敲空箱。"
+          },
+          {
+            "speaker": "小蓝（特别篇）",
+            "portraitId": "manga-blue",
+            "emotion": "neutral",
+            "text": "线索有时会被人故意摆出来。你愿意和我分别看看，再交换发现吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "小蓝用指尖敲了敲空箱：“线索有时会被人故意摆出来。你愿意和我分别看看，再交换发现吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "各自观察后交换发现",
+            "text": "你们各自绕箱查看，再把观察到的细节摆在一起。小蓝没有急着下结论，决定保留不同的可能。",
+            "success": true,
+            "intentPhrases": [
+              "各自观察后交换发现"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "请她先解释想检查什么",
+            "text": "小蓝指给你看箱子边缘可能留下痕迹的位置，也听你提出的疑问；你们约好只记录亲眼看到的东西。",
+            "success": true,
+            "intentPhrases": [
+              "请她先解释想检查什么"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "小蓝（特别篇）尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-jessie",
+    "title": "散场后的站位",
+    "node": "celadon",
+    "speaker": "武藏",
+    "portraitId": "trainer_jessie",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "celadon-jessie-exit-rehearsal"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "celadon",
+        "speaker": "武藏",
+        "portraitId": "trainer_jessie",
+        "text": "武藏把舞台用的布收起来：“刚才走位差一点碰到人。要练就练清楚，谁也别替我做决定。”她问你愿不愿意帮忙看一眼。",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "武藏把舞台用的布收起来。"
+          },
+          {
+            "speaker": "武藏",
+            "portraitId": "trainer_jessie",
+            "emotion": "neutral",
+            "text": "刚才走位差一点碰到人。要练就练清楚，谁也别替我做决定。",
+            "outfitKey": "pose-wardrobe-b"
+          },
+          {
+            "speaker": "",
+            "text": "她问你愿不愿意帮忙看一眼。"
+          }
+        ],
+        "conversation": {
+          "focus": "武藏把舞台用的布收起来：“刚才走位差一点碰到人。要练就练清楚，谁也别替我做决定。”她问你愿不愿意帮忙看一眼。 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "站在边上帮她看走位",
+            "text": "武藏自己走了一遍，听过你的提醒后重新调整步子。她决定下次还要请搭档一起确认。",
+            "success": true,
+            "intentPhrases": [
+              "站在边上帮她看走位"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "告诉她你现在要先离开",
+            "text": "武藏挥挥手，说自己会和搭档继续练；你们约好以后有空再聊。",
+            "success": true,
+            "intentPhrases": [
+              "告诉她你现在要先离开"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "武藏尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-joy",
+    "title": "交班后的路线图",
+    "node": "viridian",
+    "speaker": "乔伊小姐",
+    "portraitId": "nurse_joy",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "roads-that-point-home"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "viridian",
+        "speaker": "乔伊小姐",
+        "portraitId": "nurse_joy",
+        "text": "乔伊完成交班，把一张雨天路线图摊开：“我准备把容易积水的地方标给来中心的人。你愿意看看有没有不清楚的地方吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "乔伊完成交班，把一张雨天路线图摊开。"
+          },
+          {
+            "speaker": "乔伊小姐",
+            "portraitId": "nurse_joy",
+            "emotion": "joy",
+            "text": "我准备把容易积水的地方标给来中心的人。你愿意看看有没有不清楚的地方吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "乔伊完成交班，把一张雨天路线图摊开：“我准备把容易积水的地方标给来中心的人。你愿意看看有没有不清楚的地方吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起检查路线图",
+            "text": "乔伊听你指出容易误解的转弯，在图上加了一处标记。她说会再请同事核对实际路况。",
+            "success": true,
+            "intentPhrases": [
+              "一起检查路线图"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "请她先讲讲自己的路线",
+            "text": "乔伊从中心门口讲到岔路口，也记下你提出的问题。图上的空白留给之后的实地核对。",
+            "success": true,
+            "intentPhrases": [
+              "请她先讲讲自己的路线"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "乔伊小姐尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-jenny",
+    "title": "码头的失物架",
+    "node": "vermilion",
+    "speaker": "君莎小姐",
+    "portraitId": "officer_jenny",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "jenny-returned-key"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "vermilion",
+        "speaker": "君莎小姐",
+        "portraitId": "officer_jenny",
+        "text": "君莎检查码头失物架，拿起一张写着模糊地址的标签：“我想先确认标记是否清楚，你方便看一眼吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "君莎检查码头失物架，拿起一张写着模糊地址的标签。"
+          },
+          {
+            "speaker": "君莎小姐",
+            "portraitId": "officer_jenny",
+            "emotion": "neutral",
+            "text": "我想先确认标记是否清楚，你方便看一眼吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "君莎检查码头失物架，拿起一张写着模糊地址的标签：“我想先确认标记是否清楚，你方便看一眼吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "帮她辨认标签上的字",
+            "text": "君莎把能确认的部分誊清，无法辨认的地方留空，准备按规定继续核实。",
+            "success": true,
+            "intentPhrases": [
+              "帮她辨认标签上的字"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "建议把失物架的分类写清楚",
+            "text": "君莎重新摆正分类牌，说回头会与同事核对登记，并没有未经确认就认定失主。",
+            "success": true,
+            "intentPhrases": [
+              "建议把失物架的分类写清楚"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "君莎小姐尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-erika",
+    "title": "花房门边的香草",
+    "node": "celadon",
+    "speaker": "莉佳",
+    "portraitId": "erika",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "erika-celadon-last-customer"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "celadon",
+        "speaker": "莉佳",
+        "portraitId": "erika",
+        "text": "莉佳为花房通风，把一盆香草移到门边：“它需要光，也怕风太急。你愿意帮我看看这个位置吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "莉佳为花房通风，把一盆香草移到门边。"
+          },
+          {
+            "speaker": "莉佳",
+            "portraitId": "erika",
+            "emotion": "neutral",
+            "text": "它需要光，也怕风太急。你愿意帮我看看这个位置吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "莉佳为花房通风，把一盆香草移到门边：“它需要光，也怕风太急。你愿意帮我看看这个位置吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "和她观察门边的光线",
+            "text": "你们等了一会儿，看见光落到盆边。莉佳调整盆的位置，决定之后再观察叶子的状态。",
+            "success": true,
+            "intentPhrases": [
+              "和她观察门边的光线"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她讲照料方法",
+            "text": "莉佳解释如何检查土壤和光照，也问你旅途中见过哪些植物；她自己决定下一次浇水的时间。",
+            "success": true,
+            "intentPhrases": [
+              "先听她讲照料方法"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "莉佳尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-sabrina",
+    "title": "金黄市的静音角",
+    "node": "saffron",
+    "speaker": "娜姿",
+    "portraitId": "sabrina",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "sabrina-saffron-street-lights"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "saffron",
+        "speaker": "娜姿",
+        "portraitId": "sabrina",
+        "text": "娜姿在街边停下，等车流声过去：“这里太吵。我知道附近有个安静的角落，你愿意走过去聊几句吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "娜姿在街边停下，等车流声过去。"
+          },
+          {
+            "speaker": "娜姿",
+            "portraitId": "sabrina",
+            "emotion": "neutral",
+            "text": "这里太吵。我知道附近有个安静的角落，你愿意走过去聊几句吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "娜姿在街边停下，等车流声过去：“这里太吵。我知道附近有个安静的角落，你愿意走过去聊几句吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "和她走到安静处",
+            "text": "娜姿在树荫下停住，问你最近是否也有需要安静的时候。她认真听完，没有替你下结论。",
+            "success": true,
+            "intentPhrases": [
+              "和她走到安静处"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先在这里道别",
+            "text": "娜姿点头，让出通行的路：“好，等彼此都有空再聊。”她独自走向街角。",
+            "success": true,
+            "intentPhrases": [
+              "先在这里道别"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "娜姿尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-lorelei",
+    "title": "冰岛海风的记录",
+    "node": "sevii-four",
+    "speaker": "科拿",
+    "portraitId": "lorelei",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "four-island-lorelei-blank-page"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "sevii-four",
+        "speaker": "科拿",
+        "portraitId": "lorelei",
+        "text": "科拿将巡查记录夹在外套里：“海风把纸吹乱了。我想重新核对岸边标记，你愿意同行一小段吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "科拿将巡查记录夹在外套里。"
+          },
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "neutral",
+            "text": "海风把纸吹乱了。我想重新核对岸边标记，你愿意同行一小段吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "科拿将巡查记录夹在外套里：“海风把纸吹乱了。我想重新核对岸边标记，你愿意同行一小段吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "陪她从岸边核对标记",
+            "text": "你们沿岸查看标记。科拿只记下当天亲眼看到的情况，并说会与岛上的人交换后续消息。",
+            "success": true,
+            "intentPhrases": [
+              "陪她从岸边核对标记"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先留在屋檐下听她说明",
+            "text": "科拿讲起巡查的路线，也说明哪些地方还要以后核验。你们约好不把猜测当作结果。",
+            "success": true,
+            "intentPhrases": [
+              "先留在屋檐下听她说明"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "科拿尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-ariana",
+    "title": "雨后未写完的一页",
+    "node": "saffron",
+    "speaker": "雅典娜",
+    "portraitId": "trainer_ariana",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "ariana-returned-copy"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "saffron",
+        "speaker": "雅典娜",
+        "portraitId": "trainer_ariana",
+        "text": "雅典娜把纸页收进文件夹：“有些事情需要由我自己处理。你愿意听我说说接下来打算怎么做吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "雅典娜把纸页收进文件夹。"
+          },
+          {
+            "speaker": "雅典娜",
+            "portraitId": "trainer_ariana",
+            "emotion": "neutral",
+            "text": "有些事情需要由我自己处理。你愿意听我说说接下来打算怎么做吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "雅典娜把纸页收进文件夹：“有些事情需要由我自己处理。你愿意听我说说接下来打算怎么做吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "听她说自己的打算",
+            "text": "雅典娜说出自己准备核实的事，停下来听你的回应。她保留自己的判断，也没有要求你替她承担。",
+            "success": true,
+            "intentPhrases": [
+              "听她说自己的打算"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "告诉她你暂时不便谈",
+            "text": "雅典娜合上文件夹：“明白，我会先处理自己的事。”你们在门口道别。",
+            "success": true,
+            "intentPhrases": [
+              "告诉她你暂时不便谈"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "雅典娜尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-cynthia",
+    "title": "遗迹旁的注释",
+    "node": "sevii-seven",
+    "speaker": "竹兰",
+    "portraitId": "cynthia",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "cynthia-second-cup"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "sevii-seven",
+        "speaker": "竹兰",
+        "portraitId": "cynthia",
+        "text": "竹兰在笔记边写下一行问号：“这个符号也许还有别的解释。你愿意看看我遗漏了什么吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "竹兰在笔记边写下一行问号。"
+          },
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "emotion": "neutral",
+            "text": "这个符号也许还有别的解释。你愿意看看我遗漏了什么吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "竹兰在笔记边写下一行问号：“这个符号也许还有别的解释。你愿意看看我遗漏了什么吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "对照笔记提出疑问",
+            "text": "竹兰认真检查你的疑问，在旁边写下另一种可能，决定等更多证据再判断。",
+            "success": true,
+            "intentPhrases": [
+              "对照笔记提出疑问"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "请她讲讲研究的缘由",
+            "text": "竹兰说起自己对古代传说的兴趣，也承认目前的资料还不足以确定答案。",
+            "success": true,
+            "intentPhrases": [
+              "请她讲讲研究的缘由"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "竹兰尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-nessa",
+    "title": "港口风向",
+    "node": "vermilion",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "nessa-after-camera"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "vermilion",
+        "speaker": "露璃娜",
+        "portraitId": "nessa",
+        "text": "露璃娜站在港边，按住被风吹起的帽檐：“我正想找个地方看海，今天不谈拍摄。你愿意走一小段吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "露璃娜站在港边，按住被风吹起的帽檐。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "emotion": "joy",
+            "text": "我正想找个地方看海，今天不谈拍摄。你愿意走一小段吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "露璃娜站在港边，按住被风吹起的帽檐：“我正想找个地方看海，今天不谈拍摄。你愿意走一小段吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "陪她走到能看见海的地方",
+            "text": "露璃娜边走边谈起水系伙伴的训练，也停下来听你的近况。到了路口，她决定先回去照顾伙伴。",
+            "success": true,
+            "intentPhrases": [
+              "陪她走到能看见海的地方"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "这次先各自休息",
+            "text": "露璃娜笑着表示理解，挥手道别：“下次有空再见。”",
+            "success": true,
+            "intentPhrases": [
+              "这次先各自休息"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "露璃娜尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-karen",
+    "title": "训练之后的空拍",
+    "node": "lavender",
+    "speaker": "梨花",
+    "portraitId": "trainer_karen",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "karen-at-the-town-gate"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "lavender",
+        "speaker": "梨花",
+        "portraitId": "trainer_karen",
+        "text": "梨花靠在镇口的栏杆边：“对战结束了，我想听听你怎么看自己喜欢的伙伴。现在方便聊吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "梨花靠在镇口的栏杆边。"
+          },
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "neutral",
+            "text": "对战结束了，我想听听你怎么看自己喜欢的伙伴。现在方便聊吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "梨花靠在镇口的栏杆边：“对战结束了，我想听听你怎么看自己喜欢的伙伴。现在方便聊吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "聊聊自己与伙伴的相处",
+            "text": "梨花认真听你说完，也分享她选择伙伴的理由。她说认可喜欢的事，不必要求别人有相同答案。",
+            "success": true,
+            "intentPhrases": [
+              "聊聊自己与伙伴的相处"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "今天先照顾伙伴",
+            "text": "梨花点头：“照顾它们也是你的选择。”她收起话题，约定以后有机会再聊。",
+            "success": true,
+            "intentPhrases": [
+              "今天先照顾伙伴"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "梨花尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-diantha",
+    "title": "海风中的台词",
+    "node": "sevii-five",
+    "speaker": "卡露妮",
+    "portraitId": "trainer_diantha",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "personal-diantha-invitation"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "sevii-five",
+        "speaker": "卡露妮",
+        "portraitId": "trainer_diantha",
+        "text": "卡露妮把剧本合上：“我想试着不用表演的语气说一句话。你愿意听听吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "卡露妮把剧本合上。"
+          },
+          {
+            "speaker": "卡露妮",
+            "portraitId": "trainer_diantha",
+            "emotion": "neutral",
+            "text": "我想试着不用表演的语气说一句话。你愿意听听吗？",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "卡露妮把剧本合上：“我想试着不用表演的语气说一句话。你愿意听听吗？” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "听她把话说完",
+            "text": "卡露妮说起工作结束后的安静时刻，也询问你的想法。她没有将这次交谈解释成任何预先确定的关系。",
+            "success": true,
+            "intentPhrases": [
+              "听她把话说完"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "另约时间再聊",
+            "text": "卡露妮收起剧本，尊重你现在的安排：“那就等方便的时候。”",
+            "success": true,
+            "intentPhrases": [
+              "另约时间再聊"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "卡露妮尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-revisit-agatha",
+    "title": "桌边留下的座位",
+    "node": "indigo",
+    "speaker": "菊子",
+    "portraitId": "agatha",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "agatha-last-table"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "indigo",
+        "speaker": "菊子",
+        "portraitId": "agatha",
+        "text": "菊子把椅子推回桌边：“年轻人，走之前还想聊一会儿吗？不想也不用勉强。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "菊子把椅子推回桌边。"
+          },
+          {
+            "speaker": "菊子",
+            "portraitId": "agatha",
+            "emotion": "joy",
+            "text": "年轻人，走之前还想聊一会儿吗？不想也不用勉强。",
+            "outfitKey": "pose-wardrobe-b"
+          }
+        ],
+        "conversation": {
+          "focus": "菊子把椅子推回桌边：“年轻人，走之前还想聊一会儿吗？不想也不用勉强。” 尊重双方的选择，只依据实际回执继续；不强迫同行，不改变主线。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "坐下听她讲一段往事",
+            "text": "菊子说起自己训练时的一次失误，笑着承认多年以后仍记得。她也听你讲了旅途中的经历。",
+            "success": true,
+            "intentPhrases": [
+              "坐下听她讲一段往事"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "向她道别继续旅行",
+            "text": "菊子抬手示意：“去吧，自己的路自己走。”你们在桌边道别。",
+            "success": true,
+            "intentPhrases": [
+              "向她道别继续旅行"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "菊子尊重你的选择，之后可以从旅行记录继续。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-lorelei",
+    "title": "海风里的灯光",
+    "node": "sevii-four",
+    "speaker": "科拿",
+    "portraitId": "lorelei",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-lorelei"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "sevii-four",
+        "speaker": "科拿",
+        "portraitId": "lorelei",
+        "text": "科拿在海岸的屋檐下整理着白天的巡查记录。科拿说：“天色暗下来后，岸边的标记还看得清吗？我们可以从这里一起确认。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "科拿在海岸的屋檐下整理着白天的巡查记录。"
+          },
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "neutral",
+            "text": "天色暗下来后，岸边的标记还看得清吗？我们可以从这里一起确认。",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "科拿在海岸的屋檐下整理着白天的巡查记录。科拿说：“天色暗下来后，岸边的标记还看得清吗？我们可以从这里一起确认。” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "和她一起查看岸边标记",
+            "text": "你们沿着屋檐辨认远处的灯光，科拿把仍需白天确认的地方记了下来。",
+            "success": true,
+            "intentPhrases": [
+              "和她一起查看岸边标记"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先帮她整理记录",
+            "text": "科拿把纸页按顺序夹好，又把需要复核的一页单独放在最上面。",
+            "success": true,
+            "intentPhrases": [
+              "先帮她整理记录"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "科拿点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-officer-jenny",
+    "title": "港口的交班之后",
+    "node": "vermilion",
+    "speaker": "君莎小姐",
+    "portraitId": "officer_jenny",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-jenny"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "vermilion",
+        "speaker": "君莎小姐",
+        "portraitId": "officer_jenny",
+        "text": "君莎换过便服，站在码头边看着失物架的方向。君莎小姐说：“刚交完班，我想顺路看看新的指示牌是否容易找到。你愿意陪我走一段吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "君莎换过便服，站在码头边看着失物架的方向。"
+          },
+          {
+            "speaker": "君莎小姐",
+            "portraitId": "officer_jenny",
+            "emotion": "neutral",
+            "text": "刚交完班，我想顺路看看新的指示牌是否容易找到。你愿意陪我走一段吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "君莎换过便服，站在码头边看着失物架的方向。君莎小姐说：“刚交完班，我想顺路看看新的指示牌是否容易找到。你愿意陪我走一段吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "陪她沿码头走一段",
+            "text": "你们从不同方向看了指示牌，君莎把一个容易错过的转角记下来。",
+            "success": true,
+            "intentPhrases": [
+              "陪她沿码头走一段"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先问她今天的情况",
+            "text": "君莎讲起交班时确认过的事项，也说剩下的工作由同事接手。",
+            "success": true,
+            "intentPhrases": [
+              "先问她今天的情况"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "君莎小姐点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-joy",
+    "title": "交班后的花店",
+    "node": "viridian",
+    "speaker": "乔伊小姐",
+    "portraitId": "nurse_joy",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-joy"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "viridian",
+        "speaker": "乔伊小姐",
+        "portraitId": "nurse_joy",
+        "text": "乔伊交班后在街角的花店前停下，仔细看着窗边的花束。乔伊小姐说：“今天想给中心选一小束花，你觉得哪一种摆在窗边更合适？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "乔伊交班后在街角的花店前停下，仔细看着窗边的花束。"
+          },
+          {
+            "speaker": "乔伊小姐",
+            "portraitId": "nurse_joy",
+            "emotion": "neutral",
+            "text": "今天想给中心选一小束花，你觉得哪一种摆在窗边更合适？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "乔伊交班后在街角的花店前停下，仔细看着窗边的花束。乔伊小姐说：“今天想给中心选一小束花，你觉得哪一种摆在窗边更合适？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "帮她挑选花束",
+            "text": "你们选了容易照看的花，乔伊请店员把照料方法写在卡片上。",
+            "success": true,
+            "intentPhrases": [
+              "帮她挑选花束"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "听她说说候选",
+            "text": "乔伊介绍了几种颜色和花期，最后选了一束明亮的花。",
+            "success": true,
+            "intentPhrases": [
+              "听她说说候选"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "乔伊小姐点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-mother",
+    "title": "回家的晚餐",
+    "node": "pallet",
+    "speaker": "妈妈",
+    "portraitId": "mother",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-mother"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "pallet",
+        "speaker": "妈妈",
+        "portraitId": "mother",
+        "text": "妈妈收拾好桌上的餐具，抬头望向窗外。妈妈说：“今天方便一起吃饭吗？你也可以先休息，等准备好了再过来。”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "妈妈收拾好桌上的餐具，抬头望向窗外。"
+          },
+          {
+            "speaker": "妈妈",
+            "portraitId": "mother",
+            "emotion": "neutral",
+            "text": "今天方便一起吃饭吗？你也可以先休息，等准备好了再过来。",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "妈妈收拾好桌上的餐具，抬头望向窗外。妈妈说：“今天方便一起吃饭吗？你也可以先休息，等准备好了再过来。” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "留下来一起吃饭",
+            "text": "你们一起摆好餐具，慢慢聊起最近的见闻。",
+            "success": true,
+            "intentPhrases": [
+              "留下来一起吃饭"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先坐下聊一会儿",
+            "text": "妈妈给你倒了一杯温水，听你讲旅途中想分享的事。",
+            "success": true,
+            "intentPhrases": [
+              "先坐下聊一会儿"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "妈妈点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-nessa",
+    "title": "海边的短暂停留",
+    "node": "vermilion",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-nessa"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "vermilion",
+        "speaker": "露璃娜",
+        "portraitId": "nessa",
+        "text": "露璃娜在海边看着天色，轻轻整理被风吹乱的发尾。露璃娜说：“今天的工作结束了。要不要在这边坐一会儿，看最后一班船出去？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "露璃娜在海边看着天色，轻轻整理被风吹乱的发尾。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "emotion": "neutral",
+            "text": "今天的工作结束了。要不要在这边坐一会儿，看最后一班船出去？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "露璃娜在海边看着天色，轻轻整理被风吹乱的发尾。露璃娜说：“今天的工作结束了。要不要在这边坐一会儿，看最后一班船出去？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起看船出港",
+            "text": "你们找了能看见航道的位置，等船驶远后再起身。",
+            "success": true,
+            "intentPhrases": [
+              "一起看船出港"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "问她今天的训练",
+            "text": "露璃娜分享了训练中调整节奏的发现，也认真听了你的看法。",
+            "success": true,
+            "intentPhrases": [
+              "问她今天的训练"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "露璃娜点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-trainer-karen",
+    "title": "对战之外的话题",
+    "node": "lavender",
+    "speaker": "梨花",
+    "portraitId": "trainer_karen",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-karen"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "lavender",
+        "speaker": "梨花",
+        "portraitId": "trainer_karen",
+        "text": "梨花收起笔记，目光从对战记录移到窗外的灯火。梨花说：“一直谈胜负也会累。你最近有没有发现一件让自己开心的小事？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "梨花收起笔记，目光从对战记录移到窗外的灯火。"
+          },
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "neutral",
+            "text": "一直谈胜负也会累。你最近有没有发现一件让自己开心的小事？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "梨花收起笔记，目光从对战记录移到窗外的灯火。梨花说：“一直谈胜负也会累。你最近有没有发现一件让自己开心的小事？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "分享旅途中的发现",
+            "text": "梨花听完后说起自己的见闻，你们又聊了一会儿旅途中的变化。",
+            "success": true,
+            "intentPhrases": [
+              "分享旅途中的发现"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她分享",
+            "text": "梨花想了想，讲起一场训练中意外温柔的瞬间。",
+            "success": true,
+            "intentPhrases": [
+              "先听她分享"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "梨花点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-ariana",
+    "title": "约定的地点",
+    "node": "saffron",
+    "speaker": "雅典娜",
+    "portraitId": "trainer_ariana",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-ariana"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "saffron",
+        "speaker": "雅典娜",
+        "portraitId": "trainer_ariana",
+        "text": "雅典娜在约定的地点等候，把一份简短记录放到桌边。雅典娜说：“这份记录里有两个时间对不上。你愿意一起核对，还是先听我说明？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "雅典娜在约定的地点等候，把一份简短记录放到桌边。"
+          },
+          {
+            "speaker": "雅典娜",
+            "portraitId": "trainer_ariana",
+            "emotion": "neutral",
+            "text": "这份记录里有两个时间对不上。你愿意一起核对，还是先听我说明？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "雅典娜在约定的地点等候，把一份简短记录放到桌边。雅典娜说：“这份记录里有两个时间对不上。你愿意一起核对，还是先听我说明？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起核对时间",
+            "text": "你们逐条核对记录，把尚未确认的部分单独标出。",
+            "success": true,
+            "intentPhrases": [
+              "一起核对时间"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她说明",
+            "text": "雅典娜说明了记录的来源，也指出其中仍需确认的空缺。",
+            "success": true,
+            "intentPhrases": [
+              "先听她说明"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "雅典娜点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-trainer-diantha",
+    "title": "散场后的台词",
+    "node": "sevii-five",
+    "speaker": "卡露妮",
+    "portraitId": "trainer_diantha",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-diantha"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "sevii-five",
+        "speaker": "卡露妮",
+        "portraitId": "trainer_diantha",
+        "text": "卡露乃合起剧本，等剧场门口的人群慢慢散开。卡露妮说：“刚才那句台词有两种念法，你愿意听听哪一种更自然吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "卡露乃合起剧本，等剧场门口的人群慢慢散开。"
+          },
+          {
+            "speaker": "卡露妮",
+            "portraitId": "trainer_diantha",
+            "emotion": "neutral",
+            "text": "刚才那句台词有两种念法，你愿意听听哪一种更自然吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "卡露乃合起剧本，等剧场门口的人群慢慢散开。卡露妮说：“刚才那句台词有两种念法，你愿意听听哪一种更自然吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "听完后交换感受",
+            "text": "你们讨论了语气和停顿，卡露乃把你的感受写到剧本边缘。",
+            "success": true,
+            "intentPhrases": [
+              "听完后交换感受"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "请她先说角色的处境",
+            "text": "卡露乃讲清角色当时面对的选择，又试着用更轻的语气念了一遍。",
+            "success": true,
+            "intentPhrases": [
+              "请她先说角色的处境"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "卡露妮点头说下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-sabrina",
+    "title": "灯下的静心时刻",
+    "node": "saffron",
+    "speaker": "娜姿",
+    "portraitId": "sabrina",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-sabrina"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "saffron",
+        "speaker": "娜姿",
+        "portraitId": "sabrina",
+        "text": "娜姿在安静的休息室合上书，窗外的灯光落在桌边。娜姿说：“今天的训练已经结束。你愿意坐一会儿，谈谈旅途中让你印象深刻的事吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "娜姿在安静的休息室合上书，窗外的灯光落在桌边。"
+          },
+          {
+            "speaker": "娜姿",
+            "portraitId": "sabrina",
+            "emotion": "neutral",
+            "text": "今天的训练已经结束。你愿意坐一会儿，谈谈旅途中让你印象深刻的事吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "娜姿在安静的休息室合上书，窗外的灯光落在桌边。娜姿说：“今天的训练已经结束。你愿意坐一会儿，谈谈旅途中让你印象深刻的事吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "分享旅途见闻",
+            "text": "你讲起一件旅途中的见闻，娜姿安静地听完，又提出自己的看法。",
+            "success": true,
+            "intentPhrases": [
+              "分享旅途见闻"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她说",
+            "text": "娜姿说起训练时学会放慢节奏的经历。",
+            "success": true,
+            "intentPhrases": [
+              "先听她说"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "娜姿点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-erika",
+    "title": "花园里的新香草",
+    "node": "celadon",
+    "speaker": "莉佳",
+    "portraitId": "erika",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-erika"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "celadon",
+        "speaker": "莉佳",
+        "portraitId": "erika",
+        "text": "莉佳在花园小径旁整理新长出的香草，抬头向你微笑。莉佳说：“这些花刚开，你愿意和我一起看看该把香草种在哪里吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "莉佳在花园小径旁整理新长出的香草，抬头向你微笑。"
+          },
+          {
+            "speaker": "莉佳",
+            "portraitId": "erika",
+            "emotion": "neutral",
+            "text": "这些花刚开，你愿意和我一起看看该把香草种在哪里吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "莉佳在花园小径旁整理新长出的香草，抬头向你微笑。莉佳说：“这些花刚开，你愿意和我一起看看该把香草种在哪里吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起选择位置",
+            "text": "你们观察花园的日照，一起选出适合的位置。",
+            "success": true,
+            "intentPhrases": [
+              "一起选择位置"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她介绍",
+            "text": "莉佳介绍了几种香草的习性，与你商量种植方法。",
+            "success": true,
+            "intentPhrases": [
+              "先听她介绍"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "莉佳点头，表示可以下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-manga-blue",
+    "title": "夏日的小发现",
+    "node": "fuchsia",
+    "speaker": "小蓝（特别篇）",
+    "portraitId": "manga-blue",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-blue"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "小蓝（特别篇）",
+        "portraitId": "manga-blue",
+        "text": "小蓝在路边整理着随身笔记，朝你招了招手。小蓝（特别篇）说：“前面的街道好像有新开的店，要一起去看看吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "小蓝在路边整理着随身笔记，朝你招了招手。"
+          },
+          {
+            "speaker": "小蓝（特别篇）",
+            "portraitId": "manga-blue",
+            "emotion": "neutral",
+            "text": "前面的街道好像有新开的店，要一起去看看吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "小蓝在路边整理着随身笔记，朝你招了招手。小蓝（特别篇）说：“前面的街道好像有新开的店，要一起去看看吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起看看",
+            "text": "你们一起查看周围的事物，交换各自的发现。",
+            "success": true,
+            "intentPhrases": [
+              "一起看看"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她介绍",
+            "text": "她说起自己注意到的细节，与你商量下一步。",
+            "success": true,
+            "intentPhrases": [
+              "先听她介绍"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "她点点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-yellow",
+    "title": "林间的观察笔记",
+    "node": "viridian-forest",
+    "speaker": "小黄（特别篇）",
+    "portraitId": "manga-yellow",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-yellow"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "viridian-forest",
+        "speaker": "小黄（特别篇）",
+        "portraitId": "manga-yellow",
+        "text": "小黄在林间停下脚步，轻轻合上观察笔记。小黄（特别篇）说：“这里有几种新发现的植物，你愿意一起看看吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "小黄在林间停下脚步，轻轻合上观察笔记。"
+          },
+          {
+            "speaker": "小黄（特别篇）",
+            "portraitId": "manga-yellow",
+            "emotion": "neutral",
+            "text": "这里有几种新发现的植物，你愿意一起看看吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "小黄在林间停下脚步，轻轻合上观察笔记。小黄（特别篇）说：“这里有几种新发现的植物，你愿意一起看看吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起看看",
+            "text": "你们一起查看周围的事物，交换各自的发现。",
+            "success": true,
+            "intentPhrases": [
+              "一起看看"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她介绍",
+            "text": "她说起自己注意到的细节，与你商量下一步。",
+            "success": true,
+            "intentPhrases": [
+              "先听她介绍"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "她点点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-trainer-lillie",
+    "title": "花园里的小发现",
+    "node": "pallet",
+    "speaker": "莉莉艾",
+    "portraitId": "trainer_lillie",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-lillie"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "pallet",
+        "speaker": "莉莉艾",
+        "portraitId": "trainer_lillie",
+        "text": "莉莉艾在花园旁停下，仔细看着刚开的花。莉莉艾说：“今天的花开得真好，你愿意陪我一起走走吗？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "莉莉艾在花园旁停下，仔细看着刚开的花。"
+          },
+          {
+            "speaker": "莉莉艾",
+            "portraitId": "trainer_lillie",
+            "emotion": "neutral",
+            "text": "今天的花开得真好，你愿意陪我一起走走吗？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "莉莉艾在花园旁停下，仔细看着刚开的花。莉莉艾说：“今天的花开得真好，你愿意陪我一起走走吗？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起散步",
+            "text": "你们沿着花园散步，分享旅途中各自的发现。",
+            "success": true,
+            "intentPhrases": [
+              "一起散步"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先听她介绍",
+            "text": "莉莉艾介绍了最近见到的花，也听你分享经历。",
+            "success": true,
+            "intentPhrases": [
+              "先听她介绍"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "她点点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-trainer-janine",
+    "title": "训练后的休息",
+    "node": "fuchsia",
+    "speaker": "阿杏",
+    "portraitId": "trainer_janine",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-janine"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "阿杏",
+        "portraitId": "trainer_janine",
+        "text": "阿杏收起训练用具，在道馆外停下。阿杏说：“今天的训练结束了，要不要一起沿着小路走走？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "阿杏收起训练用具，在道馆外停下。"
+          },
+          {
+            "speaker": "阿杏",
+            "portraitId": "trainer_janine",
+            "emotion": "neutral",
+            "text": "今天的训练结束了，要不要一起沿着小路走走？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "阿杏收起训练用具，在道馆外停下。阿杏说：“今天的训练结束了，要不要一起沿着小路走走？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起走走",
+            "text": "你们沿小路走了一段，聊起各自的近况。",
+            "success": true,
+            "intentPhrases": [
+              "一起走走"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先聊训练",
+            "text": "阿杏说起训练中的新发现，也听你分享经验。",
+            "success": true,
+            "intentPhrases": [
+              "先聊训练"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "阿杏点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addon-evening-trainer-marnie",
+    "title": "街角的短暂休息",
+    "node": "fuchsia",
+    "speaker": "玛俐",
+    "portraitId": "trainer_marnie",
+    "journal": true,
+    "hideUntilReady": true,
+    "requires": {
+      "completedEvents": [
+        "addon-revisit-marnie"
+      ]
+    },
+    "authoredChoices": true,
+    "stages": [
+      {
+        "id": "revisit",
+        "node": "fuchsia",
+        "speaker": "玛俐",
+        "portraitId": "trainer_marnie",
+        "text": "玛俐在街角停下，调整好随身包的肩带。玛俐说：“训练告一段落了，要不要一起看看附近的店？”",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "玛俐在街角停下，调整好随身包的肩带。"
+          },
+          {
+            "speaker": "玛俐",
+            "portraitId": "trainer_marnie",
+            "emotion": "neutral",
+            "text": "训练告一段落了，要不要一起看看附近的店？",
+            "outfitKey": "pose-evening"
+          }
+        ],
+        "conversation": {
+          "focus": "玛俐在街角停下，调整好随身包的肩带。玛俐说：“训练告一段落了，要不要一起看看附近的店？” 依照实际选择继续交谈，允许对方暂缓。"
+        },
+        "choices": [
+          {
+            "id": "participate",
+            "label": "一起逛逛",
+            "text": "你们在街上走了一段，分享各自感兴趣的发现。",
+            "success": true,
+            "intentPhrases": [
+              "一起逛逛"
+            ]
+          },
+          {
+            "id": "alternate",
+            "label": "先聊训练",
+            "text": "玛俐说起训练中的体会，也听你分享经验。",
+            "success": true,
+            "intentPhrases": [
+              "先聊训练"
+            ]
+          },
+          {
+            "id": "later",
+            "label": "这次先不决定",
+            "text": "玛俐点头，同意下次再聊。",
+            "success": false,
+            "defer": true,
+            "intentPhrases": [
+              "这次先不决定"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

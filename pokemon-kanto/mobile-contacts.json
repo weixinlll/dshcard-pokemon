@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "limits": {
+    "recentCalls": 10,
+    "callHistory": 60,
+    "dialogueChars": 600,
+    "eventIdChars": 160
+  },
+  "contacts": {
+    "misty": {
+      "name": "小霞",
+      "number": "华蓝-0101",
+      "callAffection": 30
+    },
+    "sabrina": {
+      "name": "娜姿",
+      "number": "金黄-0202",
+      "callAffection": 40
+    },
+    "lorelei": {
+      "name": "科拿",
+      "number": "双子岛-0404",
+      "callAffection": 50
+    },
+    "nessa": {
+      "name": "露璃娜",
+      "number": "水舟-0505",
+      "callAffection": 20
+    },
+    "iris": {
+      "name": "梨花",
+      "number": "烟墨-0606",
+      "fallback": "梨花",
+      "callAffection": 60
+    },
+    "cynthia": {
+      "name": "竹兰",
+      "number": "神奥-0707",
+      "callAffection": 70
+    }
+  }
+}

@@ -96,7 +96,7 @@ const State = new class {
   // the graph have been serialized as references. Once deserialzized, the
   // Battle can then be restarted (and provided with a `send` function for
   // receiving updates).
-  deserializeBattle(serialized) {
+  deserializeBattle(serialized, frlgDex) {
     const state = typeof serialized === "string" ? JSON.parse(serialized) : serialized;
     const options = {
       formatid: state.formatid,
@@ -107,7 +107,8 @@ const State = new class {
       // deserialized so that it allows us to populate it correctly and
       // doesn't attempt to start playing out until we're ready.
       deserialized: true,
-      strictChoices: state.strictChoices
+      strictChoices: state.strictChoices,
+      frlgDex: frlgDex ? dex => frlgDex(dex, state.frlgWorkshop) : undefined
     };
     for (const side of state.sides) {
       const team = side.team.split(side.team.length > 9 ? "," : "");

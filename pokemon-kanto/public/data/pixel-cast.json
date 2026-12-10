@@ -1,0 +1,1917 @@
+{
+  "version": 1,
+  "style": "FireRed/LeafGreen 64px trainer sprites",
+  "records": [
+    {
+      "id": "trainer_james",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-662ea1eb-37f1-4d68-b5ed-a40682ce2dbd.png",
+      "sourceWidth": 1274,
+      "sourceHeight": 1235,
+      "row": 2,
+      "columns": [
+        {
+          "x": 96,
+          "y": 635,
+          "w": 147,
+          "h": 290
+        },
+        {
+          "x": 366,
+          "y": 635,
+          "w": 209,
+          "h": 290
+        },
+        {
+          "x": 724,
+          "y": 634,
+          "w": 161,
+          "h": 292
+        },
+        {
+          "x": 1049,
+          "y": 635,
+          "w": 131,
+          "h": 290
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/trainer-james/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/trainer-james/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/trainer-james/anger.png"
+      }
+    },
+    {
+      "id": "trainer_ash",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-61354bb0-c61b-4041-81c2-2ae857da3026.png",
+      "sourceWidth": 1247,
+      "sourceHeight": 1261,
+      "row": 0,
+      "columns": [
+        {
+          "x": 97,
+          "y": 21,
+          "w": 148,
+          "h": 283
+        },
+        {
+          "x": 400,
+          "y": 21,
+          "w": 168,
+          "h": 283
+        },
+        {
+          "x": 705,
+          "y": 21,
+          "w": 148,
+          "h": 283
+        },
+        {
+          "x": 1004,
+          "y": 21,
+          "w": 147,
+          "h": 283
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/ash/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/ash/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/ash/anger.png"
+      }
+    },
+    {
+      "id": "rival_early",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-61354bb0-c61b-4041-81c2-2ae857da3026.png",
+      "sourceWidth": 1247,
+      "sourceHeight": 1261,
+      "row": 1,
+      "columns": [
+        {
+          "x": 97,
+          "y": 320,
+          "w": 148,
+          "h": 304
+        },
+        {
+          "x": 399,
+          "y": 320,
+          "w": 164,
+          "h": 304
+        },
+        {
+          "x": 705,
+          "y": 320,
+          "w": 148,
+          "h": 304
+        },
+        {
+          "x": 1003,
+          "y": 320,
+          "w": 147,
+          "h": 304
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/rival/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/rival/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/rival/anger.png"
+      }
+    },
+    {
+      "id": "manga-green",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-61354bb0-c61b-4041-81c2-2ae857da3026.png",
+      "sourceWidth": 1247,
+      "sourceHeight": 1261,
+      "row": 2,
+      "columns": [
+        {
+          "x": 90,
+          "y": 636,
+          "w": 156,
+          "h": 306
+        },
+        {
+          "x": 393,
+          "y": 635,
+          "w": 176,
+          "h": 307
+        },
+        {
+          "x": 702,
+          "y": 635,
+          "w": 155,
+          "h": 307
+        },
+        {
+          "x": 997,
+          "y": 635,
+          "w": 156,
+          "h": 307
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/manga-green/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/manga-green/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/manga-green/anger.png"
+      }
+    },
+    {
+      "id": "manga-red",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-61354bb0-c61b-4041-81c2-2ae857da3026.png",
+      "sourceWidth": 1247,
+      "sourceHeight": 1261,
+      "row": 3,
+      "columns": [
+        {
+          "x": 96,
+          "y": 952,
+          "w": 153,
+          "h": 284
+        },
+        {
+          "x": 398,
+          "y": 952,
+          "w": 177,
+          "h": 284
+        },
+        {
+          "x": 707,
+          "y": 953,
+          "w": 151,
+          "h": 283
+        },
+        {
+          "x": 1005,
+          "y": 952,
+          "w": 151,
+          "h": 284
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/manga-red/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/manga-red/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/manga-red/anger.png"
+      }
+    },
+    {
+      "id": "manga-yellow",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-f51e1ae4-e1bd-482d-b885-faf18c28a8f1.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 0,
+      "columns": [
+        {
+          "x": 89,
+          "y": 9,
+          "w": 186,
+          "h": 300
+        },
+        {
+          "x": 384,
+          "y": 9,
+          "w": 186,
+          "h": 300
+        },
+        {
+          "x": 679,
+          "y": 9,
+          "w": 186,
+          "h": 300
+        },
+        {
+          "x": 973,
+          "y": 9,
+          "w": 186,
+          "h": 300
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/yellow/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/yellow/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/yellow/anger.png"
+      }
+    },
+    {
+      "id": "leaf",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-f51e1ae4-e1bd-482d-b885-faf18c28a8f1.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 1,
+      "columns": [
+        {
+          "x": 95,
+          "y": 329,
+          "w": 168,
+          "h": 301
+        },
+        {
+          "x": 387,
+          "y": 329,
+          "w": 170,
+          "h": 301
+        },
+        {
+          "x": 683,
+          "y": 329,
+          "w": 169,
+          "h": 301
+        },
+        {
+          "x": 977,
+          "y": 329,
+          "w": 169,
+          "h": 301
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/leaf/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/leaf/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/leaf/anger.png"
+      }
+    },
+    {
+      "id": "manga-blue",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-f51e1ae4-e1bd-482d-b885-faf18c28a8f1.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 2,
+      "columns": [
+        {
+          "x": 99,
+          "y": 645,
+          "w": 164,
+          "h": 305
+        },
+        {
+          "x": 389,
+          "y": 645,
+          "w": 169,
+          "h": 305
+        },
+        {
+          "x": 688,
+          "y": 645,
+          "w": 165,
+          "h": 305
+        },
+        {
+          "x": 982,
+          "y": 645,
+          "w": 164,
+          "h": 305
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/manga-blue/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/manga-blue/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/manga-blue/anger.png"
+      }
+    },
+    {
+      "id": "brock",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-f339bcdc-c3e5-4ef6-b438-3dcb5b244bf3.png",
+      "sourceWidth": 1268,
+      "sourceHeight": 1240,
+      "row": 0,
+      "columns": [
+        {
+          "x": 101,
+          "y": 17,
+          "w": 146,
+          "h": 300
+        },
+        {
+          "x": 388,
+          "y": 17,
+          "w": 176,
+          "h": 300
+        },
+        {
+          "x": 724,
+          "y": 17,
+          "w": 145,
+          "h": 300
+        },
+        {
+          "x": 1028,
+          "y": 17,
+          "w": 137,
+          "h": 300
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/brock/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/brock/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/brock/anger.png"
+      }
+    },
+    {
+      "id": "lt_surge",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-f339bcdc-c3e5-4ef6-b438-3dcb5b244bf3.png",
+      "sourceWidth": 1268,
+      "sourceHeight": 1240,
+      "row": 1,
+      "columns": [
+        {
+          "x": 85,
+          "y": 337,
+          "w": 179,
+          "h": 300
+        },
+        {
+          "x": 381,
+          "y": 335,
+          "w": 227,
+          "h": 302
+        },
+        {
+          "x": 695,
+          "y": 335,
+          "w": 193,
+          "h": 302
+        },
+        {
+          "x": 1011,
+          "y": 334,
+          "w": 174,
+          "h": 303
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/lt-surge/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/lt-surge/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/lt-surge/anger.png"
+      }
+    },
+    {
+      "id": "koga",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-f339bcdc-c3e5-4ef6-b438-3dcb5b244bf3.png",
+      "sourceWidth": 1268,
+      "sourceHeight": 1240,
+      "row": 3,
+      "columns": [
+        {
+          "x": 85,
+          "y": 956,
+          "w": 239,
+          "h": 269
+        },
+        {
+          "x": 353,
+          "y": 956,
+          "w": 234,
+          "h": 269
+        },
+        {
+          "x": 690,
+          "y": 955,
+          "w": 267,
+          "h": 270
+        },
+        {
+          "x": 1006,
+          "y": 956,
+          "w": 208,
+          "h": 269
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/koga/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/koga/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/koga/anger.png"
+      }
+    },
+    {
+      "id": "blaine",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-94036e08-c36e-4d6d-a8d2-eb52a7c12bdc.png",
+      "sourceWidth": 1262,
+      "sourceHeight": 1246,
+      "row": 1,
+      "columns": [
+        {
+          "x": 82,
+          "y": 332,
+          "w": 178,
+          "h": 287
+        },
+        {
+          "x": 396,
+          "y": 330,
+          "w": 204,
+          "h": 289
+        },
+        {
+          "x": 700,
+          "y": 331,
+          "w": 169,
+          "h": 285
+        },
+        {
+          "x": 1019,
+          "y": 331,
+          "w": 173,
+          "h": 285
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/blaine/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/blaine/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/blaine/anger.png"
+      }
+    },
+    {
+      "id": "giovanni",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-94036e08-c36e-4d6d-a8d2-eb52a7c12bdc.png",
+      "sourceWidth": 1262,
+      "sourceHeight": 1246,
+      "row": 2,
+      "columns": [
+        {
+          "x": 90,
+          "y": 624,
+          "w": 151,
+          "h": 302
+        },
+        {
+          "x": 390,
+          "y": 624,
+          "w": 223,
+          "h": 302
+        },
+        {
+          "x": 713,
+          "y": 625,
+          "w": 155,
+          "h": 301
+        },
+        {
+          "x": 1021,
+          "y": 624,
+          "w": 152,
+          "h": 302
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/giovanni/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/giovanni/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/giovanni/anger.png"
+      }
+    },
+    {
+      "id": "lance",
+      "file": "01a19272-d706-7ff0-9aa1-ef6b33b8fe51/exec-94036e08-c36e-4d6d-a8d2-eb52a7c12bdc.png",
+      "sourceWidth": 1262,
+      "sourceHeight": 1246,
+      "row": 3,
+      "columns": [
+        {
+          "x": 22,
+          "y": 933,
+          "w": 271,
+          "h": 296
+        },
+        {
+          "x": 345,
+          "y": 935,
+          "w": 285,
+          "h": 294
+        },
+        {
+          "x": 664,
+          "y": 934,
+          "w": 249,
+          "h": 295
+        },
+        {
+          "x": 974,
+          "y": 935,
+          "w": 260,
+          "h": 294
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/lance/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/lance/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/lance/anger.png"
+      }
+    },
+    {
+      "id": "bruno",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-71cb9f6e-b373-4a3b-be9f-338660735480.png",
+      "sourceWidth": 1266,
+      "sourceHeight": 1242,
+      "row": 1,
+      "columns": [
+        {
+          "x": 83,
+          "y": 354,
+          "w": 211,
+          "h": 307
+        },
+        {
+          "x": 372,
+          "y": 354,
+          "w": 241,
+          "h": 307
+        },
+        {
+          "x": 693,
+          "y": 354,
+          "w": 192,
+          "h": 307
+        },
+        {
+          "x": 1008,
+          "y": 354,
+          "w": 183,
+          "h": 307
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/bruno/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/bruno/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/bruno/anger.png"
+      }
+    },
+    {
+      "id": "agatha",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-71cb9f6e-b373-4a3b-be9f-338660735480.png",
+      "sourceWidth": 1266,
+      "sourceHeight": 1242,
+      "row": 2,
+      "columns": [
+        {
+          "x": 77,
+          "y": 661,
+          "w": 202,
+          "h": 310
+        },
+        {
+          "x": 384,
+          "y": 661,
+          "w": 223,
+          "h": 310
+        },
+        {
+          "x": 679,
+          "y": 661,
+          "w": 206,
+          "h": 310
+        },
+        {
+          "x": 992,
+          "y": 661,
+          "w": 203,
+          "h": 310
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/agatha/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/agatha/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/agatha/anger.png"
+      }
+    },
+    {
+      "id": "bill",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-71cb9f6e-b373-4a3b-be9f-338660735480.png",
+      "sourceWidth": 1266,
+      "sourceHeight": 1242,
+      "row": 3,
+      "columns": [
+        {
+          "x": 120,
+          "y": 971,
+          "w": 112,
+          "h": 256
+        },
+        {
+          "x": 407,
+          "y": 971,
+          "w": 142,
+          "h": 256
+        },
+        {
+          "x": 720,
+          "y": 971,
+          "w": 124,
+          "h": 256
+        },
+        {
+          "x": 1039,
+          "y": 971,
+          "w": 110,
+          "h": 256
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/bill/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/bill/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/bill/anger.png"
+      }
+    },
+    {
+      "id": "fuji",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-8f0f88a5-c96e-4453-9a9d-644459e57d2e.png",
+      "sourceWidth": 1270,
+      "sourceHeight": 1239,
+      "row": 0,
+      "columns": [
+        {
+          "x": 132,
+          "y": 25,
+          "w": 151,
+          "h": 260
+        },
+        {
+          "x": 408,
+          "y": 25,
+          "w": 197,
+          "h": 260
+        },
+        {
+          "x": 702,
+          "y": 25,
+          "w": 148,
+          "h": 261
+        },
+        {
+          "x": 987,
+          "y": 25,
+          "w": 147,
+          "h": 261
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/fuji/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/fuji/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/fuji/anger.png"
+      }
+    },
+    {
+      "id": "mother",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-8f0f88a5-c96e-4453-9a9d-644459e57d2e.png",
+      "sourceWidth": 1270,
+      "sourceHeight": 1239,
+      "row": 1,
+      "columns": [
+        {
+          "x": 136,
+          "y": 306,
+          "w": 127,
+          "h": 309
+        },
+        {
+          "x": 424,
+          "y": 306,
+          "w": 174,
+          "h": 309
+        },
+        {
+          "x": 716,
+          "y": 307,
+          "w": 121,
+          "h": 308
+        },
+        {
+          "x": 1006,
+          "y": 307,
+          "w": 122,
+          "h": 308
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/mother/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/mother/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/mother/anger.png"
+      }
+    },
+    {
+      "id": "officer_jenny",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-8f0f88a5-c96e-4453-9a9d-644459e57d2e.png",
+      "sourceWidth": 1270,
+      "sourceHeight": 1239,
+      "row": 2,
+      "columns": [
+        {
+          "x": 128,
+          "y": 628,
+          "w": 144,
+          "h": 294
+        },
+        {
+          "x": 396,
+          "y": 628,
+          "w": 183,
+          "h": 294
+        },
+        {
+          "x": 709,
+          "y": 628,
+          "w": 141,
+          "h": 294
+        },
+        {
+          "x": 1011,
+          "y": 628,
+          "w": 140,
+          "h": 294
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/officer-jenny/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/officer-jenny/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/officer-jenny/anger.png"
+      }
+    },
+    {
+      "id": "trainer_janine",
+      "file": "01a19272-6041-7ba1-beff-caa394c5d0af/exec-8f0f88a5-c96e-4453-9a9d-644459e57d2e.png",
+      "sourceWidth": 1270,
+      "sourceHeight": 1239,
+      "row": 3,
+      "columns": [
+        {
+          "x": 127,
+          "y": 932,
+          "w": 176,
+          "h": 288
+        },
+        {
+          "x": 413,
+          "y": 929,
+          "w": 191,
+          "h": 291
+        },
+        {
+          "x": 719,
+          "y": 934,
+          "w": 155,
+          "h": 286
+        },
+        {
+          "x": 998,
+          "y": 932,
+          "w": 169,
+          "h": 288
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/trainer-janine/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/trainer-janine/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/trainer-janine/anger.png"
+      }
+    },
+    {
+      "id": "trainer_archer",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-c4502fea-a469-497b-8fca-9d5877a5c659.png",
+      "sourceWidth": 1261,
+      "sourceHeight": 1247,
+      "row": 1,
+      "columns": [
+        {
+          "x": 157,
+          "y": 326,
+          "w": 169,
+          "h": 293
+        },
+        {
+          "x": 421,
+          "y": 326,
+          "w": 168,
+          "h": 293
+        },
+        {
+          "x": 674,
+          "y": 326,
+          "w": 169,
+          "h": 293
+        },
+        {
+          "x": 924,
+          "y": 326,
+          "w": 168,
+          "h": 293
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/trainer-archer/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/trainer-archer/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/trainer-archer/anger.png"
+      }
+    },
+    {
+      "id": "trainer_proton",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-c4502fea-a469-497b-8fca-9d5877a5c659.png",
+      "sourceWidth": 1261,
+      "sourceHeight": 1247,
+      "row": 2,
+      "columns": [
+        {
+          "x": 175,
+          "y": 635,
+          "w": 148,
+          "h": 287
+        },
+        {
+          "x": 420,
+          "y": 635,
+          "w": 167,
+          "h": 287
+        },
+        {
+          "x": 692,
+          "y": 635,
+          "w": 148,
+          "h": 287
+        },
+        {
+          "x": 942,
+          "y": 635,
+          "w": 148,
+          "h": 287
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/proton/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/proton/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/proton/anger.png"
+      }
+    },
+    {
+      "id": "trainer_petrel",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-c4502fea-a469-497b-8fca-9d5877a5c659.png",
+      "sourceWidth": 1261,
+      "sourceHeight": 1247,
+      "row": 3,
+      "columns": [
+        {
+          "x": 169,
+          "y": 936,
+          "w": 159,
+          "h": 285
+        },
+        {
+          "x": 420,
+          "y": 936,
+          "w": 172,
+          "h": 285
+        },
+        {
+          "x": 686,
+          "y": 936,
+          "w": 158,
+          "h": 285
+        },
+        {
+          "x": 937,
+          "y": 936,
+          "w": 158,
+          "h": 285
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/petrel/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/petrel/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/petrel/anger.png"
+      }
+    },
+    {
+      "id": "bug_catcher",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-467f3d78-eb02-4160-a113-f3918e45ed8d.png",
+      "sourceWidth": 1278,
+      "sourceHeight": 1230,
+      "row": 0,
+      "columns": [
+        {
+          "x": 81,
+          "y": 45,
+          "w": 242,
+          "h": 248
+        },
+        {
+          "x": 379,
+          "y": 45,
+          "w": 244,
+          "h": 248
+        },
+        {
+          "x": 685,
+          "y": 45,
+          "w": 243,
+          "h": 248
+        },
+        {
+          "x": 992,
+          "y": 45,
+          "w": 243,
+          "h": 248
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/bug-catcher/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/bug-catcher/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/bug-catcher/anger.png"
+      }
+    },
+    {
+      "id": "youngster",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-467f3d78-eb02-4160-a113-f3918e45ed8d.png",
+      "sourceWidth": 1278,
+      "sourceHeight": 1230,
+      "row": 1,
+      "columns": [
+        {
+          "x": 109,
+          "y": 320,
+          "w": 142,
+          "h": 272
+        },
+        {
+          "x": 415,
+          "y": 320,
+          "w": 144,
+          "h": 272
+        },
+        {
+          "x": 715,
+          "y": 320,
+          "w": 143,
+          "h": 272
+        },
+        {
+          "x": 1025,
+          "y": 320,
+          "w": 143,
+          "h": 272
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/youngster/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/youngster/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/youngster/anger.png"
+      }
+    },
+    {
+      "id": "lass",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-467f3d78-eb02-4160-a113-f3918e45ed8d.png",
+      "sourceWidth": 1278,
+      "sourceHeight": 1230,
+      "row": 2,
+      "columns": [
+        {
+          "x": 99,
+          "y": 612,
+          "w": 162,
+          "h": 278
+        },
+        {
+          "x": 405,
+          "y": 612,
+          "w": 162,
+          "h": 278
+        },
+        {
+          "x": 711,
+          "y": 612,
+          "w": 162,
+          "h": 278
+        },
+        {
+          "x": 1020,
+          "y": 612,
+          "w": 161,
+          "h": 278
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/lass/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/lass/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/lass/anger.png"
+      }
+    },
+    {
+      "id": "hiker",
+      "file": "01a1928d-3085-7d50-a3c6-73eeaa5adc17/exec-467f3d78-eb02-4160-a113-f3918e45ed8d.png",
+      "sourceWidth": 1278,
+      "sourceHeight": 1230,
+      "row": 3,
+      "columns": [
+        {
+          "x": 55,
+          "y": 908,
+          "w": 244,
+          "h": 285
+        },
+        {
+          "x": 364,
+          "y": 908,
+          "w": 253,
+          "h": 285
+        },
+        {
+          "x": 671,
+          "y": 908,
+          "w": 245,
+          "h": 285
+        },
+        {
+          "x": 981,
+          "y": 908,
+          "w": 248,
+          "h": 285
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/hiker/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/hiker/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/hiker/anger.png"
+      }
+    },
+    {
+      "id": "elder_woman",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-8767929a-04d0-46db-8ea3-73346652b9cc.png",
+      "sourceWidth": 1265,
+      "sourceHeight": 1243,
+      "row": 0,
+      "columns": [
+        {
+          "x": 107,
+          "y": 15,
+          "w": 174,
+          "h": 296
+        },
+        {
+          "x": 406,
+          "y": 15,
+          "w": 174,
+          "h": 296
+        },
+        {
+          "x": 704,
+          "y": 15,
+          "w": 174,
+          "h": 296
+        },
+        {
+          "x": 999,
+          "y": 14,
+          "w": 170,
+          "h": 297
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/elder-woman/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/elder-woman/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/elder-woman/anger.png"
+      }
+    },
+    {
+      "id": "little_girl",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-8767929a-04d0-46db-8ea3-73346652b9cc.png",
+      "sourceWidth": 1265,
+      "sourceHeight": 1243,
+      "row": 1,
+      "columns": [
+        {
+          "x": 96,
+          "y": 330,
+          "w": 205,
+          "h": 274
+        },
+        {
+          "x": 396,
+          "y": 330,
+          "w": 204,
+          "h": 273
+        },
+        {
+          "x": 692,
+          "y": 330,
+          "w": 206,
+          "h": 273
+        },
+        {
+          "x": 992,
+          "y": 330,
+          "w": 201,
+          "h": 273
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/little-girl/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/little-girl/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/little-girl/anger.png"
+      }
+    },
+    {
+      "id": "elder_fisherman",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-8767929a-04d0-46db-8ea3-73346652b9cc.png",
+      "sourceWidth": 1265,
+      "sourceHeight": 1243,
+      "row": 2,
+      "columns": [
+        {
+          "x": 80,
+          "y": 625,
+          "w": 231,
+          "h": 280
+        },
+        {
+          "x": 381,
+          "y": 625,
+          "w": 231,
+          "h": 280
+        },
+        {
+          "x": 679,
+          "y": 625,
+          "w": 230,
+          "h": 280
+        },
+        {
+          "x": 976,
+          "y": 625,
+          "w": 229,
+          "h": 280
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/elder-fisherman/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/elder-fisherman/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/elder-fisherman/anger.png"
+      }
+    },
+    {
+      "id": "female_ranger",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-8767929a-04d0-46db-8ea3-73346652b9cc.png",
+      "sourceWidth": 1265,
+      "sourceHeight": 1243,
+      "row": 3,
+      "columns": [
+        {
+          "x": 88,
+          "y": 920,
+          "w": 229,
+          "h": 309
+        },
+        {
+          "x": 389,
+          "y": 920,
+          "w": 230,
+          "h": 309
+        },
+        {
+          "x": 687,
+          "y": 920,
+          "w": 231,
+          "h": 308
+        },
+        {
+          "x": 987,
+          "y": 920,
+          "w": 218,
+          "h": 308
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/female-ranger/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/female-ranger/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/female-ranger/anger.png"
+      }
+    },
+    {
+      "id": "sailor",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-6e0d30de-8456-43dc-a109-0eb49545e9d0.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 0,
+      "columns": [
+        {
+          "x": 49,
+          "y": 22,
+          "w": 203,
+          "h": 301
+        },
+        {
+          "x": 357,
+          "y": 26,
+          "w": 232,
+          "h": 297
+        },
+        {
+          "x": 670,
+          "y": 25,
+          "w": 208,
+          "h": 298
+        },
+        {
+          "x": 998,
+          "y": 24,
+          "w": 190,
+          "h": 299
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/sailor/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/sailor/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/sailor/anger.png"
+      }
+    },
+    {
+      "id": "camper",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-6e0d30de-8456-43dc-a109-0eb49545e9d0.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 1,
+      "columns": [
+        {
+          "x": 65,
+          "y": 351,
+          "w": 158,
+          "h": 294
+        },
+        {
+          "x": 378,
+          "y": 352,
+          "w": 206,
+          "h": 293
+        },
+        {
+          "x": 690,
+          "y": 352,
+          "w": 162,
+          "h": 293
+        },
+        {
+          "x": 1007,
+          "y": 351,
+          "w": 154,
+          "h": 294
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/camper/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/camper/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/camper/anger.png"
+      }
+    },
+    {
+      "id": "picnicker",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-6e0d30de-8456-43dc-a109-0eb49545e9d0.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 2,
+      "columns": [
+        {
+          "x": 60,
+          "y": 660,
+          "w": 168,
+          "h": 295
+        },
+        {
+          "x": 363,
+          "y": 660,
+          "w": 202,
+          "h": 295
+        },
+        {
+          "x": 680,
+          "y": 661,
+          "w": 167,
+          "h": 295
+        },
+        {
+          "x": 1003,
+          "y": 661,
+          "w": 160,
+          "h": 294
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/picnicker/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/picnicker/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/picnicker/anger.png"
+      }
+    },
+    {
+      "id": "super_nerd",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-6e0d30de-8456-43dc-a109-0eb49545e9d0.png",
+      "sourceWidth": 1230,
+      "sourceHeight": 1278,
+      "row": 3,
+      "columns": [
+        {
+          "x": 78,
+          "y": 970,
+          "w": 165,
+          "h": 293
+        },
+        {
+          "x": 388,
+          "y": 969,
+          "w": 179,
+          "h": 294
+        },
+        {
+          "x": 705,
+          "y": 968,
+          "w": 167,
+          "h": 296
+        },
+        {
+          "x": 1015,
+          "y": 968,
+          "w": 169,
+          "h": 295
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/super-nerd/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/super-nerd/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/super-nerd/anger.png"
+      }
+    },
+    {
+      "id": "pokemaniac",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-414c788c-1a6a-4d50-8672-2fa0e84057b8.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "row": 0,
+      "columns": [
+        {
+          "x": 63,
+          "y": 9,
+          "w": 218,
+          "h": 281
+        },
+        {
+          "x": 363,
+          "y": 9,
+          "w": 232,
+          "h": 281
+        },
+        {
+          "x": 666,
+          "y": 9,
+          "w": 210,
+          "h": 281
+        },
+        {
+          "x": 965,
+          "y": 9,
+          "w": 209,
+          "h": 281
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/pokemaniac/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/pokemaniac/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/pokemaniac/anger.png"
+      }
+    },
+    {
+      "id": "swimmer_m",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-414c788c-1a6a-4d50-8672-2fa0e84057b8.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "row": 1,
+      "columns": [
+        {
+          "x": 96,
+          "y": 294,
+          "w": 164,
+          "h": 308
+        },
+        {
+          "x": 369,
+          "y": 295,
+          "w": 192,
+          "h": 307
+        },
+        {
+          "x": 703,
+          "y": 295,
+          "w": 160,
+          "h": 307
+        },
+        {
+          "x": 999,
+          "y": 295,
+          "w": 167,
+          "h": 307
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/swimmer-m/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/swimmer-m/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/swimmer-m/anger.png"
+      }
+    },
+    {
+      "id": "swimmer_f",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-414c788c-1a6a-4d50-8672-2fa0e84057b8.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "row": 2,
+      "columns": [
+        {
+          "x": 104,
+          "y": 612,
+          "w": 154,
+          "h": 311
+        },
+        {
+          "x": 380,
+          "y": 612,
+          "w": 176,
+          "h": 311
+        },
+        {
+          "x": 707,
+          "y": 612,
+          "w": 152,
+          "h": 311
+        },
+        {
+          "x": 1032,
+          "y": 616,
+          "w": 133,
+          "h": 307
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/swimmer-f/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/swimmer-f/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/swimmer-f/anger.png"
+      }
+    },
+    {
+      "id": "beauty",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-51b9-7081-b5ca-d63fbcabd869/exec-414c788c-1a6a-4d50-8672-2fa0e84057b8.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "row": 3,
+      "columns": [
+        {
+          "x": 74,
+          "y": 935,
+          "w": 192,
+          "h": 309
+        },
+        {
+          "x": 374,
+          "y": 934,
+          "w": 221,
+          "h": 309
+        },
+        {
+          "x": 685,
+          "y": 935,
+          "w": 202,
+          "h": 308
+        },
+        {
+          "x": 994,
+          "y": 935,
+          "w": 184,
+          "h": 309
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/beauty/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/beauty/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/beauty/anger.png"
+      }
+    },
+    {
+      "id": "biker",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-f507c120-8bf4-47eb-ae4a-c5102fca3888.png",
+      "sourceWidth": 1295,
+      "sourceHeight": 1214,
+      "row": 0,
+      "columns": [
+        {
+          "x": 102,
+          "y": 8,
+          "w": 184,
+          "h": 293
+        },
+        {
+          "x": 407,
+          "y": 8,
+          "w": 202,
+          "h": 293
+        },
+        {
+          "x": 711,
+          "y": 8,
+          "w": 199,
+          "h": 293
+        },
+        {
+          "x": 1014,
+          "y": 8,
+          "w": 184,
+          "h": 293
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/biker/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/biker/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/biker/anger.png"
+      }
+    },
+    {
+      "id": "scientist",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-f507c120-8bf4-47eb-ae4a-c5102fca3888.png",
+      "sourceWidth": 1295,
+      "sourceHeight": 1214,
+      "row": 1,
+      "columns": [
+        {
+          "x": 110,
+          "y": 310,
+          "w": 169,
+          "h": 310
+        },
+        {
+          "x": 411,
+          "y": 310,
+          "w": 173,
+          "h": 310
+        },
+        {
+          "x": 712,
+          "y": 310,
+          "w": 174,
+          "h": 310
+        },
+        {
+          "x": 1022,
+          "y": 310,
+          "w": 169,
+          "h": 310
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/scientist/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/scientist/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/scientist/anger.png"
+      }
+    },
+    {
+      "id": "rocket_grunt_m",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-f507c120-8bf4-47eb-ae4a-c5102fca3888.png",
+      "sourceWidth": 1295,
+      "sourceHeight": 1214,
+      "row": 2,
+      "columns": [
+        {
+          "x": 114,
+          "y": 629,
+          "w": 160,
+          "h": 284
+        },
+        {
+          "x": 416,
+          "y": 629,
+          "w": 194,
+          "h": 284
+        },
+        {
+          "x": 721,
+          "y": 629,
+          "w": 187,
+          "h": 284
+        },
+        {
+          "x": 1024,
+          "y": 629,
+          "w": 160,
+          "h": 284
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/rocket-grunt-m/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/rocket-grunt-m/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/rocket-grunt-m/anger.png"
+      }
+    },
+    {
+      "id": "rocket_grunt_f",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-f507c120-8bf4-47eb-ae4a-c5102fca3888.png",
+      "sourceWidth": 1295,
+      "sourceHeight": 1214,
+      "row": 3,
+      "columns": [
+        {
+          "x": 124,
+          "y": 917,
+          "w": 162,
+          "h": 292
+        },
+        {
+          "x": 428,
+          "y": 917,
+          "w": 186,
+          "h": 292
+        },
+        {
+          "x": 730,
+          "y": 917,
+          "w": 185,
+          "h": 292
+        },
+        {
+          "x": 1034,
+          "y": 917,
+          "w": 161,
+          "h": 292
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/rocket-grunt-f/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/rocket-grunt-f/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/rocket-grunt-f/anger.png"
+      }
+    },
+    {
+      "id": "gentleman",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-07d39921-5d38-4228-bad6-67ae149cbb33.png",
+      "sourceWidth": 1283,
+      "sourceHeight": 1226,
+      "row": 0,
+      "columns": [
+        {
+          "x": 140,
+          "y": 17,
+          "w": 145,
+          "h": 281
+        },
+        {
+          "x": 437,
+          "y": 13,
+          "w": 189,
+          "h": 285
+        },
+        {
+          "x": 715,
+          "y": 17,
+          "w": 143,
+          "h": 282
+        },
+        {
+          "x": 992,
+          "y": 17,
+          "w": 144,
+          "h": 282
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/gentleman/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/gentleman/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/gentleman/anger.png"
+      }
+    },
+    {
+      "id": "channeler",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-07d39921-5d38-4228-bad6-67ae149cbb33.png",
+      "sourceWidth": 1283,
+      "sourceHeight": 1226,
+      "row": 1,
+      "columns": [
+        {
+          "x": 143,
+          "y": 317,
+          "w": 143,
+          "h": 285
+        },
+        {
+          "x": 445,
+          "y": 317,
+          "w": 187,
+          "h": 284
+        },
+        {
+          "x": 720,
+          "y": 316,
+          "w": 141,
+          "h": 286
+        },
+        {
+          "x": 1002,
+          "y": 316,
+          "w": 141,
+          "h": 286
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/channeler/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/channeler/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/channeler/anger.png"
+      }
+    },
+    {
+      "id": "cool_trainer_m",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-07d39921-5d38-4228-bad6-67ae149cbb33.png",
+      "sourceWidth": 1283,
+      "sourceHeight": 1226,
+      "row": 2,
+      "columns": [
+        {
+          "x": 140,
+          "y": 618,
+          "w": 156,
+          "h": 291
+        },
+        {
+          "x": 438,
+          "y": 618,
+          "w": 206,
+          "h": 289
+        },
+        {
+          "x": 714,
+          "y": 618,
+          "w": 158,
+          "h": 291
+        },
+        {
+          "x": 1000,
+          "y": 618,
+          "w": 156,
+          "h": 291
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/cool-trainer-m/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/cool-trainer-m/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/cool-trainer-m/anger.png"
+      }
+    },
+    {
+      "id": "cool_trainer_f",
+      "file": "C:/Users/30625/.codex/generated_images/01a194e9-abf9-7051-b203-879e42627bbd/exec-07d39921-5d38-4228-bad6-67ae149cbb33.png",
+      "sourceWidth": 1283,
+      "sourceHeight": 1226,
+      "row": 3,
+      "columns": [
+        {
+          "x": 142,
+          "y": 919,
+          "w": 151,
+          "h": 295
+        },
+        {
+          "x": 437,
+          "y": 920,
+          "w": 197,
+          "h": 293
+        },
+        {
+          "x": 724,
+          "y": 921,
+          "w": 151,
+          "h": 293
+        },
+        {
+          "x": 1010,
+          "y": 921,
+          "w": 150,
+          "h": 293
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/cool-trainer-f/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/cool-trainer-f/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/cool-trainer-f/anger.png"
+      }
+    },
+    {
+      "id": "oak",
+      "file": "01a16825-a621-7960-8af3-e26e8fa60297/exec-13480837-eef8-425b-b6c0-3c9f7f2c13a7.png",
+      "sourceWidth": 2172,
+      "sourceHeight": 724,
+      "row": 0,
+      "columns": [
+        {
+          "x": 72,
+          "y": 100,
+          "w": 386,
+          "h": 582
+        },
+        {
+          "x": 622,
+          "y": 100,
+          "w": 379,
+          "h": 582
+        },
+        {
+          "x": 1158,
+          "y": 100,
+          "w": 386,
+          "h": 582
+        },
+        {
+          "x": 1701,
+          "y": 100,
+          "w": 386,
+          "h": 582
+        }
+      ],
+      "colors": 32,
+      "expressions": {
+        "neutral": "assets/trainers/quests-redrawn-v1/oak/neutral.png",
+        "joy": "assets/trainers/quests-redrawn-v1/oak/joy.png",
+        "anger": "assets/trainers/quests-redrawn-v1/oak/anger.png"
+      }
+    }
+  ]
+}

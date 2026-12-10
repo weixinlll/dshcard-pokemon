@@ -1,0 +1,1031 @@
+{
+  "sprites": [
+    {
+      "id": "trainer_aaron",
+      "file": "assets/trainers/pixel-canonical/trainer_aaron.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/aaron.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_acerola",
+      "file": "assets/trainers/pixel-canonical/trainer_acerola.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/acerola.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_adaman",
+      "file": "assets/trainers/pixel-canonical/trainer_adaman.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/adaman.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_akari",
+      "file": "assets/trainers/pixel-canonical/trainer_akari.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/akari.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_alder",
+      "file": "assets/trainers/pixel-canonical/trainer_alder.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/alder.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_allister",
+      "file": "assets/trainers/pixel-canonical/trainer_allister.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/allister.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_anabel",
+      "file": "assets/trainers/pixel-canonical/trainer_anabel.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/anabel.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_archie",
+      "file": "assets/trainers/pixel-canonical/trainer_archie.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/archie-gen3.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_arezu",
+      "file": "assets/trainers/pixel-canonical/trainer_arezu.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/arezu.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_arven",
+      "file": "assets/trainers/pixel-canonical/trainer_arven.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/arven-s.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_atticus",
+      "file": "assets/trainers/pixel-canonical/trainer_atticus.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/atticus.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_avery",
+      "file": "assets/trainers/pixel-canonical/trainer_avery.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/avery.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_barry",
+      "file": "assets/trainers/pixel-canonical/trainer_barry.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/barry.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_bea",
+      "file": "assets/trainers/pixel-canonical/trainer_bea.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/bea.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_bede",
+      "file": "assets/trainers/pixel-canonical/trainer_bede.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/bede.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_benga",
+      "file": "assets/trainers/pixel-canonical/trainer_benga.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/benga.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_bertha",
+      "file": "assets/trainers/pixel-canonical/trainer_bertha.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/bertha.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_bianca",
+      "file": "assets/trainers/pixel-canonical/trainer_bianca.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/bianca.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_brandon",
+      "file": "assets/trainers/pixel-canonical/trainer_brandon.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/brandon.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_brassius",
+      "file": "assets/trainers/pixel-canonical/trainer_brassius.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/brassius.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_brawly",
+      "file": "assets/trainers/pixel-canonical/trainer_brawly.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/brawly.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_brendan",
+      "file": "assets/trainers/pixel-canonical/trainer_brendan.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/brendan.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_brycen",
+      "file": "assets/trainers/pixel-canonical/trainer_brycen.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/brycen.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_bugsy",
+      "file": "assets/trainers/pixel-canonical/trainer_bugsy.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/bugsy.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_burgh",
+      "file": "assets/trainers/pixel-canonical/trainer_burgh.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/burgh.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_caitlin",
+      "file": "assets/trainers/pixel-canonical/trainer_caitlin.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/caitlin.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_calem",
+      "file": "assets/trainers/pixel-canonical/trainer_calem.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/calem.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_candice",
+      "file": "assets/trainers/pixel-canonical/trainer_candice.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/candice.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_carmine",
+      "file": "assets/trainers/pixel-canonical/trainer_carmine.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/carmine.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_chase",
+      "file": "assets/trainers/pixel-canonical/trainer_chase.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/chase.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_cheryl",
+      "file": "assets/trainers/pixel-canonical/trainer_cheryl.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/cheryl.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_chili",
+      "file": "assets/trainers/pixel-canonical/trainer_chili.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/chili.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_cilan",
+      "file": "assets/trainers/pixel-canonical/trainer_cilan.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/cilan.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_clair",
+      "file": "assets/trainers/pixel-canonical/trainer_clair.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/clair.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_clavell",
+      "file": "assets/trainers/pixel-canonical/trainer_clavell.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/clavell-s.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_clemont",
+      "file": "assets/trainers/pixel-canonical/trainer_clemont.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/clemont.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_colress",
+      "file": "assets/trainers/pixel-canonical/trainer_colress.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/colress.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_courtney",
+      "file": "assets/trainers/pixel-canonical/trainer_courtney.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/courtney.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_crasher_wake",
+      "file": "assets/trainers/pixel-canonical/trainer_crasher_wake.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/crasherwake.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_cynthia",
+      "file": "assets/trainers/pixel-canonical/trainer_cynthia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/cynthia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_cyrus",
+      "file": "assets/trainers/pixel-canonical/trainer_cyrus.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/cyrus.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_dahlia",
+      "file": "assets/trainers/pixel-canonical/trainer_dahlia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/dahlia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_dana",
+      "file": "assets/trainers/pixel-canonical/trainer_dana.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/dana.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_darach",
+      "file": "assets/trainers/pixel-canonical/trainer_darach.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/darach.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_dawn",
+      "file": "assets/trainers/pixel-canonical/trainer_dawn.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/dawn.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_drake",
+      "file": "assets/trainers/pixel-canonical/trainer_drake.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/drake-gen3.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_drasna",
+      "file": "assets/trainers/pixel-canonical/trainer_drasna.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/drasna.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_elesa",
+      "file": "assets/trainers/pixel-canonical/trainer_elesa.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/elesa.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_elio",
+      "file": "assets/trainers/pixel-canonical/trainer_elio.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/elio.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_emma",
+      "file": "assets/trainers/pixel-canonical/trainer_emma.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/emma.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_emmet",
+      "file": "assets/trainers/pixel-canonical/trainer_emmet.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/emmet.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_eri",
+      "file": "assets/trainers/pixel-canonical/trainer_eri.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/eri.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_ethan",
+      "file": "assets/trainers/pixel-canonical/trainer_ethan.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/ethan.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_eusine",
+      "file": "assets/trainers/pixel-canonical/trainer_eusine.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/eusine.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_falkner",
+      "file": "assets/trainers/pixel-canonical/trainer_falkner.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/falkner.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_fantina",
+      "file": "assets/trainers/pixel-canonical/trainer_fantina.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/fantina.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_flannery",
+      "file": "assets/trainers/pixel-canonical/trainer_flannery.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/flannery.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_flint",
+      "file": "assets/trainers/pixel-canonical/trainer_flint.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/flint.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_florian",
+      "file": "assets/trainers/pixel-canonical/trainer_florian.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/florian-s.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_gardenia",
+      "file": "assets/trainers/pixel-canonical/trainer_gardenia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/gardenia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_geeta",
+      "file": "assets/trainers/pixel-canonical/trainer_geeta.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/geeta.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_ghetsis",
+      "file": "assets/trainers/pixel-canonical/trainer_ghetsis.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/ghetsis.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_glacia",
+      "file": "assets/trainers/pixel-canonical/trainer_glacia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/glacia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_gladion",
+      "file": "assets/trainers/pixel-canonical/trainer_gladion.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/gladion.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_gloria",
+      "file": "assets/trainers/pixel-canonical/trainer_gloria.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/gloria.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_gordie",
+      "file": "assets/trainers/pixel-canonical/trainer_gordie.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/gordie.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_grant",
+      "file": "assets/trainers/pixel-canonical/trainer_grant.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/grant.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_greta",
+      "file": "assets/trainers/pixel-canonical/trainer_greta.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/greta.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_grimsley",
+      "file": "assets/trainers/pixel-canonical/trainer_grimsley.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/grimsley.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_grusha",
+      "file": "assets/trainers/pixel-canonical/trainer_grusha.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/grusha.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_guzma",
+      "file": "assets/trainers/pixel-canonical/trainer_guzma.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/guzma.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hala",
+      "file": "assets/trainers/pixel-canonical/trainer_hala.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hala.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hau",
+      "file": "assets/trainers/pixel-canonical/trainer_hau.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hau.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hilbert",
+      "file": "assets/trainers/pixel-canonical/trainer_hilbert.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hilbert.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hilda",
+      "file": "assets/trainers/pixel-canonical/trainer_hilda.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hilda.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hop",
+      "file": "assets/trainers/pixel-canonical/trainer_hop.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hop.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_hugh",
+      "file": "assets/trainers/pixel-canonical/trainer_hugh.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/hugh.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_ilima",
+      "file": "assets/trainers/pixel-canonical/trainer_ilima.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/ilima.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_ingo",
+      "file": "assets/trainers/pixel-canonical/trainer_ingo.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/ingo.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_iono",
+      "file": "assets/trainers/pixel-canonical/trainer_iono.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/iono.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_irida",
+      "file": "assets/trainers/pixel-canonical/trainer_irida.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/irida.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_iris",
+      "file": "assets/trainers/pixel-canonical/trainer_iris.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/iris.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_jacq",
+      "file": "assets/trainers/pixel-canonical/trainer_jacq.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/jacq.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_jasmine",
+      "file": "assets/trainers/pixel-canonical/trainer_jasmine.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/jasmine.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_jupiter",
+      "file": "assets/trainers/pixel-canonical/trainer_jupiter.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/jupiter.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kabu",
+      "file": "assets/trainers/pixel-canonical/trainer_kabu.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kabu.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kahili",
+      "file": "assets/trainers/pixel-canonical/trainer_kahili.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kahili.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kiawe",
+      "file": "assets/trainers/pixel-canonical/trainer_kiawe.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kiawe.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kieran",
+      "file": "assets/trainers/pixel-canonical/trainer_kieran.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kieran.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_klara",
+      "file": "assets/trainers/pixel-canonical/trainer_klara.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/klara.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_korrina",
+      "file": "assets/trainers/pixel-canonical/trainer_korrina.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/korrina.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kris",
+      "file": "assets/trainers/pixel-canonical/trainer_kris.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kris.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_kukui",
+      "file": "assets/trainers/pixel-canonical/trainer_kukui.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/kukui.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lacey",
+      "file": "assets/trainers/pixel-canonical/trainer_lacey.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lacey.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lana",
+      "file": "assets/trainers/pixel-canonical/trainer_lana.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lana.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_larry",
+      "file": "assets/trainers/pixel-canonical/trainer_larry.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/larry.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lenora",
+      "file": "assets/trainers/pixel-canonical/trainer_lenora.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lenora.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_leon",
+      "file": "assets/trainers/pixel-canonical/trainer_leon.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/leon.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lillie",
+      "file": "assets/trainers/pixel-canonical/trainer_lillie.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lillie.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lisia",
+      "file": "assets/trainers/pixel-canonical/trainer_lisia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lisia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_liza",
+      "file": "assets/trainers/pixel-canonical/trainer_liza.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/liza.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lucas",
+      "file": "assets/trainers/pixel-canonical/trainer_lucas.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lucas.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lucian",
+      "file": "assets/trainers/pixel-canonical/trainer_lucian.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lucian.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lusamine",
+      "file": "assets/trainers/pixel-canonical/trainer_lusamine.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lusamine.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lyra",
+      "file": "assets/trainers/pixel-canonical/trainer_lyra.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lyra.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_lysandre",
+      "file": "assets/trainers/pixel-canonical/trainer_lysandre.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/lysandre.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_mai",
+      "file": "assets/trainers/pixel-canonical/trainer_mai.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/mai.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_mallow",
+      "file": "assets/trainers/pixel-canonical/trainer_mallow.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/mallow.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_malva",
+      "file": "assets/trainers/pixel-canonical/trainer_malva.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/malva.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_marley",
+      "file": "assets/trainers/pixel-canonical/trainer_marley.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/marley.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_marlon",
+      "file": "assets/trainers/pixel-canonical/trainer_marlon.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/marlon.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_mars",
+      "file": "assets/trainers/pixel-canonical/trainer_mars.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/mars.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_marshal",
+      "file": "assets/trainers/pixel-canonical/trainer_marshal.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/marshal.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_melony",
+      "file": "assets/trainers/pixel-canonical/trainer_melony.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/melony.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_mina",
+      "file": "assets/trainers/pixel-canonical/trainer_mina.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/mina.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_morty",
+      "file": "assets/trainers/pixel-canonical/trainer_morty.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/morty.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_n",
+      "file": "assets/trainers/pixel-canonical/trainer_n.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/n.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_noland",
+      "file": "assets/trainers/pixel-canonical/trainer_noland.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/noland.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_norman",
+      "file": "assets/trainers/pixel-canonical/trainer_norman.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/norman.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_olivia",
+      "file": "assets/trainers/pixel-canonical/trainer_olivia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/olivia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_piers",
+      "file": "assets/trainers/pixel-canonical/trainer_piers.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/piers.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_plumeria",
+      "file": "assets/trainers/pixel-canonical/trainer_plumeria.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/plumeria.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_pryce",
+      "file": "assets/trainers/pixel-canonical/trainer_pryce.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/pryce.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_raihan",
+      "file": "assets/trainers/pixel-canonical/trainer_raihan.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/raihan.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_rose",
+      "file": "assets/trainers/pixel-canonical/trainer_rose.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/rose.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_roxanne",
+      "file": "assets/trainers/pixel-canonical/trainer_roxanne.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/roxanne.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_saturn",
+      "file": "assets/trainers/pixel-canonical/trainer_saturn.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/saturn.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_shauntal",
+      "file": "assets/trainers/pixel-canonical/trainer_shauntal.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/shauntal.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_shelly",
+      "file": "assets/trainers/pixel-canonical/trainer_shelly.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/shelly.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_sidney",
+      "file": "assets/trainers/pixel-canonical/trainer_sidney.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/sidney.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_siebold",
+      "file": "assets/trainers/pixel-canonical/trainer_siebold.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/siebold.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_silver",
+      "file": "assets/trainers/pixel-canonical/trainer_silver.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/silver.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_skyla",
+      "file": "assets/trainers/pixel-canonical/trainer_skyla.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/skyla.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_sophocles",
+      "file": "assets/trainers/pixel-canonical/trainer_sophocles.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/sophocles.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_volkner",
+      "file": "assets/trainers/pixel-canonical/trainer_volkner.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/volkner.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_wally",
+      "file": "assets/trainers/pixel-canonical/trainer_wally.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/wally.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_whitney",
+      "file": "assets/trainers/pixel-canonical/trainer_whitney.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/whitney.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_will",
+      "file": "assets/trainers/pixel-canonical/trainer_will.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/will.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_winona",
+      "file": "assets/trainers/pixel-canonical/trainer_winona.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/winona.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_wulfric",
+      "file": "assets/trainers/pixel-canonical/trainer_wulfric.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/wulfric.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_viola",
+      "file": "assets/trainers/pixel-canonical/trainer_viola.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/viola.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_valerie",
+      "file": "assets/trainers/pixel-canonical/trainer_valerie.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/valerie.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_olympia",
+      "file": "assets/trainers/pixel-canonical/trainer_olympia.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/olympia.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_milo",
+      "file": "assets/trainers/pixel-canonical/trainer_milo.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/milo.png",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": "trainer_roxie",
+      "file": "assets/trainers/pixel-canonical/trainer_roxie.png",
+      "source": "https://play.pokemonshowdown.com/sprites/trainers/roxie.png",
+      "width": 80,
+      "height": 80
+    }
+  ],
+  "missing": [
+    {
+      "id": "trainer_lear",
+      "name": "Lear",
+      "reason": "no exact matching source filename"
+    },
+    {
+      "id": "trainer_looker",
+      "name": "Looker",
+      "reason": "no exact matching source filename"
+    }
+  ]
+}

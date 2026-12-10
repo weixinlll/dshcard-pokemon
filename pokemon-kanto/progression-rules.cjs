@@ -19,7 +19,12 @@ function shopFor(world) {
   const shop = shops[nodeId];
   if (!shop) return {available: false, title: '商店', items: [], reason: '这里没有城镇商店。'};
   const badges = world?.训练家?.徽章?.length || 0;
-  const items = shop.items.filter(entry => badges >= (entry.badges || 0)).map(entry => entry.id);
+  let items = shop.items.filter(entry => badges >= (entry.badges || 0)).map(entry => entry.id);
+  if(badges>=1)items.push('evresetkit','trainingvoucher10','evtransfervoucher');
+  if(badges>=3)items.push('ivpolish','trainingvoucher20');
+  if(badges>=6)items.push('ivpearl','trainingvoucher64');
+  items=[...new Set(items)];
+  if((world.剧情?.联盟进度||0)>=5)items=[...new Set([...items,'mintvoucher','silverbottlecap','trainingvoucher20','evtransfervoucher','deepseatooth','deepseascale'])];
   return {available: true, title: shop.title, items,
     reason: items.length ? '' : '这家商店目前没有可购买的商品。'};
 }

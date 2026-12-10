@@ -2,10 +2,356 @@
   "version": 1,
   "continuityNote": "阿波罗、雅典娜、兰斯与拉姆达是明确标注的跨世代火箭队干部；本包将他们作为原创关都支线对手引入，不宣称其出现在FRLG原作剧情。",
   "events": [
-    {"id":"rocket-celadon-ledger","node":"celadon","title":"玉虹游戏厅的假账本","bossId":"apollo","requires":{"badges":3},"speaker":"火箭队干部阿波罗","stages":[{"id":"discovery","text":"海报后的暗门没有关严。柜台账本记着被挪用的栖地样本，搬运员却说箱内还有一只受惊的宝可梦；两条证据不能一起带走。","choices":[{"id":"copy-ledger","label":"先抄下运输编号并保护账本原件","next":"battle","flags":{"rocketLedgerCopy":true},"text":"赤红把编号抄进旅程记录，小蓝护住账本原件。阿波罗发现了你们，挡住通往后室的门。"},{"id":"shelter-witness","label":"先护送搬运员和受惊的伙伴离开","next":"battle","flags":{"rocketWitnessSheltered":true},"text":"小刚带搬运员绕开暗门，小霞安抚箱里的伙伴。阿波罗从柜台后走出，堵住你们的退路。"}]},{"id":"battle","battle":true},{"id":"resolution","text":"阿波罗的拦截被真正的对战打断。现在可以选择如何让账本证据继续发挥作用。","choices":[{"id":"publish-route","label":"公开运输编号，留下可供核验的副本","complete":true,"flags":{"rocketLedgerPublished":true},"text":"你们公开了可核验的运输编号，没有暴露搬运员姓名。警方开始追查玉虹与西尔佛之间的转运线路。"},{"id":"seal-witness","label":"封存原件，先安置证人和伙伴","complete":true,"flags":{"rocketWitnessProtected":true},"text":"小霞护送证人离开，原件交由安全地点保管。账本暂不公开，但之后仍能由授权调查员复核。"}]}]},
-    {"id":"rocket-silph-rescue","node":"saffron","title":"西尔佛公司的避难层","bossId":"athena","requires":{"badges":4,"flags":{"rocketLedgerCopy":true}},"speaker":"火箭队干部雅典娜","stages":[{"id":"discovery","text":"避难层门后传来职员求救声，另一端则是被截断的采购记录。赤红和青绿能先带走一组；火箭队干部雅典娜正守着走廊交叉口。","choices":[{"id":"evacuate-workers","label":"先组织职员撤离，保住所有人的安全","next":"battle","flags":{"silphEmployeesAtRisk":true},"text":"小刚和小霞带职员沿消防通道离开。采购记录仍在桌上，雅典娜追来封锁出口。"},{"id":"secure-records","label":"先封存采购记录，避免名单落入火箭队","next":"battle","flags":{"silphRecordsProtected":true},"text":"青绿分离采购编号与私人住址，留下可追查的证据。雅典娜发现走廊被动过，立刻迎面拦截。"}]},{"id":"battle","battle":true},{"id":"resolution","text":"雅典娜败下阵来，避难层仍需要有人作出最后决定。","choices":[{"id":"finish-evacuation","label":"确认职员全部撤离，再公布采购编号","complete":true,"flags":{"silphRescueVerified":true,"rocketSilphChainExposed":true},"text":"你们逐一核对签收记录，确认职员已经离开，再发布经过脱敏的采购编号。火箭队失去控制西尔佛楼层的机会。"},{"id":"protect-addresses","label":"封存住址与原件，安排证人安全转移","complete":true,"flags":{"silphNamesSealed":true,"rocketSilphChainSecured":true},"text":"青绿把住址与采购链分开封存，赤红确认职员已由安全路线转移。证据仍可核验，但不会把无关员工推到火箭队面前。"}]}]},
-    {"id":"rocket-transit-manifest","node":"fuchsia","title":"浅红港的转运名单","bossId":"lambda","requires":{"badges":5,"flags":{"rocketLedgerCopy":true}},"speaker":"火箭队干部拉姆达","stages":[{"id":"discovery","text":"港区仓单显示有伙伴被转运到常青方向。值班员愿意作证，却担心姓名外泄；仓库里还留着最后一只运输箱。","choices":[{"id":"free-partner","label":"先打开运输箱，确认伙伴已经安全","next":"battle","flags":{"rocketPartnerFound":true},"text":"箱锁打开后，一只受惊的伙伴躲到了小霞身后。拉姆达赶到，抢走了写着路线的清单。"},{"id":"copy-manifest","label":"先复制货单，保存可核验的时间戳","next":"battle","flags":{"rocketManifestCopied":true},"text":"青绿留下了货单副本与时间戳。拉姆达发现记录被复制，带着原件撤向常青市。"}]},{"id":"battle","battle":true},{"id":"resolution","text":"拉姆达败退，仓库里的伙伴和转运证据都需要妥善处理。","choices":[{"id":"shelter-partner","label":"送伙伴去安全照护点，安排证人匿名作证","complete":true,"flags":{"rocketPartnerSheltered":true,"rocketWitnessAnonymous":true},"text":"小刚陪伙伴前往照护点，值班员用匿名编号完成证词。转运链被追查，证人身份仍受保护。"},{"id":"audit-network","label":"移交带时间戳的名单，公开核验路线","complete":true,"flags":{"rocketNetworkAudited":true,"rocketRoutePublished":true},"text":"你们把带时间戳的名单交给警方核验。公开的路线证明火箭队在多个城镇进行转运，调查将继续向常青推进。"}]}]},
-    {"id":"rocket-power-plant-intercept","node":"power-plant","title":"发电厂的断线计划","bossId":"lance_rocket","requires":{"badges":6,"flags":{"rocketLedgerCopy":true}},"speaker":"火箭队干部兰斯","stages":[{"id":"discovery","text":"发电厂的控制线被切开，备用电源旁留下转运编号。工人说火箭队准备断电掩护证人转移；干部兰斯正守着总闸。","choices":[{"id":"protect-workers","label":"先将工人带到绝缘安全区，再接近总闸","next":"battle","flags":{"powerPlantWorkersSafe":true},"text":"小刚带工人避开裸露电缆，小霞检查了备用照明。兰斯发现总闸已有人靠近，向你们发起挑战。"},{"id":"preserve-circuit-log","label":"先保存电路日志和转运编号，避免证据被抹除","next":"battle","flags":{"powerPlantLogSaved":true},"text":"青绿复制了电路日志并校对时间。兰斯切断走廊灯光，带队从总闸旁现身。"}]},{"id":"battle","battle":true},{"id":"resolution","text":"兰斯在对战中落败，备用电源仍可安全恢复；你们也掌握了更多转运证据。","choices":[{"id":"restore-power","label":"先安全恢复备用电源，随后公开设备记录","complete":true,"flags":{"powerPlantRestored":true,"rocketPowerEvidencePublished":true},"text":"工人按检修顺序恢复备用电源，公开日志没有包含个人住址。火箭队失去断电转移证人的机会。"},{"id":"seal-logs","label":"封存电路日志，优先转移证人并延后恢复","complete":true,"flags":{"powerPlantEvidenceSealed":true,"rocketWitnessesRelocated":true},"text":"小霞陪证人前往安全地点，电路日志由调查员封存。恢复工作延后进行，但证人没有暴露在火箭队的追踪范围内。"}]}]},
-    {"id":"rocket-viridian-finale","node":"viridian","title":"常青市的最后命令","bossId":"rocket_viridian","requires":{"badges":8,"flags":{"rocketLedgerCopy":true}},"speaker":"坂木","stages":[{"id":"discovery","text":"常青道馆的档案室里，两份证据指向同一条命令：转运清单和西尔佛的采购编号。坂木准备销毁档案，也准备带队撤离。","choices":[{"id":"rescue-first","label":"先带走证人和伙伴，再追截坂木","next":"battle","flags":{"rocketFinalRescueFirst":true},"text":"赤红护送证人离开，青绿带受惊的伙伴走安全通道。坂木在常青道馆后门停下，要求你们当面交代。"},{"id":"preserve-evidence","label":"先保护原件与核验副本，不让证据被销毁","next":"battle","flags":{"rocketFinalEvidenceSecured":true},"text":"小蓝把原件和副本分开保管，确保任何一份被毁都不会抹去证据。坂木走入道馆后院，亲自拦住你们。"}]},{"id":"battle","battle":true},{"id":"resolution","text":"坂木在真实对战中落败，火箭队的最后据点失去指挥。证人安全与公开范围仍由你们决定。","choices":[{"id":"publish-network","label":"公开经核验的网络证据，保留证人姓名隐私","complete":true,"flags":{"rocketNetworkBroken":true,"rocketEvidencePublished":true,"rocketWitnessNamesSealed":true},"text":"警方核验后公布了组织网络与采购链，证人姓名继续封存。火箭队各地据点失去统一调度，后续追责有据可查。"},{"id":"seal-and-review","label":"先保护证人，交由独立调查员分阶段复核","complete":true,"flags":{"rocketNetworkBroken":true,"rocketEvidenceUnderReview":true,"rocketWitnessNamesSealed":true},"text":"你们把证据交由独立调查员分阶段核验，暂不公开证人身份。火箭队据点被查封，公开进度会等到证人风险降低后再推进。"}]}]}
+    {
+      "id": "rocket-celadon-ledger",
+      "node": "celadon",
+      "title": "玉虹游戏厅的假账本",
+      "bossId": "apollo",
+      "requires": {
+        "badges": 3
+      },
+      "speaker": "火箭队干部阿波罗",
+      "stages": [
+        {
+          "id": "discovery",
+          "text": "后门有一只会动的货箱，阿波罗守在通往后室的走廊。",
+          "choices": [
+            {
+              "id": "copy-ledger",
+              "label": "假装送货接近后室",
+              "next": "battle",
+              "flags": {
+                "rocketLedgerCopy": true
+              },
+              "text": "你们按这个方向接近。火箭队干部阿波罗出面拦截，必须通过真实对战才能继续。"
+            },
+            {
+              "id": "shelter-witness",
+              "label": "从侧门拆掉警铃再靠近",
+              "next": "battle",
+              "flags": {
+                "rocketWitnessSheltered": true
+              },
+              "text": "你们按这个方向接近。火箭队干部阿波罗出面拦截，必须通过真实对战才能继续。"
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "battle": true
+        },
+        {
+          "id": "resolution",
+          "text": "拦截已经被真实对战打断。现在把大家带出去。",
+          "choices": [
+            {
+              "id": "publish-route",
+              "label": "打开通路，送伙伴离开",
+              "complete": true,
+              "flags": {
+                "rocketLedgerPublished": true
+              },
+              "text": "货箱打开了，里面的伙伴跑到安全处。检视镜与这次救援的谢礼一并交给你。"
+            }
+          ]
+        }
+      ],
+      "openingLines": [
+        {
+          "speaker": "阿波罗",
+          "portraitId": "trainer_archer",
+          "emotion": "determined",
+          "text": "账本到了你手里，也得走得出这栋楼。先看清我的毒雾，再想下一步。"
+        }
+      ]
+    },
+    {
+      "id": "rocket-silph-rescue",
+      "node": "saffron",
+      "title": "西尔佛公司的避难层",
+      "bossId": "athena",
+      "requires": {
+        "badges": 4,
+        "flags": {
+          "rocketLedgerCopy": true
+        }
+      },
+      "speaker": "火箭队干部雅典娜",
+      "openingLines": [
+        {
+          "speaker": "雅典娜",
+          "portraitId": "trainer_ariana",
+          "outfitKey": "pose-silph-intercept",
+          "emotion": "determined",
+          "text": "到这里为止。你们刚才走的是哪条路，我都看见了。"
+        }
+      ],
+      "stages": [
+        {
+          "id": "discovery",
+          "text": "避难层电梯停摆，雅典娜堵在交叉口。小智留下看守，你负责打开一条撤离路线。",
+          "choices": [
+            {
+              "id": "evacuate-workers",
+              "label": "接通避难层电梯",
+              "next": "battle",
+              "flags": {
+                "silphEmployeesAtRisk": true
+              },
+              "text": "你们按这个方向接近。火箭队干部雅典娜出面拦截，必须通过真实对战才能继续。"
+            },
+            {
+              "id": "secure-records",
+              "label": "从侧梯绕到门卡室",
+              "next": "battle",
+              "flags": {
+                "silphRecordsProtected": true
+              },
+              "text": "你们按这个方向接近。火箭队干部雅典娜出面拦截，必须通过真实对战才能继续。"
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "battle": true
+        },
+        {
+          "id": "resolution",
+          "text": "拦截已经被真实对战打断。现在把大家带出去。",
+          "choices": [
+            {
+              "id": "finish-evacuation",
+              "label": "打开通路，送伙伴离开",
+              "complete": true,
+              "flags": {
+                "silphRescueVerified": true,
+                "rocketSilphChainExposed": true
+              },
+              "text": "电梯灯亮起来，职员和同行伙伴走出避难层。小智终于松开扶着门的手，邀你到楼下喝饮料。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rocket-transit-manifest",
+      "node": "fuchsia",
+      "title": "浅红港的转运名单",
+      "bossId": "lambda",
+      "requires": {
+        "badges": 5,
+        "flags": {
+          "rocketLedgerCopy": true
+        }
+      },
+      "speaker": "火箭队干部拉姆达",
+      "stages": [
+        {
+          "id": "discovery",
+          "text": "箱子里传来叫声，拉姆达却把一只空箱推到你面前。真正的箱底留着抓痕。",
+          "choices": [
+            {
+              "id": "free-partner",
+              "label": "检查箱底的抓痕",
+              "next": "battle",
+              "flags": {
+                "rocketPartnerFound": true
+              },
+              "text": "你们按这个方向接近。火箭队干部拉姆达出面拦截，必须通过真实对战才能继续。"
+            },
+            {
+              "id": "copy-manifest",
+              "label": "沿箱内传来的动静寻找",
+              "next": "battle",
+              "flags": {
+                "rocketManifestCopied": true
+              },
+              "text": "你们按这个方向接近。火箭队干部拉姆达出面拦截，必须通过真实对战才能继续。"
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "battle": true
+        },
+        {
+          "id": "resolution",
+          "text": "拦截已经被真实对战打断。现在把大家带出去。",
+          "choices": [
+            {
+              "id": "shelter-partner",
+              "label": "打开通路，送伙伴离开",
+              "complete": true,
+              "flags": {
+                "rocketPartnerSheltered": true,
+                "rocketWitnessAnonymous": true
+              },
+              "text": "你们打开真正的箱子，被关的伙伴终于走回码头。巡护员收走工具，下一处线索自动留在旅行记录里。"
+            }
+          ]
+        }
+      ],
+      "openingLines": [
+        {
+          "speaker": "拉姆达",
+          "portraitId": "trainer_petrel",
+          "emotion": "determined",
+          "text": "你认准的目标，真的是目标吗？别急着把最强的一招交出来。"
+        }
+      ]
+    },
+    {
+      "id": "rocket-power-plant-intercept",
+      "node": "power-plant",
+      "sceneTag": "power-plant",
+      "title": "发电厂的断线计划",
+      "bossId": "lance_rocket",
+      "requires": {
+        "badges": 6,
+        "flags": {
+          "rocketLedgerCopy": true
+        }
+      },
+      "speaker": "火箭队干部兰斯",
+      "stages": [
+        {
+          "id": "discovery",
+          "text": "变电柜隔几秒便响一声，像有人在墙后敲门。惠桐压住发颤的闸柄。",
+          "stageLines": [
+            {
+              "speaker": "",
+              "text": "变电柜隔几秒便响一声，像有人在墙后敲门。惠桐压住发颤的闸柄。"
+            },
+            {
+              "speaker": "惠桐",
+              "emotion": "nervous",
+              "text": "西线一断，里面的人就能沿检修梯撤出来。走东侧也行，外面的岩地好站稳，还能留住故障记录。两边的灯都快灭了。"
+            },
+            {
+              "speaker": "兰斯",
+              "portraitId": "trainer_proton",
+              "emotion": "determined",
+              "text": "我听见了。你们开哪边的门，我就在那边等。"
+            }
+          ],
+          "choices": [
+            {
+              "id": "protect-workers",
+              "label": "关闭西侧电路，留在室内金属地面",
+              "next": "battle",
+              "flags": {
+                "powerPlantWorkersSafe": true
+              },
+              "text": "闸柄落下。紧挨墙根的检修梯不再抖动，惠桐招手让里面的人先走。兰斯的靴底踏上了金属地板。"
+            },
+            {
+              "id": "preserve-circuit-log",
+              "label": "关闭东侧电路，从外侧岩地接近",
+              "next": "battle",
+              "flags": {
+                "powerPlantLogSaved": true
+              },
+              "text": "惠桐拔出记录纸，把它折进工作牌后面。你踩上门外的碎石，兰斯从另一扇检修门里走出来。"
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "battle": true
+        },
+        {
+          "id": "resolution",
+          "text": "兰斯收回精灵球，侧身让开。门后有爪尖刮过铁皮的声音，惠桐把手搭在门闩上，等你点头。",
+          "choices": [
+            {
+              "id": "restore-power",
+              "label": "打开通路，送伙伴离开",
+              "complete": true,
+              "flags": {
+                "powerPlantRestored": true,
+                "rocketPowerEvidencePublished": true
+              },
+              "text": "野生伙伴离开电缆，惠桐接回总闸，发电厂的灯从近到远依次亮起。"
+            }
+          ]
+        }
+      ],
+      "openingLines": [
+        {
+          "speaker": "兰斯",
+          "portraitId": "trainer_proton",
+          "emotion": "determined",
+          "text": "电闸就在我身后。想恢复供电，就先证明你能突破这道封锁。"
+        }
+      ]
+    },
+    {
+      "id": "rocket-viridian-finale",
+      "node": "viridian",
+      "title": "常青市的最后命令",
+      "bossId": "rocket_viridian",
+      "requires": {
+        "badges": 8,
+        "flags": {
+          "rocketLedgerCopy": true
+        }
+      },
+      "speaker": "坂木",
+      "stages": [
+        {
+          "id": "discovery",
+          "text": "坂木准备带走最后一批伙伴，早先认识的人各自守住一段退路。",
+          "choices": [
+            {
+              "id": "rescue-first",
+              "label": "从运输车前方追截",
+              "next": "battle",
+              "flags": {
+                "rocketFinalRescueFirst": true
+              },
+              "text": "你们按这个方向接近。坂木出面拦截，必须通过真实对战才能继续。"
+            },
+            {
+              "id": "preserve-evidence",
+              "label": "带支援者绕到后门",
+              "next": "battle",
+              "flags": {
+                "rocketFinalEvidenceSecured": true
+              },
+              "text": "你们按这个方向接近。坂木出面拦截，必须通过真实对战才能继续。"
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "battle": true
+        },
+        {
+          "id": "resolution",
+          "text": "拦截已经被真实对战打断。现在把大家带出去。",
+          "choices": [
+            {
+              "id": "publish-network",
+              "label": "打开通路，送伙伴离开",
+              "complete": true,
+              "flags": {
+                "rocketNetworkBroken": true,
+                "rocketEvidencePublished": true,
+                "rocketWitnessNamesSealed": true
+              },
+              "text": "最后一批伙伴被送回安置点，空运输车停在道馆外。来支援的人各自告别，常青的路终于安静下来。"
+            }
+          ]
+        }
+      ],
+      "openingLines": [
+        {
+          "speaker": "坂木",
+          "portraitId": "giovanni",
+          "emotion": "determined",
+          "text": "你一路追到这里，已经见过他们的手段。现在，让我看看你自己的判断。"
+        }
+      ]
+    }
   ]
 }

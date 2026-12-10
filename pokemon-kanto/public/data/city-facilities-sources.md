@@ -14,7 +14,7 @@ Primary sources: [`CeladonCity_GameCorner/scripts.inc`](https://github.com/pret/
 
 ## Celadon Department Store
 
-- The store is represented as a floor selector and focused service menu, not a walkable multi-floor map. Available service floors are 2F, 4F, 5F and the rooftop; 1F is a lobby and 3F's counter tutoring is not simulated.
+- The floor selector opens the lobby directory, each service counter, and the rooftop. The tutor on 3F teaches Counter once and lets the player select the move to replace if the partner already knows four moves.
 - 2F sells the supported catalog subset: Great Ball, Super Potion, Revive and five status cures. Super Repel is omitted because its item row is absent; the floor's TM rack is omitted because local TM data has no purchase prices. 4F sells the four evolution stones and Poké Doll; Retro Mail is omitted because it has no inventory row. 5F sells the supported X battle items; vitamins are omitted because their inventory rows are not present.
 - The rooftop vending machine sells Fresh Water for ¥200, Soda Pop for ¥300, and Lemonade for ¥350. These drinks use the MVU's shared bag inventory. The girl trades Fresh Water for TM16 (Light Screen), Soda Pop for TM20 (Safeguard), and Lemonade for TM33 (Reflect), each once. A trade checks reward inventory space before consuming the drink.
 

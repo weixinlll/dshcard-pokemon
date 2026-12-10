@@ -39,6 +39,9 @@ function checkBondAccuracy(accuracy, effect, battle) {
   const roll = battle.random(100);
   return { hit: roll < accuracy, bondMiss: !!effect && roll >= accuracy && roll < effect.baseAccuracy };
 }
+// FLAG_MIRROR_MOVE_AFFECTED from FireRed's battle move table.
+const frlgMirrorMoves = new Set("pound karatechop doubleslap cometpunch megapunch payday firepunch icepunch thunderpunch scratch visegrip guillotine razorwind cut gust wingattack whirlwind fly bind slam vinewhip stomp doublekick megakick jumpkick rollingkick sandattack headbutt hornattack furyattack horndrill tackle bodyslam wrap takedown thrash doubleedge tailwhip poisonsting twineedle pinmissile leer bite growl roar sing supersonic sonicboom disable acid ember flamethrower watergun hydropump surf icebeam blizzard psybeam bubblebeam aurorabeam hyperbeam peck drillpeck submission lowkick counter seismictoss strength absorb megadrain leechseed razorleaf solarbeam poisonpowder stunspore sleeppowder petaldance stringshot dragonrage firespin thundershock thunderbolt thunderwave thunder rockthrow earthquake fissure dig toxic confusion psychic hypnosis quickattack rage nightshade screech smokescreen confuseray selfdestruct eggbomb lick smog sludge boneclub fireblast waterfall clamp swift skullbash spikecannon constrict kinesis softboiled highjumpkick glare dreameater poisongas barrage leechlife lovelykiss skyattack bubble dizzypunch spore flash psywave crabhammer explosion furyswipes bonemerang rockslide hyperfang triattack superfang slash struggle triplekick thief spiderweb mindreader nightmare flamewheel snore flail aeroblast cottonspore reversal spite powdersnow machpunch scaryface feintattack sweetkiss sludgebomb mudslap octazooka zapcannon foresight icywind bonerush lockon outrage gigadrain charm rollout falseswipe swagger spark furycutter steelwing meanlook attract return present frustration painsplit sacredfire magnitude dynamicpunch megahorn dragonbreath encore pursuit rapidspin sweetscent irontail metalclaw vitalthrow hiddenpower crosschop twister crunch mirrorcoat extremespeed ancientpower shadowball rocksmash whirlpool beatup fakeout uproar heatwave torment flatter willowisp memento facade smellingsalt trick superpower revenge brickbreak yawn knockoff endeavor eruption skillswap grudge secretpower dive armthrust lusterpurge mistball featherdance blazekick iceball needlearm hypervoice poisonfang crushclaw blastburn hydrocannon meteormash astonish weatherball faketears aircutter overheat odorsleuth rocktomb silverwind metalsound grasswhistle tickle waterspout signalbeam shadowpunch extrasensory skyuppercut sandtomb sheercold muddywater bulletseed aerialace iciclespear block dragonclaw frenzyplant bounce mudshot poisontail covet volttackle magicalleaf leafblade rockblast shockwave waterpulse psychoboost".split(" "));
+const { BattleActions } = require("../../../sim/battle-actions");
 const Scripts = {
   inherit: "gen4",
   gen: 3,
@@ -56,6 +59,19 @@ const Scripts = {
   },
   pokemon: {
     inherit: true,
+    getFrlgMirrorMove() {
+      const memory = this.battle.frlgMirrorMemory?.[this.getSlot()];
+      if (memory) {
+        const candidates = Object.values(memory.from);
+        return memory.last || (candidates.length ? this.battle.sample(candidates) : "");
+      }
+      // Older saved battles lack the dedicated record; recover what their
+      // attack history can represent until a new record is created.
+      if (this.battle.frlgMirrorMemory) return "";
+      const prior = [...this.attackedBy].reverse().find(entry =>
+        entry.source.isActive && entry.damageValue !== false && frlgMirrorMoves.has(entry.move));
+      return prior?.move || "";
+    },
     getActionSpeed() {
       let speed = this.getStat("spe", false, false);
       const trickRoomCheck = this.battle.ruleTable.has("twisteddimensionmod") ? !this.battle.field.getPseudoWeather("trickroom") : this.battle.field.getPseudoWeather("trickroom");
@@ -70,7 +86,32 @@ const Scripts = {
   },
   actions: {
     inherit: true,
+    switchIn(pokemon, pos, sourceEffect = null, isDrag) {
+      const result = BattleActions.prototype.switchIn.call(this, pokemon, pos, sourceEffect, isDrag);
+      if (result === true) {
+        pokemon.frlgLastLanded = null;
+        this.battle.frlgMirrorMemory ||= {};
+        const slot = pokemon.getSlot();
+        for (const [targetSlot, memory] of Object.entries(this.battle.frlgMirrorMemory)) {
+          memory.last = "";
+          delete memory.from[slot];
+          if (targetSlot === slot) delete this.battle.frlgMirrorMemory[targetSlot];
+        }
+      }
+      return result;
+    },
     modifyDamage(baseDamage, pokemon, target, move, suppressMessages = false) {
+      if (move.id === "beatup" && Number.isInteger(move.frlgBeatUpLevel)) {
+        const defense = this.dex.species.get(target.species.id).baseStats.def;
+        let damage = Math.floor(Math.floor(move.frlgBeatUpAttack * 10 *
+          (Math.floor(move.frlgBeatUpLevel * 2 / 5) + 2) / defense) / 50) + 2;
+        if (pokemon.volatiles.helpinghand) damage = Math.floor(damage * 15 / 10);
+        if (target.getMoveHitData(move).crit) {
+          damage *= 2;
+          if (!suppressMessages) this.battle.add("-crit", target);
+        }
+        return Math.max(1, this.battle.randomizer(damage));
+      }
       if (!move.type) move.type = "???";
       const type = move.type;
       if (pokemon.status === "brn" && baseDamage && move.category === "Physical" && !pokemon.hasAbility("guts")) {
@@ -87,10 +128,12 @@ const Scripts = {
         baseDamage = 1;
       }
       baseDamage += 2;
+      if (move.id === "spitup") baseDamage *= move.frlgStockpileLayers || 1;
       const isCrit = target.getMoveHitData(move).crit;
       if (isCrit) {
         baseDamage = this.battle.modify(baseDamage, move.critModifier || 2);
       }
+      if (pokemon.volatiles.helpinghand) baseDamage = Math.floor(baseDamage * 15 / 10);
       baseDamage = Math.floor(this.battle.runEvent("ModifyDamagePhase2", pokemon, target, move, baseDamage));
       if (type !== "???") {
         let stab = 1;
@@ -117,7 +160,7 @@ const Scripts = {
       }
       if (isCrit && !suppressMessages) this.battle.add("-crit", target);
       baseDamage = this.battle.runEvent("ModifyDamage", pokemon, target, move, baseDamage);
-      baseDamage = this.battle.randomizer(baseDamage);
+      if (move.id !== "spitup") baseDamage = this.battle.randomizer(baseDamage);
       if (!Math.floor(baseDamage)) {
         return 1;
       }
@@ -247,6 +290,15 @@ const Scripts = {
       return true;
     },
     tryMoveHit(target, pokemon, move) {
+      const result = this.frlgTryMoveHit(target, pokemon, move);
+      // Baton Pass skips the cartridge's last-landed-move update.
+      if (target && pokemon.moveThisTurn !== "batonpass") {
+        target.frlgLastLanded = (result || result === 0 || result === void 0) ?
+          { move: move.id, type: move.id === "struggle" ? "Normal" : move.type, sourceSlot: pokemon.getSlot() } : null;
+      }
+      return result;
+    },
+    frlgTryMoveHit(target, pokemon, move) {
       this.battle.setActiveMove(move, pokemon, target);
       let naturalImmunity = false;
       let accPass = true;
@@ -335,6 +387,8 @@ const Scripts = {
       } else {
         accuracy = this.battle.runEvent("Accuracy", target, pokemon, move, accuracy);
       }
+      // Spit Up's protected branch consumes Stockpile without an accuracy roll.
+      if (move.id === "spitup" && target.volatiles["protect"]) accuracy = true;
       const bondEvasion = applyBondEvasionAccuracy(accuracy, target, pokemon, move);
       accuracy = bondEvasion.accuracy;
       const accuracyResult = checkBondAccuracy(accuracy, bondEvasion.effect, this.battle);
@@ -343,6 +397,10 @@ const Scripts = {
         accPass = false;
       }
       if (accPass) {
+        if (move.id === "spitup") {
+          move.frlgStockpileLayers = pokemon.volatiles["stockpile"]?.layers || 0;
+          pokemon.removeVolatile("stockpile");
+        }
         hitResult = this.battle.runEvent("TryHit", target, pokemon, move);
         if (!hitResult) {
           if (hitResult === false) {
@@ -424,6 +482,10 @@ const Scripts = {
           damage = moveDamage || 0;
           move.totalDamage += damage;
           this.battle.eachEvent("Update");
+          if (move.id === "triplekick" && move.frlgEndured) {
+            i++;
+            break;
+          }
         }
         if (i === 0) return false;
         if (nullDamage) damage = false;
@@ -435,7 +497,17 @@ const Scripts = {
       if (move.totalDamage) {
         this.applyRecoilDamage(move.totalDamage, move, pokemon);
       }
-      if (target && pokemon !== target) target.gotAttacked(move, damage, pokemon);
+      if (target && pokemon !== target) {
+        target.gotAttacked(move, damage, pokemon);
+        // The cartridge remembers the chosen move, and only after an effective hit.
+        const chosenMove = pokemon.moveThisTurn;
+        if ((damage || damage === 0 || damage === void 0) && target.hp && frlgMirrorMoves.has(chosenMove)) {
+          const memory = this.battle.frlgMirrorMemory ||= {};
+          const entry = memory[target.getSlot()] ||= { last: "", from: {} };
+          entry.last = chosenMove;
+          entry.from[pokemon.getSlot()] = chosenMove;
+        }
+      }
       if (move.ohko && !target.hp) this.battle.add("-ohko");
       if (!damage && damage !== 0) return damage;
       this.battle.eachEvent("Update");

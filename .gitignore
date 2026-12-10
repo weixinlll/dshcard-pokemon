@@ -4,6 +4,7 @@
 /node_modules/
 /pokemon-kanto/node_modules/
 /pokemon-kanto/public/assets/
+/pokemon-kanto/assets/
 /pokemon-kanto/save/
 /pokemon-kanto/_npc_inspect_tmp/
 __pycache__/

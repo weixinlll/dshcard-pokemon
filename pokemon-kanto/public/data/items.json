@@ -192,7 +192,8 @@
         "atk": 1
       }
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/xattack.png"
   },
   {
     "id": "xdefend",
@@ -207,7 +208,8 @@
         "def": 1
       }
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/xdefend.png"
   },
   {
     "id": "xspeed",
@@ -222,7 +224,8 @@
         "spe": 1
       }
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/xspeed.png"
   },
   {
     "id": "xspecial",
@@ -237,7 +240,8 @@
         "spa": 1
       }
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/xspecial.png"
   },
   {
     "id": "xaccuracy",
@@ -252,7 +256,8 @@
         "accuracy": 1
       }
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/xaccuracy.png"
   },
   {
     "id": "direhit",
@@ -265,7 +270,8 @@
     "battle": {
       "volatile": "focusenergy"
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/direhit.png"
   },
   {
     "id": "guardspec",
@@ -278,7 +284,8 @@
     "battle": {
       "sideCondition": "mist"
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/guardspec.png"
   },
   {
     "id": "pokedoll",
@@ -291,7 +298,8 @@
     "battle": {
       "escape": true
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/pokedoll.png"
   },
   {
     "id": "fluffytail",
@@ -304,7 +312,8 @@
     "battle": {
       "escape": true
     },
-    "outside": null
+    "outside": null,
+    "image": "assets/items/fluffytail.png"
   },
   {
     "id": "pokeball",
@@ -472,7 +481,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/silverpowder.png"
   },
   {
     "id": "hardstone",
@@ -484,7 +494,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/hardstone.png"
   },
   {
     "id": "magnet",
@@ -496,7 +507,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/magnet.png"
   },
   {
     "id": "nevermeltice",
@@ -508,7 +520,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/nevermeltice.png"
   },
   {
     "id": "blackbelt",
@@ -520,7 +533,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/blackbelt.png"
   },
   {
     "id": "poisonbarb",
@@ -532,7 +546,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/poisonbarb.png"
   },
   {
     "id": "sharpbeak",
@@ -544,7 +559,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/sharpbeak.png"
   },
   {
     "id": "twistedspoon",
@@ -556,7 +572,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/twistedspoon.png"
   },
   {
     "id": "spelltag",
@@ -568,7 +585,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/spelltag.png"
   },
   {
     "id": "dragonfang",
@@ -580,7 +598,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/dragonfang.png"
   },
   {
     "id": "silkscarf",
@@ -592,7 +611,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/silkscarf.png"
   },
   {
     "id": "blackglasses",
@@ -604,7 +624,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/blackglasses.png"
   },
   {
     "id": "softsand",
@@ -616,7 +637,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/softsand.png"
   },
   {
     "id": "metalcoat",
@@ -628,7 +650,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/metalcoat.png"
   },
   {
     "id": "cheriberry",
@@ -644,7 +667,8 @@
       ]
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/cheriberry.png"
   },
   {
     "id": "chestoberry",
@@ -660,7 +684,8 @@
       ]
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/chestoberry.png"
   },
   {
     "id": "pechaberry",
@@ -677,7 +702,8 @@
       ]
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/pechaberry.png"
   },
   {
     "id": "rawstberry",
@@ -693,7 +719,8 @@
       ]
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/rawstberry.png"
   },
   {
     "id": "aspearberry",
@@ -709,7 +736,8 @@
       ]
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/aspearberry.png"
   },
   {
     "id": "persimberry",
@@ -721,7 +749,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/persimberry.png"
   },
   {
     "id": "leppaberry",
@@ -735,7 +764,8 @@
       "pp": 10
     },
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/leppaberry.png"
   },
   {
     "id": "expshare",
@@ -828,7 +858,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/amuletcoin.png"
   },
   {
     "id": "luckyegg",
@@ -840,7 +871,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/luckyegg.png"
   },
   {
     "id": "tinymushroom",
@@ -852,7 +884,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/tinymushroom.png"
   },
   {
     "id": "bigmushroom",
@@ -864,7 +897,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/bigmushroom.png"
   },
   {
     "id": "nugget",
@@ -876,7 +910,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/nugget.png"
   },
   {
     "id": "focusband",
@@ -888,7 +923,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/focusband.png"
   },
   {
     "id": "thickclub",
@@ -900,7 +936,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/thickclub.png"
   },
   {
     "id": "metalpowder",
@@ -912,7 +949,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/metalpowder.png"
   },
   {
     "id": "stick",
@@ -924,7 +962,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/stick.png"
   },
   {
     "id": "brightpowder",
@@ -936,7 +975,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/brightpowder.png"
   },
   {
     "id": "whiteherb",
@@ -948,7 +988,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/whiteherb.png"
   },
   {
     "id": "mentalherb",
@@ -960,7 +1001,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/mentalherb.png"
   },
   {
     "id": "scopelens",
@@ -972,7 +1014,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/scopelens.png"
   },
   {
     "id": "kingsrock",
@@ -984,7 +1027,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/kingsrock.png"
   },
   {
     "id": "shellbell",
@@ -996,7 +1040,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/shellbell.png"
   },
   {
     "id": "choiceband",
@@ -1008,7 +1053,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/choiceband.png"
   },
   {
     "id": "soothebell",
@@ -1020,7 +1066,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/soothebell.png"
   },
   {
     "id": "berryjuice",
@@ -1032,7 +1079,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/berryjuice.png"
   },
   {
     "id": "laxincense",
@@ -1044,7 +1092,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/laxincense.png"
   },
   {
     "id": "seaincense",
@@ -1056,7 +1105,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/seaincense.png"
   },
   {
     "id": "lightball",
@@ -1068,7 +1118,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/lightball.png"
   },
   {
     "id": "luckypunch",
@@ -1080,7 +1131,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/luckypunch.png"
   },
   {
     "id": "deepseascale",
@@ -1092,7 +1144,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/deepseascale.png"
   },
   {
     "id": "deepseatooth",
@@ -1104,7 +1157,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/deepseatooth.png"
   },
   {
     "id": "souldew",
@@ -1116,7 +1170,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/souldew.png"
   },
   {
     "id": "figyberry",
@@ -1128,7 +1183,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/figyberry.png"
   },
   {
     "id": "wikiberry",
@@ -1140,7 +1196,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/wikiberry.png"
   },
   {
     "id": "magoberry",
@@ -1152,7 +1209,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/magoberry.png"
   },
   {
     "id": "aguavberry",
@@ -1164,7 +1222,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/aguavberry.png"
   },
   {
     "id": "iapapaberry",
@@ -1176,7 +1235,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/iapapaberry.png"
   },
   {
     "id": "liechiberry",
@@ -1188,7 +1248,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/liechiberry.png"
   },
   {
     "id": "ganlonberry",
@@ -1200,7 +1261,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/ganlonberry.png"
   },
   {
     "id": "salacberry",
@@ -1212,7 +1274,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/salacberry.png"
   },
   {
     "id": "petayaberry",
@@ -1224,7 +1287,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/petayaberry.png"
   },
   {
     "id": "apicotberry",
@@ -1236,7 +1300,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/apicotberry.png"
   },
   {
     "id": "lansatberry",
@@ -1248,7 +1313,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/lansatberry.png"
   },
   {
     "id": "starfberry",
@@ -1260,19 +1326,21 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/starfberry.png"
   },
   {
     "id": "enigmaberry",
     "name": "谜芝果",
     "price": 0,
     "category": "held",
-    "description": "本包采用第三世代效果：受到效果绝佳的攻击后恢复最大HP的四分之一；一次性消耗。",
+    "description": "第三世代需活动自定义树果数据确定效果；本版未载入该数据，不赋予后世代的受克制攻击回血效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/enigmaberry.png"
   },
   {
     "id": "belueberry",
@@ -1284,7 +1352,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/belueberry.png"
   },
   {
     "id": "blukberry",
@@ -1296,7 +1365,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/blukberry.png"
   },
   {
     "id": "cornnberry",
@@ -1308,7 +1378,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/cornnberry.png"
   },
   {
     "id": "durinberry",
@@ -1320,43 +1391,47 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/durinberry.png"
   },
   {
     "id": "grepaberry",
     "name": "萄葡果",
     "price": 0,
     "category": "held",
-    "description": "战斗外可用于降低努力值；本包暂未模拟该效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/grepaberry.png"
   },
   {
     "id": "hondewberry",
     "name": "哈密果",
     "price": 0,
     "category": "held",
-    "description": "战斗外可用于降低努力值；本包暂未模拟该效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/hondewberry.png"
   },
   {
     "id": "kelpsyberry",
     "name": "藻根果",
     "price": 0,
     "category": "held",
-    "description": "战斗外可用于降低努力值；本包暂未模拟该效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/kelpsyberry.png"
   },
   {
     "id": "magostberry",
@@ -1368,7 +1443,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/magostberry.png"
   },
   {
     "id": "nanabberry",
@@ -1380,7 +1456,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/nanabberry.png"
   },
   {
     "id": "nomelberry",
@@ -1392,7 +1469,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/nomelberry.png"
   },
   {
     "id": "pamtreberry",
@@ -1404,7 +1482,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/pamtreberry.png"
   },
   {
     "id": "pinapberry",
@@ -1416,31 +1495,34 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/pinapberry.png"
   },
   {
     "id": "pomegberry",
     "name": "榴石果",
     "price": 0,
     "category": "held",
-    "description": "战斗外可用于降低努力值；本包暂未模拟该效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/pomegberry.png"
   },
   {
     "id": "qualotberry",
     "name": "藻根果",
     "price": 0,
     "category": "held",
-    "description": "战斗外可用于降低努力值；本包暂未模拟该效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/qualotberry.png"
   },
   {
     "id": "rabutaberry",
@@ -1452,7 +1534,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/rabutaberry.png"
   },
   {
     "id": "razzberry",
@@ -1464,7 +1547,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/razzberry.png"
   },
   {
     "id": "spelonberry",
@@ -1476,19 +1560,21 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/spelonberry.png"
   },
   {
     "id": "tamatoberry",
     "name": "烛木果",
     "price": 0,
     "category": "held",
-    "description": "第三世代树果；本作战斗中没有额外持有者效果。",
+    "description": "火红叶绿中没有降低努力值的使用效果；可携带，原作还可参与联机树果粉碎。本版未实现联机小游戏，不赋予绿宝石或后世代效果。",
     "target": false,
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/tamatoberry.png"
   },
   {
     "id": "watmelberry",
@@ -1500,7 +1586,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/watmelberry.png"
   },
   {
     "id": "wepearberry",
@@ -1512,7 +1599,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/wepearberry.png"
   },
   {
     "id": "machobrace",
@@ -1524,7 +1612,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/machobrace.png"
   },
   {
     "id": "blueflute",
@@ -1544,7 +1633,8 @@
         "slp"
       ]
     },
-    "reusable": true
+    "reusable": true,
+    "image": "assets/items/blueflute.png"
   },
   {
     "id": "yellowflute",
@@ -1558,7 +1648,8 @@
       "cureVolatile": "confusion"
     },
     "outside": null,
-    "reusable": true
+    "reusable": true,
+    "image": "assets/items/yellowflute.png"
   },
   {
     "id": "redflute",
@@ -1572,7 +1663,8 @@
       "cureVolatile": "attract"
     },
     "outside": null,
-    "reusable": true
+    "reusable": true,
+    "image": "assets/items/redflute.png"
   },
   {
     "id": "dragonscale",
@@ -1584,7 +1676,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/dragonscale.png"
   },
   {
     "id": "upgrade",
@@ -1596,7 +1689,8 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/upgrade.png"
   },
   {
     "id": "everstone",
@@ -1608,6 +1702,20 @@
     "battle": null,
     "outside": null,
     "generation": 3,
-    "ruleset": "pokemon-frlg"
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/everstone.png"
+  },
+  {
+    "id": "sunstone",
+    "name": "日之石",
+    "price": 2100,
+    "category": "evolution",
+    "description": "使臭臭花或向日种子进化；需要先升级全国图鉴。",
+    "target": false,
+    "battle": null,
+    "outside": null,
+    "generation": 3,
+    "ruleset": "pokemon-frlg",
+    "image": "assets/items/frlg-source/sun-stone.png"
   }
 ]

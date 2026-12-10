@@ -40,3 +40,7 @@ The framed anime-portal portrait is no longer the selected Gary image. The manif
 ## Selected art at final 0.9.1 delivery
 
 The user requested another generation attempt for Gary and Nurse Joy. Both selected outputs succeeded with the built-in image_gen tool and are copied unmodified into project-original/gary-v3.png and project-original/nurse-joy-v1.png. These now supersede both earlier sourced portraits. Recorded prompts, original output paths and hashes are in generated-portraits-091.md and trainers.json. Earlier failure/source sections in this document are history, not the selected current art.
+
+## Y2.57 distribution
+
+The current package stores the authored trainer expressions and poses in the native stage pack. The trainer path index resolves those images from that pack. Legacy sprites superseded by the current portrait catalogue and the unused game Blue reference were retired. Source descriptions above record their original release history.

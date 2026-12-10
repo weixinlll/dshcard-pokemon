@@ -1,0 +1,820 @@
+[
+  {
+    "id": "cynthia-between-the-lines",
+    "title": "合上笔记以后",
+    "node": "sevii-seven",
+    "sceneTag": "stage-grass",
+    "speaker": "竹兰",
+    "portraitId": "cynthia",
+    "requires": {
+      "completedEventChoices": {
+        "cynthia-second-cup": [
+          "take-a-seat"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "竹兰把地图夹进笔记，指尖仍压在页边。她想说的不是下一处遗迹，而是还想见你；话到嘴边，她留出了让你慢慢回答的余地。",
+      "beats": [
+        "竹兰把标好点心店的地图夹进笔记，却没有急着离开。她看了你一会儿，像是在决定要不要再说一句。"
+      ],
+      "questions": [
+        "听见她这句邀请，你此刻想怎样回应？"
+      ],
+      "revisit": "接着玩家实际说过的话谈。互表好感就保留这份尚未说破的亲近；选择朋友便自然聊研究或旅途；暂缓则不重提追问，等玩家自己开口。",
+      "pacing": "先听完玩家的话，再用两三句短对白和一个小动作回应。海风、书页与两人之间的距离都可以停顿，不转场，不派新任务。"
+    },
+    "stages": [
+      {
+        "id": "personal-invitation",
+        "text": "地图夹进笔记，竹兰却没有立刻起身。她按住书签，像是在等最后一班船的汽笛，也像在等你先开口。",
+        "stageLines": [
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "平静",
+            "text": "路线我都记下了。不过今天收起地图以后，我发现自己还不太想走。"
+          },
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "亲昵",
+            "text": "下回就算没有新的遗迹，我也想见你。你可以先想想——我想听的是你的意思，不是一句客气话。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "放松下来，听玩家说完，不替玩家作出亲近动作",
+          "camera": "当前场景平视中景，保留两人的距离",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "我也想再见你，不只是为了讨论遗迹",
+            "intentPhrases": [
+              "我也想再见你，不只是为了讨论遗迹"
+            ],
+            "success": true,
+            "text": "你说，下回没有新发现，也想再见她。竹兰把书签往里挪了半寸，唇角才慢慢弯起来：“那我把它记在笔记外面。”她顿了顿，没替你补上后半个约定，只问离开七之岛前，愿不愿意再来打声招呼。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你们已表达想更亲近的意思，处于暧昧阶段，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我很珍惜我们作为朋友的相处",
+            "intentPhrases": [
+              "我很珍惜我们作为朋友的相处"
+            ],
+            "success": true,
+            "text": "你说，自己珍惜的是朋友间那样说话。竹兰点头，把地图重新推到你面前：“那下次继续争论哪家点心店值得绕路。”她翻开笔记，先写的是路线，不是别的。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家明确希望以朋友身份相处；对方接受，后续尊重这个边界。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "先不急着给这份心情下结论",
+            "intentPhrases": [
+              "先不急着给这份心情下结论"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想慢一点，现在还说不清。竹兰松开按着书签的手：“好，那句邀请就放在这里。”她把笔记本合上，没有替你猜答案，也没有急着送你离开。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nessa-without-the-lens",
+    "title": "不取景的片刻",
+    "node": "vermilion",
+    "sceneTag": "vermilion-breakwater",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "requires": {
+      "completedEventChoices": {
+        "nessa-after-camera": [
+          "sit-now",
+          "sit-berry",
+          "sit-water",
+          "sit-no-drink"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "露璃娜把手伸向相机，又收了回来。她想留下的是眼前这段相处，不是另一张能放进相册的照片；说完，她留意着你的表情，等你自己决定。",
+      "beats": [
+        "从港边长椅起身后，露璃娜拉开相机包。渡船正擦过防波堤，她摸到相机，又把它放回包里。"
+      ],
+      "questions": [
+        "这一次，你愿意怎样回应她没带镜头的邀请？"
+      ],
+      "revisit": "延续实际选择的分寸：互表好感仍留着下次私人见面的余地；朋友就坦然地谈照片或旅程；暂缓便回到眼前同行，不反复试探。",
+      "pacing": "让潮声、相机包和你的一句话接住她的目光。每次两三句短对白后停一停，不替玩家靠近，不把沉默写成答应。"
+    },
+    "stages": [
+      {
+        "id": "personal-invitation",
+        "text": "露璃娜把相机放在长椅另一端。渡船正绕过防波堤，她望着水面，偶尔把目光移回来看看你。",
+        "stageLines": [
+          {
+            "speaker": "",
+            "text": "露璃娜拉开相机包。渡船正擦过防波堤，她摸到相机，又把它放回包里，向栏杆边挪了半步。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "平静",
+            "text": "刚才的潮声挺好听的。我本来想拍，后来觉得，有些声音留在当场就够了。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "亲昵",
+            "text": "今天能陪我走慢一点吗？下次也可以——不为拍摄，只为见你。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "放松下来，听玩家说完，不替玩家作出亲近动作",
+          "camera": "当前场景平视中景，保留两人的距离",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "我也期待一次只和你相处的见面",
+            "intentPhrases": [
+              "我也期待一次只和你相处的见面"
+            ],
+            "success": true,
+            "text": "你说，也期待一次只和她相处的见面。露璃娜扣好包带，目光在你脸上停了一瞬：“那我就不给这次安排拍摄了。”渡船驶过，她先迈步，把速度放得能让你跟上。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你们已表达想更亲近的意思，处于暧昧阶段，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我很珍惜我们作为朋友的相处",
+            "intentPhrases": [
+              "我很珍惜我们作为朋友的相处"
+            ],
+            "success": true,
+            "text": "你说很珍惜和她做朋友。露璃娜点点头，把相机往身后挪了挪：“那下回来港，陪我挑照片吧。”她翻开随身的小册子，指给你看两张被她画了圈的合照，语气又轻快起来。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家明确希望以朋友身份相处；对方接受，后续尊重这个边界。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "先不急着给这份心情下结论",
+            "intentPhrases": [
+              "先不急着给这份心情下结论"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想先留点时间。露璃娜看了眼脚边的包，重新笑了：“好啊，那就先看船。”她蹲下摸了摸同行伙伴，把下一句问话留给了你。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lorelei-after-the-ledger",
+    "title": "茶凉以前的谈话",
+    "node": "sevii-four",
+    "sceneTag": "lorelei-home",
+    "speaker": "科拿",
+    "portraitId": "lorelei",
+    "requires": {
+      "completedEventChoices": {
+        "four-island-lorelei-blank-page": [
+          "leave-whole-page",
+          "write-change-note"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "科拿合上工作记录，把热茶推到两人之间。她不替你安排下一项任务，只想听你说说自己的旅途；她的关心停在你能安心坐下的地方，不越过去替你回答。",
+      "beats": [
+        "热茶喝完，科拿将杯子移到一旁，把椅子转向窗边，空出一个能望见海的位置。"
+      ],
+      "questions": [
+        "在她让出的这段不谈工作的时间里，你想说到哪一步？"
+      ],
+      "revisit": "尊重已经说出的边界：互表好感可以继续自然地坐一会儿；朋友就聊茶或旅途，不重提私人暗示；暂缓便照原来的节奏相处。",
+      "pacing": "用续水、推开杯碟和窗边的光承接话头。等玩家说完再接一两句，保持体贴但不追问，不重新安排任务。"
+    },
+    "stages": [
+      {
+        "id": "personal-invitation",
+        "text": "茶杯见了底。科拿将它移到一旁，把椅子转向窗边，空出能望见海的位置。工作记录已经合上了。",
+        "stageLines": [
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "neutral",
+            "outfitKey": "pose-home",
+            "text": "茶还可以再续。你来找我，也可以有不带事情的时候。"
+          },
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "亲昵",
+            "outfitKey": "pose-home",
+            "text": "今天我想听你自己的经历。不是工作需要，只是——我想多认识你一点。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "放松下来，听玩家说完，不替玩家作出亲近动作",
+          "camera": "当前场景平视中景，保留两人的距离",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "我来见你，也不只是为了喝茶",
+            "intentPhrases": [
+              "我来见你，也不只是为了喝茶"
+            ],
+            "success": true,
+            "text": "你说，来见她也不只是为了喝茶。科拿放下茶壶，掌心贴着杯壁暖了一会儿：“那今天不妨多坐一会儿。”她替你续了水，没把这次答应说成更进一步的约定。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你们已表达想更亲近的意思，处于暧昧阶段，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "我很珍惜我们作为朋友的相处",
+            "intentPhrases": [
+              "我很珍惜我们作为朋友的相处"
+            ],
+            "success": true,
+            "text": "你说，自己珍惜的是朋友间的信任。科拿把窗边的椅子摆正：“那就安心坐着。朋友来，不必每次带一份待办清单。”她先问起你旅途里一件无关紧要的小事。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家明确希望以朋友身份相处；对方接受，后续尊重这个边界。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "先不急着给这份心情下结论",
+            "intentPhrases": [
+              "先不急着给这份心情下结论"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说还想慢慢想。科拿把眼镜放回手边，没有靠近：“好，那我们照原来的节奏来。”她替你添了半杯茶，话题留在窗外的海。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cynthia-a-place-beside",
+    "title": "笔记旁边的一页",
+    "node": "sevii-seven",
+    "sceneTag": "stage-grass",
+    "speaker": "竹兰",
+    "portraitId": "cynthia",
+    "requires": {
+      "completedEventChoices": {
+        "cynthia-between-the-lines": [
+          "return-interest",
+          "stay-friends"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "竹兰把包放到脚边，长椅空出一块。她不再借研究说话，先问你要不要留下；至于这段关系怎样称呼，要等你亲口回答。",
+      "beats": [
+        "竹兰合上研究笔记，把占着长椅的包挪到脚边。烈咬陆鲨在远处树荫里休息，只在对白里被提及，不新增舞台演员。"
+      ],
+      "revisit": "实际赴约后才续写并肩坐过；确认交往才称恋人，继续了解仍是暧昧。若改天再见，不补写这次共同相处，也不替你收回朋友或暂缓的回答。",
+      "pacing": "每幕只给两句短对白，再用海风、书页或空位停一下。选择前不牵手、不代坐；确认关系后也不把承诺换成比赛或礼物。"
+    },
+    "stages": [
+      {
+        "id": "space-on-the-bench",
+        "text": "竹兰把旁边的位置空出来，没有翻开笔记。她在等一个真实的回答：留下，或者今天先走。",
+        "stageLines": [
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "开心",
+            "text": "上回说没有新发现也想见你。今天刚好，笔记里一个新字都没有。"
+          },
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "亲昵",
+            "text": "旁边这个位置，你想坐一会儿吗？不用替我解读什么，随便聊聊就好。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "收好笔记后留出座位，等玩家决定，不替玩家落座",
+          "camera": "七之岛原场景平视中景",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "sit-with-cynthia",
+            "label": "坐到竹兰身旁把这段时间留给彼此",
+            "intentPhrases": [
+              "坐到竹兰身旁把这段时间留给彼此"
+            ],
+            "success": true,
+            "text": "你在她身旁坐下。竹兰把笔记放在膝上，问起你旅途中最想多停留的一处地方。你们从错过的船班说到不必赶路的傍晚。风再吹来时，她只按住书页，没有找机会打开它。",
+            "nextStage": "say-it-clearly"
+          },
+          {
+            "id": "another-day",
+            "label": "告诉竹兰今天先照顾伙伴改天再坐",
+            "intentPhrases": [
+              "告诉竹兰今天先照顾伙伴改天再坐"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说今天得先照顾伙伴。竹兰拎起脚边的包：“好，那我替这个位置多看一会儿海。”她没邀你改口，也没有把没坐成的这段路说成冷淡。"
+          }
+        ]
+      },
+      {
+        "id": "say-it-clearly",
+        "text": "海风弱下来，竹兰把一直合着的笔记收进包里。她这次没有问下一处遗迹，也没有问下一场比赛。",
+        "stageLines": [
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "认真",
+            "text": "有句话，我不想让你一直猜。我想和你交往，是这个意思。"
+          },
+          {
+            "speaker": "竹兰",
+            "portraitId": "cynthia",
+            "outfitKey": "pose-tea-table",
+            "emotion": "亲昵",
+            "text": "你可以告诉我，你也是这么想；想慢一点，或者只做朋友，也请照实说。"
+          }
+        ],
+        "performance": {
+          "emotion": "认真",
+          "poseIntent": "合上笔记直视玩家，等待答复，未选择前不牵手",
+          "camera": "保持原场景平视中景，留出回应时间",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "告诉竹兰我也想和你正式交往",
+            "intentPhrases": [
+              "告诉竹兰我也想和你正式交往"
+            ],
+            "success": true,
+            "text": "你说，自己也愿意和她正式交往。竹兰认真听完，才笑起来：“那下次见面，我就可以直接说想你了。”她把包带理好，没急着替你描绘以后，只与你约好下一次见面的时间。",
+            "relationship": {
+              "stage": "dating",
+              "label": "你与竹兰在实际相处后明确确认交往；双方自愿成为恋人。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "回应竹兰的好感并选择继续慢慢相处",
+            "intentPhrases": [
+              "回应竹兰的好感并选择继续慢慢相处"
+            ],
+            "success": true,
+            "text": "你说喜欢她，也想把了解彼此的时间留长一些。竹兰点头：“那就继续认识。今天坐在这里，不是为了赶出一个答案。”她将笔记放在你们中间，仍然合着。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你们互有好感并实际相处过，选择继续慢慢了解，尚未确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "向竹兰明确选择朋友关系",
+            "intentPhrases": [
+              "向竹兰明确选择朋友关系"
+            ],
+            "success": true,
+            "text": "你认真说，自己更希望以朋友身份相处。竹兰安静听完，把包带理平：“谢谢你说清楚。那我们就照朋友的方式来。”她不再追问，只重新说起你们刚才争论过的路线。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家在相处后明确选择朋友关系，竹兰接受并尊重这一回答。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karen-no-perfect-line",
+    "title": "不必漂亮的那句话",
+    "node": "lavender",
+    "sceneTag": "downtown",
+    "speaker": "梨花",
+    "portraitId": "trainer_karen",
+    "requires": {
+      "completedEventChoices": {
+        "karen-at-the-town-gate": [
+          "walk-and-talk"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "梨花在岔口停下来，把告别说得磕绊了一下。她不想再拿玩笑遮住想见你的心意，也不替你决定怎样接住；朋友或暂缓，她都听得明白。",
+      "beats": [
+        "岔口到了。梨花先往前迈了一步，又停下来，手还搭在肩上的包带。"
+      ],
+      "revisit": "延续真实的回答：互相明白就留着下次见面的余地；朋友便自然地换话题；暂缓不追问、不把同行改说成约会。",
+      "pacing": "允许她说完一句就把话咽回去半句，再等你接。用岔路、肩带和脚步的停顿写出不完美，不添加数值或奖励。"
+    },
+    "stages": [
+      {
+        "id": "say-it-yourself",
+        "text": "梨花在岔口站住，先前那句准备好的告别没说出口。她挠了挠额角，索性抬头看你。",
+        "stageLines": [
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "平静",
+            "text": "刚才说和你说话自在，不是客套。下次……我也想专门留点时间见你。"
+          },
+          {
+            "speaker": "梨花",
+            "portraitId": "trainer_karen",
+            "emotion": "平静",
+            "text": "你想靠近一点，还是做朋友更舒服？随便答，我不需要你说得多漂亮。"
+          }
+        ],
+        "choices": [
+          {
+            "id": "return-interest",
+            "label": "告诉梨花我也想再靠近你一点",
+            "intentPhrases": [
+              "告诉梨花我也想再靠近你一点"
+            ],
+            "success": true,
+            "text": "你说，自己想再靠近她一点。梨花愣了半拍，笑意才露出来：“这句就够了。”她抬脚往你的方向挪了一点，又停住，“下次见面，记得也讲讲你自己的事。”",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你与梨花互相表达想更亲近的意思，处于暧昧阶段，尚未确认交往。"
+            }
+          },
+          {
+            "id": "stay-friends",
+            "label": "向梨花明确选择朋友关系",
+            "intentPhrases": [
+              "向梨花明确选择朋友关系"
+            ],
+            "success": true,
+            "text": "你说，还是做朋友更自在。梨花把肩带往肩上一捋：“行，朋友也值得专门留时间。”她抬脚先走上岔路，没把先前的同行改口成别的意思。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家明确选择朋友关系，梨花接受，不再试探或劝说。"
+            }
+          },
+          {
+            "id": "take-time",
+            "label": "告诉梨花我想慢慢想清楚再回答",
+            "intentPhrases": [
+              "告诉梨花我想慢慢想清楚再回答"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说想先想想。梨花点了点头，把迈到一半的步子收回来：“好，那今天先晚安。”她没催你给准话，只催了自己一声：“走啦，再站着要吹风了。”"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nessa-a-day-without-a-camera",
+    "title": "今天不带相机",
+    "node": "vermilion",
+    "sceneTag": "vermilion-breakwater",
+    "speaker": "露璃娜",
+    "portraitId": "nessa",
+    "requires": {
+      "completedEventChoices": {
+        "nessa-without-the-lens": [
+          "return-interest",
+          "stay-friends"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "露璃娜早到了一会儿，两杯热饮还捧在手里。她刻意没有为今天的等待取景，先看你要不要走；交往也要等这段路真正一起走过，再由你回答。",
+      "beats": [
+        "露璃娜比约定的时间早到，却没有为了等人取出相机。她拿着两杯尚未递出的热饮，先等玩家决定是否留下。"
+      ],
+      "revisit": "实际一起走过才续写之后的问答；明确确认才是恋人，继续了解仍在暧昧。若改天，不补写同行或合照，也不替你解释她的失落。",
+      "pacing": "让船只靠岸、杯套和海风穿过两幕，每幕两句对白后等你回应。拍摄、胜负和照片都不替代承诺。"
+    },
+    "stages": [
+      {
+        "id": "waiting-by-the-railing",
+        "text": "露璃娜把相机留在包里，沿防波堤走了一小段又折回来。她拎着两杯热饮，先问你要不要现在出发。",
+        "stageLines": [
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "开心",
+            "text": "今天没带拍摄安排。我想试试，和你走一段不用交照片的路。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "关心",
+            "text": "那边风小些。你想现在走吗？要先照顾伙伴，我们就改天。"
+          }
+        ],
+        "performance": {
+          "emotion": "开心",
+          "poseIntent": "在栏杆旁等待玩家选择，热饮未递出前不替玩家接过",
+          "camera": "港边平视中景，保留身旁空位与海面",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "walk-the-breakwater",
+            "label": "陪露璃娜沿防波堤慢慢走",
+            "intentPhrases": [
+              "陪露璃娜沿防波堤慢慢走"
+            ],
+            "success": true,
+            "text": "你接过热饮，和露璃娜沿防波堤慢慢走。她指给你看船尾卷起的白浪，又说起初到陌生城市时，总会先找一处看得见水的地方。杯里的热气淡了，她没拿相机，只把你刚提过的地名轻轻念了一遍。",
+            "nextStage": "ask-for-the-next-time"
+          },
+          {
+            "id": "another-day",
+            "label": "告诉露璃娜今天先照顾伙伴改天再走",
+            "intentPhrases": [
+              "告诉露璃娜今天先照顾伙伴改天再走"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说今天想先照顾伙伴。露璃娜把没递出的杯子收回身前：“好，今天不用赶。”她照旧拍了拍相机包，示意这次真的没有拍摄安排，随后问你要不要先回去。"
+          }
+        ]
+      },
+      {
+        "id": "ask-for-the-next-time",
+        "text": "走回港边时，杯子已经空了。露璃娜把杯套压平，抬头看你；相机始终留在包里。",
+        "stageLines": [
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "害羞",
+            "text": "刚才有几回，我的手都摸到包带了。后来觉得，和你一起看着，比拍下来好。"
+          },
+          {
+            "speaker": "露璃娜",
+            "portraitId": "nessa",
+            "outfitKey": "pose-harbor-tide",
+            "emotion": "亲昵",
+            "text": "下次，我想以女朋友的身份来见你。你愿意吗？想慢一点，或更适合做朋友，也告诉我。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "在原处直接表达后等待答复，不提前拥抱或替玩家确认关系",
+          "camera": "港边平视中景，保持双方空间",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "告诉露璃娜我愿意和你正式交往",
+            "intentPhrases": [
+              "告诉露璃娜我愿意和你正式交往"
+            ],
+            "success": true,
+            "text": "你说，自己也愿意和她正式交往。露璃娜看着你，笑得比面对镜头时慢：“那这次，我就不给自己的话留别的解释了。”她把空杯放进回收桶，回来时问你下次想走哪一段岸。",
+            "relationship": {
+              "stage": "dating",
+              "label": "你与露璃娜在实际私人见面后明确确认交往，双方自愿成为恋人。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "回应露璃娜的好感并选择继续慢慢相处",
+            "intentPhrases": [
+              "回应露璃娜的好感并选择继续慢慢相处"
+            ],
+            "success": true,
+            "text": "你回应她的好感，也说想多留一点时间。露璃娜点头：“那就继续走，不用赶着交答案。”她把杯套折小，收回口袋，脚步仍与你保持着刚好的距离。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你与露璃娜互有好感并实际私人见面，选择继续慢慢了解，尚未确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "向露璃娜明确选择朋友关系",
+            "intentPhrases": [
+              "向露璃娜明确选择朋友关系"
+            ],
+            "success": true,
+            "text": "你说，自己更愿意作为朋友相处。露璃娜安静听完，把压平的杯套收好：“好，谢谢你说清楚。”她提起刚才看中的那片海，说以后有好风景，作为朋友也愿意告诉你。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家在实际相处后明确选择朋友关系，露璃娜接受并尊重边界。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lorelei-an-evening-off",
+    "title": "晚饭多摆一副碗筷",
+    "node": "sevii-four",
+    "sceneTag": "lorelei-home",
+    "speaker": "科拿",
+    "portraitId": "lorelei",
+    "requires": {
+      "completedEventChoices": {
+        "lorelei-after-the-ledger": [
+          "return-interest",
+          "stay-friends"
+        ]
+      }
+    },
+    "conversation": {
+      "focus": "科拿摆出第二副碗筷，把晚饭这件小事交到你手里。她想见的是任务之外的你，也允许你只帮一点忙或改天再来；关系要等相处之后再谈。",
+      "beats": [
+        "科拿把茶盘移到窗边，桌上留下两只碗。"
+      ],
+      "revisit": "赴约只记下一起做过晚饭，确认交往才称恋人。朋友回答被接受后不再劝改；暂缓不补写已经吃过的饭或洗过的碗。",
+      "pacing": "用洗菜、锅里的气和窗缝吹来的风写两幕。给玩家回应空间，不用家务、奖品或感激换感情。"
+    },
+    "stages": [
+      {
+        "id": "two-bowls",
+        "text": "科拿在厨房摆好第二副碗筷，动作比处理文件慢了许多。汤锅冒着气，她等你决定要不要留下。",
+        "stageLines": [
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "joy",
+            "outfitKey": "pose-home",
+            "text": "今天没什么任务。我只是想邀你一起吃顿饭。"
+          },
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "neutral",
+            "outfitKey": "pose-home",
+            "text": "愿意就帮我挑一道想吃的菜；想改天也可以。这锅汤不用你负责喝完。"
+          }
+        ],
+        "performance": {
+          "emotion": "关心",
+          "poseIntent": "放下汤勺等待答复，不替玩家进屋或接碗",
+          "camera": "科拿家原场景平视中景",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "cook-together",
+            "label": "留下陪科拿一起准备简单的晚饭",
+            "intentPhrases": [
+              "留下陪科拿一起准备简单的晚饭"
+            ],
+            "success": true,
+            "text": "你决定留下。科拿把洗菜的小盆放到你手边：“选一道想吃的吧，我来守锅。”她把围裙的带子递过来，见你没接，便自己先系上了。",
+            "nextStage": "choose-vegetable"
+          },
+          {
+            "id": "another-day",
+            "label": "告诉科拿今天先休息改天再一起吃饭",
+            "intentPhrases": [
+              "告诉科拿今天先休息改天再一起吃饭"
+            ],
+            "success": false,
+            "defer": true,
+            "text": "你说今天想先休息。科拿应了一声，把多拿的碗放回柜里：“好，下次想吃什么，提前告诉我。”她没把这次婉拒说成见外，只把炉火调小了一些。"
+          }
+        ]
+      },
+      {
+        "id": "choose-vegetable",
+        "text": "桌上有萝卜和青菜，汤锅在小火里轻响。科拿把盐罐移远一点，说今天先少放一些。",
+        "choices": [
+          {
+            "id": "cook-radish",
+            "label": "洗好萝卜，切成小块放进汤里",
+            "intentPhrases": [
+              "洗萝卜",
+              "切萝卜",
+              "萝卜汤"
+            ],
+            "success": true,
+            "nextStage": "after-supper",
+            "text": "你把萝卜洗好切成小块，科拿扶住案板。她尝了口汤，又补了点水：“差点又放咸了，还好有人一起看着。”萝卜煮软后，你们就着热汤吃了饭，一起收好了碗。"
+          },
+          {
+            "id": "cook-greens",
+            "label": "把青菜洗净，最后放进汤里",
+            "intentPhrases": [
+              "洗青菜",
+              "青菜汤",
+              "青菜下锅"
+            ],
+            "success": true,
+            "nextStage": "after-supper",
+            "text": "你把青菜洗净，等汤滚开才放进去。科拿看着仍然翠绿的叶子笑了：“原来我总是放得太早。”她替你腾出锅边的位置，饭后两人把碗叠好，谁也没急着离开桌边。"
+          }
+        ]
+      },
+      {
+        "id": "after-supper",
+        "text": "晚饭后，科拿把碗立在架上，将窗关小一点。她捧着热茶在你对面坐下，安静了一会儿。",
+        "stageLines": [
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "害羞",
+            "outfitKey": "pose-home",
+            "text": "我本来想，找一件需要你帮忙的小事，就能自然地请你来。后来觉得，那样不太坦白。"
+          },
+          {
+            "speaker": "科拿",
+            "portraitId": "lorelei",
+            "emotion": "亲昵",
+            "outfitKey": "pose-home",
+            "text": "我想和你交往，也想让你看见我不那么能干的时候。你愿意吗？想慢一点，或只做朋友，我都听。"
+          }
+        ],
+        "performance": {
+          "emotion": "亲昵",
+          "poseIntent": "空手坐在对面，先说出自己的心意，再等待玩家回答",
+          "camera": "保持科拿家平视中景，不切换场地",
+          "music": "camp-epilogue"
+        },
+        "choices": [
+          {
+            "id": "choose-each-other",
+            "label": "告诉科拿我也愿意和你正式交往",
+            "intentPhrases": [
+              "告诉科拿我也愿意和你正式交往"
+            ],
+            "success": true,
+            "text": "你说，自己也愿意和她正式交往，包括没有任务、也没有精彩比赛的普通日子。科拿垂眼笑了一下，再抬头认真应你：“那以后，我会直接说想见你。”她把手边的茶推给你，没有替你许下更多。",
+            "relationship": {
+              "stage": "dating",
+              "label": "你与科拿在实际日常相处后明确确认交往，双方自愿成为恋人。"
+            }
+          },
+          {
+            "id": "keep-learning",
+            "label": "回应科拿的好感并选择继续慢慢相处",
+            "intentPhrases": [
+              "回应科拿的好感并选择继续慢慢相处"
+            ],
+            "success": true,
+            "text": "你回应她的好感，也说想再慢慢了解。科拿把椅子坐得放松了些：“好。一顿饭，本来也不该逼人赶着下结论。”她问你要不要添水，给你留足考虑的时间。",
+            "relationship": {
+              "stage": "ambiguous",
+              "label": "你与科拿互有好感并实际共同用餐，选择继续慢慢了解，尚未确认交往。"
+            }
+          },
+          {
+            "id": "choose-friendship",
+            "label": "向科拿明确选择朋友关系",
+            "intentPhrases": [
+              "向科拿明确选择朋友关系"
+            ],
+            "success": true,
+            "text": "你说，自己更愿意以朋友身份相处。科拿听完，点头：“谢谢你没有为了让我高兴而答应。”她把空碗放回原处，又说朋友来吃饭，也可以不带待办的事。",
+            "relationship": {
+              "stage": "friends",
+              "label": "玩家在实际相处后明确选择朋友关系，科拿接受并尊重边界。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,502 @@
+{
+  "source": "pret/pokefirered ce6406d8c2eaf46d543c8a2606de0c3cb1951982 src/data/wild_encounters.json",
+  "areas": {
+    "east": {
+      "firered": {
+        "sourceMap": "MAP_SAFARI_ZONE_EAST",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 32,
+            "minLevel": 24,
+            "maxLevel": 24,
+            "weight": 20
+          },
+          {
+            "id": 84,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 10
+          },
+          {
+            "id": 33,
+            "minLevel": 33,
+            "maxLevel": 33,
+            "weight": 10
+          },
+          {
+            "id": 29,
+            "minLevel": 24,
+            "maxLevel": 24,
+            "weight": 5
+          },
+          {
+            "id": 47,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 5
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 4
+          },
+          {
+            "id": 115,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 4
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 1
+          },
+          {
+            "id": 123,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      },
+      "leafgreen": {
+        "sourceMap": "MAP_SAFARI_ZONE_EAST",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 29,
+            "minLevel": 24,
+            "maxLevel": 24,
+            "weight": 20
+          },
+          {
+            "id": 84,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 10
+          },
+          {
+            "id": 30,
+            "minLevel": 33,
+            "maxLevel": 33,
+            "weight": 10
+          },
+          {
+            "id": 32,
+            "minLevel": 24,
+            "maxLevel": 24,
+            "weight": 5
+          },
+          {
+            "id": 47,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 5
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 4
+          },
+          {
+            "id": 115,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 4
+          },
+          {
+            "id": 46,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 1
+          },
+          {
+            "id": 127,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "north": {
+      "firered": {
+        "sourceMap": "MAP_SAFARI_ZONE_NORTH",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 111,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 32,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 27,
+            "maxLevel": 27,
+            "weight": 10
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 33,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 10
+          },
+          {
+            "id": 30,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 5
+          },
+          {
+            "id": 49,
+            "minLevel": 32,
+            "maxLevel": 32,
+            "weight": 5
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 4
+          },
+          {
+            "id": 113,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 4
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 1
+          },
+          {
+            "id": 128,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      },
+      "leafgreen": {
+        "sourceMap": "MAP_SAFARI_ZONE_NORTH",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 111,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 29,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 27,
+            "maxLevel": 27,
+            "weight": 10
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 30,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 10
+          },
+          {
+            "id": 33,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 5
+          },
+          {
+            "id": 49,
+            "minLevel": 32,
+            "maxLevel": 32,
+            "weight": 5
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 4
+          },
+          {
+            "id": 113,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 4
+          },
+          {
+            "id": 46,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 1
+          },
+          {
+            "id": 128,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "west": {
+      "firered": {
+        "sourceMap": "MAP_SAFARI_ZONE_WEST",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 84,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 32,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 27,
+            "maxLevel": 27,
+            "weight": 10
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 33,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 10
+          },
+          {
+            "id": 29,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 5
+          },
+          {
+            "id": 49,
+            "minLevel": 32,
+            "maxLevel": 32,
+            "weight": 5
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 4
+          },
+          {
+            "id": 128,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 4
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 1
+          },
+          {
+            "id": 115,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      },
+      "leafgreen": {
+        "sourceMap": "MAP_SAFARI_ZONE_WEST",
+        "rate": 21,
+        "slots": [
+          {
+            "id": 84,
+            "minLevel": 26,
+            "maxLevel": 26,
+            "weight": 20
+          },
+          {
+            "id": 29,
+            "minLevel": 22,
+            "maxLevel": 22,
+            "weight": 20
+          },
+          {
+            "id": 102,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 10
+          },
+          {
+            "id": 102,
+            "minLevel": 27,
+            "maxLevel": 27,
+            "weight": 10
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 10
+          },
+          {
+            "id": 30,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 10
+          },
+          {
+            "id": 32,
+            "minLevel": 30,
+            "maxLevel": 30,
+            "weight": 5
+          },
+          {
+            "id": 49,
+            "minLevel": 32,
+            "maxLevel": 32,
+            "weight": 5
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 4
+          },
+          {
+            "id": 128,
+            "minLevel": 25,
+            "maxLevel": 25,
+            "weight": 4
+          },
+          {
+            "id": 48,
+            "minLevel": 23,
+            "maxLevel": 23,
+            "weight": 1
+          },
+          {
+            "id": 115,
+            "minLevel": 28,
+            "maxLevel": 28,
+            "weight": 1
+          }
+        ]
+      }
+    }
+  },
+  "mechanicsSource": "pret/pokefirered ce6406d8c2eaf46d543c8a2606de0c3cb1951982 src/data/pokemon/species_info.h",
+  "speciesMechanics": {
+    "46": {
+      "catchRate": 190,
+      "fleeRate": 50
+    },
+    "49": {
+      "catchRate": 75,
+      "fleeRate": 75
+    },
+    "84": {
+      "catchRate": 190,
+      "fleeRate": 50
+    },
+    "115": {
+      "catchRate": 45,
+      "fleeRate": 125
+    },
+    "128": {
+      "catchRate": 45,
+      "fleeRate": 125
+    }
+  }
+}

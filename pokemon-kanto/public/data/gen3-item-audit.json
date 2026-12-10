@@ -7,11 +7,13 @@
   },
   "sourceRows": 375,
   "counts": {
-    "catalogued": 212,
-    "native-service-or-story": 16,
-    "not-implemented": 79
+    "catalogued": 213,
+    "native-service-or-story": 51,
+    "source-inert": 34,
+    "source-compatibility": 2,
+    "not-implemented": 7
   },
-  "meaning": "数据目录、原生设施/剧情与未实现分开记录；catalogued不是逐项原卡行为完全一致的声明。",
+  "meaning": "catalogued只说明旧目录存在；新覆盖表进一步区分可操作、适配、source-inert、source-compatibility、unsupported-roster与仍缺系统，不宣称307物品逐项原版复刻。",
   "items": [
     {
       "sourceId": "ITEM_MASTER_BALL",
@@ -24,7 +26,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ULTRA_BALL",
@@ -37,7 +40,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GREAT_BALL",
@@ -50,7 +54,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POKE_BALL",
@@ -63,7 +68,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SAFARI_BALL",
@@ -72,7 +78,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "狩猎设施独立球数与捕获计算"
+      "note": "狩猎设施独立球数与捕获计算",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NET_BALL",
@@ -85,7 +92,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DIVE_BALL",
@@ -98,7 +106,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NEST_BALL",
@@ -111,7 +120,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_REPEAT_BALL",
@@ -124,7 +134,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TIMER_BALL",
@@ -137,7 +148,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LUXURY_BALL",
@@ -150,7 +162,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PREMIER_BALL",
@@ -163,7 +176,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POTION",
@@ -176,7 +190,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ANTIDOTE",
@@ -189,7 +204,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BURN_HEAL",
@@ -202,7 +218,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ICE_HEAL",
@@ -215,7 +232,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_AWAKENING",
@@ -228,7 +246,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PARALYZE_HEAL",
@@ -241,7 +260,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FULL_RESTORE",
@@ -254,7 +274,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAX_POTION",
@@ -267,7 +288,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HYPER_POTION",
@@ -280,7 +302,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SUPER_POTION",
@@ -293,7 +316,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FULL_HEAL",
@@ -306,7 +330,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_REVIVE",
@@ -319,7 +344,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAX_REVIVE",
@@ -332,7 +358,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FRESH_WATER",
@@ -345,7 +372,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SODA_POP",
@@ -358,7 +386,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LEMONADE",
@@ -371,7 +400,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MOOMOO_MILK",
@@ -379,8 +409,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 500,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "仅在实际拥有时可使用，不添加商店、掉落或奖励。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ENERGY_POWDER",
@@ -393,7 +424,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ENERGY_ROOT",
@@ -406,7 +438,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HEAL_POWDER",
@@ -419,7 +452,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_REVIVAL_HERB",
@@ -432,7 +466,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ETHER",
@@ -445,7 +480,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAX_ETHER",
@@ -458,7 +494,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ELIXIR",
@@ -471,7 +508,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAX_ELIXIR",
@@ -484,7 +522,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LAVA_COOKIE",
@@ -492,8 +531,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "仅在实际拥有时可使用，不添加商店、掉落或奖励。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLUE_FLUTE",
@@ -506,7 +546,8 @@
       "bagUse": true,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_YELLOW_FLUTE",
@@ -519,7 +560,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RED_FLUTE",
@@ -532,7 +574,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLACK_FLUTE",
@@ -540,8 +583,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 400,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WHITE_FLUTE",
@@ -549,8 +593,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 500,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BERRY_JUICE",
@@ -563,7 +608,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SACRED_ASH",
@@ -576,7 +622,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SHOAL_SALT",
@@ -584,8 +631,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 20,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SHOAL_SHELL",
@@ -593,8 +641,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 20,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RED_SHARD",
@@ -602,8 +651,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLUE_SHARD",
@@ -611,8 +661,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_YELLOW_SHARD",
@@ -620,8 +671,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GREEN_SHARD",
@@ -629,8 +681,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HP_UP",
@@ -643,7 +696,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PROTEIN",
@@ -656,7 +710,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_IRON",
@@ -669,7 +724,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CARBOS",
@@ -682,7 +738,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CALCIUM",
@@ -695,7 +752,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RARE_CANDY",
@@ -708,7 +766,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PP_UP",
@@ -721,7 +780,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ZINC",
@@ -734,7 +794,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PP_MAX",
@@ -747,7 +808,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GUARD_SPEC",
@@ -760,7 +822,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DIRE_HIT",
@@ -773,7 +836,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_X_ATTACK",
@@ -786,7 +850,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_X_DEFEND",
@@ -799,7 +864,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_X_SPEED",
@@ -812,7 +878,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_X_ACCURACY",
@@ -825,7 +892,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_X_SPECIAL",
@@ -838,7 +906,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POKE_DOLL",
@@ -851,7 +920,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FLUFFY_TAIL",
@@ -864,7 +934,8 @@
       "bagUse": false,
       "battleMedicineOrBall": true,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SUPER_REPEL",
@@ -872,8 +943,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 500,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAX_REPEL",
@@ -881,8 +953,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 700,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ESCAPE_ROPE",
@@ -890,8 +963,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 550,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_REPEL",
@@ -899,8 +973,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 350,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SUN_STONE",
@@ -908,8 +983,12 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 2100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "catalogued",
+      "note": "按固定FRLG进化表支持臭臭花与向日种子；跨151目标需要全国图鉴，失败不消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json",
+      "category": "evolution",
+      "bagUse": true,
+      "battleMedicineOrBall": false
     },
     {
       "sourceId": "ITEM_MOON_STONE",
@@ -922,7 +1001,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FIRE_STONE",
@@ -935,7 +1015,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_THUNDER_STONE",
@@ -948,7 +1029,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WATER_STONE",
@@ -961,7 +1043,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LEAF_STONE",
@@ -974,7 +1057,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TINY_MUSHROOM",
@@ -987,7 +1071,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BIG_MUSHROOM",
@@ -1000,7 +1085,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PEARL",
@@ -1008,8 +1094,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 1400,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BIG_PEARL",
@@ -1017,8 +1104,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 7500,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_STARDUST",
@@ -1026,8 +1114,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 2000,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_STAR_PIECE",
@@ -1035,8 +1124,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 9800,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "实际持有且处于既有商店时出售，不新增获得来源。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NUGGET",
@@ -1049,7 +1139,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HEART_SCALE",
@@ -1057,8 +1148,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ORANGE_MAIL",
@@ -1066,8 +1158,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HARBOR_MAIL",
@@ -1075,8 +1168,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GLITTER_MAIL",
@@ -1084,8 +1178,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MECH_MAIL",
@@ -1093,8 +1188,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WOOD_MAIL",
@@ -1102,8 +1198,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WAVE_MAIL",
@@ -1111,8 +1208,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BEAD_MAIL",
@@ -1120,8 +1218,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SHADOW_MAIL",
@@ -1129,8 +1228,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TROPIC_MAIL",
@@ -1138,8 +1238,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DREAM_MAIL",
@@ -1147,8 +1248,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FAB_MAIL",
@@ -1156,8 +1258,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RETRO_MAIL",
@@ -1165,8 +1268,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 50,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "采用玩家正文而非原作Easy Chat词组界面；已有邮件阅读/收纳，尚无原作联机寄送和专用写信表单。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CHERI_BERRY",
@@ -1179,7 +1283,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CHESTO_BERRY",
@@ -1192,7 +1297,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PECHA_BERRY",
@@ -1205,7 +1311,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RAWST_BERRY",
@@ -1218,7 +1325,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ASPEAR_BERRY",
@@ -1231,7 +1339,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LEPPA_BERRY",
@@ -1244,7 +1353,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ORAN_BERRY",
@@ -1257,7 +1367,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PERSIM_BERRY",
@@ -1270,7 +1381,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LUM_BERRY",
@@ -1283,7 +1395,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SITRUS_BERRY",
@@ -1296,7 +1409,8 @@
       "bagUse": true,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FIGY_BERRY",
@@ -1309,7 +1423,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WIKI_BERRY",
@@ -1322,7 +1437,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAGO_BERRY",
@@ -1335,7 +1451,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_AGUAV_BERRY",
@@ -1348,7 +1465,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_IAPAPA_BERRY",
@@ -1361,7 +1479,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RAZZ_BERRY",
@@ -1374,7 +1493,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLUK_BERRY",
@@ -1387,7 +1507,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NANAB_BERRY",
@@ -1400,7 +1521,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WEPEAR_BERRY",
@@ -1413,7 +1535,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PINAP_BERRY",
@@ -1426,7 +1549,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POMEG_BERRY",
@@ -1439,7 +1563,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_KELPSY_BERRY",
@@ -1452,7 +1577,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_QUALOT_BERRY",
@@ -1465,7 +1591,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HONDEW_BERRY",
@@ -1478,7 +1605,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GREPA_BERRY",
@@ -1491,7 +1619,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TAMATO_BERRY",
@@ -1504,7 +1633,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CORNN_BERRY",
@@ -1517,7 +1647,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAGOST_BERRY",
@@ -1530,7 +1661,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RABUTA_BERRY",
@@ -1543,7 +1675,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NOMEL_BERRY",
@@ -1556,7 +1689,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SPELON_BERRY",
@@ -1569,7 +1703,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PAMTRE_BERRY",
@@ -1582,7 +1717,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WATMEL_BERRY",
@@ -1595,7 +1731,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DURIN_BERRY",
@@ -1608,7 +1745,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BELUE_BERRY",
@@ -1621,7 +1759,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LIECHI_BERRY",
@@ -1634,7 +1773,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GANLON_BERRY",
@@ -1647,7 +1787,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SALAC_BERRY",
@@ -1660,7 +1801,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PETAYA_BERRY",
@@ -1673,7 +1815,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_APICOT_BERRY",
@@ -1686,7 +1829,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LANSAT_BERRY",
@@ -1699,7 +1843,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_STARF_BERRY",
@@ -1712,7 +1857,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ENIGMA_BERRY",
@@ -1725,7 +1871,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BRIGHT_POWDER",
@@ -1738,7 +1885,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WHITE_HERB",
@@ -1751,7 +1899,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MACHO_BRACE",
@@ -1764,7 +1913,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_EXP_SHARE",
@@ -1777,7 +1927,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_QUICK_CLAW",
@@ -1790,7 +1941,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SOOTHE_BELL",
@@ -1803,7 +1955,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MENTAL_HERB",
@@ -1816,7 +1969,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CHOICE_BAND",
@@ -1829,7 +1983,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_KINGS_ROCK",
@@ -1842,7 +1997,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SILVER_POWDER",
@@ -1855,7 +2011,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_AMULET_COIN",
@@ -1868,7 +2025,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CLEANSE_TAG",
@@ -1876,8 +2034,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 200,
       "cartridgeHeldEffect": "HOLD_EFFECT_REPEL",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "普通主动观察采用原作整数遭遇率倍率；尚无原作连续步行遭遇循环。喷雾按真实逐格移动/一次主动观察或探索扣步；宏观旅行不编造步数。离洞绳只返回实际记录入口，缺入口的旧存档拒绝消耗。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SOUL_DEW",
@@ -1890,7 +2049,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DEEP_SEA_TOOTH",
@@ -1903,7 +2063,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DEEP_SEA_SCALE",
@@ -1916,7 +2077,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SMOKE_BALL",
@@ -1929,7 +2091,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_EVERSTONE",
@@ -1942,7 +2105,8 @@
       "category": "held",
       "bagUse": false,
       "battleMedicineOrBall": false,
-      "heldAdapter": true
+      "heldAdapter": true,
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FOCUS_BAND",
@@ -1955,7 +2119,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LUCKY_EGG",
@@ -1968,7 +2133,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SCOPE_LENS",
@@ -1981,7 +2147,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_METAL_COAT",
@@ -1994,7 +2161,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LEFTOVERS",
@@ -2007,7 +2175,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DRAGON_SCALE",
@@ -2020,7 +2189,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LIGHT_BALL",
@@ -2033,7 +2203,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SOFT_SAND",
@@ -2046,7 +2217,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HARD_STONE",
@@ -2059,7 +2231,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MIRACLE_SEED",
@@ -2072,7 +2245,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLACK_GLASSES",
@@ -2085,7 +2259,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLACK_BELT",
@@ -2098,7 +2273,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MAGNET",
@@ -2111,7 +2287,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MYSTIC_WATER",
@@ -2124,7 +2301,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SHARP_BEAK",
@@ -2137,7 +2315,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POISON_BARB",
@@ -2150,7 +2329,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_NEVER_MELT_ICE",
@@ -2163,7 +2343,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SPELL_TAG",
@@ -2176,7 +2357,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TWISTED_SPOON",
@@ -2189,7 +2371,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CHARCOAL",
@@ -2202,7 +2385,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DRAGON_FANG",
@@ -2215,7 +2399,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SILK_SCARF",
@@ -2228,7 +2413,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_UP_GRADE",
@@ -2241,7 +2427,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SHELL_BELL",
@@ -2254,7 +2441,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SEA_INCENSE",
@@ -2267,7 +2455,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LAX_INCENSE",
@@ -2280,7 +2469,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LUCKY_PUNCH",
@@ -2293,7 +2483,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_METAL_POWDER",
@@ -2306,7 +2497,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_THICK_CLUB",
@@ -2319,7 +2511,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_STICK",
@@ -2332,7 +2525,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": true,
-      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。"
+      "note": "第三世代模拟器持有物；无战斗效果的收集品不附加虚构效果。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RED_SCARF",
@@ -2340,8 +2534,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLUE_SCARF",
@@ -2349,8 +2544,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_PINK_SCARF",
@@ -2358,8 +2554,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GREEN_SCARF",
@@ -2367,8 +2564,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_YELLOW_SCARF",
@@ -2376,8 +2574,9 @@
       "sourcePocket": "POCKET_ITEMS",
       "sourcePrice": 100,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG没有丰缘浅滩兑换、碎片兑换、心之鳞片回忆或华丽大赛效果；保留源码无战斗效果，不把外传用途移植成关都功能。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MACH_BIKE",
@@ -2385,8 +2584,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-compatibility",
+      "note": "FRLG源码共用自行车回调，但这两种丰缘车没有本作正常获得渠道；本版未实现它们的专用运动能力，不将其说成完全无函数。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_COIN_CASE",
@@ -2395,7 +2595,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "玉虹游戏厅代币盒与9999上限"
+      "note": "玉虹游戏厅代币盒与9999上限",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ITEMFINDER",
@@ -2404,7 +2605,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "30种拥有图鉴领取与隐藏物品搜寻"
+      "note": "30种拥有图鉴领取与隐藏物品搜寻",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_OLD_ROD",
@@ -2412,8 +2614,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GOOD_ROD",
@@ -2421,8 +2624,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SUPER_ROD",
@@ -2430,8 +2634,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "使用当地版本的原作钓竿池与等级；是宏观地点垂钓操作，尚无原版面朝水格判定、咬钩等待和按键小游戏；不凭空发放钓竿。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SS_TICKET",
@@ -2440,7 +2645,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "正辉与圣安奴号剧情许可"
+      "note": "正辉与圣安奴号剧情许可",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CONTEST_PASS",
@@ -2448,8 +2654,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_WAILMER_PAIL",
@@ -2457,8 +2664,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DEVON_GOODS",
@@ -2466,8 +2674,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SOOT_SACK",
@@ -2475,8 +2684,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BASEMENT_KEY",
@@ -2484,8 +2694,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ACRO_BIKE",
@@ -2493,8 +2704,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-compatibility",
+      "note": "FRLG源码共用自行车回调，但这两种丰缘车没有本作正常获得渠道；本版未实现它们的专用运动能力，不将其说成完全无函数。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POKEBLOCK_CASE",
@@ -2502,8 +2714,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LETTER",
@@ -2511,8 +2724,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_EON_TICKET",
@@ -2520,8 +2734,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RED_ORB",
@@ -2529,8 +2744,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BLUE_ORB",
@@ -2538,8 +2754,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SCANNER",
@@ -2547,8 +2764,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GO_GOGGLES",
@@ -2556,8 +2774,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_METEORITE",
@@ -2565,8 +2784,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ROOM_1_KEY",
@@ -2574,8 +2794,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ROOM_2_KEY",
@@ -2583,8 +2804,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ROOM_4_KEY",
@@ -2592,8 +2814,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ROOM_6_KEY",
@@ -2601,8 +2824,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_STORAGE_KEY",
@@ -2610,8 +2834,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_ROOT_FOSSIL",
@@ -2619,8 +2844,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CLAW_FOSSIL",
@@ -2628,8 +2854,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DEVON_SCOPE",
@@ -2637,8 +2864,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG兼容条目，正常关都没有其对应丰缘剧情或设施；不凭空开启外传系统。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM01",
@@ -2651,7 +2879,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM02",
@@ -2664,7 +2893,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM03",
@@ -2677,7 +2907,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM04",
@@ -2690,7 +2921,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM05",
@@ -2703,7 +2935,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM06",
@@ -2716,7 +2949,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM07",
@@ -2729,7 +2963,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM08",
@@ -2742,7 +2977,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM09",
@@ -2755,7 +2991,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM10",
@@ -2768,7 +3005,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM11",
@@ -2781,7 +3019,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM12",
@@ -2794,7 +3033,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM13",
@@ -2807,7 +3047,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM14",
@@ -2820,7 +3061,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM15",
@@ -2833,7 +3075,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM16",
@@ -2846,7 +3089,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM17",
@@ -2859,7 +3103,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM18",
@@ -2872,7 +3117,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM19",
@@ -2885,7 +3131,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM20",
@@ -2898,7 +3145,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM21",
@@ -2911,7 +3159,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM22",
@@ -2924,7 +3173,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM23",
@@ -2937,7 +3187,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM24",
@@ -2950,7 +3201,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM25",
@@ -2963,7 +3215,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM26",
@@ -2976,7 +3229,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM27",
@@ -2989,7 +3243,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM28",
@@ -3002,7 +3257,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM29",
@@ -3015,7 +3271,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM30",
@@ -3028,7 +3285,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM31",
@@ -3041,7 +3299,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM32",
@@ -3054,7 +3313,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM33",
@@ -3067,7 +3327,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM34",
@@ -3080,7 +3341,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM35",
@@ -3093,7 +3355,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM36",
@@ -3106,7 +3369,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM37",
@@ -3119,7 +3383,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM38",
@@ -3132,7 +3397,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM39",
@@ -3145,7 +3411,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM40",
@@ -3158,7 +3425,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM41",
@@ -3171,7 +3439,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM42",
@@ -3184,7 +3453,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM43",
@@ -3197,7 +3467,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM44",
@@ -3210,7 +3481,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM45",
@@ -3223,7 +3495,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM46",
@@ -3236,7 +3509,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM47",
@@ -3249,7 +3523,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM48",
@@ -3262,7 +3537,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM49",
@@ -3275,7 +3551,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM50",
@@ -3288,7 +3565,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM01",
@@ -3301,7 +3579,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM02",
@@ -3314,7 +3593,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM03",
@@ -3327,7 +3607,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM04",
@@ -3340,7 +3621,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM05",
@@ -3353,7 +3635,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM06",
@@ -3366,7 +3649,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM07",
@@ -3379,7 +3663,8 @@
       "bagUse": false,
       "battleMedicineOrBall": false,
       "heldAdapter": false,
-      "note": "目录可用不等于所有取得地点与外围操作均已实现。"
+      "note": "目录可用不等于所有取得地点与外围操作均已实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HM08",
@@ -3387,8 +3672,9 @@
       "sourcePocket": "POCKET_TM_CASE",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "source-inert",
+      "note": "FRLG不开放潜水，源条目fieldUseFunc为NULL；不添加潜水路线。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_OAKS_PARCEL",
@@ -3396,8 +3682,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "只交付实际持有包裹并记回执，保留已有图鉴/开局奖励；不重演缺失的原作领取链、不重复发物。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POKE_FLUTE",
@@ -3406,7 +3693,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "救出富士老人后剧情许可、唤醒12/16号道路卡比兽；未模拟战斗吹笛"
+      "note": "救出富士老人后剧情许可、唤醒12/16号道路卡比兽；未模拟战斗吹笛",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SECRET_KEY",
@@ -3415,7 +3703,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "宝可梦大宅剧情标记"
+      "note": "宝可梦大宅剧情标记",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BIKE_VOUCHER",
@@ -3424,7 +3713,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "枯叶会长剧情与华蓝兑换"
+      "note": "枯叶会长剧情与华蓝兑换",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_GOLD_TEETH",
@@ -3433,7 +3723,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "付费狩猎剧情、返回浅红园长之家与HM04"
+      "note": "付费狩猎剧情、返回浅红园长之家与HM04",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_OLD_AMBER",
@@ -3442,7 +3733,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "博物馆后门领取与红莲复活"
+      "note": "博物馆后门领取与红莲复活",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_CARD_KEY",
@@ -3451,7 +3743,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "西尔佛救援剧情标记"
+      "note": "西尔佛救援剧情标记",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_LIFT_KEY",
@@ -3460,7 +3753,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "火箭基地剧情标记"
+      "note": "火箭基地剧情标记",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_HELIX_FOSSIL",
@@ -3469,7 +3763,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "月见山选择、红莲研究所交付与下一故事轮领取"
+      "note": "月见山选择、红莲研究所交付与下一故事轮领取",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_DOME_FOSSIL",
@@ -3478,7 +3773,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "月见山选择、红莲研究所交付与下一故事轮领取"
+      "note": "月见山选择、红莲研究所交付与下一故事轮领取",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SILPH_SCOPE",
@@ -3487,7 +3783,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "火箭基地剧情标记与宝可梦塔事件前置"
+      "note": "火箭基地剧情标记与宝可梦塔事件前置",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BICYCLE",
@@ -3496,7 +3793,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "自行车券兑换剧情；没有逐格骑车物理"
+      "note": "自行车券兑换剧情；没有逐格骑车物理",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TOWN_MAP",
@@ -3504,8 +3802,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_VS_SEEKER",
@@ -3513,8 +3812,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "145组关都/151可支持路人原再战表与230份队伍；仅实际地图邻近对象，首次真实胜场才可再战。当前7格方形范围近似原屏幕可见范围；宏观通用职业胜场不冒充具名胜场。未逐帧复刻原作跳动响应与移动脚本。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_FAME_CHECKER",
@@ -3522,8 +3822,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "96条中文转述与75个可证明无条件触发的源码标签已登记。只有真实相邻地图交互匹配的安全标签才记入；涉及战斗/剧情条件与七岛的标签未由通用脚本VM执行，不能保证本版收齐96条；原作满页个人赠言/精灵图界面未复刻。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TM_CASE",
@@ -3531,8 +3832,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_BERRY_POUCH",
@@ -3540,8 +3842,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "城镇地图显示已有宏观连通关系，TM盒和树果袋只列实际库存；不是原版像素菜单复刻，不新增物品。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TEACHY_TV",
@@ -3549,8 +3852,9 @@
       "sourcePocket": "POCKET_KEY_ITEMS",
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
-      "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "coverage": "native-service-or-story",
+      "note": "提供与本项目操作一致的文字说明，未复刻原版电视录像。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TRI_PASS",
@@ -3559,7 +3863,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需一至三岛航线与事件，本版未实现完整七岛。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RAINBOW_PASS",
@@ -3568,7 +3873,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需七岛航线与事件，本版未实现完整七岛。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_TEA",
@@ -3577,7 +3883,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "native-service-or-story",
-      "note": "玉虹公馆领取、金黄守卫首次放行消耗并保存关卡开放标记"
+      "note": "玉虹公馆领取、金黄守卫首次放行消耗并保存关卡开放标记",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_MYSTIC_TICKET",
@@ -3586,7 +3893,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需活动票与肚脐岩航线/事件，本版未实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_AURORA_TICKET",
@@ -3595,7 +3903,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需活动票与诞生岛三角谜题，本版未实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_POWDER_JAR",
@@ -3604,7 +3913,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "可查看已有粉末数；FRLG联机树果粉碎小游戏、积分与兑换未实现，不从0凭空发粉末。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_RUBY",
@@ -3613,7 +3923,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需灯火山、七岛网络机与交易事件，本版未实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     },
     {
       "sourceId": "ITEM_SAPPHIRE",
@@ -3622,7 +3933,8 @@
       "sourcePrice": 0,
       "cartridgeHeldEffect": "HOLD_EFFECT_NONE",
       "coverage": "not-implemented",
-      "note": "本版没有该原作物品的完整可玩入口或效果，不把源码存在当作已经实现。"
+      "note": "需点之穴、火箭队仓库及网络机事件，本版未实现。",
+      "gameplayAudit": "frlg-item-gameplay-coverage.json"
     }
   ]
 }

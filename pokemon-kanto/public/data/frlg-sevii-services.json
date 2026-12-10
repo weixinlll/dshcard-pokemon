@@ -1,0 +1,622 @@
+{
+  "sourceRevision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "trainers": {
+    "BIKER_GOON": {
+      "team": [
+        {
+          "level": 37,
+          "speciesId": 109,
+          "moves": [
+            "haze",
+            "smokescreen",
+            "sludge",
+            "tackle"
+          ]
+        },
+        {
+          "level": 37,
+          "speciesId": 88,
+          "moves": [
+            "acidarmor",
+            "screech",
+            "minimize",
+            "sludge"
+          ]
+        }
+      ]
+    },
+    "BIKER_GOON_2": {
+      "team": [
+        {
+          "level": 38,
+          "speciesId": 109,
+          "moves": [
+            "haze",
+            "smokescreen",
+            "sludge",
+            "tackle"
+          ]
+        }
+      ]
+    },
+    "BIKER_GOON_3": {
+      "team": [
+        {
+          "level": 38,
+          "speciesId": 88
+        }
+      ]
+    },
+    "CUE_BALL_PAXTON": {
+      "team": [
+        {
+          "level": 39,
+          "speciesId": 110
+        },
+        {
+          "level": 39,
+          "speciesId": 89
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_43": {
+      "team": [
+        {
+          "level": 37,
+          "speciesId": 104
+        },
+        {
+          "level": 37,
+          "speciesId": 105
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_44": {
+      "team": [
+        {
+          "level": 35,
+          "speciesId": 19
+        },
+        {
+          "level": 35,
+          "speciesId": 20
+        },
+        {
+          "level": 35,
+          "speciesId": 27
+        },
+        {
+          "level": 35,
+          "speciesId": 28
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_45": {
+      "team": [
+        {
+          "level": 38,
+          "speciesId": 41
+        },
+        {
+          "level": 38,
+          "speciesId": 41
+        },
+        {
+          "level": 38,
+          "speciesId": 42
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_42": {
+      "team": [
+        {
+          "level": 49,
+          "speciesId": 228
+        },
+        {
+          "level": 49,
+          "speciesId": 228
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_47": {
+      "team": [
+        {
+          "level": 48,
+          "speciesId": 66
+        },
+        {
+          "level": 48,
+          "speciesId": 66
+        },
+        {
+          "level": 48,
+          "speciesId": 67
+        }
+      ]
+    },
+    "TEAM_ROCKET_GRUNT_48": {
+      "team": [
+        {
+          "level": 49,
+          "speciesId": 97
+        },
+        {
+          "level": 49,
+          "speciesId": 97
+        }
+      ]
+    },
+    "TEAM_ROCKET_ADMIN": {
+      "team": [
+        {
+          "level": 52,
+          "speciesId": 89,
+          "moves": [
+            "sludgebomb",
+            "screech",
+            "minimize",
+            "rocktomb"
+          ]
+        },
+        {
+          "level": 53,
+          "speciesId": 24,
+          "moves": [
+            "sludgebomb",
+            "bite",
+            "earthquake",
+            "irontail"
+          ]
+        },
+        {
+          "level": 54,
+          "speciesId": 45,
+          "moves": [
+            "sludgebomb",
+            "gigadrain",
+            "sleeppowder",
+            "stunspore"
+          ]
+        }
+      ],
+      "items": {
+        "hyperpotion": 1
+      }
+    },
+    "TEAM_ROCKET_ADMIN_2": {
+      "team": [
+        {
+          "level": 53,
+          "speciesId": 42,
+          "moves": [
+            "confuseray",
+            "sludgebomb",
+            "aircutter",
+            "shadowball"
+          ]
+        },
+        {
+          "level": 54,
+          "speciesId": 110,
+          "moves": [
+            "sludgebomb",
+            "thunderbolt",
+            "explosion",
+            "shadowball"
+          ]
+        },
+        {
+          "level": 55,
+          "speciesId": 229,
+          "moves": [
+            "flamethrower",
+            "crunch",
+            "irontail",
+            "shadowball"
+          ]
+        }
+      ],
+      "items": {
+        "hyperpotion": 1
+      }
+    },
+    "SCIENTIST_GIDEON": {
+      "team": [
+        {
+          "level": 46,
+          "speciesId": 100,
+          "moves": [
+            "swift",
+            "screech",
+            "spark",
+            "sonicboom"
+          ]
+        },
+        {
+          "level": 46,
+          "speciesId": 101,
+          "moves": [
+            "spark",
+            "sonicboom",
+            "screech",
+            "charge"
+          ]
+        },
+        {
+          "level": 46,
+          "speciesId": 81,
+          "moves": [
+            "screech",
+            "swift",
+            "spark",
+            "thunderwave"
+          ]
+        },
+        {
+          "level": 46,
+          "speciesId": 82,
+          "moves": [
+            "triattack",
+            "spark",
+            "thunderwave",
+            "sonicboom"
+          ]
+        },
+        {
+          "level": 46,
+          "speciesId": 137,
+          "moves": [
+            "triattack",
+            "conversion",
+            "recover",
+            "psybeam"
+          ]
+        }
+      ]
+    }
+  },
+  "powder": {
+    "cheriberry": 20,
+    "chestoberry": 20,
+    "pechaberry": 20,
+    "rawstberry": 20,
+    "aspearberry": 20,
+    "leppaberry": 30,
+    "oranberry": 30,
+    "persimberry": 30,
+    "lumberry": 30,
+    "sitrusberry": 30,
+    "figyberry": 50,
+    "wikiberry": 50,
+    "magoberry": 50,
+    "aguavberry": 50,
+    "iapapaberry": 50,
+    "razzberry": 70,
+    "blukberry": 70,
+    "nanabberry": 70,
+    "wepearberry": 70,
+    "pinapberry": 70,
+    "pomegberry": 100,
+    "kelpsyberry": 100,
+    "qualotberry": 100,
+    "hondewberry": 100,
+    "grepaberry": 100,
+    "tamatoberry": 150,
+    "cornnberry": 150,
+    "magostberry": 150,
+    "rabutaberry": 150,
+    "nomelberry": 150,
+    "spelonberry": 250,
+    "pamtreberry": 250,
+    "watmelberry": 250,
+    "durinberry": 250,
+    "belueberry": 250,
+    "liechiberry": 500,
+    "ganlonberry": 500,
+    "salacberry": 500,
+    "petayaberry": 500,
+    "apicotberry": 500,
+    "lansatberry": 750,
+    "starfberry": 750
+  },
+  "prices": {
+    "energypowder": 50,
+    "energyroot": 80,
+    "healpowder": 50,
+    "revivalherb": 300,
+    "protein": 1000,
+    "iron": 1000,
+    "carbos": 1000,
+    "calcium": 1000,
+    "zinc": 1000,
+    "hpup": 1000,
+    "ppup": 3000
+  },
+  "levelMoves": {
+    "228": [
+      {
+        "level": 1,
+        "move": "leer"
+      },
+      {
+        "level": 1,
+        "move": "ember"
+      },
+      {
+        "level": 7,
+        "move": "howl"
+      },
+      {
+        "level": 13,
+        "move": "smog"
+      },
+      {
+        "level": 19,
+        "move": "roar"
+      },
+      {
+        "level": 25,
+        "move": "bite"
+      },
+      {
+        "level": 31,
+        "move": "odorsleuth"
+      },
+      {
+        "level": 37,
+        "move": "feintattack"
+      },
+      {
+        "level": 43,
+        "move": "flamethrower"
+      },
+      {
+        "level": 49,
+        "move": "crunch"
+      }
+    ],
+    "229": [
+      {
+        "level": 1,
+        "move": "leer"
+      },
+      {
+        "level": 1,
+        "move": "ember"
+      },
+      {
+        "level": 1,
+        "move": "howl"
+      },
+      {
+        "level": 7,
+        "move": "howl"
+      },
+      {
+        "level": 13,
+        "move": "smog"
+      },
+      {
+        "level": 19,
+        "move": "roar"
+      },
+      {
+        "level": 27,
+        "move": "bite"
+      },
+      {
+        "level": 35,
+        "move": "odorsleuth"
+      },
+      {
+        "level": 43,
+        "move": "feintattack"
+      },
+      {
+        "level": 51,
+        "move": "flamethrower"
+      },
+      {
+        "level": 59,
+        "move": "crunch"
+      }
+    ],
+    "249": [
+      {
+        "level": 1,
+        "move": "whirlwind"
+      },
+      {
+        "level": 11,
+        "move": "safeguard"
+      },
+      {
+        "level": 22,
+        "move": "gust"
+      },
+      {
+        "level": 33,
+        "move": "recover"
+      },
+      {
+        "level": 44,
+        "move": "hydropump"
+      },
+      {
+        "level": 55,
+        "move": "raindance"
+      },
+      {
+        "level": 66,
+        "move": "swift"
+      },
+      {
+        "level": 77,
+        "move": "aeroblast"
+      },
+      {
+        "level": 88,
+        "move": "ancientpower"
+      },
+      {
+        "level": 99,
+        "move": "futuresight"
+      }
+    ],
+    "250": [
+      {
+        "level": 1,
+        "move": "whirlwind"
+      },
+      {
+        "level": 11,
+        "move": "safeguard"
+      },
+      {
+        "level": 22,
+        "move": "gust"
+      },
+      {
+        "level": 33,
+        "move": "recover"
+      },
+      {
+        "level": 44,
+        "move": "fireblast"
+      },
+      {
+        "level": 55,
+        "move": "sunnyday"
+      },
+      {
+        "level": 66,
+        "move": "swift"
+      },
+      {
+        "level": 77,
+        "move": "sacredfire"
+      },
+      {
+        "level": 88,
+        "move": "ancientpower"
+      },
+      {
+        "level": 99,
+        "move": "futuresight"
+      }
+    ],
+    "386": [
+      {
+        "level": 1,
+        "move": "leer"
+      },
+      {
+        "level": 1,
+        "move": "wrap"
+      },
+      {
+        "level": 5,
+        "move": "nightshade"
+      },
+      {
+        "level": 10,
+        "move": "teleport"
+      },
+      {
+        "level": 15,
+        "move": "taunt"
+      },
+      {
+        "level": 20,
+        "move": "pursuit"
+      },
+      {
+        "level": 25,
+        "move": "psychic"
+      },
+      {
+        "level": 30,
+        "move": "superpower"
+      },
+      {
+        "level": 35,
+        "move": "cosmicpower"
+      },
+      {
+        "level": 40,
+        "move": "zapcannon"
+      },
+      {
+        "level": 45,
+        "move": "psychoboost"
+      },
+      {
+        "level": 50,
+        "move": "hyperbeam"
+      }
+    ]
+  },
+  "progression": {
+    "228": {
+      "growthRate": 1,
+      "baseExperience": 114,
+      "effort": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 1,
+        "spd": 0,
+        "spe": 0
+      }
+    },
+    "229": {
+      "growthRate": 1,
+      "baseExperience": 204,
+      "effort": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 2,
+        "spd": 0,
+        "spe": 0
+      }
+    },
+    "249": {
+      "growthRate": 1,
+      "baseExperience": 220,
+      "effort": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 3,
+        "spe": 0
+      }
+    },
+    "250": {
+      "growthRate": 1,
+      "baseExperience": 220,
+      "effort": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 3,
+        "spe": 0
+      }
+    },
+    "386": {
+      "growthRate": 1,
+      "baseExperience": 215,
+      "effort": {
+        "hp": 0,
+        "atk": 1,
+        "def": 0,
+        "spa": 1,
+        "spd": 0,
+        "spe": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "maxPending": 20,
+  "maxApprovedPerType": 40,
+  "customMoves": {
+    "enabled": false,
+    "effectsEnabled": false,
+    "limits": {
+      "nameChars": 24,
+      "descriptionChars": 300,
+      "power": { "min": 20, "max": 120 },
+      "accuracy": { "min": 50, "max": 100 },
+      "maxPp": { "min": 5, "max": 20 },
+      "priority": { "min": -3, "max": 3 },
+      "criticalHitStage": { "min": 0, "max": 2 },
+      "effectChancePercent": { "min": 0, "max": 30 }
+    }
+  }
+}

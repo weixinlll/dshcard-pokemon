@@ -1,0 +1,248 @@
+/* Shared menu surfaces. No external fonts, animation engine, or image dependencies. */
+body.native-mode.roster-mode.journey-modern {
+  --menu-ink:#23252b;--menu-muted:#626771;--menu-accent:#efb52d;
+  --menu-paper:#fff;--menu-line:#dfe2e8;
+  background:#f7f7f8;color:var(--menu-ink);font-family:system-ui,"Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=team]{--menu-accent:#e94053}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=shop]{--menu-accent:#169da8}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=map]{--menu-accent:#3688c6}
+body.native-mode.roster-mode.journey-modern .app-shell{background:transparent;max-width:1440px;margin:auto;padding:12px 24px 24px}
+body.native-mode.roster-mode.journey-modern :is(button,select,input,textarea){font:inherit}
+body.native-mode.roster-mode.journey-modern :is(button,select){min-height:44px}
+body.native-mode.roster-mode.journey-modern :is(button,summary,input,select):focus-visible{outline:3px solid #2377ce;outline-offset:3px}
+body.native-mode.roster-mode.journey-modern button{cursor:pointer;transition:background-color .14s,color .14s,transform .14s}
+body.native-mode.roster-mode.journey-modern button:disabled{opacity:.45;cursor:default}
+body.native-mode.roster-mode.journey-modern .setup-column .trainer-hud{background:#23252b;border:0;border-radius:0;color:#fff;padding:12px 20px;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .trainer-hud-meta{color:#fff;border-color:#ffffff25;gap:16px}
+body.native-mode.roster-mode.journey-modern .setup-column .hud-tabs{background:transparent;padding:12px 0;gap:8px}
+body.native-mode.roster-mode.journey-modern .setup-column .hud-tabs button{background:transparent;border:0;border-bottom:3px solid transparent;border-radius:0;color:#5b6069;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .hud-tabs button[aria-selected=true]{color:#23252b;background:#fff;border-color:var(--menu-accent)}
+body.native-mode.roster-mode.journey-modern .setup-card{border:0;border-radius:0;background:#fff;box-shadow:none;padding:20px}
+body.native-mode.roster-mode.journey-modern .setup-column .section-title h2{font-size:26px;color:#23252b;letter-spacing:-.03em}
+body.native-mode.roster-mode.journey-modern .setup-column .section-number{display:none}
+body.native-mode.roster-mode.journey-modern .setup-column .section-title .eyebrow{color:#636973;font-size:12px}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-card{padding:0;background:linear-gradient(112deg,#f7f7f8 0 36%,#f4bd36 36% 100%);overflow:hidden}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-card>.section-title{padding:20px 28px 12px;margin:0;background:transparent;color:#23252b}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-card>.section-title :is(h2,.eyebrow){color:#23252b}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-workspace{padding:8px 24px 24px;display:block}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pockets{display:flex;gap:4px;overflow-x:auto;padding:0 0 16px;scrollbar-width:thin}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pocket{border:0;border-radius:24px;background:transparent;color:#23252b;white-space:nowrap;font-weight:700;padding:8px 18px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pocket[aria-pressed=true]{background:#23252b;color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-workspace{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.7fr);gap:32px;align-items:start}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partners{display:grid;gap:8px;min-width:0}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partners h3{font-size:12px;letter-spacing:.08em;color:#676b74;margin:0 0 4px 12px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner{display:flex;align-items:center;gap:12px;border:2px solid transparent;border-radius:48px 14px 14px 48px;padding:8px 16px 8px 8px;min-height:76px;width:100%;text-align:left;background:#fff;color:#23252b;box-shadow:0 3px 0 #23252b08}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner[aria-pressed=true]{border-color:#23252b;background:#23252b;color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner img{width:60px;height:60px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner span{display:grid;grid-template-columns:1fr auto;gap:4px 10px;flex:1;min-width:0}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner strong{font-size:16px;overflow-wrap:anywhere}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner small{font-size:12px;color:inherit;opacity:.8}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-partner small:nth-last-child(1){grid-column:1/-1}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-layout{display:flex;flex-direction:column;gap:16px;min-width:0}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-list{order:0;background:transparent;border:0;border-radius:0;padding:0;max-height:42vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#23252b70 transparent;scrollbar-gutter:stable}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-list-heading{display:flex;justify-content:space-between;align-items:center;color:#604a15;border:0;margin:0 0 8px;padding:4px 20px;font-size:12px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-choice{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:52px;padding:6px 20px;border:0;border-radius:28px;background:transparent;color:#23252b;text-align:left;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-choice[aria-pressed=true]{background:#23252b;color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-choice:hover:not([aria-pressed=true]){background:#ffffff50}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-choice strong{font-size:16px;font-weight:700}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-choice>span:last-child{justify-self:end;font-size:14px;font-weight:600;white-space:nowrap}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-thumb{width:32px;height:32px;display:grid;place-items:center}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-thumb img{max-width:100%;max-height:100%;image-rendering:pixelated}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail{order:1;min-height:190px;padding:20px 24px;background:#fff;border:0;border-radius:16px;color:#23252b;box-shadow:0 5px 0 #b9831820}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-detail{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 18px;padding:0;background:transparent;border:0}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-hero-art{width:72px;height:72px;display:grid;place-items:center;background:#f7f7f8;border-radius:50%;grid-row:1/3}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-hero-art img{max-width:56px;max-height:56px;image-rendering:pixelated}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta h3{font-size:20px;margin:0;flex:1;min-width:120px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-pocket{display:none}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-quantity{color:#777b83;font-size:13px;font-weight:500}
+body.native-mode.roster-mode.journey-modern .setup-column .inventory-detail>.item-effect{grid-column:2;color:#626771;font-size:14px;line-height:1.7}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-actions :is(button,select){border:1px solid #dfe2e8;border-radius:8px;padding:8px 14px;background:#f7f7f8;color:#23252b;max-width:100%}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-actions button:not(:disabled){background:#23252b;border-color:#23252b;color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pages{display:flex;justify-content:center;align-items:center;gap:20px;padding:10px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pages button{border:0;background:#ffffff80;color:#23252b;border-radius:24px;padding:8px 16px}
+body.native-mode.roster-mode.journey-modern :is(.bag-tools-disclosure,.cosmetic-disclosure){margin:0 24px 12px;background:#ffffffbb;border:0;border-radius:8px;color:#23252b;padding:10px 16px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-extra:empty{display:none}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-card{background:linear-gradient(110deg,#f7f7f8 0 24%,#d3edff 24%)}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-grid{background:#ffffff90;border:0;border-radius:16px;padding:14px;gap:8px}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-slot{border:2px solid transparent;border-radius:10px;background:#fff;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-slot.is-empty{background:#ffffff38;border:1px dashed #abc9df}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-slot.is-selected{border-color:#23252b;background:#edf7ff}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-controls{display:flex;justify-content:center;gap:12px}
+body.native-mode.roster-mode.journey-modern .setup-column .center-card{background:linear-gradient(112deg,#f7f7f8 0 35%,#d2eef0 35%)}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-items{max-height:60vh;overflow:auto;scrollbar-gutter:stable;scrollbar-width:thin}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row{display:grid;grid-template-columns:minmax(120px,1fr) auto auto;gap:6px 18px;padding:16px 20px;border:0;border-bottom:1px solid #23252b15;border-radius:0;background:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row .item-effect{grid-column:1/3}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-receipt{grid-column:1/3;color:#626771}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row button{grid-column:3;grid-row:1/4;align-self:center;border:0;border-radius:24px;padding:8px 22px;background:#23252b;color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-note{color:#626771;padding:4px 20px;font-size:13px}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-quantity{justify-content:end;margin-bottom:14px}
+body.native-mode.roster-mode.journey-modern .setup-column .team-slots{gap:12px}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card{border:0;border-radius:12px;background:#f7f7f8;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open]{border:0;background:linear-gradient(112deg,#e94053 0 27%,#fff 27%)}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open] .mvu-mon-summary :is(strong,span){color:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open] .mvu-mon-portrait{background:#ffffff25;border-radius:50%;border:0}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card .party-tab[aria-selected=true]{background:#23252b;color:#fff;box-shadow:none}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card .party-tabs{background:#f0f1f3}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card .mvu-mon-detail{border:0}
+body.native-mode.roster-mode.journey-modern [hidden]{display:none!important}
+@media(max-width:700px){
+ body.native-mode.roster-mode.journey-modern .app-shell{padding:8px}
+ body.native-mode.roster-mode.journey-modern .setup-column .inventory-workspace{padding:8px 12px 16px}
+ body.native-mode.roster-mode.journey-modern .setup-column .inventory-card>.section-title{padding:18px 16px 10px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-workspace{grid-template-columns:1fr;gap:16px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-partners{display:flex;overflow:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-partners h3{display:none}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-partner{min-width:200px;max-width:240px;scroll-snap-align:start;padding:6px 12px 6px 6px;gap:8px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-partner img{width:44px;height:44px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-item-list{max-height:33vh}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-detail{padding:16px;min-height:0}
+ body.native-mode.roster-mode.journey-modern .setup-column .inventory-detail{grid-template-columns:48px minmax(0,1fr);gap:8px 12px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-hero-art{width:48px;height:48px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-hero-art img{max-width:40px;max-height:40px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-pocket{padding:8px 12px}
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row{grid-template-columns:minmax(0,1fr) auto;padding:12px;gap:6px}
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row button{grid-column:2;grid-row:2/4;padding:8px 12px}
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row :is(.item-effect,.shop-receipt){grid-column:1}
+ body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open]{background:#fff}
+ body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open] .mvu-mon-summary{background:#e94053;padding:14px}
+}
+@media(prefers-reduced-motion:reduce){body.native-mode.roster-mode.journey-modern *{scroll-behavior:auto!important;transition:none!important}}
+
+body.native-mode.roster-mode.journey-modern .setup-column .bag-layout{align-items:stretch}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-item-list{align-self:stretch;width:auto}
+body.native-mode.roster-mode.journey-modern .setup-column :is(.bag-pocket,.bag-item-choice)[aria-pressed=true]{box-shadow:none}
+/* Store and detail text share stable, intrinsic tracks at every window size. */
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;gap:8px 14px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta h3{min-width:0;margin:0;line-height:1.4;font-size:20px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta .item-effect{grid-column:1/-1;margin:0;font-size:14px;line-height:1.7}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-items{display:flex;flex-direction:column;gap:0;max-block-size:56dvh;overflow:auto;overscroll-behavior:contain}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row{flex:none;min-inline-size:0;grid-template-columns:minmax(0,1fr) auto auto}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row button{min-inline-size:110px;white-space:nowrap}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-note{padding:8px 0;background:transparent;border:0}
+body.native-mode.roster-mode.journey-modern .setup-column .center-card{display:flex;flex-direction:column;gap:12px}
+body.native-mode.roster-mode.journey-modern .setup-column .center-card .section-title{margin-bottom:0}
+body.native-mode.roster-mode.journey-modern .setup-column .center-copy{margin:0;color:#626771}
+body.native-mode.roster-mode.journey-modern .setup-column .town-facilities{border:1px solid #dfe2e8;border-radius:8px;background:#fff}
+body.native-mode.roster-mode.journey-modern .setup-column .town-facilities>summary{cursor:pointer;padding:12px 16px;font-size:14px;color:#626771}
+body.native-mode.roster-mode.journey-modern .setup-column .classic-services{box-shadow:none;border-radius:0 0 8px 8px;background:#f7f7f8;border:0;color:#23252b}
+body.native-mode.roster-mode.journey-modern .setup-column .classic-services :is(h2,h3,p,label){color:inherit}
+body.native-mode.roster-mode.journey-modern .setup-column .classic-card{background:#fff;border:1px solid #dfe2e8}
+body.native-mode.roster-mode.journey-modern .bag-item-list{overscroll-behavior:contain}
+body.native-mode.roster-mode.journey-modern .shop-confirm{max-inline-size:min(420px,calc(100% - 32px));box-sizing:border-box;padding:28px;border:0;border-radius:16px;background:#fff;color:#23252b;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;box-shadow:0 24px 80px #10182750}
+body.native-mode.roster-mode.journey-modern .shop-confirm h2{margin:0 0 16px;font-size:22px}
+body.native-mode.roster-mode.journey-modern .shop-confirm-balance{color:#626771;font-size:14px}
+body.native-mode.roster-mode.journey-modern .shop-confirm form{display:flex;gap:10px;margin-top:24px;justify-content:flex-end}
+body.native-mode.roster-mode.journey-modern .shop-confirm button{border:1px solid #dfe2e8;border-radius:24px;padding:8px 22px;min-block-size:44px;color:#23252b;background:#f7f7f8}
+body.native-mode.roster-mode.journey-modern .shop-confirm button[value=buy]{background:#23252b;color:#fff;border-color:#23252b}
+body.native-mode.roster-mode.journey-modern .shop-confirm:modal{overscroll-behavior:contain}
+body.native-mode.roster-mode.journey-modern .shop-confirm::backdrop{background:#10182780;overflow:hidden;overscroll-behavior:contain}
+@media(max-width:700px){
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row{grid-template-columns:minmax(0,1fr) auto}
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row button{min-inline-size:90px}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-meta{grid-template-columns:minmax(0,1fr)}
+ body.native-mode.roster-mode.journey-modern .setup-column .bag-detail-quantity{font-size:12px}
+ body.native-mode.roster-mode.journey-modern .setup-column .shop-items{max-block-size:49dvh}
+}
+
+body.native-mode {
+  --trainer-paper:#edf0e7;
+  --trainer-card:#f6f5eb;
+  --trainer-ink:#1b3540;
+  --trainer-line:#99b2af;
+  --trainer-red:#af594d;
+}
+body.native-mode.roster-mode.journey-modern {
+  --menu-accent:#4c7b74;
+  --menu-paper:var(--trainer-card);
+  --menu-ink:var(--trainer-ink);
+  --menu-line:#bdcac1;
+  background:var(--trainer-paper);
+}
+body.native-mode :is(button,select,input,textarea,summary,[role=button]):focus-visible {
+  outline:2px solid #2875ab;
+  outline-offset:2px;
+}
+body.native-mode.roster-mode.journey-modern .setup-column :is(.inventory-card,.map-card,.center-card,.town-facilities,.shop-card,.pc-card) {
+  background:var(--trainer-paper);
+  color:var(--trainer-ink);
+  border-color:var(--trainer-line);
+}
+body.native-mode.roster-mode.journey-modern .setup-column :is(.bag-detail,.shop-item-row,.classic-card,.pc-box-slot) {
+  border:1px solid #c6d0c6;
+  border-radius:6px;
+  background:var(--trainer-card);
+  color:var(--trainer-ink);
+  box-shadow:none;
+}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-hero-art {background:#e4ebe0;border-radius:6px}
+body.native-mode.roster-mode.journey-modern .setup-column .bag-pocket {border-radius:4px;padding-inline:10px}
+body.native-mode.roster-mode.journey-modern .setup-column .shop-item-row {margin-block-end:6px}
+body.native-mode.roster-mode.journey-modern .setup-column :is(.shop-item-row button,.bag-detail-actions button:not(:disabled)) {
+  border-radius:5px;
+  background:var(--trainer-ink);
+  color:var(--trainer-card);
+}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-grid {border:1px solid #c6d0c6;border-radius:6px;background:#dfe8de}
+body.native-mode.roster-mode.journey-modern .setup-column .pc-box-slot.is-selected {border-color:#537a73;background:#d4e4d9}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open] {background:var(--trainer-card);border:1px solid #bdcac1}
+body.native-mode.roster-mode.journey-modern .setup-column .mvu-mon-card[open] .mvu-mon-summary {background:var(--trainer-ink);color:var(--trainer-card);border-radius:5px}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=map] .setup-column .map-region-tabs button {background:#dce7df;color:#24434c}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=map] .setup-column .map-region-tabs button[aria-pressed=true] {
+  background:var(--trainer-ink);
+  color:var(--trainer-card);
+  box-shadow:none;
+  border-color:var(--trainer-ink);
+}
+body.native-mode.roster-mode.journey-modern[data-hud-tab=map] .setup-column .map-card {background:var(--trainer-paper)}
+body.native-mode.roster-mode.journey-modern .setup-column :is(.bag-pocket,.bag-item-choice,.bag-partner)[aria-pressed=true] {
+  background:var(--trainer-ink);
+  color:#fff;
+  border-color:var(--trainer-ink);
+}
+body.native-mode .battle-result {
+  color:#f8f1e3;
+  background:#162e38;
+  border:1px solid #719197;
+  border-radius:7px;
+}
+body.native-mode .battle-result > strong { color:#ffdfbb; }
+body.native-mode.battle-focus .main-column .battle-result {
+  padding:12px 16px;
+  background:linear-gradient(110deg,#132a36,#1e3a43);
+  border:1px solid #789499;
+  border-radius:7px;
+  color:#f8f1e3;
+  box-shadow:0 9px 26px #10252b35;
+}
+body.native-mode.battle-focus .main-column .battle-result .return-story-result {
+  min-height:44px;
+  border:1px solid #bacab8;
+  border-radius:5px;
+  background:#e9ebdb;
+  color:#18323b;
+}
+.battle-result .battle-awards {
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px 12px;
+  margin:3px 0 0;
+  padding:8px 0 0;
+  border-top:1px solid #97b6af6b;
+  list-style:none;
+  color:#e3ecdf;
+}
+.battle-awards .battle-badge {color:#ffdfbb;font-weight:650}
+body.native-mode :is(.return-story-result,.doubles-confirm) {
+  min-height:44px;
+  border-radius:5px;
+  background:#e7e8da;
+  border-color:#b8cec2;
+  color:#193441;
+}
+@media(max-width:640px) {
+  body.native-mode :is(.doubles-pick,.doubles-command-heading button,.bag-item-choice,.bag-pocket,.map-nearby button,.shop-item-row button) { min-height:44px; }
+}
