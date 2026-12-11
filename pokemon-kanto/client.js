@@ -1461,7 +1461,7 @@ window.__ModuleLoader__.load({id:'dsh-card-pokemon-frlg-stage-1877a830a5e055366f
   const R=require('react'),h=R.createElement,{useEffect,useMemo,useRef,useState}=R;
   const PLUGIN='dsh-card-pokemon-frlg-stage-1877a830a5e055366fcd1364',CHANNEL='kanto-mvu';
   const PLUGIN_ASSETS='/api/dsh-tavern/plugin-assets/'+PLUGIN+'/';
-  const ASSET_ROOT=PLUGIN_ASSETS+'web/',MEDIA_ROOT=PLUGIN_ASSETS+'kanto-media/',VERSION='2.0.0';
+  const ASSET_ROOT=PLUGIN_ASSETS+'web/',MEDIA_ROOT=PLUGIN_ASSETS+'kanto-media/',VERSION='2.0.1';
   const {createRoot}=require('react-dom/client'),{createPortal}=require('react-dom');
   const KANTO_UI_GAIN={move:.18,choice:.7,close:.45,confirm:.6,cancel:.4,open:.55,toggle:.35,battlepage:.54,battlelock:.70,battletarget:.62,battleback:.50};
   const kantoUiSounds=new Map();
@@ -2444,6 +2444,8 @@ installJourneyEffects(window);
     const normalizedCategory = category.toLowerCase();
     const type = String(move.type || 'Normal');
     let mode = signatures[id] || supplementalSignatures[id] || '';
+    if (!mode && move.weather) mode = 'weather';
+    if (!mode && move.heal) mode = 'healing';
     if (!mode && move.multihit) mode = 'multi';
     if (!mode && normalizedCategory === 'status') mode = selfTarget ? 'buff' : 'debuff';
     if (!mode && normalizedCategory === 'physical') {
@@ -13401,7 +13403,7 @@ installShinyEffects(window);
     return speciesByEnglish(raw)?.name || raw;
   }
   function showMoveBanner(parts, facts) {
-    const move = canonicalMove(parts?.[3]); if (!move || !els.effectLayer) return;
+    const move = facts?.customMove || canonicalMove(parts?.[3]); if (!move || !els.effectLayer) return;
     const type = typeName(move.type), typeKey = String(move.type || 'normal').toLowerCase().replace(/[^a-z0-9-]/g, '');
     const duration = Math.max(1050, 1650 / state.animationSpeed);
     const banner = document.createElement('div'); banner.className = `battle-move-banner type-${typeKey}`;
@@ -13671,7 +13673,7 @@ installShinyEffects(window);
     scheduleFxCleanup(() => { els.stage.classList.remove(cls); els.stage.style.removeProperty('--impact-origin'); }, (kind === 'critical' ? 430 : 330) / Math.max(1, safeNum(state.animationSpeed, 1)));
   }
   async function animateMove(parts, allowImpact = true, outcome = null) {
-    const move = canonicalMove(parts[3]) || { id: parts[3], type: 'Normal', category: 'Physical', power: 40 }, attacker = actorSide(parts[2]), target = actorSide(parts[4]) || (attacker === 'player' ? 'foe' : 'player');
+    const move = outcome?.customMove || canonicalMove(parts[3]) || { id: parts[3], type: 'Normal', category: 'Physical', power: 40 }, attacker = actorSide(parts[2]), target = actorSide(parts[4]) || (attacker === 'player' ? 'foe' : 'player');
     if (!attacker) return;
     const source = actorSprite(parts[2],attacker), targetSprite=actorSprite(parts[4],target), rawKey = String(move.id || move.english || parts[3]).toLowerCase().replace(/[^a-z0-9]/g, '');
     const selfTarget = (actorSide(parts[4])===attacker&&actorSlot(parts[4])===actorSlot(parts[2])) || ['swordsdance', 'calmmind', 'agility', 'barrier', 'focusenergy', 'meditate', 'withdraw', 'defensecurl', 'bellydrum', 'rest', 'synthesis', 'moonlight'].includes(rawKey) || String(move.target || '').toLowerCase() === 'self';
@@ -13697,7 +13699,7 @@ installShinyEffects(window);
       else if (prepCue) emitFx('flash', from.x, from.y, 0, 0, 140);
       await wait(120); return;
     }
-    if (!state.fastForward && globalThis.KantoFrlgAnimation?.play) {
+    if (!outcome?.customMove && !state.fastForward && globalThis.KantoFrlgAnimation?.play) {
       const controller=new AbortController();state.sourceAnimationController?.abort();state.sourceAnimationController=controller;
       let emphasized=false;
       const power=outcome?.sourcePower??(Number(move.power||move.basePower)||0);
@@ -13805,9 +13807,15 @@ installShinyEffects(window);
       const leftward = attacker === 'foe', x = leftward ? .94 : .06, dx = (leftward ? -1 : 1) * els.stage.clientWidth * .88;
       const reach = allowImpact ? 1 : .76;
       emitFx('surf-wave', x, .69, dx * reach, -12, 790); emitFx('surf-wave', leftward ? .98 : .02, .76, dx * reach * .9, -6, 790, 90);
-    } else if (rawKey === 'watergun' || rawKey === 'hydropump') {
+    } else if (rawKey === 'watergun' || rawKey === 'hydropump' || (outcome?.customMove && move.type==='Water' && move.power>0)) {
       emitFx('water-charge', from.x, from.y, 0, 0, rawKey === 'hydropump' ? 290 : 180);
       emitFx('water-jet', from.x, from.y, vector.dx * (allowImpact ? 1 : .82), vector.dy * (allowImpact ? 1 : .82), rawKey === 'hydropump' ? 650 : 480, rawKey === 'hydropump' ? 120 : 55);
+      if(outcome?.customMove){
+        for(let n=0;n<6;n++){
+          const lane=(n%3-1)*.026;
+          emitFx('workshop-water',from.x,from.y+lane,vector.dx,vector.dy,400,45+n*27);
+        }
+      }
       if (allowImpact) { emitFx('water-impact', hit.x, hit.y, 0, 0, 440, rawKey === 'hydropump' ? 470 : 160); emitFx('ripple', hit.x, hit.y, 0, 0, 380, rawKey === 'hydropump' ? 500 : 190); for (let i = 0; i < 7; i++) emitFx('drop', hit.x, hit.y, (Math.random() - .5) * 60, (Math.random() - .5) * 45, 430, 190 + i * 25); }
     } else if (['thunderbolt','thunder','thundershock','zapcannon'].includes(rawKey)) {
       if (rawKey === 'thundershock') {
@@ -14472,7 +14480,7 @@ installShinyEffects(window);
         const facts=nextSnapshot?.moveAnimation?.[i];
         if(side==='player')playCosmeticMove(p[2],nextSnapshot);
         if(!nativeMode)moveCard=showMoveBanner(p,facts);
-        const resolvedMove = canonicalMove(p[3]);
+        const resolvedMove = facts?.customMove || canonicalMove(p[3]);
         currentMove = { id: String(resolvedMove?.id || p[3]).toLowerCase().replace(/[^a-z0-9]/g, ''), cue:globalThis.KantoBattleFx?.resolve(resolvedMove)?.cue || null, type: String(resolvedMove?.type || '').toLowerCase(), category:resolvedMove?.category || '', attacker: side, attackerSlot:actorSlot(p[2]), name: p[3] };
         if (side) showVolatile(side, 'preparing', false);
         const targetSide = actorSide(p[4]) || (side === 'player' ? 'foe' : 'player');
@@ -14483,6 +14491,7 @@ installShinyEffects(window);
         } else if (!choiceLock && state.battleChoiceLocks) delete state.battleChoiceLocks[side];
         damageHits[p[4]]=0;
         const moveResult = inspectMoveResult(lines, i, side, targetSide, resolvedMove?.category);
+        if(facts?.customMove)moveResult.customMove=facts.customMove;
         let moveCuePlayed=false;
         const soundMoveId=currentMove.id;
         moveResult.playMoveCue=()=>{
@@ -14575,7 +14584,7 @@ installShinyEffects(window);
             sprite.animate([{filter:'brightness(1.5)'},{filter:'brightness(1)'}],
               {duration:Math.max(110,185/state.animationSpeed),easing:'ease-out'});
           }
-          damageHitFx(side,hitIndex,sprite,{critical:impact.critical,power:canonicalMove(currentMove.id)?.power,sourceImpact});
+          damageHitFx(side,hitIndex,sprite,{critical:impact.critical,power:currentMove.result?.customMove?.power??canonicalMove(currentMove.id)?.power,sourceImpact});
           if(!state.camera&&(impact.critical||impact.effectiveness==='-supereffective'))impactCamera(impact.critical?'critical':'super',side,point);
           if (impact.critical) for (let n = 0; n < (state.reducedEffects ? 1 : 4); n++) emitFx('hit-star', point.x, point.y, Math.cos(n * Math.PI / 2) * 26, Math.sin(n * Math.PI / 2) * 20, 280, n * 30);
           if (impact.effectiveness === '-supereffective') emitFx('impact-ring', point.x, point.y, 0, 0, 430);
@@ -14584,7 +14593,17 @@ installShinyEffects(window);
           if (!sourceImpact && !state.reducedEffects && currentMove.type === 'water' && currentMove.attacker !== side) emitFx('water-impact', point.x, point.y, 0, 0, 380, hitIndex * 40);
         }
       }
-      if (kind === '-heal' && side && !itemCue) { const point = spritePoint(side, .5, .45); emitFx('heal-sparkle', point.x, point.y, 0, -20, 550); }
+      if (kind === '-heal' && side && !itemCue) {
+        const point=arenaPoint(actorSprite(p[2],side),.5,.45);
+        const donor=p.find(part=>part.startsWith('[of] '))?.slice(5);
+        if(currentMove?.result?.customMove && !state.reducedEffects && p.includes('[from] drain') && actorSide(donor)){
+          const origin=arenaPoint(actorSprite(donor,actorSide(donor)),.5,.45);
+          const path=arenaVector(origin,point,1);
+          for(let n=0;n<4;n++)emitFx('workshop-drain',origin.x,origin.y+(n-1.5)*.018,path.dx,path.dy,450,n*48);
+          emitFx('heal-sparkle',point.x,point.y,0,-20,550,340);
+          await wait(380);
+        }else emitFx('heal-sparkle',point.x,point.y,0,-20,550);
+      }
       if (kind === 'turn') {
         renderTurnLabel(Number(p[2])||state.battle?.turn||1,state.battle);
         for (const activeSide of ['player', 'foe']) {

@@ -17,7 +17,7 @@ function encode(record) {
   if (!record) return null;
   return {...record, battle: record.battle.toJSON()};
 }
-function decode(saved) { return saved ? {...saved, battleRules:getBattleRules(saved.battleRules).id, playerItemUses:saved.playerItemUses||0, bag: mvu.inventoryFromRecord(saved.bag), battle: Battle.fromJSON(saved.battle)} : null; }
+function decode(saved) { return saved ? {...saved, battleRules:getBattleRules(saved.battleRules).id, playerItemUses:saved.playerItemUses||0, bag: mvu.inventoryFromRecord(saved.bag), battle: Battle.fromJSON(saved.battle,require('./workshop.cjs').battleDex)} : null; }
 try {
   if (fs.existsSync(savePath)) {
     const saved = JSON.parse(fs.readFileSync(savePath, 'utf8'));

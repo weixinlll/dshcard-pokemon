@@ -155,8 +155,11 @@ function commitWithSourceMoveFacts(battle, commit) {
     if (args[0] === 'move') {
       const move = toID(args[2]), pokemon = args[1];
       rage = null;
+      const activeMove=this.activeMove;
+      const custom=activeMove?.name===args[2] ? workshop.movePresentation(this.dex,activeMove.id) : null;
       let facts;
-      if (move === 'weatherball') facts = {weather: this.field.effectiveWeather()};
+      if (custom) facts = {customMove:custom};
+      else if (move === 'weatherball') facts = {weather: this.field.effectiveWeather()};
       else if (move === 'magnitude' && this.activeMove?.id === 'magnitude') {
         facts = {power: this.activeMove.basePower, magnitude: this.activeMove.magnitude};
       } else if (move === 'flail' || move === 'reversal') {

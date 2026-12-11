@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 VERSION = json.loads((REPO / "pokemon-kanto/package.json").read_text(encoding="utf-8"))["version"]
-TITLE = "宝可梦·关都"
+TITLE = "宝可梦·关东"
 OPENING = (
     "摊开的地图被风掀起一角。有人在真新镇的北路画了个很小的箭头，箭头边上，出发人的名字还空着。\n\n"
     "你是谁？在哪里出发？谁会和你同行？也可以去大木研究所，看看桌上的三颗精灵球。\n\n"

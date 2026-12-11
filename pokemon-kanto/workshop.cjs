@@ -139,6 +139,14 @@ function basePP(slot,catalog){return slot.自创?.pp??catalog.moves[slot.id]?.pp
 function moveRow(dex,id){
   if(!CUSTOM.test(id))return {};
   const move=dex.moves.getByID(id);
+  if(!move.exists)return {};
   return {name:move.name,type:move.type,category:move.category,power:move.basePower,accuracy:move.accuracy,pp:move.pp,priority:move.priority};
 }
-module.exports={TYPES,MOVE_EFFECTS,ABILITY_EFFECTS,statusOnly,damageOnly,definition,verified,battleDex,abilityId,basePP,moveRow};
+function movePresentation(dex,id){
+  const row=moveRow(dex,id);
+  if(!row.name)return null;
+  const move=dex.moves.getByID(id);
+  return {id,...row,target:move.target,multihit:move.multihit??null,
+    flags:{...move.flags},heal:Boolean(move.heal),weather:move.weather||''};
+}
+module.exports={TYPES,MOVE_EFFECTS,ABILITY_EFFECTS,statusOnly,damageOnly,definition,verified,battleDex,abilityId,basePP,moveRow,movePresentation};
