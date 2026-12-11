@@ -65,7 +65,7 @@ test('批准需确定性代码复核，战斗效果需批准、开关与未消�
   assert.equal(legal.ok,true);
 });
 
-test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时和失败回退', async () => {
+test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时和失败回退', async t => {
   const disabled = await content.runTaskInterface({runTask(){assert.fail('不应调用');}});
   assert.equal(disabled.reason,'DISABLED');
   let taskArgs;
@@ -76,6 +76,9 @@ test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时�
   const invalid = await content.runTaskInterface({__customContentDshtEnabled:true,runTask(){return {text:'{"status":"won"}'};}}, {kind:'dialogue',fallback:()=>({text:'安全回退'})});
   assert.equal(invalid.reason,'FALLBACK');
   assert.equal(invalid.text,'安全回退');
+  // Node 22 can exit while the production deadline is unref'ed and the stub has no I/O.
+  const keepAlive = setTimeout(() => {},1000);
+  t.after(() => clearTimeout(keepAlive));
   const timeout = await content.runTaskInterface({__customContentDshtEnabled:true,runTask(){return new Promise(()=>{});}}, {kind:'dialogue',timeoutMs:100,fallback:()=>({text:'超时回退'})});
   assert.equal(timeout.reason,'FALLBACK');
   assert.equal(timeout.text,'超时回退');

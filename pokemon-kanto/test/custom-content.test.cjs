@@ -56,7 +56,7 @@ test('批准需确定性代码复核，战斗效果需批准、开关与未消�
   assert.equal(content.battleEffect(legalState,move().id,{config,gameId:'g',eventId:'battle:2:round:1'}).ok,true);
 });
 
-test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时和失败回退', async () => {
+test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时和失败回退', async t => {
   assert.equal((await content.runTaskInterface({runTask(){assert.fail('不应调用');}})).reason,'DISABLED');
   let taskArgs;
   const generated = await content.runTaskInterface({__customContentDshtEnabled:true,member(){return 'text-member';},runTask(args){taskArgs=args;return {text:'```json\n{"text":"今晚一起看水吗？"}\n```'};}}, {kind:'dialogue',payload:{},fallback:()=>({text:'安全回退'})});
@@ -66,6 +66,9 @@ test('DSHT 默认关闭；启用后无工具、短prompt、JSON校验、超时�
   const invalid = await content.runTaskInterface({__customContentDshtEnabled:true,runTask(){return {text:'{"status":"won"}'};}}, {kind:'dialogue',fallback:()=>({text:'安全回退'})});
   assert.equal(invalid.reason,'FALLBACK');
   assert.equal(invalid.text,'安全回退');
+  // Node 22 can exit while the production deadline is unref'ed and the stub has no I/O.
+  const keepAlive = setTimeout(() => {},1000);
+  t.after(() => clearTimeout(keepAlive));
   const timeout = await content.runTaskInterface({__customContentDshtEnabled:true,runTask(){return new Promise(()=>{});}}, {kind:'dialogue',timeoutMs:100,fallback:()=>({text:'超时回退'})});
   assert.equal(timeout.reason,'FALLBACK');
   assert.equal(timeout.text,'超时回退');
