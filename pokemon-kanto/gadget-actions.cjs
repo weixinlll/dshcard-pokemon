@@ -4,7 +4,7 @@
 // FRLG battle rules; their availability is controlled by quest-gadgets.cjs.
 const fs = require('node:fs');
 const path = require('node:path');
-const {catalog} = require('./engine.cjs');
+const {catalog, speciesById} = require('./engine.cjs');
 const growth = require('./growth-mechanics.cjs');
 const wildEncounters=require('./wild-encounter-adapter.cjs');
 const questGadgets = require('./quest-gadgets.cjs');
@@ -13,7 +13,6 @@ const read = name => JSON.parse(fs.readFileSync(path.join(__dirname, 'public/dat
 const locations = read('map.json');
 const machines = read('tmhm.json').filter(item => item.kind === 'tm');
 const nodeById = new Map(locations.map(node => [node.id, node]));
-const speciesById = new Map(catalog.species.map(species => [species.id, species]));
 const machineById = new Map(machines.map(machine => [machine.id, machine]));
 const moveName = id => catalog.moves[id]?.name || catalog.moves[id]?.english || id;
 const clone = value => structuredClone(value);

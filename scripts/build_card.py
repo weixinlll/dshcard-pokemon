@@ -2,7 +2,7 @@
 from argparse import ArgumentParser
 from base64 import b64encode
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
+from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 import hashlib
 import gzip
 import json
@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 VERSION = json.loads((REPO / "pokemon-kanto/package.json").read_text(encoding="utf-8"))["version"]
-TITLE = "宝可梦·关东"
+TITLE = json.loads((REPO / "pokemon-kanto/card-names.json").read_text(encoding="utf-8"))[0]
 OPENING = (
     "摊开的地图被风掀起一角。有人在真新镇的北路画了个很小的箭头，箭头边上，出发人的名字还空着。\n\n"
     "你是谁？在哪里出发？谁会和你同行？也可以去大木研究所，看看桌上的三颗精灵球。\n\n"
@@ -84,7 +84,7 @@ def update_opening(card):
     extension = data["extensions"]["dsh_tavern"]
     extension["openingSetup"] = {
         "version": 2, "title": "旅程的第一页", "intro": "写下身份、出发地点和同行伙伴。",
-        "theme": {"accent": "#a5251d", "background": "#f3f3f5", "surface": "#ffffff", "text": "#202329", "font": "sans"},
+        "theme": {"accent": "#c90844", "background": "#eef3f7", "surface": "#ffffff", "text": "#171e2d", "font": "sans"},
         "fields": [{"key": "draft", "label": "开局输入", "type": "text", "required": True, "multiline": True,
                     "maxLength": 1200, "placeholder": "我是港口的见习船员，从枯叶市出发，带着杰尼龟。"}],
         "message": "【自定义开局】\n{draft}",
@@ -160,9 +160,36 @@ def update_versions():
     write_json(package_path, package)
 
 
+def assemble_sources(text, plugin):
+    # The native host and standalone preview share the same public scripts.
+    if "// KANTO INCLUDE " not in text:
+        return text
+    included = set()
+
+    def inline_module(match):
+        kind, name = match.groups()
+        folder = plugin / "public" if kind == "SHARED" else plugin / "client-src" / kind.lower()
+        path = folder / name
+        if path in included:
+            raise ValueError(f"Duplicate client module: {path}")
+        included.add(path)
+        source = path.read_text(encoding="utf-8").rstrip("\n")
+        if kind == "PUBLIC":
+            return f"// KANTO PUBLIC SCRIPT {name}\n{source}\n// KANTO END PUBLIC SCRIPT"
+        return source
+
+    text = re.sub(r"^// KANTO INCLUDE (PUBLIC|UI|SHARED) ([a-z-]+\.c?js)$", inline_module, text, flags=re.M)
+    unbundled = set((plugin / "client-src").rglob("*.js")) - included
+    if unbundled:
+        raise ValueError(f"Client source missing from client.js: {sorted(unbundled)}")
+    if "// KANTO INCLUDE " in text:
+        raise ValueError("Unresolved client source module")
+    return text
+
+
 def update_client(client_path, plugin=None):
     plugin = plugin or client_path.parent
-    text = client_path.read_text(encoding="utf-8")
+    text = assemble_sources(client_path.read_text(encoding="utf-8"), plugin)
     text = re.sub(
         r"    const y328Rules=document\.createElement\('style'\);\n"
         r"    y328Rules\.textContent=(?:\"(?:[^\"\\]|\\.)*\"|'(?:[^'\\]|\\.)*');\n"
@@ -186,12 +213,12 @@ def update_client(client_path, plugin=None):
     client_path.write_text(text, encoding="utf-8")
 
 
-def bundle_stage_renderer(client_path):
+def bundle_stage_renderer(client_path, plugin=None):
     client = client_path.read_text(encoding="utf-8")
     marker = "const loadBundledStagePixi=()=>null; // Filled by the release build."
     if client.count(marker) != 1:
         raise ValueError("Unexpected stage renderer insertion point")
-    pixi = (client_path.parent / "vendor/pixi/pixi.min.js").read_text(encoding="utf-8")
+    pixi = ((plugin or client_path.parent) / "vendor/pixi/pixi.min.js").read_text(encoding="utf-8")
     pixi = pixi.split("\n//# sourceMappingURL=", 1)[0]
     return client.replace(marker, "function loadBundledStagePixi(){\n" + pixi + "\nreturn PIXI;\n}", 1)
 
@@ -223,6 +250,7 @@ def build(output):
     update_versions()
     update_client(ROOT / "plugins/pokemon-kanto/client.js")
     plugin = ROOT / "plugins/pokemon-kanto"
+    subprocess.run(["node", "--check", "client.js"], cwd=plugin, check=True)
     shared_portraits = shared_portrait_files(plugin)
     animation_runtime = plugin / "assets/web/data/frlg-animation-runtime.json"
     animation_runtime.with_suffix(".json.gz").write_bytes(gzip.compress(animation_runtime.read_bytes(), mtime=0))
@@ -240,17 +268,19 @@ def build(output):
     temporary = output.with_suffix(".part")
     client_path = plugin / "client.js"
     pixi_source = plugin / "vendor/pixi/pixi.min.js"
-    skipped = shared_portraits | {pixi_source}
-    files = sorted(path for path in ROOT.rglob("*") if path.is_file() and path not in skipped)
+    # The browser uses the compiled animation runtime. Keep the authoring data in source.
+    skipped = shared_portraits | {pixi_source, plugin / "public/data/frlg-move-animation-source.json"}
+    files = sorted(path for path in ROOT.rglob("*") if path.is_file() and path not in skipped
+                   and not path.is_relative_to(plugin / "client-src"))
     with ZipFile(temporary, "w", ZIP_DEFLATED, compresslevel=6) as archive:
         for path in files:
-            relative = path.relative_to(ROOT).as_posix()
-            if path == client_path:
-                archive.writestr(relative, bundle_stage_renderer(path))
-            else:
-                # Large WebP files barely benefit from another round of compression.
-                method = ZIP_STORED if path.suffix == ".webp" and path.stat().st_size >= 48 * 1024 else ZIP_DEFLATED
-                archive.write(path, relative, compress_type=method)
+            # Rebuilding from extracted media should not import local file timestamps.
+            member = ZipInfo(path.relative_to(ROOT).as_posix())
+            member.create_system = 3
+            member.external_attr = 0o100644 << 16
+            data = bundle_stage_renderer(path) if path == client_path else path.read_bytes()
+            method = ZIP_STORED if path.suffix == ".webp" and len(data) >= 48 * 1024 else ZIP_DEFLATED
+            archive.writestr(member, data, compress_type=method, compresslevel=6)
     with ZipFile(temporary) as archive:
         assert archive.testzip() is None, "corrupt archive member"
         assert len(archive.namelist()) == len(files)

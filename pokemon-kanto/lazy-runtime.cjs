@@ -5,7 +5,7 @@ const {gzipSync, gunzipSync}=require('node:zlib');
 const {readFileSync}=require('node:fs');
 const path=require('node:path');
 function createRuntime(name) {
-const { KantoGame, catalog, Battle } = require('./engine.cjs');
+const {KantoGame, catalog, Battle, speciesById} = require('./engine.cjs');
 const {getBattleRules,resolveBattleRuleChoice}=require('./battle-rules.cjs');
 const mvu = require('./mvu.cjs');
 const wildObservation = require('./wild-observation.cjs');
@@ -35,18 +35,17 @@ const { createInitialMvu, validateMvu, ensureEncounter, startFromMvu, applyBattl
 const PREFIX = `${name}/`;
 const CHANNEL = 'kanto-mvu';
 // Explicit shipped titles only; the SDK also restricts each plugin to its owner card.
-const ASSET_CARD_NAMES = new Set(['宝可梦·关都', '宝可梦·火红叶绿：关都旅程 · 舞台版', '宝可梦·火红叶绿：关都与七岛旅程 · 舞台版']);
-const isAssetCard = card => ASSET_CARD_NAMES.has(card?.name);
+const ASSET_CARD_NAMES = require('./card-names.json');
+const isAssetCard = card => ASSET_CARD_NAMES.includes(card?.name);
 const clone = value => structuredClone(value);
 const isObject = value => value && typeof value === 'object' && !Array.isArray(value);
 const asError = error => ({ message: String(error?.message || '请求失败。').slice(0, 500), ...(error?.code ? { code: String(error.code).slice(0, 80) } : {}) });
 const ticketKey = head => `${head?.turn}:${head?.textVersion || ''}`;
 
-const trainerManifest = JSON.parse(readFileSync(path.join(ROOT, 'public/data/trainers.json'), 'utf8'));
+const trainerManifest = require('./public/data/trainers.json');
 const {nativeAssets} = require('./ui-resources.cjs');
 const fxFiles = require('./public/data/fx-assets.json');
 const nativeAssetPackId = require('./native-shiny-cast.cjs').NATIVE_PACK_ID;
-const speciesById = new Map(catalog.species.map(species => [species.id, species]));
 const ALWAYS_TRAINER_IDS = new Set(['oak', 'red', 'leaf', 'rival_early', 'erika', 'koga', 'sabrina', 'blaine', 'giovanni', 'lorelei', 'bruno', 'agatha', 'lance', 'nurse_joy']);
 const MAX_TRAINER_CAST = 24;
 const MAX_POKEMON_CAST = 50 - MAX_TRAINER_CAST;
@@ -198,7 +197,7 @@ function parseStarter(input) {
   return starterConfig.parseChoice(input)?.id??null;
 }
 
-function initialVariables(variables, turn = 1, {shareStageStorage=false,projectTasks=true} = {}) {
+function initialVariables(variables, turn = 1, {shareStorage=false,projectTasks=true} = {}) {
   const fresh = () => {
     const initialized = createInitialMvu();
     const world = initialized.stat_data['宝可梦'];
@@ -210,8 +209,7 @@ function initialVariables(variables, turn = 1, {shareStageStorage=false,projectT
   };
   if (!isObject(variables)) return fresh();
   if (isObject(variables.stat_data?.['宝可梦'])) {
-    const source=shareStageStorage?{stat_data:{宝可梦:variables.stat_data.宝可梦}}:variables;
-    const existing=mvu.ensureMvuDefaults(source,{storyTurn:turn,projectTasks,shareStorage:shareStageStorage});
+    const existing=mvu.ensureMvuDefaults(variables,{storyTurn:turn,projectTasks,shareStorage});
     alignOpeningEncounter(existing, turn);
     return existing;
   }
@@ -614,8 +612,11 @@ async function loadSession(gameId, head, variables) {
     return null;
   }
 
-  function responseState(variables, head, session, snapshot,stageOnly=false,owned=false,battleOnly=false) {
-    const view = worldView(variables,{storyTurn:head.turn,stageOnly,owned,battleOnly});
+  const isBattleView=view=>view==='battle-play-v2'||view==='battle-play';
+  function responseState(variables, head, session, snapshot, {stageOnly=false,owned=false,view:requested}={}) {
+    const dexLoaded=requested==='battle-play-v2';
+    const battleOnly=isBattleView(requested);
+    const view = worldView(variables,{storyTurn:head.turn,stageOnly,owned,battleOnly,dexLoaded});
     const art=presentation(view.world,{includeCatalogues:!stageOnly&&!battleOnly,battleOnly});
     return { ...view, settlementMode:(officialMvu||publicAfterSettlement)?'local':'legacy',settlementBackend:officialMvu?'official-mvu':publicAfterSettlement?'public-after':'legacy',turn: head.turn, textVersion: head.textVersion,
       questActionResult:view.world?.剧情?.委托回执||null,
@@ -655,7 +656,7 @@ async function loadSession(gameId, head, variables) {
         if(opening)return opening;
       }
       if(menuOnly)return {...worldView(variables,{storyTurn:head.turn,owned,stageMenuOnly:true}),turn:head.turn,textVersion:head.textVersion,writable};
-      if(!travelLite)return responseState(variables,head,session,snapshot,stageOnly,owned,args.view==='battle-play');
+      if(!travelLite)return responseState(variables,head,session,snapshot,{stageOnly,owned,view:args.view});
       validateMvu(variables);
       const world=variables.stat_data.宝可梦;
       return {schema:'travel-lite-v1',turn:head.turn,textVersion:head.textVersion,
@@ -690,8 +691,11 @@ async function loadSession(gameId, head, variables) {
     const receiptMatches=officialMvu&&stageOnly&&localSettlement.hasSettledText(savedWorld,head.turn,head.textVersion);
     // Finished, current API4 snapshots only produce a compact stage response.
     // Rules can inspect boxed partners, but editable views keep their own copy.
-    const shareStageStorage=writable&&receiptMatches&&compactView&&savedWorld.战斗?.状态==='finished'&&Boolean(savedWorld.电脑?.length);
-    variables = initialVariables(variables, head.turn, {shareStageStorage,projectTasks:!travelLite});
+    const compactStage=writable&&receiptMatches&&compactView&&savedWorld.战斗?.状态==='finished'&&Boolean(savedWorld.电脑?.length);
+    if(compactStage)variables={stat_data:{宝可梦:savedWorld}};
+    // Battle reads only expose pending names. Keep all roots for checkpoint recovery.
+    const shareStorage=compactStage||officialMvu&&isBattleView(args.view);
+    variables = initialVariables(variables, head.turn, {shareStorage,projectTasks:!travelLite});
     if(head.busy||head.generating||head.settling||head.settled===false){
       return {...present(variables,null,null,true),readOnly:true,writable:false};
     }
@@ -786,7 +790,7 @@ async function loadSession(gameId, head, variables) {
     const existing = await loadSession(gameId, head, variables);
     if (existing) {
       const current = await snapshotWithoutConsuming(existing);
-      return requirePending ? responseState(existing.workingVariables||variables, head, existing, current,false,false,args.view==='battle-play') : responseSnapshot(current, head, existing);
+      return requirePending ? responseState(existing.workingVariables||variables, head, existing, current,{view:args.view}) : responseSnapshot(current, head, existing);
     }
     const status = variables.stat_data.宝可梦.战斗?.状态;
     if(!variables.stat_data.宝可梦.剧情.初始御三家已选)throw Object.assign(new Error('请先在原生剧场选择初始伙伴。'),{code:'STARTER_REQUIRED'});
@@ -806,7 +810,7 @@ async function loadSession(gameId, head, variables) {
     sessions.set(gameId, session);
     try { await T.saveTurnData({gameId,turn:head.turn,textVersion:head.textVersion,data:prepared}); }
     catch (error) { session.dirty = true; throw Object.assign(new Error('战斗已写入MVU，恢复记录已保存。请重试读取战斗。', { cause: error }), { code: 'BATTLE_SAVE_PENDING' }); }
-    return requirePending ? responseState(nextVariables, head, session, snapshot,false,false,args.view==='battle-play') : responseSnapshot(snapshot, head, session);
+    return requirePending ? responseState(nextVariables, head, session, snapshot,{view:args.view}) : responseSnapshot(snapshot, head, session);
   }
 
   async function prepareAction(gameId, args) {
@@ -941,7 +945,7 @@ async function loadSession(gameId, head, variables) {
     validateMvu(nextVariables);
     await writeVariables({ gameId, turn: head.turn, textVersion: head.textVersion, variables: nextVariables });
     const latestSession = await loadSession(gameId, head, nextVariables);
-    return responseState(nextVariables, head, latestSession, latestSession ? await snapshotWithoutConsuming(latestSession) : null,args.view==='stage');
+    return responseState(nextVariables, head, latestSession, latestSession ? await snapshotWithoutConsuming(latestSession) : null,{stageOnly:args.view==='stage'});
   }
 
   async function updateMvu(gameId, args, operation, values, checkedHead) {
@@ -961,7 +965,7 @@ async function loadSession(gameId, head, variables) {
     }
     const latestSession = await loadSession(gameId, head, nextVariables);
     const nativeStage=args.view==='native-stage';
-    const result=responseState(nextVariables,head,latestSession,latestSession?await snapshotWithoutConsuming(latestSession):null,nativeStage||args.view==='stage');
+    const result=responseState(nextVariables,head,latestSession,latestSession?await snapshotWithoutConsuming(latestSession):null,{stageOnly:nativeStage||args.view==='stage'});
     return nativeStage?require('./native-stage-state.cjs').projectNativeStageState(result,args):result;
   }
 
@@ -1281,13 +1285,13 @@ async function loadSession(gameId, head, variables) {
     return world;
   }
 
-  function narrativePlan(world,input){
+  function narrativePlan(world,input,storyTurn){
     const encounter=starterConfig.encounterChoice(input);
     if(encounter&&!world.剧情?.初始御三家已选)return {action:'starter',payload:{id:encounter.id}};
     const queued=world.剧情?.待执行行动;
     if(queued&&String(queued.playerText).trim()===String(input||'').trim())return queued;
     const opening=typeof input==='string'&&require('./free-opening.cjs').interpret(world,input);
-    return opening?{action:opening.id,payload:opening.payload,playerText:opening.label}:parseStoryIntent(input,world,{locations:storyLocations,catalog});
+    return opening?{action:opening.id,payload:opening.payload,playerText:opening.label}:parseStoryIntent(input,world,{locations:storyLocations,catalog,storyTurn});
   }
 
   if (typeof T.turnSection === 'function') T.turnSection({ name: 'pokemon-kanto-mvu-context', text: async ({ gameId, turn, input, signal }) => {
@@ -1299,11 +1303,9 @@ async function loadSession(gameId, head, variables) {
       const openingSetting=openingProfile.parse(world,input);
       if(openingSetting)return openingProfile.narrative(openingSetting);
       const profile=world.角色创建?.已登记===true?require('./creator.cjs').profileText(world)+'\n':'';
-      const study=require('./workshop-actions.cjs').intent(world,input);
-      if(study){
-        const context=study.error?'研习尚不能结算：'+study.error:'玩家正在尝试'+(study.kind==='move'?'创造招式':'习得特性')+'「'+study.input.name+'」。描述研习过程，最终是否习得以本地结算为准。';
-        return profile+'【本轮研习】'+context;
-      }
+      const workshop=require('./workshop-actions.cjs');
+      const study=workshop.intent(world,input);
+      if(study)return profile+'【本轮研习】'+workshop.preview(world,study);
       const opening=starterConfig.encounterChoice(input);
       if(opening&&!world.剧情?.初始御三家已选){
         const name=({1:'妙蛙种子',4:'小火龙',7:'杰尼龟'})[opening.id];
@@ -1315,7 +1317,7 @@ async function loadSession(gameId, head, variables) {
       const party = world.队伍.map(mon => ({ uid: mon.uid, 图鉴编号: mon.图鉴编号, 昵称: mon.昵称, ...(mon.初遇手记?{初遇手记:mon.初遇手记}:{}), ...observationContext(mon), ...require('./journey-memory.cjs').context(mon),
         等级: mon.等级, 经验: mon.经验, HP: `${mon.当前HP}/${mon.能力值.hp}`, 状态: mon.状态 || '正常',
         性格: mon.性格, 特性: mon.自创特性?.name||mon.特性, 闪光:mon.闪光===true, 个体值: mon.个体值, 努力值: mon.努力值, 能力值: mon.能力值,
-        招式: mon.招式.map(move => ({ id: move.id, ...(move.自创?{名称:move.自创.name,效果:move.自创.effect}:{}), pp: `${move.PP}/${move.PP上限}` })),
+        招式: mon.招式.map(move => ({ id: move.id, ...(move.自由研习?{名称:catalog.moves[move.id]?.name,来源:'自由研习'}:{}), ...(move.自创?{名称:move.自创.name,效果:move.自创.effect}:{}), pp: `${move.PP}/${move.PP上限}` })),
         ...(mon.待进化?.length?{待确认进化:mon.待进化.map(row=>({id:row.id,kind:row.kind||'level',from:row.from,to:row.to}))}:{}),
         ...(mon.连线回送?{连线回送:{id:mon.连线回送.id,from:mon.连线回送.from,to:mon.连线回送.to,item:mon.连线回送.item,status:mon.连线回送.status}}:{}) }));
       const session = sessions.get(gameId);
@@ -1324,7 +1326,7 @@ async function loadSession(gameId, head, variables) {
         道馆: world.遭遇.道馆, 队伍: world.遭遇.队伍.map(mon => ({ uid:mon.uid, 图鉴编号: mon.图鉴编号, 闪光:mon.闪光===true, ...observationContext(mon),
           昵称: mon.昵称, 等级: mon.等级, HP: `${mon.当前HP}/${mon.能力值.hp}`, 状态: mon.状态 || '正常' })) } : null;
       const selected = parseStarter(input);
-      const planned=narrativePlan(world,input);
+      const planned=narrativePlan(world,input,turn);
       const focusIds=[...new Set([
         planned?.payload?.questId,planned?.payload?.deepQuestId,planned?.payload?.eventId,
         world.剧情?.对话互动?.focus?.id,
@@ -1337,7 +1339,9 @@ async function loadSession(gameId, head, variables) {
         战斗结算: {状态:world.战斗.状态,结果:world.战斗.结果,摘要:world.战斗.摘要,奖励:world.战斗.奖励}, battle: battle ? { turn: battle.turn, request: battle.request,
           sides: battle.sides.map(side => ({ name: side.name, team: side.team.map(mon => ({ id: mon.id,
             uid: mon.uid, hp: mon.hp, maxhp: mon.maxhp, status: mon.status, active: mon.active, fainted: mon.fainted })) })) } : null };
-      const studyRule='玩家明确要求研习招式或特性，且剧情中确实成功时，可另起一行写「【研习成果】我为伙伴昵称创造招式『招式名』」或「【研习成果】我让伙伴昵称吸收『蓄电』特性」。效果参数可以省略，由插件补齐。没有实际完成时省略该行；不要替玩家选择覆盖招式位置。';
+      const studyRule=/招式|特性|技能|研习|练习|学会|学习|吸收/u.test(input)?
+        '自由研习'+(world.设置?.freeStudy===true?'已开启，可跨物种习得第三世代的已有招式与特性。':'关闭中。图鉴招式速学及跨物种特性需先在自创页开启，条件不足只写练习经过。')+
+        '仅当玩家明确要求研习并且剧情成功，另起一行写【研习成果】我让伙伴昵称学会招式「已有招式名」，或【研习成果】我为伙伴昵称创造招式「新招式名」，或【研习成果】我让伙伴昵称获得特性「特性名」。伙伴与名称沿用玩家原话。满四招且玩家未指定替换时只能记下待装备。':'';
       const soloRule=world.队伍.length?'':'此时玩家独自旅行，可以沿已开放道路前进、观察和交谈。不要凭空安排任何伙伴或强制进入战斗。';
       return (profile+'【关都宝可梦权威状态】以下已是本轮最新MVU只读快照；资料齐全时直接续写，不再调用 tavern_read_variables 复读战斗或地图，仅缺失相关字段时定向查询。插件负责本轮遭遇、战斗和结算。玩家准备行动由后台在本轮叙事完成后执行；初遇手记是玩家给这位伙伴写的设定。本轮从手记中的地点、动作与性格接着演，让伙伴作出具体回应并留给玩家接话；后续相处延用它的习惯。请先写路程、人物交流和遭遇铺垫，让动作自然衔接，不要跳过过渡直接宣布传送或战斗胜利。城市交谈不强行生成战斗。玩家明确遭遇某只普通关都精灵时必须保留指定物种、闪光和个体值（如6V表示六项31），不得叙述为普通或随机更换，剧情指定遭遇与原版随机野生表分开；传说仍需对应地点与事件。前往地点以插件校验结果为准，在对手现身时单独写【进入本轮战斗】，然后交给玩家操作；不要替玩家出招。不要输出敌方模板、精灵JSON或任何自行结算的数值变化。玩家初始御三家选择：' + (selected ? `玩家原始输入选择了${({1:'妙蛙种子',4:'小火龙',7:'杰尼龟'})[selected]}，插件会将其写入MVU。` : '暂无明确选择。') + '战斗中的HP、PP、背包、收服和奖励已经由插件结算，不要再次扣除。省略资料只表示未展开，不代表数量为零或能力不存在；相关道具列出实际持有数量和用途，按目录解释，不编造效果。'+soloRule+studyRule+'\n' + serializeContext(summary,7000,input)+companion.recalled(world,input));
     } catch { return ''; }
@@ -1352,7 +1356,7 @@ async function loadSession(gameId, head, variables) {
       }
       if(world&&companion.pending(world,input))return '玩家正在和选定的同行伙伴相处。承接上一句留下的动作、距离和现场变化。伙伴可以主动靠近、犹豫、拒绝或回敬；用它自己的动作和叫声让玩家看见。玩家说起目的地或比试时先听懂语气。留给玩家下一步，不代说、不自动转场或开战。初遇和过去的片段只在眼前情境呼应时自然带出。';
       if(officialMvu&&world)world={...world,任务:mvu.projectTaskRows(world,{directorOnly:true})};
-      return world?director.prompt(world,narrativePlan(world,input),input,turn).slice(0,8000):'';
+      return world?director.prompt(world,narrativePlan(world,input,turn),input,turn).slice(0,8000):'';
     }catch{return '';}
   }});
 

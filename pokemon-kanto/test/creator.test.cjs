@@ -315,8 +315,17 @@ test('创建页展示三条路线，特别邂逅使用白名单且先旅行可�
   const save=ui.calls.find(([route])=>route==='test/creator-save');assert(save);assert.equal(save[1].profile.route,'travel');assert.equal(save[1].profile.partner,null);
 });
 
-test('build_release 重复构建仍使用同一份旅程面板',()=>{
+test('旅程面板在源码重复构建和成品客户端中只注册一次',()=>{
   const root=path.resolve(__dirname,'../..');
+  const clientPath=path.resolve(__dirname,'../client.js');
+  const source=fs.readFileSync(clientPath,'utf8');
+  if (!source.includes('// KANTO INCLUDE ')) {
+    for (const marker of ['function Y328Panel(', 'function Y328CreatorPanel(', 'const y328Rules=']) {
+      assert.equal(source.split(marker).length,2,marker);
+    }
+    assert.doesNotMatch(source,/Filled by the release build/);
+    return;
+  }
   const script=`
 from pathlib import Path
 from tempfile import TemporaryDirectory

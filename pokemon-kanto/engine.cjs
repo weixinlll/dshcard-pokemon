@@ -14,12 +14,12 @@ const battleEnvironment=require('./battle-environment.cjs');
 const {getBattleRules, selectBattleTeam, battleTeamProblem} = require('./battle-rules.cjs');
 const {DIFFICULTIES, getEnemyChoiceCandidates, getEnemyDecisionSummary, chooseEnemyChoice} = require('./opponent-ai.cjs');
 const localePath = path.join(__dirname, 'public/data/locales.json');
-const locale = fs.existsSync(localePath) ? JSON.parse(fs.readFileSync(localePath, 'utf8').replace(/^\uFEFF/, '')) : {};
+const locale = fs.existsSync(localePath) ? require(localePath) : {};
 const itemPath = path.join(__dirname, 'public/data/items.json');
 const fieldItemPath = path.join(__dirname, 'public/data/field-items.json');
-const baseItems = fs.existsSync(itemPath) ? JSON.parse(fs.readFileSync(itemPath, 'utf8').replace(/^\uFEFF/, '')) : [];
-const fieldItems = fs.existsSync(fieldItemPath) ? JSON.parse(fs.readFileSync(fieldItemPath, 'utf8').replace(/^\uFEFF/, '')) : [];
-const specialBalls=JSON.parse(fs.readFileSync(path.join(__dirname,'public/data/special-balls.json'),'utf8'));
+const baseItems = fs.existsSync(itemPath) ? require(itemPath) : [];
+const fieldItems = fs.existsSync(fieldItemPath) ? require(fieldItemPath) : [];
+const specialBalls=require('./public/data/special-balls.json');
 const items = [...new Map([...baseItems, ...fieldItems,...specialBalls].map(item => [item.id, item])).values()];
 const itemById = Object.fromEntries(items.map(item => [item.id, item]));
 // FIXME: fullheal confusion behavior at pret commit ce6406d8 is still unverified;
@@ -74,8 +74,7 @@ const species = Dex.species.all().filter(s => s.num===386?s.forme==='Attack':!s.
     defaultMoves: defaults(s, moves), ...(guest ? {trainerOnly:true,originGeneration:guest.originGeneration || 4,ruleAdapter:'gen3-trainer-guest'} : {})};
 });
 const byId = new Map(species.map(s => [s.id, s]));
-const allMoves = new Set([...gen3MoveIds, 'struggle']);
-const moves = Object.fromEntries([...allMoves].map(id => {
+const moves = Object.fromEntries([...gen3MoveIds].map(id => {
   const m = Dex.moves.get(id);
   return [id, {id, english: m.name, name: locale.moves?.[id] || m.name,
     type: m.type, power: m.basePower, accuracy: m.accuracy, pp: m.pp,
@@ -100,6 +99,10 @@ const gyms = [
 ];
 catalog.gyms = gyms;
 
+// Keep the real move ID so the simulator, field skills and animations agree.
+function teachableMove(id) {
+  return id !== 'struggle' && gen3MoveIds.has(id) ? moves[id] : null;
+}
 function normalizeTeam(input, level, {minimum = 1,custom=false} = {}) {
   if (!Array.isArray(input) || input.length < minimum || input.length > 6) throw Error(`队伍必须有 ${minimum}—6 只宝可梦。`);
   return input.map(entry => {
@@ -112,7 +115,9 @@ function normalizeTeam(input, level, {minimum = 1,custom=false} = {}) {
       if(move.kind!=='move')throw Error('自创招式资料无效。');
       return [move.id,move];
     }));
-    if (selected.some(id => !customMoves.has(id)&&!growth.canKnowMove(s.id, id))) throw Error(`${s.name}不能在火红叶绿学会所选招式。`);
+    const allowed = id => customMoves.has(id) || growth.canKnowMove(s.id,id) ||
+      (custom && entry.taughtMoves?.includes(id) && teachableMove(id));
+    if (!selected.every(allowed)) throw Error(`${s.name}不能在火红叶绿学会所选招式。`);
     const monLevel = entry.level ?? level;
     if (!Number.isInteger(monLevel) || monLevel < 1 || monLevel > 100) throw Error('精灵等级须为1—100。');
     const ivs = entry.ivs || {hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31};
@@ -312,65 +317,100 @@ function notePlayerItemUse(record) {
   }
 }
 
-function preparePlayerBattleItem(record,command,actorSlot){
+function preparePlayerBattleItem(record, command, actorSlot = 0) {
   assertPlayerItemAvailable(record);
-  const match=/^item ([a-z]+)(?: (\d+))?(?: ([1-4]))?$/.exec(command);
-  if(!match)throw Error('双打药品指令格式无效。');
-  const [,itemId,targetSlotText,moveSlotText]=match,item=itemById[itemId],effect=item?.battle;
-  if(!item||!effect||effect.capture||effect.escape)throw Error('双打行动只能使用非捕捉、非逃跑的战斗药品。');
-  if(!record.bag[itemId])throw Error(`${item.name}已经用完。`);
-  if(moveSlotText&&(effect.pp===undefined||effect.allMoves))throw Error('该物品不需要指定招式位置。');
-  const battle=record.battle,active=battle.p1.active[actorSlot];
-  const targetSlot=targetSlotText?Number(targetSlotText):battle.p1.pokemon.indexOf(active)+1;
-  const target=battle.p1.pokemon[targetSlot-1];
-  if(!target)throw Error('没有这个目标宝可梦。');
-  if(effect.revive){
-    if(!target.fainted||target.hp>0)throw Error('活力碎片只能用于倒下的宝可梦。');
-  }else{
-    if(effect.pp===undefined&&(target.fainted||target.hp<=0))throw Error('该宝可梦已经倒下。');
-    if((effect.heal||effect.status)&&!(effect.heal&&target.hp<target.maxhp)&&!effect.status?.includes(target.status)&&!canCureConfusion(target,itemId))throw Error('该宝可梦HP已满或没有对应的异常状态。');
-  }
-  let ppIndexes=[];
-  if(effect.pp!==undefined){
-    const slots=target.baseMoveSlots;
-    if(!Array.isArray(slots)||!slots.length)throw Error('该宝可梦没有可恢复的招式。');
-    if(effect.allMoves)ppIndexes=slots.map((_,index)=>index);
-    else{
-      if(!moveSlotText)throw Error('请指定要恢复PP的招式位置。');
-      const index=Number(moveSlotText)-1;if(!slots[index])throw Error('没有这个招式位置。');ppIndexes=[index];
+  const [, itemId, slotText, moveSlotText] = command.split(' ');
+  const item = itemById[itemId], effect = item?.battle;
+  if (!effect) throw Error('该物品不能在战斗中使用。');
+  if (effect.capture) throw Error('请从捕捉菜单选择精灵球。');
+  if (effect.escape && (record.doubleBattle || record.mode !== 'wild')) throw Error('该道具只能用于野生战斗。');
+  if (moveSlotText && (effect.pp === undefined || effect.allMoves)) throw Error('该物品不需要指定招式位置。');
+  if (!record.bag[itemId]) throw Error(`${item.name}已经用完。`);
+  if (effect.escape) return {item, itemId, effect};
+
+  const b = record.battle, active = b.p1.active[actorSlot];
+  const targetMon = slotText ? b.p1.pokemon[Number(slotText)-1] : active;
+  if (!targetMon) throw Error('没有这个目标宝可梦。');
+  if (effect.revive) {
+    if (!targetMon.fainted || targetMon.hp > 0) throw Error('活力碎片只能用于倒下的宝可梦。');
+  } else {
+    if (effect.pp === undefined && (targetMon.fainted || targetMon.hp <= 0)) throw Error('该宝可梦已经倒下。');
+    const canHeal = effect.heal && targetMon.hp < targetMon.maxhp;
+    if ((effect.heal || effect.status) && !canHeal && !effect.status?.includes(targetMon.status) && !canCureConfusion(targetMon, itemId)) {
+      throw Error('该宝可梦HP已满或没有对应的异常状态。');
     }
-    if(ppIndexes.every(index=>slots[index].pp>=slots[index].maxpp))throw Error('所选招式PP已满。');
   }
-  if((effect.boost||effect.volatile||effect.sideCondition)&&target!==active)throw Error('这种战斗道具只能用于当前行动的宝可梦。');
-  if(effect.boost&&Object.entries(effect.boost).every(([stat,amount])=>active.boosts[stat]>=6&&amount>0))throw Error('当前能力等级已达到上限，物品没有效果。');
-  if(effect.volatile&&active.volatiles[effect.volatile])throw Error('当前状态已存在，物品没有效果。');
-  if(effect.sideCondition&&battle.p1.sideConditions[effect.sideCondition])throw Error('当前保护效果仍在持续，物品没有效果。');
-  if(effect.cureVolatile&&!target.volatiles[effect.cureVolatile])throw Error('该宝可梦没有这种战斗状态，物品没有效果。');
-  return {item,itemId,effect,target,targetSlot,ppIndexes,actorSlot};
+  const ppSlots = targetMon.baseMoveSlots;
+  let ppIndexes = [];
+  if (effect.pp !== undefined) {
+    if (!Array.isArray(ppSlots) || !ppSlots.length) throw Error('该宝可梦没有可恢复的招式。');
+    if (effect.allMoves) {
+      ppIndexes = ppSlots.map((_, index) => index);
+    } else {
+      if (!moveSlotText) throw Error('请指定要恢复PP的招式位置。');
+      const moveIndex = Number(moveSlotText) - 1;
+      if (!ppSlots[moveIndex]) throw Error('没有这个招式位置。');
+      ppIndexes = [moveIndex];
+    }
+    if (ppIndexes.every(index => ppSlots[index].pp >= ppSlots[index].maxpp)) throw Error('所选招式PP已满。');
+  }
+  if ((effect.boost || effect.volatile || effect.sideCondition) && targetMon !== active) throw Error('这种战斗道具只能用于当前行动的宝可梦。');
+  if (effect.boost && Object.entries(effect.boost).every(([stat, amount]) => active.boosts[stat] >= 6 && amount > 0)) throw Error('当前能力等级已达到上限，物品没有效果。');
+  if (effect.volatile && active.volatiles[effect.volatile]) throw Error('当前状态已存在，物品没有效果。');
+  if (effect.sideCondition && b.p1.sideConditions[effect.sideCondition]) throw Error('当前保护效果仍在持续，物品没有效果。');
+  if (effect.cureVolatile && !targetMon.volatiles[effect.cureVolatile]) throw Error('该宝可梦没有这种战斗状态，物品没有效果。');
+  return {item, itemId, effect, active, targetMon, ppIndexes, ppSlots};
 }
-function applyPlayerBattleItem(record,plan){
-  const {battle}=record,{item,itemId,effect,target,ppIndexes}=plan;
-  if(!item.reusable)record.bag[itemId]--;
-  battle.add('message',`训练家对${target.name}使用了${item.name}。`);
-  if(effect.revive){
-    battle.p1.pokemonLeft++;target.fainted=false;target.faintQueued=false;target.subFainted=false;target.status='';target.hp=Math.max(1,Math.floor(target.maxhp*effect.revive));
-    battle.add('-heal',target,target.getHealth,`[from] item: ${item.name}`);battle.makeRequest('move');
-  }else if(effect.heal){
-    const amount=target.heal(effect.heal);battle.add('-heal',target,target.getHealth,`[from] item: ${item.name}`);battle.add('message',`恢复了${amount}点HP！`);
-  }else if(effect.status){
-    target.cureStatus();
-  }else if(effect.pp!==undefined){
-    for(const index of ppIndexes){const move=target.baseMoveSlots[index];move.pp=effect.pp==='all'?move.maxpp:Math.min(move.maxpp,move.pp+effect.pp);if(!target.transformed&&target.moveSlots[index]?.id===move.id)target.moveSlots[index].pp=move.pp;}
-    battle.add('message',`${item.name}已恢复招式PP。`);
-  }else if(effect.boost){if(!battle.boost(effect.boost,target,target,item))throw Error('该能力增强道具当前没有效果。');}
-  else if(effect.volatile){if(!target.addVolatile(effect.volatile,target,item))throw Error('该要害状态当前无法生效。');}
-  else if(effect.sideCondition){if(!battle.p1.addSideCondition(effect.sideCondition,battle.p1.active[plan.actorSlot],item))throw Error('该队伍保护当前无法生效。');}
-  else if(effect.cureVolatile){target.removeVolatile(effect.cureVolatile);const name=effect.cureVolatile==='confusion'?'Confusion':'Attract';battle.add('-end',target,name,`[from] item: ${item.name}`);}
-  // Full Restore combines HP and status effects, so it reaches the healing
-  // branch above even when its target also needs a status cure.
-  if(effect.status?.includes(target.status))target.cureStatus();
-  if(canCureConfusion(target,itemId))target.removeVolatile('confusion');
-  if(effect.friendship){const value=target.happiness;target.happiness=Math.max(0,Math.min(255,value+effect.friendship[value<100?0:value<200?1:2]));}
+
+function applyPlayerBattleItem(record, {item, itemId, effect, active, targetMon, ppIndexes, ppSlots}) {
+  const b = record.battle;
+  if (effect.escape) {
+    record.bag[itemId]--;
+    b.add('message', `训练家使用了${item.name}并立即逃离。`);
+    b.add('run', 'success', '0');
+    record.escaped = true;
+    b.tie();
+    return;
+  }
+  if (!item.reusable) record.bag[itemId]--;
+  b.add('message', `训练家对${targetMon.name}使用了${item.name}。`);
+  if (effect.revive) {
+    b.p1.pokemonLeft++;
+    targetMon.fainted = false; targetMon.faintQueued = false; targetMon.subFainted = false;
+    targetMon.status = ''; targetMon.hp = Math.max(1, Math.floor(targetMon.maxhp * effect.revive));
+    b.add('-heal', targetMon, targetMon.getHealth, `[from] item: ${item.name}`);
+    b.makeRequest('move');
+  } else if (effect.heal) {
+    const amount = targetMon.heal(effect.heal);
+    b.add('-heal', targetMon, targetMon.getHealth, `[from] item: ${item.name}`);
+    b.add('message', `恢复了${amount}点HP！`);
+  } else if (effect.pp !== undefined) {
+    for (const index of ppIndexes) {
+      const move = ppSlots[index];
+      move.pp = effect.pp === 'all' ? move.maxpp : Math.min(move.maxpp, move.pp + effect.pp);
+      if (!targetMon.transformed && targetMon.moveSlots[index]?.id === move.id) targetMon.moveSlots[index].pp = move.pp;
+    }
+    // The compact event is followed by a user-facing message; PP is authoritative in snapshots.
+    b.add('message', `${item.name}已恢复招式PP。`);
+  } else if (effect.boost) {
+    if (!b.boost(effect.boost, targetMon, targetMon, item)) throw Error('该能力增强道具当前没有效果。');
+  } else if (effect.volatile) {
+    if (!targetMon.addVolatile(effect.volatile, targetMon, item)) throw Error('该要害状态当前无法生效。');
+  } else if (effect.sideCondition) {
+    if (!b.p1.addSideCondition(effect.sideCondition, active, item)) throw Error('该队伍保护当前无法生效。');
+  } else if (effect.cureVolatile) {
+    targetMon.removeVolatile(effect.cureVolatile);
+    const statusName = effect.cureVolatile === 'confusion' ? 'Confusion' : 'Attract';
+    b.add('-end', targetMon, statusName, `[from] item: ${item.name}`);
+  }
+  // Full Restore can cure a status even when the target is at full HP.
+  if (effect.status?.includes(targetMon.status)) targetMon.cureStatus();
+  if (canCureConfusion(targetMon, itemId)) targetMon.removeVolatile('confusion');
+  if (effect.friendship) {
+    const value = targetMon.happiness;
+    const gain = effect.friendship[value < 100 ? 0 : value < 200 ? 1 : 2];
+    targetMon.happiness = Math.max(0, Math.min(255, value + gain));
+  }
   notePlayerItemUse(record);
 }
 function queueDoublePlayerChoice(side,commands,itemSlot){
@@ -630,87 +670,9 @@ class KantoGame {
     const p = b.p1.active[0], target = b.p2.active[0];
     if (choice.startsWith('item ')) {
       if (forced) throw Error('倒下时必须先替换宝可梦。');
-      assertPlayerItemAvailable(record);
-      const [, itemId, slotText, moveSlotText] = choice.match(/^item ([a-z]+)(?: ([1-6]))?(?: ([1-4]))?$/) || [];
-      const item = itemById[itemId], slot = slotText ? Number(slotText) : b.p1.pokemon.indexOf(p) + 1;
-      const targetMon = b.p1.pokemon[slot - 1];
-      if (!item || !item.battle) throw Error('该物品不能在战斗中使用。');
-      if (moveSlotText && (item.battle.pp === undefined || item.battle.allMoves)) throw Error('该物品不需要指定招式位置。');
-      if (!record.bag[itemId]) throw Error(`${item.name}已经用完。`);
-      const effect = item.battle;
-      if (effect.escape) {
-        if (record.mode !== 'wild') throw Error('该道具只能用于野生战斗。');
-        record.bag[itemId]--;
-        b.add('message', `训练家使用了${item.name}并立即逃离。`);
-        b.add('run', 'success', '0');
-        record.escaped = true;
-        b.tie();
-      } else {
-        if (!targetMon) throw Error('没有这个目标宝可梦。');
-        if (effect.revive) {
-          if (!targetMon.fainted || targetMon.hp > 0) throw Error('活力碎片只能用于倒下的宝可梦。');
-        } else {
-          if (effect.pp===undefined&&(targetMon.fainted || targetMon.hp <= 0)) throw Error('该宝可梦已经倒下。');
-          if((effect.heal||effect.status)&&!(effect.heal&&targetMon.hp<targetMon.maxhp)&&!effect.status?.includes(targetMon.status)&&!canCureConfusion(targetMon,itemId))throw Error('该宝可梦HP已满或没有对应的异常状态。');
-        }
-        const ppSlots = targetMon.baseMoveSlots;
-        let ppIndexes = [];
-        if (effect.pp !== undefined) {
-          if (!Array.isArray(ppSlots) || !ppSlots.length) throw Error('该宝可梦没有可恢复的招式。');
-          if (effect.allMoves) {
-            ppIndexes = ppSlots.map((_, index) => index);
-          } else {
-            if (!moveSlotText) throw Error('请指定要恢复PP的招式位置。');
-            const moveIndex = Number(moveSlotText) - 1;
-            if (!ppSlots[moveIndex]) throw Error('没有这个招式位置。');
-            ppIndexes = [moveIndex];
-          }
-          if (ppIndexes.every(index => ppSlots[index].pp >= ppSlots[index].maxpp)) throw Error('所选招式PP已满。');
-        }
-        if ((effect.boost || effect.volatile || effect.sideCondition) && targetMon !== p) throw Error('这种战斗道具只能用于当前上场的宝可梦。');
-        if (effect.boost && Object.entries(effect.boost).every(([stat, amount]) => p.boosts[stat] >= 6 && amount > 0)) throw Error('当前能力等级已达到上限，物品没有效果。');
-        if (effect.volatile && p.volatiles[effect.volatile]) throw Error('当前状态已存在，物品没有效果。');
-        if (effect.sideCondition && b.p1.sideConditions[effect.sideCondition]) throw Error('当前保护效果仍在持续，物品没有效果。');
-        if (effect.cureVolatile && !targetMon.volatiles[effect.cureVolatile]) throw Error('该宝可梦没有这种战斗状态，物品没有效果。');
-        if (!item.reusable) record.bag[itemId]--;
-        b.add('message', `训练家对${targetMon.name}使用了${item.name}。`);
-        if (effect.revive) {
-          b.p1.pokemonLeft++;
-          targetMon.fainted = false; targetMon.faintQueued = false; targetMon.subFainted = false;
-          targetMon.status = ''; targetMon.hp = Math.max(1, Math.floor(targetMon.maxhp * effect.revive));
-          b.add('-heal', targetMon, targetMon.getHealth, `[from] item: ${item.name}`);
-          b.makeRequest('move');
-        } else if (effect.heal) {
-          const amount = targetMon.heal(effect.heal);
-          b.add('-heal', targetMon, targetMon.getHealth, `[from] item: ${item.name}`);
-          b.add('message', `恢复了${amount}点HP！`);
-        } else if (effect.status) {
-          targetMon.cureStatus();
-        } else if (effect.pp !== undefined) {
-          for (const index of ppIndexes) {
-            const move = ppSlots[index];
-            move.pp = effect.pp === 'all' ? move.maxpp : Math.min(move.maxpp, move.pp + effect.pp);
-            if(!targetMon.transformed&&targetMon.moveSlots[index]?.id===move.id)targetMon.moveSlots[index].pp=move.pp;
-          }
-          // The compact event is followed by a user-facing message; PP is authoritative in snapshots.
-          b.add('message', `${item.name}已恢复招式PP。`);
-        } else if (effect.boost) {
-          if (!b.boost(effect.boost, targetMon, targetMon, item)) throw Error('该能力增强道具当前没有效果。');
-        } else if (effect.volatile) {
-          if (!targetMon.addVolatile(effect.volatile, targetMon, item)) throw Error('该要害状态当前无法生效。');
-        } else if (effect.sideCondition) {
-          if (!b.p1.addSideCondition(effect.sideCondition, p, item)) throw Error('该队伍保护当前无法生效。');
-        } else if (effect.cureVolatile) {
-          targetMon.removeVolatile(effect.cureVolatile);
-          const statusName = effect.cureVolatile === 'confusion' ? 'Confusion' : 'Attract';
-          b.add('-end', targetMon, statusName, `[from] item: ${item.name}`);
-        }
-        if(effect.status?.includes(targetMon.status))targetMon.cureStatus();
-        if(canCureConfusion(targetMon,itemId))targetMon.removeVolatile('confusion');
-        if(effect.friendship){const value=targetMon.happiness;targetMon.happiness=Math.max(0,Math.min(255,value+effect.friendship[value<100?0:value<200?1:2]));}
-        notePlayerItemUse(record);
-        this.consumeTurn(record, input);
-      }
+      const plan = preparePlayerBattleItem(record, choice);
+      applyPlayerBattleItem(record, plan);
+      if (!plan.effect.escape) this.consumeTurn(record, input);
     } else if (choice.startsWith('capture')) {
       if (record.mode !== 'wild') throw Error('不能捕捉训练家的宝可梦。');
       const ballId = choice.split(' ')[1] || 'pokeball';
@@ -758,4 +720,4 @@ class KantoGame {
     return record;
   }
 }
-module.exports = {KantoGame, catalog, Dex, Battle};
+module.exports = {KantoGame, catalog, Dex, Battle, teachableMove, speciesById:byId};

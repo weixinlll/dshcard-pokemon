@@ -1,8 +1,6 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-const locations = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/map.json'), 'utf8').replace(/^\uFEFF/, ''));
+const locations = require('./public/data/map.json');
 const locationsById = new Map(locations.map(node => [node.id, node]));
 const MOODS = new Set(['平静', '愉快', '紧张', '疲惫', '勇敢', '安心']);
 const MODES = Object.freeze({

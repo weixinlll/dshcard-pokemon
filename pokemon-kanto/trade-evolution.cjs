@@ -5,9 +5,8 @@
 // decides the target; the existing pending-evolution transaction decides when
 // to evolve and consume a required held item.
 const growth=require('./growth-mechanics.cjs');
-const {catalog}=require('./engine.cjs');
+const {speciesById: species} = require('./engine.cjs');
 const {hasNationalDex}=require('./species-rules.cjs');
-const species=new Map(catalog.species.map(row=>[row.id,row]));
 const items=new Map([...require('./public/data/items.json'),...require('./public/data/field-items.json')].map(row=>[row.id,row]));
 const LOCATION='route25',ACTION='classic-link-return';
 const branches=id=>growth.evolutions(id).filter(row=>row.method==='EVO_TRADE'||row.method==='EVO_TRADE_ITEM');

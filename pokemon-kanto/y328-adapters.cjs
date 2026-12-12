@@ -242,6 +242,10 @@ function customSetting(world,key,value) {
   if(key==='enabled')settings.customContent={...(settings.customContent||{}),enabled:value};
   else if(key==='moves')settings.customContent={...(settings.customContent||{}),moves:value};
   else if(key==='effects')settings.customContent={...(settings.customContent||{}),effects:value};
+  else if(key==='freeStudy'){
+    if(world.战斗?.状态==='active')throw Error('对战结束后才能切换自由研习。');
+    settings.freeStudy=value;
+  }
   else if(key==='relationshipsEnabled')settings.relationshipSystemEnabled=value;
   else if(key==='mobileEnabled')settings.mobileEnabled=value;
   else if(key==='phoneOpenCalls')settings.phoneOpenCalls=value;

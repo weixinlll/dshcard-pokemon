@@ -167,7 +167,7 @@ body.native-mode.roster-mode.journey-modern dialog.shop-confirm button{color:#28
 body.native-mode.roster-mode.journey-modern dialog.shop-confirm button[value=buy]{background:#923d2d;border-color:#823629;color:#fff4d9}
 /* The battlefield follows the fighters. Only controls at its edges carry a surface. */
 body.native-mode.battle-focus{
- --league-ink:#182433;--league-red:#b92c47;--league-navy:#213751;--league-light:#fffefa;
+ --league-ink:#171e2d;--league-red:#d7104c;--league-navy:#213751;--league-light:#fff;--print-red:var(--league-red);
  --league-edge:#93aebc;--print-display:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
 }
 body.native-mode.battle-focus .main-column .battle-card .battle-meta{background:#172639ee;border:0;border-left:4px solid #eb5062;border-radius:3px 14px 14px 3px;box-shadow:0 2px 0 #17233944;padding:6px 11px;max-width:calc(100% - 108px)}
@@ -184,13 +184,13 @@ body.native-mode.battle-focus .main-column .arena.field-footing :is(.hp-track i.
 body.native-mode.battle-focus .main-column .arena.field-footing .hp-track i.critical{background:#da4b54}
 body.native-mode.battle-focus .main-column .action-card[data-tab][data-result=""]{padding:12px 14px;border:0;border-radius:14px 3px 14px 3px;background:transparent;color:#203048;box-shadow:none;gap:6px}
 body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""]{width:clamp(198px,22vw,284px);padding:0;border:0;background:none;box-shadow:none}
-body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .kanto-command-prompt{background:#162434f2;color:white;border-radius:3px 14px 3px 3px;padding:6px 11px 7px;margin:0 0 5px;font:700 15px/1.4 var(--print-display)}
+body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .kanto-command-prompt{background:linear-gradient(113deg,#171e2d 86%,#11c4d8 86% 89%,#ec1956 89% 96%,#171e2d 96%);color:white;border-radius:3px;padding:6px 14% 7px 11px;margin:0 0 5px;font:700 15px/1.4 var(--print-display)}
 body.native-mode.battle-focus .kanto-command-prompt:after{display:none}
 body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar{display:grid;grid-template-columns:1fr;gap:4px}
-body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button{position:relative;display:flex;flex-direction:row;justify-content:flex-start;gap:9px;width:100%;min-height:42px;padding:5px 14px;background:#fffefa;color:var(--league-ink);border:0;border-radius:20px 4px 18px 4px;box-shadow:0 2px 0 #25354a66;font:750 16px/1.25 var(--print-display)}
-body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button[data-battle-tab=moves]{background:#bc3049;color:white}
+body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button{position:relative;display:flex;flex-direction:row;justify-content:flex-start;gap:9px;width:100%;min-height:42px;padding:5px 14px;background:#fff;color:var(--league-ink);border:0;border-radius:3px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);box-shadow:inset 0 -3px #13203022;font:750 16px/1.25 var(--print-display)}
+body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button[data-battle-tab=moves]{background:var(--league-red);color:white}
 body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button [class=battle-action-icon]{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;background:var(--command-accent,#526781)}
-body.native-mode.battle-focus .battle-command-bar [data-battle-tab=moves]{--command-accent:#8c1634}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=pokemon]{--command-accent:#378065}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=bag]{--command-accent:#9b6a29}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=run]{--command-accent:#407d9e}
+body.native-mode.battle-focus .battle-command-bar [data-battle-tab=moves]{--command-accent:#99113d}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=pokemon]{--command-accent:#378065}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=bag]{--command-accent:#9b6a29}body.native-mode.battle-focus .battle-command-bar [data-battle-tab=run]{--command-accent:#407d9e}
 body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button:is(:hover,:focus-visible):not(:disabled){background:#182331;color:#fff;box-shadow:inset 4px 0 #f9cf4f}
 body.native-mode.battle-focus .main-column .action-card[data-tab][data-result=""] :is(.battle-menu-bar strong,.battle-pocket-header,.battle-panel-hint,.doubles-command-heading strong,.doubles-command-summary,.doubles-command-heading,.battle-run-panel p){color:#203048}
 body.native-mode.battle-focus .main-column .action-card[data-tab][data-result=""] .battle-menu-back{background:#edf3f6;color:#203048;border:0;border-radius:12px;padding-inline:12px}
@@ -296,7 +296,7 @@ body.native-mode.battle-focus .main-column .action-card[data-tab=moves] #moveGri
 @container battle-field (min-width:681px){
  body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""]{width:clamp(196px,21cqi,280px);bottom:5%;right:3.2%}
  body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .kanto-command-prompt{background:#1d3045dc;border-radius:0 10px 0 10px;font-size:14px}
- body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button{min-height:clamp(40px,4cqi,55px);border-radius:28px 5px 24px 5px;padding:5px 16px;gap:12px;font-size:clamp(16px,1.5cqi,21px)}
+ body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button{min-height:clamp(44px,4cqi,55px);border-radius:3px;padding:5px 16px;gap:12px;font-size:clamp(16px,1.5cqi,21px)}
  body.native-mode.battle-focus .main-column .action-card[data-tab=main][data-result=""] .battle-command-bar button [class=battle-action-icon]{width:32px;height:32px}
  body.native-mode.battle-focus .main-column .action-card[data-tab=moves][data-result=""]:not(:has(.doubles-game-controls)){width:clamp(292px,29cqi,405px);right:3.2%;bottom:5%;padding:0;background:transparent;border:0;box-shadow:none}
  body.native-mode.battle-focus .main-column .action-card[data-tab=moves][data-result=""]:not(:has(.doubles-game-controls)) .battle-menu-bar{padding:0;margin:0 0 4px;background:transparent;border:0;justify-content:flex-end}

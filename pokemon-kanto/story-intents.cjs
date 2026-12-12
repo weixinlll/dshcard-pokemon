@@ -229,6 +229,10 @@ function parseClauseIntent(input, world, {locations = [], catalog = {species: []
     if (conversation) return result('story-converse',conversation,playerText);
   }
   if (nonAction(playerText)||reportedMovementOnly(playerText)) return null;
+  if(world.地图?.节点==='route3'){
+    const trial=require('./trial-dialogue.cjs').interpret(world,playerText);
+    if(trial)return trial;
+  }
 
   const status = world?.战斗?.状态;
   const startBattle = /(?:开始战斗|进入战斗|进入本轮战斗|开始对战|开战|应战|开始(?:这场)?战斗)/u.test(playerText);
@@ -372,15 +376,15 @@ function parseClauseIntent(input, world, {locations = [], catalog = {species: []
     const questAction=/(?:交付|交还|提交|领取报酬|领报酬)/u.test(playerText)?'quest-turn-in':/(?:接取|接受|接下|承接)/u.test(playerText)?'quest-accept':null;
     const questId=commitment&&questAction?quests.matchLocalTitle(world,node?.id,playerText):null;
     if(questId){try{const selected=scenes.applyTheaterChoice(world,questAction,{questId,storyTurn});return result(questAction,selected.payload,playerText);}catch(error){return refusal(playerText,error.message);}}
-    if(commitment){
-      const focus=storyConversation.view(world);
-      if(focus?.kind==='quest'&&focus.node===node?.id){
-        const focusedAction=/^(?:我(?:们)?)?(?:接下了|接下|接取|接受|承接|来帮忙|愿意帮忙|愿意帮你|答应帮忙)[。！!]*$/u.test(playerText)?'quest-accept':
-          /^(?:我(?:们)?)?(?:交给你|交还给你|做好了|完成了|已经做好了|已经完成了)[。！!]*$/u.test(playerText)?'quest-turn-in':null;
-        if(focusedAction){
-          const option=quests.options(world,{storyTurn}).find(row=>row.id===focusedAction&&row.payload?.questId===focus.id);
-          if(option)return option.enabled?result(option.id,option.payload,playerText):refusal(playerText,option.reason||'这项委托当前还不能这样处理。');
-        }
+    if(commitment&&world.剧情?.对话互动?.focus?.kind==='quest'){
+      const reply=playerText.replace(/[。！!]+$/u,'').trim();
+      const accept=/^(?:(?:我(?:们)?)?(?:(?:接下|接取|接受|承接)了?(?:这(?:个|份|项)(?:委托|任务))?|来帮忙|愿意帮忙|愿意帮你|答应帮忙)|这(?:件事|个忙|份委托|项任务)(?:就)?交给我(?:们)?吧?)$/u;
+      const deliver=/^(?:我(?:们)?)?(?:交给你|交还给你|(?:已经)?(?:做好|完成)了|(?:来)?(?:交|交付|提交)(?:委托|任务)|领取报酬|收下谢礼)$/u;
+      const focusedAction=accept.test(reply)?'quest-accept':deliver.test(reply)?'quest-turn-in':null;
+      const focus=focusedAction&&storyConversation.view(world,storyTurn);
+      if(focus&&focus.node===node?.id){
+        const option=quests.options(world,{storyTurn}).find(row=>row.id===focusedAction&&row.payload?.questId===focus.id);
+        if(option)return option.enabled?result(option.id,option.payload,playerText):refusal(playerText,option.reason||'这项委托当前还不能这样处理。');
       }
     }
     const discussion=storyConversation.detect(world,playerText);
@@ -460,7 +464,7 @@ function parseClauseIntent(input, world, {locations = [], catalog = {species: []
     const theater=scenes.buildTheater(world,{fieldScenes:fieldViews,optionsOnly:true}),available=[...theater.options,...fieldViews.flatMap(scene=>scene.choices)];
     const normalized=value=>String(value||'').replace(/[\s·。！!，,：:]/gu,'');
     const request=normalized(playerText);
-    const direct=available.filter(option=>option.id!=='travel'&&option.label&&request.includes(normalized(option.label)));
+    const direct=available.filter(option=>option.id!=='travel'&&option.payload?.choiceId!=='accept-gift'&&option.label&&request.includes(normalized(option.label)));
     const elite=available.find(option=>option.id==='challenge-elite'&&
       ['科拿','希巴','菊子','阿渡','冠军小茂'].some(name=>playerText.includes(name))&&/(?:挑战|迎战|应战|交手)/u.test(playerText));
     const tournament=/(?:石英大会|联盟大会)/u.test(playerText)&&/(?:报名|参赛|参加)/u.test(playerText)?

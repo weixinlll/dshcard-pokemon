@@ -1,9 +1,8 @@
 'use strict';
 
-const {Dex, catalog} = require('./engine.cjs');
+const {Dex, catalog, speciesById} = require('./engine.cjs');
 const {DIFFICULTY_OPTIONS} = require('./encounter-balance.cjs');
-const speciesById = new Map(catalog.species.map(species => [species.id, species]));
-const itemsById = new Map(catalog.items.map(item => [item.id, item]));
+const {baseItems:itemsById}=require('./item-catalog.cjs');
 
 function tacticsFor(team, doubleBattle = false) {
   const moves = team.flatMap(mon => mon.招式).filter(move => move.PP > 0).map(move => Dex.moves.get(move.id));
@@ -45,7 +44,7 @@ function createBattlePreview(world, encounter, rule, {doubleBattle, blockedReaso
     .map(([id, count]) => ({id, name:itemsById.get(id)?.name || id, count}));
   const totalItems = items.reduce((sum, item) => sum + item.count, 0);
   const itemLimit = Math.min(totalItems, encounter.itemPolicy?.maxUses ?? totalItems, rule.itemLimit ?? totalItems);
-  const specialRules = difficulty === 'hell' ? [
+  const specialRules = fight ? [
     fight.title+' · 对手已锁定为 Lv.'+[...new Set(roster.map(mon=>mon.level))].join(' / ')+'，双方禁用背包。携带物有效。',
     ...(challenges.events[fight.event]?[challenges.events[fight.event].rule]:[])
   ] : [];
@@ -61,16 +60,7 @@ function createBattlePreview(world, encounter, rule, {doubleBattle, blockedReaso
     }
   }
   if (rule.id === 'tournament-three') specialRules.push('按队伍顺序派出前三只可战伙伴。双方禁用背包，携带物照常生效。');
-  const trial = world.剧情?.场地服务?.trailTrial, match = encounter.trailTrial;
-  if (trial?.phase === 'match' && match?.attempt === trial.attempt && match.round === trial.round) {
-    if (trial.mode==='rental') specialRules.push('租借队六选三，固定单打、双方禁用背包；原有队伍不参战、不获经验、不消耗物品。');
-    if (trial.ruleId) specialRules.push(`本次单属性三连战锁定${rule.typeName}属性；只有符合属性的伙伴可参赛，中途修改对战设置不会解除限制。`);
-    specialRules.push(`${trial.mode==='rental'?'租借三连战':'山路三连战'} · 第${trial.round}场 · 已胜${trial.wins}/3场。体力和招式 PP 会延续到下一场。`);
-    specialRules.push(trial.route === 'press' ? '高奖路线：三场全胜可获1800金币，不再提供战间补给。' :
-      trial.route === 'rest' ? '补给路线：三场全胜可获1000金币，补给机会已使用，不再提供战间补给。' :
-      '首胜后可选择补给一次，或保留伤势和 PP 进入高奖路线。');
-    if (trial.round === 3) specialRules.push('这是最后一场，获胜后领取通关奖金。');
-  }
+  specialRules.push(...require('./trail-trial.cjs').previewRules(world));
   return {
     ...(fight?{voice:require('./cast-audio.cjs').battleVoice(world,encounter)?.preview}:{}),
     opponentName:encounter.训练家, difficultyName:fight?'地狱重赛':DIFFICULTY_OPTIONS.find(option => option.id === difficulty)?.label || '原版',

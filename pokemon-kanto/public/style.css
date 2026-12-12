@@ -260,13 +260,19 @@ body.reduce-effects .companion-bond-mote{display:none}
 /* 地图底图与实时地标使用相同的正方形坐标系。 */
 .map-wrap{position:relative}.map-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}.map-node .map-label-hover{opacity:0}.map-node:hover .map-label-hover,.map-node:focus .map-label-hover{opacity:1}.map-node text{paint-order:stroke;stroke:#f4edcf;stroke-width:.7px;stroke-linejoin:round}.map-node:focus{outline:none}.map-node:focus circle{stroke:#e2b248;stroke-width:1.2}body.native-mode.roster-mode .map-node text{font-size:2px;fill:#173c37;stroke:#f1e9ce;stroke-width:.55px}body.native-mode.roster-mode .map-wrap{background:#b0c1a4}
 
-.trail-trial-panel{grid-column:1/-1;display:grid;gap:10px;padding:16px;border:1px solid #bdcba8;border-radius:6px;background:#f0f3e3;color:#344b37;font-size:14px;line-height:1.6}
+.trail-trial-panel{grid-column:1/-1;display:grid;gap:8px;padding:12px;border-top:4px solid #f53664;border-radius:4px 16px 4px 4px;background:#edf1f7;color:#192337;font-size:14px;line-height:1.5}
 .trail-trial-panel[hidden]{display:none}
 .trail-trial-panel>p{margin:0}
-.trail-trial-choice{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
-.trail-trial-choice button{min-height:40px;padding:8px 12px;border:1px solid #789d68;border-radius:5px;background:#fffdf3;color:#344b37;font:800 13px Nunito,"Microsoft YaHei",sans-serif;cursor:pointer}
-.trail-trial-choice button:disabled{opacity:.6;cursor:default}
-.trail-trial-choice small{flex:1;min-width:220px;font-size:12px;font-weight:400}
+.trail-trial-panel>strong{font-size:16px}
+.trail-trial-panel summary{min-height:40px;align-content:center;cursor:pointer}
+.trail-trial-panel progress{width:100%;height:9px;accent-color:#087c71}
+.trail-trial-panel .trail-trial-choice{display:grid;gap:3px;min-height:44px;padding:9px 12px;border:1px solid #bdc9d6;border-left:4px solid #247aa0;border-radius:4px 12px 4px 4px;background:white;color:#192337;font:inherit;text-align:left;white-space:normal;cursor:pointer}
+.trail-trial-panel .trail-trial-choice[data-step=start-moon]{background:linear-gradient(115deg,#18223a 60%,#293456 60%);color:white;border-left-color:#f53664}
+.trail-trial-panel .trail-trial-choice[data-step=start-daily]{background:#e4e4ff;color:#392467;border-color:#9479dd}
+.trail-trial-panel .trail-trial-choice[data-step^=moon-relic]{border-left-color:#785acf}
+.trail-trial-panel .trail-trial-choice:is(:hover,:focus-visible):enabled{background:#20324d;color:white;border-color:#f53664}
+.trail-trial-panel .trail-trial-choice:disabled{opacity:.7;cursor:default}
+.trail-trial-choice small{font-size:12px;font-weight:400}
 
 .battle-preview-panel{padding:10px 14px;border:1px solid currentColor;border-radius:8px;margin:8px 0}.battle-preview-panel summary{cursor:pointer;font-weight:600}.battle-preview-panel p{margin:6px 0}.battle-preview-panel small{display:block}
 

@@ -24,7 +24,7 @@
 .kanto-y328-panel button[type=submit]:hover:enabled {background:#812017;color:#fff}
 .kanto-y328-top header button {min-inline-size:44px;background:none;color:#fff;border-color:#777b83;font-size:21px}
 .kanto-y328-top header button:hover:enabled {background:#353940}
-.kanto-y328-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px 12px;background:#eeeef0;border-bottom:1px solid #d2d2d5}
+.kanto-y328-tabs {display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:4px;padding:5px 12px;background:#eeeef0;border-bottom:1px solid #d2d2d5}
 .kanto-y328-tabs button {padding-inline:3px;background:transparent;border-color:transparent;white-space:nowrap}
 .kanto-y328-tabs button[aria-pressed=true] {color:#fff;background:#202329;box-shadow:inset 0 -3px #a5251d}
 .kanto-y328-body {padding:14px 18px 18px}
@@ -188,6 +188,102 @@
 .kanto-y328-panel summary {cursor:pointer;padding:5px 0}
 .kanto-y328-panel [role=alert] {color:#8c1d18}
 .kanto-y328-copy-buffer {position:fixed;inset-inline-start:-1000px}
+
+.kanto-y328-dialog:not(.kanto-phone-shell) {
+  border:0;border-radius:12px;background:linear-gradient(113deg,#f2f6fa 68%,#e7f1f6 68%);
+  box-shadow:0 18px 60px #10172970;
+}
+.kanto-y328-dialog:not(.kanto-phone-shell) .kanto-y328-top header {
+  background:linear-gradient(114deg,#171e2d 62%,#09bccc 62% 64%,#ef215a 64% 80%,#171e2d 80%);
+  border:0;letter-spacing:.06em;
+}
+.kanto-y328-panel .kanto-y328-tabs button[aria-pressed=true],
+.kanto-settings-card.kanto-settings-card .kanto-settings-nav button[aria-pressed=true],
+.kanto-y328-panel .study-modes button[aria-pressed=true] {
+  background:#171e2d;color:#fff;border:0;border-image:none;box-shadow:inset 0 -4px #eb2055;
+  clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);
+}
+.kanto-y328-panel .kanto-y328-tabs,.kanto-y328-panel .study-modes {background:#fff;padding:4px}
+.kanto-y328-panel .kanto-y328-tabs button,.kanto-y328-panel .study-modes button {font-weight:750;min-height:44px}
+.kanto-y328-panel .kanto-study {display:grid;gap:10px;min-width:0;grid-template-columns:minmax(0,1fr);color:#171e2d}
+.kanto-study :is(button,input,select) {touch-action:manipulation}
+.kanto-study :is(button,strong,small) {overflow-wrap:anywhere;white-space:normal}
+.kanto-y328-panel .kanto-study :is(input:not([type=checkbox]),select) {border-radius:7px;min-height:44px;border-color:#b7c2ce;background:#fff;color:#171e2d}
+.kanto-study .study-partner {
+  display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,.86fr);gap:12px;align-items:center;
+  padding:12px 16px;color:#fff;border-radius:9px;
+  background:linear-gradient(110deg,#172133 57%,#10bacc 57% 58%,#253347 58%);
+}
+.study-partner>img {image-rendering:pixelated;object-fit:contain;filter:drop-shadow(0 3px 0 #050d2280)}
+.study-partner>div {display:grid;gap:2px;padding-left:10px}
+.study-partner select {min-width:0}
+.study-partner small,.study-partner label {font-size:13px;color:#c4edf6}
+.study-partner strong {font-size:20px}
+.kanto-y328-panel .study-partner button {min-height:34px;padding:2px 6px;border-radius:18px;border:1px solid #94afc2;background:#172133;color:#fff;font-size:13px}
+.kanto-study .study-switch,.kanto-study .study-pages,.kanto-study .study-pending {display:flex;gap:8px;align-items:center;justify-content:space-between}
+.kanto-study .study-switch {flex-wrap:wrap;gap:0 8px;padding-inline:6px}
+.kanto-study .study-switch small,.kanto-study .study-hint {color:#43536a;font-size:13px}
+.kanto-study .study-hint {margin:0 4px}
+.kanto-y328-body .study-receipt {
+  position:sticky;top:104px;z-index:1;background:#172133;color:#fff;
+  padding:8px 12px;border-left:4px solid #10bacc;border-radius:5px;font-size:14px;
+}
+.kanto-study .kanto-y328-setting {font-weight:650;cursor:pointer}
+.kanto-y328-panel .kanto-study .kanto-y328-setting input[type=checkbox] {
+  appearance:none;flex:none;width:42px;height:24px;padding:0;margin:0;border-radius:16px;border:0;
+  background:radial-gradient(circle at 12px 50%,white 8px,transparent 9px),#667487;
+}
+.kanto-y328-panel .kanto-study .kanto-y328-setting input[type=checkbox]:checked {
+  background:radial-gradient(circle at 30px 50%,white 8px,transparent 9px),#007e91;
+}
+.kanto-study .study-modes {display:flex;gap:2px;border-radius:9px}
+.kanto-y328-panel .study-modes button {flex:1;min-width:0;padding-inline:3px;border:0}
+.study-slots,.study-results,.study-search {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.study-search {grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.kanto-study .study-search label {display:flex;align-items:center;white-space:nowrap;gap:4px;font-size:13px}
+.kanto-study .study-search select {width:auto}
+.kanto-y328-panel .kanto-study :is(.study-slots,.study-results) button {
+  display:flex;align-items:center;text-align:left;justify-content:space-between;gap:4px;min-height:46px;
+  padding:7px 12px;border:1px solid #c8d2de;border-radius:8px;background:#fff;color:#182233;
+}
+.study-slots small {font-size:12px;font-variant-numeric:tabular-nums}
+.kanto-y328-panel .kanto-study :is(.study-slots,.study-results) button[aria-pressed=true] {
+  color:white;background:#182233;border-color:#182233;box-shadow:inset 5px 0 #fd3569;
+}
+.kanto-y328-panel .kanto-study :is(.study-slots,.study-results) button:hover:enabled {border-color:#d21749}
+.study-results small {flex:none;font-weight:700;border-radius:1em;padding:1px 8px;background:#54647a;color:#fff}
+.study-results [data-element=fire] {background:#c83b24}
+.study-results [data-element=water],.study-results [data-element=dragon] {background:#285dbb}
+.study-results [data-element=electric] {background:#ffe040;color:#3d3002}
+.study-results [data-element=grass],.study-results [data-element=bug] {background:#268053}
+.study-results [data-element=ice],.study-results [data-element=flying] {background:#87e8fe;color:#003947}
+.study-results [data-element=psychic],.study-results [data-element=fighting] {background:#cb2258}
+.study-results [data-element=ghost],.study-results [data-element=poison] {background:#7141ac}
+.study-results [data-element=ground],.study-results [data-element=rock] {background:#916035}
+.kanto-study .study-editor,.kanto-study .study-library {display:grid;gap:10px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.study-editor summary {font-weight:650}
+.kanto-study .study-detail,.kanto-study .study-pending {background:#fff;border-radius:8px;padding:10px 12px;border-left:5px solid #09bccc}
+.kanto-study .study-detail span {display:block;color:#43536a;font-size:13px}
+.kanto-study .study-detail p {margin:4px 0 0}
+.study-pending strong {flex:1}
+.kanto-y328-panel .kanto-study button.study-action {
+  background:#c90844;border:0;color:white;min-height:48px;border-radius:24px;font-weight:750;
+}
+.kanto-y328-panel .kanto-study button.study-action:hover:enabled {background:#a00635;color:white}
+@media(max-width:540px) {
+  .kanto-y328-panel .kanto-study .study-slots button {flex-direction:column;align-items:flex-start;gap:1px}
+  .kanto-y328-panel .kanto-study .study-results button {padding:6px 8px;font-size:14px}
+  .kanto-study .study-partner {grid-template-columns:42px minmax(0,1fr) minmax(0,.9fr);gap:6px;padding:8px}
+  .study-partner>img {width:46px;height:46px}
+  .study-partner label {font-size:12px}
+  .kanto-study .study-partner select {padding-inline:4px}
+  .kanto-study .study-switch {padding:0}
+  .kanto-study .study-switch small {width:100%}
+  .kanto-study .study-search label {font-size:0}
+  .kanto-study .study-search select {max-width:108px}
+  .kanto-settings-card.kanto-settings-card .kanto-settings-nav {overflow-x:auto;scrollbar-width:thin}
+  .kanto-settings-card.kanto-settings-card .kanto-settings-nav button {min-width:max-content;padding-inline:12px;min-height:44px}
+}
 @media(max-width:480px) {
   .kanto-y328-dialog {max-height:90dvh}
   .kanto-y328-body {padding:10px 12px 14px}

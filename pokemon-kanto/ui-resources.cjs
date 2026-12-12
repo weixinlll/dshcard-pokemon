@@ -1,6 +1,6 @@
 'use strict';
 const path=require('node:path');
-const {readFileSync}=require('node:fs');
+const {readFileSync,existsSync}=require('node:fs');
 const {createHash}=require('node:crypto');
 const ROOT=__dirname;
 const animationRuntimeFile=path.join(ROOT,'assets/web/data/frlg-animation-runtime.json');
@@ -11,10 +11,22 @@ const nativeAssets={
 };
 let battleResources,stageResources;
 let browserScripts;
+const sourceDir=path.join(ROOT,'client-src','public');
+const fromSource=existsSync(sourceDir);
 
 // The host runs these scripts inside the trusted, isolated client. Serve the
 // same source from the standalone and legacy endpoints in their original order.
 function browserScript(name) {
+  if(!/^[a-z-]+\.js$/u.test(name))return;
+  if(fromSource){
+    browserScripts??=new Map();
+    if(!browserScripts.has(name)){
+      const file=path.join(sourceDir,name);
+      if(!existsSync(file))return;
+      browserScripts.set(name,readFileSync(file,'utf8'));
+    }
+    return browserScripts.get(name);
+  }
   if(!browserScripts){
     const client=readFileSync(path.join(ROOT,'client.js'),'utf8');
     browserScripts=new Map(Array.from(client.matchAll(/^\/\/ KANTO PUBLIC SCRIPT ([a-z-]+\.js)\r?\n([\s\S]*?)^\/\/ KANTO END PUBLIC SCRIPT$/gmu),

@@ -131,6 +131,40 @@ test('the common runtime never commits negated, hypothetical or reported choices
   }
 });
 
+test('委托续谈从接单到交付，读档后可回应博士赠球，接下一单不会误领礼物', async () => {
+  const {variables,world}=fixture({location:'route1',badgeCount:0});
+  world.地图.地点='1号道路';
+  const questId='oak-route1-survey';
+  let state=mvu.theaterAction(variables,'story-converse',{questId,storyTurn:2});
+  const current=()=>state.stat_data.宝可梦;
+  const play=(text,turn)=>{state=runtime.finishStoryAction(state,text,turn);};
+  play('这件事交给我吧！',3);
+  assert.equal(current().委托.记录[questId].status,'active');
+  play('扶正通往常青的路牌',4);
+  play('我来交任务',5);
+  assert.equal(current().委托.记录[questId].status,'completed');
+  state=mvu.ensureMvuDefaults(JSON.parse(JSON.stringify(state)));
+  const count=current().背包.物品.pokeball;
+  const next=runtime.finishStoryAction(state,'我接下第一声口令',6).stat_data.宝可梦;
+  assert.equal(next.委托.记录['route1-youngster-first-call'].status,'active');
+  assert.equal(next.背包.物品.pokeball,count);
+
+  const sections=new Map();
+  const {apply}=await import('../index.mjs');
+  apply({tavern:{
+    apiVersion:4,capabilities:{mvuSettlementProvider:1},mvuSettlementProvider(){},onTurnSettled(){},handle(){},
+    getTurn:async()=>({variables:state}),setVariables(){},turnSection:row=>sections.set(row.name,row.text)
+  }});
+  const request={gameId:'gift',turn:6,input:'我给备用球腾个空位'};
+  assert.match(await sections.get('pokemon-kanto-mvu-context')(request),/accept-gift/);
+  assert.match(await sections.get('pokemon-kanto-story-director')(request),/收下私人赠礼「精灵球」/);
+  play(request.input,6);
+  assert.equal(current().背包.物品.pokeball,count+1);
+  play('我收下精灵球',7);
+  assert.equal(current().背包.物品.pokeball,count+1);
+  mvu.validateMvu(state);
+});
+
 test('the scene interface preserves explicit choice ids and the legacy button payload', () => {
   const scenes = require('../scenes.cjs');
   for (const chapter of data.chapters) for (const choice of chapter.choices) {

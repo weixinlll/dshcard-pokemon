@@ -1,17 +1,15 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-const map = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/map.json'), 'utf8').replace(/^\uFEFF/, ''));
-const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/deep-quests.json'), 'utf8').replace(/^\uFEFF/, ''));
+const map = require('./public/data/map.json');
+const catalog = require('./public/data/deep-quests.json');
 const itemCatalog = [
-  ...JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/items.json'), 'utf8').replace(/^\uFEFF/, '')),
-  ...JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/field-items.json'), 'utf8').replace(/^\uFEFF/, '')),
-  ...JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/tmhm.json'), 'utf8').replace(/^\uFEFF/, '')),
+  ...require('./public/data/items.json'),
+  ...require('./public/data/field-items.json'),
+  ...require('./public/data/tmhm.json'),
 ];
 const itemById = new Map(itemCatalog.map(item => [item.id, item]));
 const mapById = new Map(map.map(node => [node.id, node]));
-const trainers = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/trainers.json'), 'utf8').replace(/^\uFEFF/, ''));
+const trainers = require('./public/data/trainers.json');
 const trainerById = new Map([...trainers,...require('./stage-cast.cjs').trainers.filter(trainer=>trainer.namedNpc)].map(trainer => [trainer.id, trainer]));
 const byId = new Map(catalog.map(quest => [quest.id, quest]));
 const PARTY_MODES = Object.freeze({ off: '关闭全队共享', split: '全队均分', journey: '旅程模式：参战份额外每位存活伙伴再获全额' });

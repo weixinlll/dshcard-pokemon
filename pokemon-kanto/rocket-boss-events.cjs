@@ -1,8 +1,6 @@
 'use strict';
-const fs=require('node:fs');
-const path=require('node:path');
 const bossProfiles=require('./boss-profiles.cjs');
-const DATA=JSON.parse(fs.readFileSync(path.join(__dirname,'public/data/rocket-boss-events.json'),'utf8'));
+const DATA=require('./public/data/rocket-boss-events.json');
 const EVENTS=DATA.events,byId=new Map(EVENTS.map(item=>[item.id,item]));
 const clone=value=>structuredClone(value),plain=value=>value&&typeof value==='object'&&!Array.isArray(value);
 function ensure(world){

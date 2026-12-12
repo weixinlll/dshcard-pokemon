@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
-const {Dex,catalog}=require('./engine.cjs');
+const {Dex, catalog, speciesById} = require('./engine.cjs');
 const growth=require('./growth-mechanics.cjs');
 const STAGES=require('./boss-stage-teams.json');
 const CHAPTER_TACTICS={
@@ -25,7 +25,6 @@ const CHAPTER_TACTICS={
  rocket_viridian:'猫老大牵制，地面核心断后；据点战与道馆战使用不同阵容。'
 };
 const DATA=JSON.parse(fs.readFileSync(path.join(__dirname,'boss-profiles.json'),'utf8'));
-const speciesById=new Map(catalog.species.map(item=>[item.id,item]));
 const itemById=new Map([...require('./public/data/items.json'),...require('./public/data/field-items.json')].filter(item=>item.category==='held').map(item=>[item.id,item]));
 const plans=Object.freeze({
   'stone-control':['sandstorm','rockslide','earthquake','toxic','protect','roar','rest'],

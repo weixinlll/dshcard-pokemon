@@ -21,7 +21,7 @@
 
 ## 常用位置
 
-入口及宿主接口：`pokemon-kanto/index.mjs`、`client.js`；结算：`settlement-provider.cjs`、`mvu.cjs`；引擎：`engine.cjs` 与固定 `vendor/showdown`；剧情：`story-*.cjs`；成长：`growth-mechanics.cjs`、`party.cjs`；前端：`client.js`、`ui-resources.cjs`、`y328-panel.css`；回归：`test/`。
+插件代码位于 `pokemon-kanto/`。入口与装配顺序见 `index.mjs` 和 `client.js`。修改舞台界面时编辑 `client-src/ui/`，修改独立战斗与演出时编辑 `client-src/public/`。结算入口在 `settlement-provider.cjs` 和 `mvu.cjs`，引擎在 `engine.cjs` 与固定版本的 `vendor/showdown`。剧情逻辑在 `story-*.cjs`，成长逻辑在 `growth-mechanics.cjs` 和 `party.cjs`，回归用例在 `test/`。参见[模块职责与源码复建](docs/ARCHITECTURE.md)。
 
 ## 大文件和发布
 

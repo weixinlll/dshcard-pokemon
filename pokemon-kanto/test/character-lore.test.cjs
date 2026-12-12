@@ -69,9 +69,6 @@ test('lore index and person payload agree on person count and aliases', () => {
   }
 });
 
-test('lore generation is deterministic apart from manifest timestamp', () => {
-  const files = ['lore-index.json','lore/person.json','lore/person-rosters.json'];
-  const before = Object.fromEntries(files.map(file => [file, fs.readFileSync(path.join(plugin, file), 'utf8')]));
-  execFileSync(process.execPath, [path.join(plugin, 'lore/build-lore.cjs')], {stdio:'pipe'});
-  for (const file of files) assert.equal(fs.readFileSync(path.join(plugin, file), 'utf8'), before[file], `${file}: unstable output`);
+test('generated lore matches the shipped data without rewriting the source tree', () => {
+  execFileSync(process.execPath, [path.join(plugin, 'lore/build-lore.cjs'), '--check'], {stdio:'pipe'});
 });

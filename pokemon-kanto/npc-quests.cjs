@@ -1,21 +1,17 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
 const { createHash } = require('node:crypto');
-const { catalog } = require('./engine.cjs');
+const {speciesById: species} = require('./engine.cjs');
 const { shopFor } = require('./progression-rules.cjs');
 const { validateTravel } = require('./field-skills.cjs');
 const {isLegendary}=require('./species-rules.cjs');
-const locations = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/map.json'), 'utf8').replace(/^\uFEFF/, ''));
-const trainers = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/trainers.json'), 'utf8').replace(/^\uFEFF/, ''));
-const itemCatalog = [...JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/items.json'), 'utf8').replace(/^\uFEFF/, '')),
-  ...require('./public/data/field-items.json'), ...require('./public/data/special-balls.json')];
-const quests = [...JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/npc-quests.json'), 'utf8').replace(/^\uFEFF/, '')),
+const locations = require('./public/data/map.json');
+const trainers = require('./public/data/trainers.json');
+const {baseItems:itemById}=require('./item-catalog.cjs');
+const quests = [...require('./public/data/npc-quests.json'),
   ...require('./public/data/character-duel-quests.json')];
 const questGadgets = require('./quest-gadgets.cjs');
 const nodes = new Map(locations.map(node => [node.id, node]));
-const species = new Map(catalog.species.map(mon => [mon.id, mon]));
 const trainerById = new Map(trainers.map(trainer => [trainer.id, trainer]));
 const byId = new Map(quests.map(quest => [quest.id, quest]));
 const MAX_ACTIVE = 4;
@@ -98,7 +94,7 @@ function generatedRewardPreview(id, location, objective, reward) {
   const tier = rewardTiers[id];
   if (!tier || !reward) return '';
   const items = Object.entries(reward.items || {}).map(([item, count]) => {
-    const info = itemCatalog.find(entry => entry.id === item);
+    const info = itemById.get(item);
     return `${info?.name || item}×${count}`;
   });
   if (reward.souvenir) items.push('委托纪念品（收藏）');
@@ -160,7 +156,6 @@ function generationCandidates(world) {
   if (node.id === 'indigo' && (world.训练家?.徽章?.length || 0) === 8) objectives.set('league-1', { label: '接取后战胜一位联盟对手', objective: { kind: 'league', target: 1 } });
   const shop = shopFor(world);
   if (shop.available) {
-    const itemById = new Map(itemCatalog.map(item => [item.id, item]));
     for (const item of shop.items) {
       const itemInfo = itemById.get(item);
       if (itemInfo && itemInfo.price <= 1200 && itemInfo.category !== 'evolution') objectives.set(`deliver-${item}`, { label: `购买并交付1个${itemInfo.name}`, objective: { kind: 'deliver', item, target: 1 } });
@@ -239,7 +234,7 @@ function canonicalGeneratedObjective(id) {
     if (type) return { kind: 'catch-type', type, target: 1 };
   }
   if (id.startsWith('deliver-')) {
-    const item = itemCatalog.find(entry => entry.id === id.slice(8));
+    const item = itemById.get(id.slice(8));
     if (item && item.price <= 1200 && item.category !== 'evolution') return { kind: 'deliver', item: item.id, target: 1 };
   }
   return null;
@@ -402,7 +397,7 @@ function rewardReceiptText(record) {
   if (!receipt || typeof receipt !== 'object' || Array.isArray(receipt)) return '既往奖励未记录';
   const validCoins = Number.isSafeInteger(receipt.coins) && receipt.coins >= 0 && receipt.coins <= 9999999;
   const validItems = receipt.items && typeof receipt.items === 'object' && !Array.isArray(receipt.items) &&
-    Object.entries(receipt.items).every(([id, count]) => itemCatalog.some(item => item.id === id) &&
+    Object.entries(receipt.items).every(([id, count]) => itemById.has(id) &&
       Number.isSafeInteger(count) && count >= 1 && count <= 999);
   const souvenir = receipt.souvenir;
   const validSouvenir = souvenir === null || souvenir && typeof souvenir.id === 'string' && souvenir.id &&
@@ -410,7 +405,7 @@ function rewardReceiptText(record) {
   if (!validCoins || !validItems || !validSouvenir) return '既往奖励未记录';
   const parts = [];
   if (receipt.coins) parts.push(`${receipt.coins}元`);
-  for (const [id, count] of Object.entries(receipt.items)) parts.push(`${itemCatalog.find(item => item.id === id)?.name || id}×${count}`);
+  for (const [id, count] of Object.entries(receipt.items)) parts.push(`${itemById.get(id)?.name || id}×${count}`);
   if (receipt.souvenir) parts.push(`纪念品：${receipt.souvenir.name}`);
   for (const id of receipt.gadgetIds || []) if (questGadgets.gadgets[id]) parts.push(questGadgets.gadgets[id].name);
   return parts.length ? parts.join('、') : '无奖励';

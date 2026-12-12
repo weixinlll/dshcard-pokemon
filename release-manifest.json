@@ -1,7 +1,14 @@
 {
-  "version": "2.0.1",
-  "bytes": 478727174,
-  "sha256": "cb27b8d28574f7eefb5d2819a00b5c6b67874974b1cb858be4ad3c2ce2d2604b",
-  "asset": "Pokemon-Kanto.dshcard",
-  "url": "https://github.com/weixinlll/dshcard-pokemon/releases/download/v2.0.1/Pokemon-Kanto.dshcard"
+  "version": "2.1.0",
+  "bytes": 478209512,
+  "sha256": "75e9ec0b08edf84017759a3fae6aa1caade2272e464d6f593392bc58a92eba9e",
+  "asset": "Pokemon-Kanto-2.1.0.dshcard",
+  "url": "https://github.com/weixinlll/dshcard-pokemon/releases/download/v2.1.0/Pokemon-Kanto-2.1.0.dshcard",
+  "mediaSource": {
+    "version": "2.0.1",
+    "bytes": 478727174,
+    "sha256": "cb27b8d28574f7eefb5d2819a00b5c6b67874974b1cb858be4ad3c2ce2d2604b",
+    "asset": "Pokemon-Kanto.dshcard",
+    "url": "https://github.com/weixinlll/dshcard-pokemon/releases/download/v2.0.1/Pokemon-Kanto.dshcard"
+  }
 }

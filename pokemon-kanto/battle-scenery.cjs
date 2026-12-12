@@ -15,6 +15,7 @@ const rematchFields={
  apollo:'rocket-hideout',athena:'silph-office',lambda:'rocket-hideout',lance_rocket:'power-plant',rocket_viridian:'rocket-hideout'
 };
 const atelierFields={
+ starfall:'mountain-trail',
  ...Object.fromEntries(Object.entries(rematchFields).map(([key,id])=>['hell-'+key.replaceAll('_','-'),id])),
  'hell-rocket-celadon':'rocket-hideout','hell-first-win':'league-arena',
  press:'forest-path',pulley:'victory-cavern',flag:'ship-deck',parcel:'rocket-hideout',meter:'volcanic-island',boot:'bridge',

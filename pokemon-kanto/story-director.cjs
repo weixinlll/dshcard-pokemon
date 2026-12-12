@@ -143,14 +143,17 @@ function prompt(world,planned,input,turn){
  // snapshot so a prompt preview cannot modify the caller's MVU state.
  const previewWorld={...world,剧情:structuredClone(world.剧情||{})};
  const focus=planned?.action;
- const guidance=focus==='wild-interact'?'观察、安抚和靠近都要让眼前那只宝可梦作出一个符合物种的具体反应，再让玩家接话。当前遭遇仍在，保留退开、继续观察与应战的选择，不自动捕获、交战或增加信赖。':
+ const gift=focus==='quest-scene-act'&&require('./quest-scenes.cjs').pendingGift(world,planned.payload,turn);
+ const trialCue=world.地图?.节点==='route3'&&require('./trial-dialogue.cjs').cue(world,planned);
+ const guidance=trialCue?trialCue:gift?`玩家已决定收下私人赠礼「${gift.name}」。顺着对方的动作写交接：${gift.receipt} 让这句话成为对上次约定的回应。背包由本轮后台结算，不重复发放委托报酬。`:
+ focus==='wild-interact'?'观察、安抚和靠近都要让眼前那只宝可梦作出一个符合物种的具体反应，再让玩家接话。当前遭遇仍在，保留退开、继续观察与应战的选择，不自动捕获、交战或增加信赖。':
  focus==='camp'?'在当前地点歇脚，让一位实际同行的伙伴先动。用刚才记录的地点、状态和具体反应接话，时间和天气沿用当前剧情。':
  ['care','bond','train'].includes(focus)?'把所选伙伴放在场景中心，写非语言回应、身体结构与习性、具体的小习惯；尊重它疲惫与受伤的状态，不把所有精灵写成宠物狗。':
  ['challenge-gym','special-battle'].includes(focus)?'馆主应有与属性和城市相符的个性、场地与理念。通过裁判、观众和对手准备营造压迫；正式对战开始前停下，招式由现有对战按钮选择，自由输入只用来和对手说话。':
  ['quest-accept','quest-turn-in','quest-inquire','deep-quest-accept','deep-quest-advance','deep-quest-claim'].includes(focus)?'从眼前具名人物正在做的事展开，用这个人的习惯、小失误、玩笑或分歧邀请玩家参与。已完成或回访时，回应真实选过的方案和后续牵挂。采用权威任务清单，报酬和完成状态依实际回执。':'先回应玩家刚才的意思，再让当前人物依据自己的目的接话。可用斗嘴、小把戏、意外失手或安静相处承接真实经历；一位实际登场的伙伴也能改变这段来往的节奏。';
  const actions=planned?.action==='sequence'?planned.payload?.actions||[]:[planned];
  const declared=actions.filter(step=>step?.action==='wild'&&step.payload?.speciesId).map(step=>{
-  const mon=require('./engine.cjs').catalog.species.find(mon=>mon.id===step.payload.speciesId);
+  const mon=require('./engine.cjs').speciesById.get(step.payload.speciesId);
   return {宝可梦:mon?.name||step.payload.speciesId,...(step.payload.shiny!==undefined?{闪光:step.payload.shiny}:{}),...(step.payload.ivs?{个体值:step.payload.ivs}:{})};
  });
  const road=require('./forest-journey.cjs').view(world);

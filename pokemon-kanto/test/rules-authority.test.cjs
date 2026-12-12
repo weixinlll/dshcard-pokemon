@@ -170,6 +170,7 @@ test('engine Dive Ball rejection preserves inventory, RNG state and turn', () =>
   const {game, record} = battleFixture();
   record.bag.diveball = 2;
   const before = {turn: record.battle.turn, rng: record.battle.prng.getSeed(), log: record.battle.log.length};
+  assert.throws(() => game.act({battleId: record.id, choice: 'item diveball 1'}), /捕捉/);
   for (const battleContext of [undefined, {}, {underwater: 'yes'}]) {
     assert.throws(() => game.act({battleId: record.id, choice: 'capture diveball', ...(battleContext ? {battleContext} : {})}), /水下/);
     assert.equal(record.bag.diveball, 2);
@@ -180,6 +181,20 @@ test('engine Dive Ball rejection preserves inventory, RNG state and turn', () =>
   const result = game.act({battleId: record.id, choice: 'capture diveball', battleContext: {underwater: true}});
   assert.equal(record.bag.diveball, 1);
   assert(result.ended || record.battle.turn > before.turn);
+});
+
+test('山路只有属性组锁定参赛属性，普通组保留背包限制', () => {
+  const trial = require('../trail-trial.cjs');
+  const record = {phase:'match', attempt:1, round:1};
+  const world = {
+    剧情:{场地服务:{trailTrial:record}}, 遭遇:{trailTrial:{attempt:1, round:1}},
+    设置:{battleRules:'mono-ice'}
+  };
+  assert.equal(trial.battleRuleId(world), 'standard');
+  world.设置.battleRules = 'one-item';
+  assert.equal(trial.battleRuleId(world), 'one-item');
+  record.ruleId = 'mono-fire';
+  assert.equal(trial.battleRuleId(world), 'mono-fire');
 });
 
 test('escape fixed vectors include u8 wrap, attempts, guaranteed run and strict comparison', () => {

@@ -10,7 +10,7 @@
     "portraitId": "trainer_ash",
     "sceneTag": "stage-grass",
     "musicEvent": "quietReflection",
-    "opening": "小智把地图转了半圈，皮卡丘伸爪按住一角，又给它转回来。雨点砸在纸角上，晕开一小片灰；岔路的两串脚印，竟都朝着你们。",
+    "opening": "“我记得这棵树。”小智说。皮卡丘扒开树根下的湿叶，露出半个还没啃完的苹果。小智看看自己手里那半个，悄悄把地图转了个方向。",
     "prop": {
       "kind": "map",
       "name": "折歪的地图",
@@ -29,7 +29,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "皮卡丘说它认路。上回它也这么说，结果咱俩在同一棵树底下吃了两回午饭。叫谁来帮它瞧瞧？",
         "emotion": "好奇"
       },
       {
@@ -125,7 +125,7 @@
     "portraitId": "erika",
     "sceneTag": "masters-forest-alt",
     "musicEvent": "quietReflection",
-    "opening": "莉佳的手在袖口边摸了两次，没找到香囊。庭园里却多了一股熟悉的香气；两把椅子之间，蔓藤怪的藤尖正勾着那截流苏。",
+    "opening": "莉佳把两只手都摊开了，袖口还是香的。香气更浓的地方在椅子底下。一截红流苏从两张椅子之间露出来，跟着蔓藤怪的呼吸，一缩，一放。",
     "prop": {
       "kind": "grass",
       "name": "沾了香粉的藤尖",
@@ -140,7 +140,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我一伸手，它就把流苏攥紧了。你哪位朋友肯过来，陪它在这儿坐一会儿？",
         "emotion": "好奇"
       },
       {
@@ -197,7 +197,7 @@
     "portraitId": "koga",
     "sceneTag": "gym:fuchsia",
     "musicEvent": "quietReflection",
-    "opening": "阿桔说伙伴已经藏好了。墙边那道影子却让风掀起一角，露出细细的纸边；他顺着你的目光看去，忍不住笑了一声。",
+    "opening": "“影子不会撒谎。”阿桔说得一本正经。风从墙根拐过来，吹得那道影子翻起一个白角。他伸手按住纸角，清了清嗓子。“风大的日子除外。”",
     "prop": {
       "kind": "paper-shadow",
       "name": "翘起的纸影",
@@ -215,7 +215,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "你来挑搭档。只说好一条，若它比你先找到，功劳须归它。",
         "emotion": "好奇"
       },
       {
@@ -298,7 +298,7 @@
     "portraitId": "nurse_joy",
     "sceneTag": "stage-cave",
     "musicEvent": "quietReflection",
-    "opening": "送药车的轮子卡在洞口斜坡，一只药包滑向石边，另一包停在地鼠脚边。乔伊双手攥住车把，指节发白，先请你选要紧的一边。",
+    "opening": "药车往坡下滑了半个轮子，乔伊的鞋跟在泥里犁出两道沟。两包药跳出车筐，其中一包停在地鼠鼻尖前。它打了个喷嚏，纸包又往前挪了一寸。",
     "prop": {
       "kind": "cart",
       "name": "歪斜的送药车",
@@ -316,7 +316,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "车把我握着呢。能叫谁替我留意一下坡底吗？地鼠还在那儿。",
         "emotion": "好奇"
       },
       {
@@ -405,7 +405,7 @@
     "portraitId": "gardener-ruohua",
     "sceneTag": "masters-forest-alt",
     "musicEvent": "quietReflection",
-    "opening": "若华在花圃边守了三天，袖口沾满泥。这天，虫系伙伴终于拖着一片叶子钻出来；他刚要举网，你指了指叶柄，让他先看。",
+    "opening": "若华已经举起了网。叶片底下有个小家伙，倒退着拖一片比自己大几倍的叶子。每走三步它便歇一下。若华也跟着数到三，网还悬在半空。",
     "prop": {
       "kind": "grass",
       "name": "缺了一角的叶片",
@@ -420,7 +420,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我这张网一动，它们就停。谁愿意陪我把这一趟看完？",
         "emotion": "好奇"
       },
       {
@@ -470,7 +470,7 @@
     "portraitId": "researcher-zhuying",
     "sceneTag": "rocket-service-corridor",
     "musicEvent": "quietReflection",
-    "opening": "警铃一下下刮着耳膜，最后一间实验室仍锁着。研究伙伴从门缝伸出一只爪子，在积灰上划了很短的一道线。",
+    "opening": "门上贴着夏伯出的谜题，字还很新。竹影翻过那张纸，背面空空。门里伸出一只爪子，在积灰上慢慢划了一道。竹影蹲下来，隔着门缝跟它碰了碰指尖。",
     "prop": {
       "kind": "grass",
       "name": "向内晃动的门把",
@@ -489,7 +489,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "谁来守门缝？它一伸爪，就让它知道外头有人接。",
         "emotion": "好奇"
       },
       {
@@ -574,7 +574,7 @@
     "portraitId": "hiker-yuesui",
     "sceneTag": "stage-cave",
     "musicEvent": "quietReflection",
-    "opening": "月穗认出自己的鞋底花纹，才发现绕回了原处。岩壁另一边传来敲击声；她握紧登山杖，这回没有急着再走。",
+    "opening": "月穗说这是刚过路的登山客留下的印子。她抬起脚，鞋跟缺的那一角，正好对上地上那一角。她正要笑，岩壁后头有人敲了两下。她手里的杖还悬在空中。",
     "prop": {
       "kind": "echo",
       "name": "石壁上的回音",
@@ -592,7 +592,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "先陪我静一静。你平时在山里听路，会叫谁走在身边？",
         "emotion": "好奇"
       },
       {
@@ -682,7 +682,7 @@
     "portraitId": "swimmer_f",
     "sceneTag": "stage-water",
     "musicEvent": "quietReflection",
-    "opening": "退潮后的水洼里，一只伙伴徒劳地摆着尾。碎石堵住回海的缺口，盐渍在石面上结成白边；巡护员蹲在浅滩边，请你想个不惊扰它的办法。",
+    "opening": "水洼小得盛不下一朵浪花。搁浅的小家伙每听见潮声就往外游，碰上石壁，又游回原处。巡护员摘下帽子，替它挡住正午的太阳。",
     "prop": {
       "kind": "water",
       "name": "碎石间的一线水",
@@ -701,7 +701,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "浪一退，小家伙就往石头后面躲。哪位伙伴能来陪我守着水边？",
         "emotion": "好奇"
       },
       {
@@ -786,7 +786,7 @@
     "portraitId": "erika",
     "sceneTag": "masters-forest-alt",
     "musicEvent": "quietReflection",
-    "opening": "莉佳盯着卷起的叶尖，指腹捻了捻盆土，仍是湿的。午后的光晒得叶面发亮，她却把水壶放回桌边，转身寻找真正缺水的地方。",
+    "opening": "莉佳端着水壶走到苗床边。几片嫩叶卷得像小小的信，叶尖却还挂着一颗水珠。她把壶搁回原处，指给你看，一小片阴影正从叶面上移过去。",
     "prop": {
       "kind": "grass",
       "name": "卷起的叶尖",
@@ -801,7 +801,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "这片叶子在躲太阳呢。哪位朋友愿意陪我看看它究竟需要什么？",
         "emotion": "好奇"
       },
       {
@@ -858,7 +858,7 @@
     "portraitId": "sabrina",
     "sceneTag": "city",
     "musicEvent": "quietReflection",
-    "opening": "娜姿沿瞬移的余波找了一圈，又落回那点心店。窗里一对耳朵动了动，她立刻收住脚步，连衣角都不再碰响玻璃。",
+    "opening": "绕了整整一圈，娜姿又停在同一家点心店前。店员隔着玻璃举起第三盘试吃。她摇摇头，视线往下落了半尺。橱窗里的两只耳朵也跟着伏低了。",
     "prop": {
       "kind": "grass",
       "name": "橱窗上的圆印",
@@ -873,7 +873,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "轻一点。你想叫谁过来？我怕它听见自己的名字，又把耳朵收回去。",
         "emotion": "好奇"
       },
       {
@@ -923,7 +923,7 @@
     "portraitId": "oak",
     "sceneTag": "oak-lab",
     "musicEvent": "quietReflection",
-    "opening": "大木博士空出一面墙，把你的图鉴放在桌上，指腹还沾着相框背后的灰。他没有挑照片，只问：“哪一段经历，你愿意亲自讲给后来的人听？”",
+    "opening": "墙上留着一只空相框。大木博士递给你一叠旧照片，最上头一张只拍到了他自己的白大褂，衣角边探出一点模糊的轮廓。“那天它跑得太快啦。今天还愿意让我试一次吗？”",
     "prop": {
       "kind": "grass",
       "name": "墙上的空相框",
@@ -938,7 +938,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "照片上总有我这张老脸，倒把真正的主角挡了。今天请谁站到前面来？",
         "emotion": "好奇"
       },
       {
@@ -986,7 +986,7 @@
     "portraitId": "koga",
     "sceneTag": "camp",
     "musicEvent": "quietReflection",
-    "opening": "阿桔摆出三件露营用具，说机关藏在其中。风一过，水壶下的细线轻轻扯动，绳圈与折叠凳却纹丝不动。",
+    "opening": "阿桔铺开垫子，支起折叠凳，把水壶放在你伸手就能碰着的地方。“歇会儿？”风一过，壶底有根细线闪了一下。他端起自己的杯子，慢悠悠吹了口气。",
     "prop": {
       "kind": "grass",
       "name": "壶底的细线",
@@ -1001,7 +1001,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "只准挑一位搭档。待会儿它若停步，你可别急着催它。",
         "emotion": "好奇"
       },
       {
@@ -1058,7 +1058,7 @@
     "portraitId": "cartographer-zhiya",
     "sceneTag": "stage-grass",
     "musicEvent": "quietReflection",
-    "opening": "枝芽把鞋底纹画成了虫印，还添上两条触角。你们脚边正好有同样的花纹；她盯着图看了半天，用笔尖在旁边补了一行小字。",
+    "opening": "枝芽新画的虫子长着六条腿、两根触角，肚皮上还有规整的菱格。她把画举到泥印旁边。一根松开的鞋带垂下来，正好成了第三根触角。",
     "prop": {
       "kind": "map",
       "name": "泥地里的一对鞋纹",
@@ -1077,7 +1077,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我连触角都画好了……能让谁在旁边留个样子，给我比一比吗？",
         "emotion": "好奇"
       },
       {
@@ -1162,7 +1162,7 @@
     "portraitId": "lass",
     "sceneTag": "stage-water",
     "musicEvent": "quietReflection",
-    "opening": "浮球漂进桥底，水流每推它一次，桥下便响一声。岸边少女数着节拍，忽然停住：球没有再回到原处。",
+    "opening": "一下，两下，三下。每有一朵水花钻进桥洞，少女就用指节在栏杆上敲一下。第四朵水花出来，浮球却没出来。她的手还举着，桥底自己响了一声。",
     "prop": {
       "kind": "water",
       "name": "桥墩后的浮球",
@@ -1181,7 +1181,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我在桥上数拍子。你找谁陪你去听桥底下那一声？",
         "emotion": "好奇"
       },
       {
@@ -1266,7 +1266,7 @@
     "portraitId": "sailor-lansheng",
     "sceneTag": "harbor-overlook",
     "musicEvent": "quietReflection",
-    "opening": "澜生头一天值班，两只伙伴围着帽子与水杯打转。每件行李都贴着小图案；他第三次喊错名字，干脆蹲下来，请你先认一认。",
+    "opening": "“拿帽子的，过来！”两只伙伴一起扑过来。“那，拿杯子的？”两只又都坐好。澜生把水手帽扣回自己头上，这才瞧见帽檐里绣着个小图案。",
     "prop": {
       "kind": "grass",
       "name": "沾水的行李签",
@@ -1285,7 +1285,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我一叫名字，两只都过来。快帮我选个搭档，听到汽笛咱们就来不及啦。",
         "emotion": "好奇"
       },
       {
@@ -1370,7 +1370,7 @@
     "portraitId": "nurse_joy",
     "sceneTag": "masters-village-night",
     "musicEvent": "quietReflection",
-    "opening": "塔前的灯没有亮。鬼斯从灯罩后探出，嘴里衔着灯芯；它没有藏到底，只把湿漉漉的一截露在唇边，等你伸手。",
+    "opening": "天还没全黑，塔前的灯已经点过三次。第四次，乔伊干脆把火柴收起来。鬼斯躲在灯罩后面，嘴边露出半截湿灯芯。她轻轻招手，那半截又短了些。",
     "prop": {
       "kind": "lantern",
       "name": "空了的灯座",
@@ -1388,7 +1388,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我把手灯放低。谁能陪我等一等，等它自己从灯罩后面探头？",
         "emotion": "好奇"
       },
       {
@@ -1471,7 +1471,7 @@
     "portraitId": "hiker-songyue",
     "sceneTag": "illustrated-canyon",
     "musicEvent": "quietReflection",
-    "opening": "松月的背包压得肩膀一斜，最上面的石头滑进浅缝。他蹲下去，另外两件物品也在包里晃出清脆的碰撞声。",
+    "opening": "松月每走一步，背包里就响三声。走到你面前时只剩两声。你们一齐回头，第三声从石缝深处传上来，清脆得很。",
     "prop": {
       "kind": "grass",
       "name": "歪向一侧的背带",
@@ -1486,7 +1486,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我一弯腰，整个家当都想下山。能请谁帮我看着坡底？",
         "emotion": "好奇"
       },
       {
@@ -1536,7 +1536,7 @@
     "portraitId": "trainer-huifei",
     "sceneTag": "stage-cave",
     "musicEvent": "quietReflection",
-    "opening": "回斐的练习伙伴卡在石台后，声音听着还很清醒。宽石头能移开，窄缝只容一只手；他俯下身，请你一起选路。",
+    "opening": "“再来一下，像平时那样。”回斐贴着石台说。石头背后，爪尖轻轻刮了一下。回斐这才松开咬得发白的嘴唇，把救援绳的一头递给你。",
     "prop": {
       "kind": "rope",
       "name": "窄缝里露出的绳头",
@@ -1555,7 +1555,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "它听得见咱们。你带谁来接应？我留在这儿，让它一直听见我的声音。",
         "emotion": "好奇"
       },
       {
@@ -1646,7 +1646,7 @@
     "portraitId": "oak",
     "sceneTag": "stage-grass",
     "musicEvent": "quietReflection",
-    "opening": "歪路牌在泥里晃，箭头斜对草丛。抱球盒的新手迈出一步又停住；草里传来精灵球碰石头的轻响。",
+    "opening": "小训练家踮起脚看了一眼路牌，又蹲了下去。“博士，我站着看，常青市在那边。蹲下来捡球，它怎么就跑到草里了？”泥里的箭头晃了晃，草丛里也响了一声。",
     "prop": {
       "kind": "map",
       "name": "倒在草里的路牌",
@@ -1661,7 +1661,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "我陪这孩子站着。你想请谁到岔口看看？咱们换个高度，也许看得更清楚。",
         "emotion": "好奇"
       },
       {
@@ -1706,8 +1706,8 @@
     "gift": {
       "item": "pokeball",
       "name": "精灵球",
-      "offer": "还有一颗空球，是我出门看路时顺手带的。你的盒子还有空位吗？",
-      "receipt": "博士把球轻轻按进你的球盒，听见卡扣合上才松手。"
+      "offer": "这颗是我自己的备用球。夹在口袋里走了一路，磕得我膝盖疼。你那儿还有个空位吗？",
+      "receipt": "大木博士把球放进空槽，等你亲手扣好搭扣。咔哒。他听见这一声，笑着拍了拍空下来的口袋。"
     }
   },
   {
@@ -1721,7 +1721,7 @@
     "portraitId": "nurse_joy",
     "sceneTag": "pokemon-center",
     "musicEvent": "quietReflection",
-    "opening": "乔伊把精神不好的伙伴带到台边，解毒用品已经排好。她没有急着动手，只请你先别催，看看它的呼吸怎样一点点平稳。",
+    "opening": "乔伊把金属托盘底下垫了条毛巾。搪瓷瓶不再碰得叮当响，诊台上那双紧闭的眼睛才睁开一点。她把手掌平放在台边，等那小小的胸脯又起伏了一次。",
     "prop": {
       "kind": "grass",
       "name": "诊台上的状态图",
@@ -1736,7 +1736,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "台上这位有点怕生。你想请谁在旁边陪着？咱们都小声些。",
         "emotion": "好奇"
       },
       {
@@ -1794,7 +1794,7 @@
     "portraitId": "sailor",
     "sceneTag": "harbor-overlook",
     "musicEvent": "quietReflection",
-    "opening": "水手把锅从火上拿开，笑着说上回把盐当成了糖。他盛了一碗递给你，热气糊住眼镜；故事才讲到第一次靠岸。",
+    "opening": "水手把两只罐子并排摆好。左边写着“盐”，右边写着“绝对是糖”。你多看了一眼，他就笑起来，舀了满满一勺汤。“那年我头一回靠岸，全船的人都记住了我的名字。”",
     "prop": {
       "kind": "grass",
       "name": "冒着热气的饭锅",
@@ -1809,7 +1809,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "你们谁先来尝一口？盐和糖我分清了，这回真的。",
         "emotion": "好奇"
       },
       {
@@ -1861,7 +1861,7 @@
     "portraitId": "nurse_joy",
     "sceneTag": "pokemon-center",
     "musicEvent": "quietReflection",
-    "opening": "乔伊蹲在门口，没有伸手去拉。伙伴的头一直往你这边探，爪子在门槛前停了很久，只差一步就能碰到软垫。",
+    "opening": "乔伊把软垫往门外挪了一掌宽。门槛前的小家伙试着往前探，爪尖刚碰到垫子，她便收回了手。“你看，它走了这么远，还差这最后一点。”",
     "prop": {
       "kind": "grass",
       "name": "诊室门槛",
@@ -1876,7 +1876,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "门开着就好。哪位伙伴肯来这边，陪它把最后一步慢慢走完？",
         "emotion": "好奇"
       },
       {
@@ -1935,7 +1935,7 @@
     "portraitId": "koga",
     "sceneTag": "safari-zone",
     "musicEvent": "quietReflection",
-    "opening": "野生伙伴拖走看守的地图，草里留下一道窄窄的湿痕。阿桔蹲下，伸手拦住你的伙伴，示意你别惊动那片灌木。",
+    "opening": "灌木丛里露出地图的一角，上面恰好画着“您在此处”。风往哪边吹，那个小红点就往哪边跑。阿桔压低手掌，你们脚边的草叶也跟着静下来。",
     "prop": {
       "kind": "map",
       "name": "草间的纸痕",
@@ -1953,7 +1953,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "你选谁留下来观察？把脚步收在草线外，等风替我们掀一掀那张纸。",
         "emotion": "好奇"
       },
       {
@@ -2038,7 +2038,7 @@
     "portraitId": "blaine",
     "sceneTag": "city",
     "musicEvent": "quietReflection",
-    "opening": "夏伯把同样的食物分成温热与放凉两碗，等伙伴自己选。它先闻到热的那碗，爪子却在两碗之间犹豫，鼻尖微微发抖。",
+    "opening": "两只碗一模一样，只有左边那碗冒着热气。夏伯在本子上写了个大大的问号，连笔带本推到一旁。“答题的人来了。咱俩今天都得听它的。”",
     "prop": {
       "kind": "grass",
       "name": "冒热气的两只小碗",
@@ -2053,7 +2053,7 @@
       {
         "id": "partner",
         "partner": true,
-        "text": "带哪位同行伙伴一起帮忙？",
+        "text": "今天的题目我也不知道答案。你请谁来当这位出题的老师？",
         "emotion": "好奇"
       },
       {
@@ -2105,7 +2105,7 @@
     "portraitId": "brock",
     "sceneTag": "gym:pewter",
     "musicEvent": "quietReflection",
-    "opening": "小刚把滚石推上练习线，叫伙伴先看清间距。第一块石头滚到脚边，扬起细细的灰；他望着你，问你想用哪一招。",
+    "opening": "小刚拿鞋尖划了一道白线。小拳石滚到线前，正好停住。他又往前添了半步，把鞋边那点灰蹭掉。“这半步，够你看清它准备干什么了。要试试吗？”",
     "prop": {
       "kind": "grass",
       "name": "滚石练习线",
@@ -2169,7 +2169,7 @@
     "portraitId": "sabrina",
     "sceneTag": "gym:saffron",
     "musicEvent": "quietReflection",
-    "opening": "娜姿把风铃放在场边，问你要防守开场还是直接进攻。铃声未停，她安静地等你把话说完，连袖口擦过铃绳的轻响都避开。",
+    "opening": "娜姿把铃铛搁在场边。你还没开口，她便合上了写着预测的纸。“知道你会选什么，和听你亲口说出来，感觉很不一样。今天我想听。”",
     "prop": {
       "kind": "grass",
       "name": "悬在场边的铃",
@@ -2233,7 +2233,7 @@
     "portraitId": "blaine",
     "sceneTag": "gym:cinnabar",
     "musicEvent": "quietReflection",
-    "opening": "夏伯把两块天气牌摆好，今日规则写在记录板中央。他用指节敲了敲场地，热气从岩缝里升起，问你会怎样利用变化。",
+    "opening": "热气把场地对面的白线蒸得摇摇晃晃。夏伯举起两块天气牌，挡住半张脸。“猜谜之前先说好，今天允许改答案。只要你来得及在第一招之前改。”",
     "prop": {
       "kind": "grass",
       "name": "两块天气牌",
@@ -2297,7 +2297,7 @@
     "portraitId": "rival_late",
     "sceneTag": "tournament-lobby",
     "musicEvent": "quietReflection",
-    "opening": "小茂收起常用伙伴，换上一只不常出场的伙伴。它站定后，小茂没有先攻，只等你先把那只伙伴的脚步看清。",
+    "opening": "小茂伸手去摸腰间最旧的那颗球，指尖在磨白的按钮上停了一下，换了旁边那颗。“这家伙坐了好久的冷板凳。今天让它站我前面，你来陪我们练一局？”",
     "prop": {
       "kind": "grass",
       "name": "王牌旁边的旧精灵球",
@@ -2361,7 +2361,7 @@
     "portraitId": "rival_late",
     "sceneTag": "tournament:main",
     "musicEvent": "quietReflection",
-    "opening": "小茂在新人训练日留出场地，邀你一起示范真实对战。他先把规则讲给新人听，又请你选首发，手指还停在规则板最后一栏。",
+    "opening": "小茂在地上划了一道观众线。新人们齐刷刷往前挪了半步。他看看那一排越线的鞋尖，又把线往前画了一点。“行，今天就让他们看个明白。你打算带谁？”",
     "prop": {
       "kind": "grass",
       "name": "新人席旁的白线",
@@ -2425,7 +2425,7 @@
     "portraitId": "rival_late",
     "sceneTag": "stage-grass",
     "musicEvent": "quietReflection",
-    "opening": "小茂在训练塔边问起最早同行的伙伴。海风掀起旧合影的一角；如果它不在队里，他也愿意看看你现在最信任谁。",
+    "opening": "海风把旧合影掀起一角，小茂用拇指压住照片里那个神气活现的自己。“我那时候真以为出发早五分钟，就能一直走在你前面。”他望向训练塔下的空场。“来一局？今早咱们一起出发。”",
     "prop": {
       "kind": "grass",
       "name": "训练塔的旧合影",
@@ -2489,7 +2489,7 @@
     "portraitId": "misty",
     "sceneTag": "gym:cerulean",
     "musicEvent": "quietReflection",
-    "opening": "小霞抓住台阶下的红绳，回流却把浮标又推向池壁。可达鸭抱着备用浮标靠近，她只好先接住这一个，头发滴着水。",
+    "opening": "小霞抓住红绳往回收，浮标却贴着池壁绕了个圈，又从她胳膊底下溜走了。可达鸭抱着备用浮标走来，把它郑重地递到她手上。“谢谢你。可是那样的话，我们就有两只要捞了。”",
     "prop": {
       "kind": "buoy",
       "name": "扶手上的红绳",
@@ -2560,7 +2560,7 @@
     "portraitId": "bill",
     "sceneTag": "stage-water",
     "musicEvent": "quietReflection",
-    "opening": "接收器被伙伴叼上海滩，浪头一次次退去。第三声铃从沙堆下传来，比前两声轻得多，尾音贴着她的脚踝钻上来。",
+    "opening": "“一、二……”正辉把耳朵贴近沙滩。浪头退回去，第三声铃才闷闷地响了。“它叼走的是接收器。听见没？这家伙还在给咱们报平安呢。”",
     "prop": {
       "kind": "bell",
       "name": "埋在沙里的接收器",
@@ -2664,7 +2664,7 @@
     "portraitId": "misty",
     "sceneTag": "stage-water",
     "musicEvent": "quietReflection",
-    "opening": "小霞刚举起手，可达鸭已经抢先跳下水。水花扑到前排相机上；她停下原本的口令，等它冒出头，才笑着重新打拍。",
+    "opening": "小霞举手等鼓点。鼓手举起鼓槌。可达鸭扑通一声跳进水里。前排的人忙着擦镜头，只有一个孩子笑得直跺脚。小霞把手停在半空，跟着那孩子的脚步打了个拍子。",
     "prop": {
       "kind": "water",
       "name": "池边的两拍手势",
@@ -2772,7 +2772,7 @@
     "portraitId": "trainer_ash",
     "sceneTag": "forest",
     "musicEvent": "quietReflection",
-    "opening": "孩子的小盒子落到桥边低处。小智趴下去够，皮卡丘在肩头探头；盒盖忽然松开，玻璃珠滚了一地。",
+    "opening": "孩子说盒子里没什么要紧的，手却一直攥着桥栏杆。小智趴在桥面往下够，肩上的皮卡丘也把小爪伸得老长。盒盖一松，玻璃珠噼里啪啦地落下去，孩子一下喊出了每颗珠子的名字。",
     "prop": {
       "kind": "rope",
       "name": "桥下卡住的小盒子",
@@ -2882,7 +2882,7 @@
     "portraitId": "lorelei",
     "sceneTag": "masters-cave-large",
     "musicEvent": "quietReflection",
-    "opening": "科拿听见洞窟后方的回声，救援通道却被火箭队拦住。她请你先击退拦路者，再一起带伙伴出去；呼出的白气贴着冰壁飘上去。",
+    "opening": "科拿取下一只手套，掌心紧贴冰壁。远处有火箭队拦路的吆喝声，近处却有一声很轻的抓挠。“得先把路清出来。”她没有挪开手。“我在听。你再挠一下，好吗？”",
     "prop": {
       "kind": "ice",
       "name": "冰壁后的回音",
@@ -2990,7 +2990,7 @@
     "portraitId": "informant-closed-ledger",
     "sceneTag": "coast",
     "musicEvent": "quietReflection",
-    "opening": "她换下制服，抱着箱子来到纪念之柱。箱里没有货签，只有一张旧合照，被衣物压得只剩半张脸；海风把箱盖吹得轻轻响。",
+    "opening": "纪念之柱旁，她把制服叠好，绣着字的那面朝里。一张合照从衣领里滑出来，她用手背挡住海风，等照片落稳才松手。“以前搬过那么多箱子，轮到自己这一箱，倒不知道该往哪儿搁了。”",
     "prop": {
       "kind": "grass",
       "name": "箱底的旧合照",
@@ -3055,7 +3055,7 @@
     "portraitId": "sabrina",
     "sceneTag": "coast",
     "musicEvent": "quietReflection",
-    "opening": "娜姿指着石缝里的两个记号。潮声退去，缺口与岸边石柱对上；她这才发现，那不是回答，而是光留下的路标。",
+    "opening": "娜姿在石缝旁等了两次退潮。第三次，她请你站到自己刚才的位置。浪花一退，两笔断开的刻痕正好对着岸边的石柱。“我一直以为，有人把回答刻在了这里。你从那边看，像什么？”",
     "prop": {
       "kind": "grass",
       "name": "石板边缘的缺口",

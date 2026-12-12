@@ -22,7 +22,7 @@ export const __hostInternals = Object.freeze({
 const ROUTES = ['dex','models','dialogue','mvu','state','native-state','presentation','view','stage-assets','battle','battle-entry','enter-battle','next','action','battle-dialogue','item-preview','travel','starter','heal','shop','item','box','learn','learn-battle','gadget','party','scene','plan','intent','cancel-intent','settings','quest-generate'];
 const RULES = '关都宝可梦数值只以本插件MVU和战斗结算为准。正文只写剧情，不生成<活动选择>、活动选项列表或菜单；并在合适位置单独写可见入口【进入本轮战斗】；不要输出敌方队伍模板、可执行JSON或数值结算指令。不要总结战果到输入框；战斗结果已经保存在MVU。不要自行增减HP、PP、物品、经验、努力值、金钱或徽章。玩家用自然语言选择初始御三家时，后台插件按玩家原始输入更新MVU。';
 const SETTLEMENT = '关都宝可梦MVU由宿主插件和本地战斗引擎权威维护。不要生成、修改或返回敌方队伍模板或JSON，也不要自行改写HP、PP、招式、道具、经验、努力值、金钱或徽章。结算说明只用于叙事，不负责宝可梦数据变化。有合法待操作遭遇或玩家明确准备的战斗时才写【进入本轮战斗】，城市闲聊不写战斗入口。玩家人物设定以stat_data.宝可梦.角色创建为准：已登记时严格保持姓名、性别、身份、年龄或阶段、来自、外貌、动机、说话风格、开局路线与伙伴昵称意向一致；御三家由既有starter流程确认，特别邂逅由权威工厂登记。先旅行路线中，队伍为空就从真新镇开始，不替玩家领取伙伴或安排战斗。未登记时不得虚构玩家姓名或身份，也不要把伙伴昵称意向当作已应用的宝可梦数值。';
-const ASSET_CARD_NAMES = new Set(['宝可梦·关都','宝可梦·火红叶绿：关都旅程 · 舞台版','宝可梦·火红叶绿：关都与七岛旅程 · 舞台版']);
+const ASSET_CARD_NAMES = require('./card-names.json');
 
 export function apply(ctx) {
   const T=ctx?.tavern;
@@ -79,7 +79,7 @@ export function apply(ctx) {
     if(!gameId)return [];
     let card;
     try{card=await T.getCard({gameId});}catch{return []}
-    if(!ASSET_CARD_NAMES.has(card?.name))return [];
+    if(!ASSET_CARD_NAMES.includes(card?.name))return [];
     return invoke('entries','castAssetSource:pokemon-kanto-trainer-portraits','characters')({gameId},card);
   }});
   const publicAfterSettlement=typeof T.settlementTask==='function';

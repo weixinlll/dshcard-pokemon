@@ -454,11 +454,20 @@ for (const [name,group] of personGroups) {
 entries.sort((a, b) => a.kind.localeCompare(b.kind) || a.title.localeCompare(b.title, 'zh'));
 const rows = entries.map((entry, index) => ({index, id:entry.id, kind:entry.kind, title:entry.title, aliases:entry.aliases, summary:entry.summary, file:`lore/${entry.kind}.json`, sources:entry.sources, places:entry.places}));
 const index = {format:'dsh-kanto-lore-index/1', counts:Object.fromEntries(Object.keys(kinds).map(kind => [kind, entries.filter(row => row.kind === kind).length])), total:entries.length, rows, files:Object.fromEntries(Object.keys(kinds).map(kind => [kind, `lore/${kind}.json`]))};
-fs.mkdirSync(OUT, {recursive:true});
-fs.writeFileSync(path.join(ROOT, 'lore-index.json'), JSON.stringify(index, null, 2) + '\n');
-for (const kind of Object.keys(kinds)) fs.writeFileSync(path.join(OUT, `${kind}.json`), JSON.stringify(entries.filter(row => row.kind === kind).map(row => row.content), null, 2) + '\n');
-fs.writeFileSync(path.join(OUT,'person-rosters.json'),JSON.stringify(Object.fromEntries(entries
-  .filter(row=>row.kind==='person'&&row.data.length).map(row=>[row.id,row.data])))+'\n');
-const manifest = {format:'dsh-kanto-lore-manifest/1', generatedAt:new Date().toISOString(), counts:index.counts, total:entries.length, sourceHashes:Object.fromEntries([...sourceCache.keys()].sort().map(file => [file, createHash('sha256').update(fs.readFileSync(path.join(ROOT, file))).digest('hex')]))};
-fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+const check = process.argv.includes('--check');
+function emit(file, value, indent = 2) {
+  const text = JSON.stringify(value, null, indent) + '\n';
+  if (!check) return fs.writeFileSync(file, text);
+  if (fs.readFileSync(file, 'utf8') !== text) throw Error('Outdated lore file: ' + path.relative(ROOT, file));
+}
+emit(path.join(ROOT, 'lore-index.json'), index);
+for (const kind of Object.keys(kinds)) {
+  emit(path.join(OUT, `${kind}.json`), entries.filter(row => row.kind === kind).map(row => row.content));
+}
+emit(path.join(OUT, 'person-rosters.json'), Object.fromEntries(entries
+  .filter(row=>row.kind==='person'&&row.data.length).map(row=>[row.id,row.data])), 0);
+const manifestPath = path.join(OUT, 'manifest.json');
+const generatedAt = check ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')).generatedAt : new Date().toISOString();
+const manifest = {format:'dsh-kanto-lore-manifest/1', generatedAt, counts:index.counts, total:entries.length, sourceHashes:Object.fromEntries([...sourceCache.keys()].sort().map(file => [file, createHash('sha256').update(fs.readFileSync(path.join(ROOT, file))).digest('hex')]))};
+emit(manifestPath, manifest);
 console.log(JSON.stringify({counts:index.counts,total:entries.length,indexBytes:fs.statSync(path.join(ROOT,'lore-index.json')).size}, null, 2));

@@ -37,13 +37,110 @@
   const legacy = {'journey-firstlight':'compass','journey-forestcare':'herb','original-koi':'koi','original-starsea':'whale','bond-canopy':'wings'};
   const existing = {compass:'journey-firstlight',herb:'journey-forestcare',koi:'original-koi',whale:'original-starsea',wings:'kfx-160'};
   const local = new Set(['viridian-poison-study','cinnabar-fire']);
-  const rewards = studies.filter(row=>row[8] && !existing[row[0]]).map(([key])=>{
-    const p=profiles[key];
-    return {id:'atelier-'+key,name:p.name,slot:'entry',slotName:'登场',slotChoices:['entry','move','outcome','aura'],rarity:'华彩',
+  // Small, transparent 7×7 stamps. The digits select body, highlight and accent.
+  const stamps = {
+    leaf:  ['0000111','0011221','0112210','0121100','0213100','2100000','3000000'],
+    paw:   ['0010100','1010101','1000001','0002000','0012100','0111110','0010100'],
+    ball:  ['0011100','0121110','1111111','3302033','2222222','0222220','0033300'],
+    moon:  ['0011100','0120000','1200030','1200323','1220030','0122210','0011100'],
+    drop:  ['0001000','0011100','0011100','0121110','0121130','0111330','0013300'],
+    star:  ['0001000','0011100','1112111','0122210','0012100','0110110','0300030'],
+    ember: ['0000100','0011100','1011100','1113110','1132311','0132310','0011100'],
+    bud:   ['0001000','0311130','0312130','0011100','0003000','0333030','0003300'],
+    stone: ['0011100','0121210','1211121','3112113','0311130','0031300','0003000'],
+    wave:  ['0000000','0002220','0021102','0211000','2111202','1311121','0033300'],
+    note:  ['0001120','0112210','0100010','0100010','1100110','2100210','3000000'],
+    heart: ['0110110','1211121','1111111','3111113','0311130','0031300','0003000'],
+    bell:  ['0003000','0011100','0121110','0121110','0111110','2222222','0003000'],
+    mail:  ['0000000','1111111','1211121','1123211','1221221','1111111','0000000'],
+    bolt:  ['0000110','0001200','0012000','0122210','0002100','0021000','0110000'],
+    wing:  ['0000012','0001122','0012210','0122220','1121100','1222000','3000000'],
+    crown: ['0002000','2011102','1111111','0131310','0112110','0222220','0000000']
+  };
+  // One small bitmap per collectible, even while the player drags the color picker.
+  const stampCache=new Map();
+  function pixelStamp(p,colors){
+    const palette=colors.join('');
+    const cached=stampCache.get(p.key);
+    if(cached?.palette===palette)return cached.image;
+    const image=cached?.image||root.document.createElement('canvas');
+    image.width=image.height=7;
+    const ctx=image.getContext('2d');
+    stamps[p.shape].forEach((row,y)=>{
+      for(let x=0;x<7;x++){
+        const index=Number(row[x]);
+        if(!index)continue;
+        ctx.fillStyle=colors[index-1];
+        ctx.fillRect(x,y,1,1);
+      }
+    });
+    stampCache.set(p.key,{palette,image});
+    return image;
+  }
+  const palettes = {
+    fern:['#50cc82','#ebffad','#218e8b'], sea:['#49bfee','#d1ffff','#4670cc'],
+    sun:['#ffbe3f','#fff7ae','#f17736'], rose:['#f56787','#fff1c4','#af4479'],
+    dusk:['#a485fb','#ffedf9','#6952bd'], ice:['#84e1da','#ffffff','#60a4d4']
+  };
+  const localPixels = [
+    ['hello','新朋友的爪印','oak-field-notes','paw','rose','rise'],
+    ['breeze','路牌上的风','oak-route1-survey','leaf','fern','drift'],
+    ['trio','三颗球的旅行','viridian-ball-delivery','ball','rose','orbit'],
+    ['moonmap','折进地图的月牙','pewter-mt-moon-map','moon','sun','drift'],
+    ['footbridge','桥尽头的水声','cerulean-visit-route24','drop','sea','fall'],
+    ['supper','锅边留一盏火','vermilion-camp','ember','sun','rise'],
+    ['burrow','地底的碎岩','vermilion-diglett','stone','sun','fall'],
+    ['doorstep','门槛前的耐心','lavender-care','heart','dusk','rise'],
+    ['twopages','翻页时的星点','lavender-dex','star','dusk','drift'],
+    ['wrapped','礼纸下的火光','celadon-stone-delivery','stone','rose','orbit'],
+    ['bush','草丛屏住呼吸','fuchsia-safari','leaf','fern','rise'],
+    ['newfaces','初遇的弧线','fuchsia-catch-three','ball','sea','rise'],
+    ['twin','并肩的徽章','saffron-badge','star','sun','orbit'],
+    ['call','皮卡丘的拍子','ash-between-commands','bolt','sun','orbit'],
+    ['spots','双人聚光灯','jessie-two-spotlights','star','rose','fall'],
+    ['pause','无声的第七拍','red-seventh-island-pause','ball','rose','drift'],
+    ['dusksea','港湾映晚霞','nessa-harbor-afterglow','wave','rose','drift'],
+    ['cipher','残碑上的月光','cynthia-sevii-reading','moon','dusk','orbit'],
+    ['rehearsal','彩排的飞羽','diantha-island-rehearsal','wing','ice','rise'],
+    ['rookie','喊出第一声','route1-youngster-first-call','note','sun','rise'],
+    ['hush','只说给你听','marnie-fuchsia-quiet-call','heart','rose','orbit'],
+    ['favorite','偏爱的夜色','karen-lavender-favorite-partner','moon','dusk','rise']
+  ];
+  const deepPixels = [
+    ['bed','岩石的落点','brock-stone-practice','stone','ice','fall'],
+    ['garden','花房午后','erika-garden-rest','bud','rose','drift'],
+    ['chime','屏息听铃','sabrina-focus-ledger','bell','dusk','orbit'],
+    ['shadow','墙角的叶影','koga-safari-watch','leaf','dusk','drift'],
+    ['weather','翻面是晴天','blaine-move-records','ember','rose','orbit'],
+    ['ace','王牌的空位','blue-league-ledger','crown','sea','orbit'],
+    ['relief','第二包药','joy-triage-ledger','heart','rose','rise'],
+    ['undertow','潮汐的缺口','swimmer-fuchsia-tide','wave','sea','drift'],
+    ['signal','窗边的电波','sabrina-signal-map','bolt','dusk','rise'],
+    ['rematch','新人加冕','blue-champion-rematch','crown','sun','rise'],
+    ['album','照片里的春天','oak-custodian-protocol','bud','fern','rise'],
+    ['traces','路口两行印','viridian-crossing-log','paw','fern','drift'],
+    ['moonstone','背包中的月色','route3-moonstone-ledger','stone','dusk','orbit'],
+    ['afterbeat','落后半拍','sevii-afterbeat','note','ice','drift'],
+    ['post','无名的寄件人','sevii-unsealed','mail','sun','fall'],
+    ['runes','石缝中的星图','sevii-unread','star','ice','orbit'],
+    ['reunion','第一位旅伴','sevii-last-round','wing','sun','drift']
+  ];
+  for (const row of localPixels) local.add(row[2]);
+  for (const [key,name,quest,shape,palette,motion] of [...localPixels,...deepPixels]) {
+    profiles[key]={key,name,quest,shape,motion,colors:palettes[palette],setting:'night',scene:'pixel',ink:'#24325c'};
+  }
+
+  const rewards = [];
+  for(const [index,p] of Object.values(profiles).entries()){
+    const key=p.key;
+    if(!p.quest || existing[key]) continue;
+    rewards.push({id:'atelier-'+key,name:p.name,slot:'entry',slotName:'登场',slotChoices:['entry','move','outcome','aura'],rarity:'华彩',
       unlock:{kind:local.has(p.quest)?'local-quest':'quest',id:p.quest,count:1,exact:true},cost:{money:0},
-      effect:{particleId:'atelier-'+key,cosmeticSlot:'entry',colors:p.colors,scale:1,speed:1,particleCount:32,seed:studies.findIndex(row=>row[0]===key)+51,layer:'auto'}};
-  });
+      effect:{particleId:'atelier-'+key,cosmeticSlot:'entry',colors:p.colors,scale:1,speed:1,particleCount:32,seed:index+51,layer:'auto'}});
+  }
   const questProfiles = Object.fromEntries(Object.values(profiles).filter(p=>p.quest).map(p=>[p.quest,p]));
+  profiles.starfall={key:'starfall',name:'星落山径 · 彗星罗盘',mode:'starfall',setting:'night',
+    ink:'#1b2352',colors:['#46cfff','#fff4bf','#ff9367']};
   const profile = id => profiles[legacy[id] || String(id||'').replace(/^atelier-/,'')];
   const TAU=Math.PI*2, limit=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), frac=v=>v-Math.floor(v);
   const ease=v=>1-Math.pow(1-limit(v),3);
@@ -845,6 +942,460 @@
     }
   }
 
+  // Scene ids stay independent of the translated titles and line pagination.
+  const sceneStudies = {
+    'pewter-afterglow':'bed','cerulean-crossing':'undertow','vermilion-current':'call','celadon-greenhouse':'garden',
+    'fuchsia-traces':'traces','saffron-reflection':'signal','cinnabar-records':'weather','viridian-cedar':'breeze',
+    'forest-pikachu-grove':'call','bill-cottage-ticket':'post','vermilion-bike-voucher':'rookie','celadon-bike-exchange':'chime',
+    'ss-anne-captain':'undertow','route16-fly-house':'reunion','safari-secret-house-surf':'footbridge','safari-gold-teeth-strength':'twin',
+    'lavender-fuji-rescue':'doorstep','cinnabar-mansion-key':'post','route3-partner-camp':'supper','vermilion-rocket-promise':'shadow',
+    'saffron-manga-evidence':'post','seafoam-autonomous-rescue':'snowfall','yellow-forest-listening':'bush','bill-lighthouse-unknown':'runes',
+    'celadon-rocket-trio-ledger':'post','saffron-viridian-rocket-ledger':'traces','route24-abandoned-partner':'weather',
+    'vermilion-butterfree-migration':'rehearsal','celadon-jessie-exit-rehearsal':'spots','fuchsia-blue-empty-crate':'hello',
+    'five-meadow-jessie-houndour':'supper','outcast-tidal-shells':'undertow','ember-quiet-perch':'weather','water-path-drift-branch':'breeze',
+    'power-plant-paired-signal':'signal','zangoose-seviper-boundary-survey':'traces','lost-cave-lantern-escrow':'moonmap',
+    'water-labyrinth-feebas-log':'footbridge','sevault-canyon-medicine-track':'relief','rock-tunnel-retired-lure-coil':'call',
+    'cape-brink-two-weather-logs':'dusksea','green-path-moving-tree':'bush','mother-window-light':'hush'
+  };
+  const castStudies = {
+    大木博士:'album',妈妈:'hush',小茂:'ace',小智:'call',皮卡丘:'call',小刚:'bed',小霞:'footbridge',马志士:'call',
+    莉佳:'garden',阿桔:'shadow',娜姿:'chime',夏伯:'weather',坂木:'burrow',乔伊:'relief',正辉:'signal',科拿:'snowfall',
+    希巴:'bed',菊子:'cipher',渡:'reunion',武藏:'spots',小次郎:'garden',喵喵:'hello',露璃娜:'dusksea',希罗娜:'cipher',竹兰:'cipher','短裤少女·阿枚':'rookie',
+    卡露妮:'rehearsal',赤红:'pause',玛俐:'hush',梨花:'favorite',小蓝:'twopages',小黄:'bush',兰斯:'signal'
+  };
+  // Pair a moving foreground prop with a second illustration across the partner.
+  const pairs = {
+    hello:['camera','tracks'], breeze:['sign','fern'], trio:['case','parcel'], moonmap:['map','compass'],
+    footbridge:['tower','sonar'], supper:['pot','hearth'], burrow:['cart','fossil'], doorstep:['tonic','lantern'],
+    twopages:['book','moth'], wrapped:['case','flame'], bush:['scope','veil'], newfaces:['camera','canopy'],
+    twin:['medal','silver'], call:['radio','circuit'], spots:['stage','wings'], pause:['case','whale'],
+    dusksea:['tower','sail'], cipher:['map','clock'], rehearsal:['stage','moth'], rookie:['radio','flag'],
+    hush:['music','bells'], favorite:['book','lantern'], bed:['cart','bedrock'], garden:['pot','press'],
+    chime:['chime','silver'], shadow:['scope','tracks'], weather:['map','storm'], ace:['medal','feather'],
+    relief:['tonic','press'], undertow:['tower','breaker'], signal:['radio','mine'], rematch:['cup','wings'],
+    album:['camera','press'], traces:['sign','boot'], moonstone:['cart','frost'], afterbeat:['music','sonar'],
+    post:['letter','parcel'], runes:['book','fossil'], reunion:['letter','feather']
+  };
+
+  function keepsake(b,p,t,g,stamp) {
+    const {ctx,ink,body,light,accent,shape,line,oval,star,dot,place}=b;
+    const metal='#d1e4ef', paper='#fff0bc', shade='#765267', wood='#b97b46';
+    const sway=Math.sin(t*4), beat=frac(t*.72), pulse=Math.sin(beat*Math.PI);
+    const rect=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h);};
+    const emblem=(x,y,size=1)=>ctx.drawImage(stamp,x-3*size,y-3*size,7*size,7*size);
+    const prop=pairs[p.key][0];
+    place(-54,prop==='tower'||prop==='sign'?0:-6+sway*2,0,g,()=>{
+      switch(prop){
+        case 'sign':
+          place(0,26,(1-g)*.75+.036*sway,1,()=>{
+            rect(-4,-52,8,54,ink);rect(-3,-51,5,53,wood);rect(-2,-51,1,49,paper);
+            for(const side of [1,-1])place(0,-28-side*8,side*.085,1,()=>{
+              ctx.scale(side,1);
+              shape('M-18 -6H13L21 0 13 6H-18Z',side===1?paper:body,ink);
+              line([[-18,-4],[12,-4],[17,0]],light);
+              rect(-17,3,30,2,side===1?wood:accent);
+              line([[3,0],[14,0],[11,-2]],ink,1.5);
+              dot(-14,-2,shade,2);dot(-2,-2,ink,2);
+            });
+          });
+          for(let j=0;j<5;j++)leaf(b,-10+j*4,26,sway*.24+(j-2)*.4,.65+j%2*.5);
+          break;
+        case 'camera':
+          place(-6,-8,-.23,.88,()=>{
+            rect(-17,-20,27,32,ink);rect(-16,-19,25,30,paper);rect(-14,-17,21,21,accent);
+            emblem(-6,-8,2);
+          });
+          shape('M-20 -8H-7L-4 -13H6L9 -8H20V12H-20Z',body,ink);
+          rect(-19,-7,38,5,metal);rect(-19,1,38,9,shade);rect(-15,-11,6,3,accent);
+          for(const [r,c] of [[11,ink],[9,metal],[8,accent],[6,ink]])oval(3,2,r,r,c);
+          oval(1,0,2,2,light);rect(12,-6,5,3,light);star(15,-5,2+10*pulse**12);
+          break;
+        case 'case':
+          rect(-20,-5,40,20,ink);rect(-19,-4,38,18,body);
+          rect(-18,11,36,3,accent);rect(-17,0,34,2,light);
+          place(0,-4,0,1,()=>{
+            ctx.scale(1,.3+g*.65+sway*.05);
+            shape('M-20 0V-14H-16V-17H16V-14H20V0Z',body,ink);
+            rect(-17,-13,34,12,shade);rect(-15,-11,30,9,ink);
+          });
+          if(p.key==='wrapped'){
+            place(0,-8-pulse*5,sway*.18,1,()=>{
+              shape('M-10 -4L-3 -11 7 -9 11 0 3 8 -7 6Z',accent,ink);
+              shape('M-9 -4L-3 -10 6 -8 1 -2Z',light);
+              shape('M1 -2L7 -8 10 0 3 7Z',body);
+              star(-4,-7,3+pulse*3);
+            });
+          }else if(p.key==='pause'){
+            oval(0,-7,10,10,ink);oval(0,-7,9,9,paper);
+            shape('M-9 -7A9 9 0 0 1 9 -7Z',body);
+            rect(-9,-8,18,2,ink);oval(0,-7,3,3,ink);oval(0,-7,2,2,light);
+            star(-4,-12,2+3*pulse);
+          }else for(let j=-1;j<=1;j++)place(j*11,-5-4*Math.abs(Math.sin(t*3+j)),0,1,()=>{
+            oval(0,0,6,6,ink);oval(0,0,5,5,paper);
+            shape('M-5 0A5 5 0 0 1 5 0Z',j===0?body:accent);
+            rect(-5,-1,10,2,ink);rect(-1,-1,2,2,light);dot(-3,-4,light,2);
+          });
+          rect(-3,3,6,5,paper);rect(-1,4,2,2,shade);
+          break;
+        case 'map':
+          shape('M-20 -15L-7 -19 7 -14 20 -18V14L7 18 -7 14 -20 18Z',paper,ink);
+          shape('M-7 -18L7 -13V17L-7 13Z','#dfb47a');
+          line([[-17,12],[-11,7],[-10,-2],[-2,-5],[3,1],[8,2],[14,-6]],body,2);
+          for(let j=0;j<7;j++)dot(-15+4*j,10-j*2+Math.sin(j*2)*2,shade);
+          place(-14+27*beat,8-13*beat,0,.85,()=>{oval(0,0,4,4,accent);star(0,-1,3);});
+          emblem(11,-9,2);
+          break;
+        case 'tower':
+          place(0,-13,0,1,()=>{
+            ctx.save();ctx.globalAlpha*=.25+.14*pulse;
+            ctx.scale(Math.cos(t*4),1);shape('M0 -3L33 -16V6L0 2Z',light);ctx.restore();
+          });
+          shape('M-11 23L-6 -10H6L11 23Z',paper,ink);
+          shape('M-7 -7L7 -3 8 4 -8 0ZM-9 8L9 13 10 20 -10 15Z',body);
+          rect(-9,-18,18,10,ink);rect(-7,-16,14,6,light);rect(-1,-16,2,6,wood);
+          shape('M-12 -17L0 -26 12 -17Z',accent,ink);rect(-12,-10,24,3,ink);rect(-3,15,6,8,ink);
+          star(4*Math.sin(t*4),-13,3+4*pulse);
+          for(let j=0;j<3;j++)oval(0,24+j*3,12+j*4+sway*3,1.5,j===1?light:body,true);
+          break;
+        case 'pot':
+          shape('M-17 -6H17L15 6 9 11H-9L-15 6Z',body,ink);
+          oval(0,-6,17,5,ink);oval(0,-5,15,3,accent);
+          rect(-21,-5,6,3,metal);rect(15,-5,6,3,metal);rect(-11,-1,3,6,light);
+          if(p.shape==='bud'){
+            for(let j=-1;j<=1;j++){
+              line([[0,-5],[j*10,-16+j*j*4]],'#5fca8a',2);
+              leaf(b,0,-6,j+sway*.1,1.2);emblem(j*11,-18+j*j*5,2);
+            }
+          }else{
+            for(let j=0;j<4;j++){
+              const v=frac(beat+j/4);oval((j-2)*5+sway*3,-8-17*v,1.2+v,1.2+v,light,true);
+              place(j*7-11,20+sway,Math.sin(t*6+j)*.25,1,()=>star(0,-3,5+j%2*2,light));
+            }
+            line([[-15,24],[14,20]],wood,4);line([[-15,20],[14,24]],shade,4);
+          }
+          break;
+        case 'cart':
+          for(const j of [-1,0,1])place(j*9,-5+(j?2:-5),j*.43,1,()=>{
+            shape('M-7 2L-5 -10 0 -15 6 -9 6 3Z',body,ink);
+            shape('M-5 0L-4 -9 0 -13 1 -5Z',light);
+            shape('M0 -5L5 -9 5 0 1 1Z',accent);star(1,-12,3+sway);
+          });
+          shape('M-20 -5H20L15 10H-15Z',shade,ink);rect(-21,-6,42,3,metal);
+          rect(-15,0,30,2,body);rect(-13,5,26,2,accent);
+          for(const x of [-10,10])place(x,13,t*5,1,()=>{
+            oval(0,0,6,6,ink);oval(0,0,4,4,metal);rect(-3,-1,6,2,shade);dot(-1,-1,light,2);
+          });
+          rect(-23,19,46,2,ink);rect(-22,19,44,1,metal);
+          break;
+        case 'tonic':
+          for(let j=0;j<2;j++)place(j*19-11,j?0:5,j?.15:-.2,j?1:.7,()=>{
+            shape('M-6 -14H6V-6L11 -2V14L7 18H-7L-11 14V-2L-6 -6Z',metal,ink);
+            rect(-6,-19,12,7,wood);rect(-7,-18,14,3,paper);
+            rect(-10,-2,20,16,body);rect(-7,14,14,3,accent);rect(-9,-3,18,2,light);
+            rect(-8,-1,2,9,light);emblem(0,6);
+            for(let n=0;n<3;n++)dot(n*4-3,12-frac(beat+n/3)*13,light,2);
+          });
+          break;
+        case 'book':
+          shape('M-21 -13L-2 -11 0 -8 2 -11 21 -13V15L2 17 0 20 -2 17 -21 15Z',body,ink);
+          for(const side of [-1,1]){
+            ctx.save();ctx.scale(side,1);
+            shape('M0 -10Q7 -15 19 -15V12Q6 12 0 16Z',paper,ink);
+            if(side===1)emblem(9,-2,2);
+            else for(let j=0;j<4;j++)line([[3,j*4-6],[9,j*4-8],[16,j*4-8]],shade);
+            ctx.restore();
+          }
+          place(0,0,0,1,()=>{
+            ctx.scale(Math.cos(beat*Math.PI),1);
+            shape('M0 -10Q10 -18 18 -14V10L0 15Z',light,shade);
+            rect(4,-5,10,2,accent);rect(4,0,7,1,body);
+          });
+          line([[-4,12],[-5,22]],accent,3);
+          break;
+        case 'scope':
+          shape('M-4 -12H4L8 3H-8Z',accent,ink);
+          for(const x of [-9,9]){
+            place(x,0,0,1,()=>{
+              rect(-6,-15,12,7,ink);rect(-5,-14,10,3,metal);
+              shape('M-6 -10H6L10 7H-10Z',body,ink);
+              for(const [r,c] of [[10,ink],[8,metal],[7,accent],[5,ink]])oval(0,7,r,r,c);
+              oval(2*sway-1,5,2,2,light);star(-3,3,3);
+            });
+          }
+          break;
+        case 'medal':
+        case 'cup':
+          for(const side of [-1,1])place(side*11,-6,side*.35,1,()=>{
+            oval(0,0,8,10,wood,true);oval(0,-1,7,9,paper,true);
+          });
+          if(prop==='cup'){
+            shape('M-15 -16H15L11 -1 4 5 2 15 10 17V20H-10V17L-2 15 -4 5 -11 -1Z',body,ink);
+            rect(-16,-16,32,3,paper);rect(-9,-11,3,8,light);rect(-12,20,24,3,wood);
+            emblem(0,-5);
+          }else{
+            shape('M-12 4L-15 24 -6 19 -2 26 2 4ZM2 4L4 24 9 18 16 22 11 3Z',accent,ink);
+            for(const [r,c] of [[16,ink],[15,paper],[13,wood],[11,ink]])oval(0,-4,r,r,c);
+            emblem(-1,-5,2);
+          }
+          star(-12,-14,2+5*pulse**4);
+          break;
+        case 'radio':
+          line([[-11,-7],[-17,-25]],ink,3);line([[-11,-7],[-17,-25]],metal);
+          oval(-17,-25,2,2,light);
+          shape('M-18 -11H16L20 -7V12L17 15H-16L-20 11V-9Z',body,ink);
+          rect(-17,-8,34,11,ink);rect(-16,-7,32,9,accent);
+          for(let j=0;j<7;j++){
+            const height=2+Math.round(5*Math.abs(Math.sin(j*2+t*6)));
+            rect(-14+j*4,1-height,2,height,light);
+          }
+          for(let j=0;j<3;j++)rect(-15,5+j*3,16,1,ink);
+          oval(11,9,5,5,ink);oval(11,9,3,3,metal);
+          for(let j=0;j<3;j++){
+            const r=4+frac(beat+j/3)*12;
+            line([[-17+r*.6,-25-r*.8],[-17+r,-25-r*.4],[-17+r,-25+r*.2]],light,1.4);
+          }
+          break;
+        case 'stage':
+          rect(-22,-20,44,4,wood);rect(-22,17,44,4,accent);
+          for(const side of [-1,1]){
+            ctx.save();ctx.scale(side,1);
+            ctx.translate(-2*(1-g)+sway,0);
+            shape('M1 -18H20V17H11L15 4Q6 -4 1 -18Z',body,ink);
+            shape('M6 -17H11L16 3Z',accent);
+            rect(14,3,6,3,paper);rect(1,-18,19,2,light);
+            ctx.restore();
+          }
+          star(0,-1,7+2*sway,accent);star(0,-1,4+2*sway);
+          for(const x of [-17,-9,0,9,17])dot(x,17,light,2);
+          break;
+        case 'music':
+          shape('M-18 3H17V17H-18Z',body,ink);
+          rect(-18,3,35,3,light);rect(-16,14,31,3,accent);rect(-5,7,10,4,ink);
+          line([[-15,3],[-14,-7],[-7,-11]],paper,3);
+          shape('M-10 -7Q1 -12 3 -23L18 -7Q6 -10 -7 -3Z',body,ink);
+          oval(11,-16,9,9,paper);oval(11,-16,7,7,accent);oval(11,-16,4,4,ink);
+          line([[17,8],[23,8],[23,12+sway*4]],paper,2);
+          oval(23,12+sway*4,2,2,wood);emblem(-8,-19+sway*3);
+          break;
+        case 'chime':
+          rect(-20,-26,40,3,wood);
+          for(let j=-1;j<=1;j++)place(j*13,-23,Math.sin(t*4+j)*.26,j?.72:1,()=>{
+            rect(-1,0,2,12,metal);
+            shape('M-7 23L-6 15 -2 10H2L6 15 7 23Z',body,ink);
+            rect(-6,21,12,2,light);rect(-4,15,2,5,light);
+            rect(0,23,1,8,metal);rect(-3,31,7,13,paper);rect(-2,32,4,6,accent);
+            star(0,26,2+pulse);
+          });
+          break;
+        case 'letter':
+          shape('M-19 -6L0 -21 19 -6V15H-19Z',accent,ink);
+          place(0,-5-8*pulse,.14,1,()=>{
+            rect(-13,-12,26,23,shade);rect(-12,-11,24,21,paper);
+            for(let j=0;j<3;j++)rect(-8,-7+4*j,13-j*2,1,wood);
+            emblem(5,-4);
+          });
+          shape('M-19 -6L0 5 19 -6V15H-19Z',paper,ink);
+          line([[-19,14],[0,3],[19,14]],wood);
+          oval(0,6,5,5,body);star(0,5,3,light);
+          break;
+      }
+    });
+  }
+
+  function miniature(b,p,t,g,effect) {
+    const pass=effect.depthPass, companion=pairs[p.key][1], ctx=b.ctx;
+    const colors=effect.inkColors||p.colors,stamp=pixelStamp(p,colors);
+    ctx.imageSmoothingEnabled=false;
+    if(pass!=='front'){
+      rimLight(b,companion,t,g);
+      ctx.save();
+      ctx.beginPath();ctx.rect(10,-65,108,119);ctx.clip();
+      painters[companion](b,t,g);
+      ctx.restore();
+      keepsake(b,p,t,g,stamp);
+    }
+    if(pass!=='back'){
+      // The glint runs along the lower rim, clear of the sprite's face.
+      const phase=frac(t*.82), points=[];
+      for(let j=0;j<=24;j++){
+        const x=j/12-1;
+        points.push([x*59*g,27-13*x*x+2*Math.sin(t*5+x*6)]);
+      }
+      ctx.save();ctx.globalAlpha*=.48;
+      b.line(points,b.body,2);
+      b.line(points.slice(0,1+Math.ceil(phase*24)),b.light);
+      ctx.restore();
+      b.star(...points[Math.floor(phase*24)],2+2*Math.sin(phase*Math.PI));
+      if(effect.impactPhase!=null)respondToHit(b,stamp,effect);
+    }
+    drawParticles(ctx,p,t,effect,stamp,colors);
+  }
+
+  // A hit sends the quest emblem along three trails. Incoming hits draw it inward.
+  function respondToHit(b,stamp,effect){
+    const phase=effect.impactPhase,guard=effect.impactKind==='guard';
+    const pulse=Math.sin(Math.PI*phase),travel=ease(phase);
+    const ctx=b.ctx;
+    ctx.save();
+    ctx.globalAlpha*=pulse;
+    for(let i=-1;i<=1;i++){
+      const x=Math.round(guard?72-travel*38:28+travel*54);
+      const y=Math.round(-8+i*(guard?20+12*travel:6+25*travel)-pulse*7);
+      const trail=guard?4:-5;
+      b.dot(x+trail*3,y+2,b.accent,2);
+      b.dot(x+trail*2,y+1,b.light,2);
+      ctx.drawImage(stamp,x-3,y-3);
+      if(guard)ctx.drawImage(stamp,-x-3,y-3);
+    }
+    ctx.restore();
+  }
+
+  // Five waypoints trace the climb above the partner, clear of its face.
+  const summits=[[-66,-28],[-38,-42],[-9,-36],[29,-46],[59,-28]];
+  function starTrail(b,t,g,effect){
+    const {ctx,body,light,accent,ink,shape,dot,place}=b;
+    const phase=effect.impactPhase??0,pulse=Math.sin(phase*Math.PI);
+    const guard=effect.impactKind==='guard',seed=effect.seed||1;
+    function meteor(x,y,angle,size){
+      place(Math.round(x),Math.round(y),angle,size,()=>{
+        shape('M-29 -3H-10V-5H-4V-3H1V3H-7V5H-18V3H-11V1H-23V-1H-29Z',body);
+        shape('M-20 -2H-8V-3H1V2H-11V0H-20Z',accent);
+        shape('M-1 -6H1V-3H3V-1H6V1H3V3H1V6H-1V3H-3V1H-14V-1H-3V-3H-1Z',light);
+        dot(-26,3,light,2);dot(-14,-7,body,2);
+      });
+    }
+    if(effect.depthPass!=='front'){
+      const count=limit(effect.particleCount||32,8,64);
+      for(let i=0;i<count;i++){
+        const x=(noise(seed,i)-.5)*163+(effect.wind||0)*8*Math.sin(t);
+        const y=noise(seed+1,i)*56-51;
+        dot(x,y,i%2?light:body,Math.sin(4*t+i)>.55?2:1);
+      }
+      ctx.save();ctx.globalAlpha*=.56;
+      b.line(summits,ink,3);b.line(summits,body);
+      ctx.restore();
+      for(let i=0;i<summits.length;i++){
+        const [x,y]=summits[i],glint=frac(t*.53-i/5);
+        b.star(x,y,3+4*(1-glint)**6+pulse*2,i===4?accent:light);
+      }
+      place(55,14,0,g,()=>{
+        shape('M-24 3L-9 -15 -5 -11 4 -29 14 -9 18 -13 29 3 4 9Z',ink);
+        shape('M-21 2L-9 -12 -12 -4 4 -25 1 -5 9 -10 3 2 -3 6Z',body);
+        shape('M-5 -12L4 -25 10 -12 5 -15 2 -12 2 -17Z',light);
+        shape('M10 1L18 -10 26 2 19 -3Z',accent);
+        b.star(4,-29,4+2*Math.sin(t*4));
+      });
+      const fall=frac(t*.64);
+      ctx.save();ctx.globalAlpha*=Math.sin(fall*Math.PI);
+      meteor(12+fall*47,-48+fall*32,.6,.88);
+      ctx.restore();
+      place(-55,-2+Math.round(2*Math.sin(t*3)),0,g,()=>{
+        shape('M-4 -17V-24H4V-17ZM-2 -19H2V-22H-2Z',accent,ink);
+        shape('M-8 -18H8L18 -8V8L8 18H-8L-18 8V-8Z',accent,ink);
+        shape('M-7 -15H7L15 -7V7L7 15H-7L-15 7V-7Z',ink,light);
+        shape('M-9 -9L0 -4 9 -9 4 0 9 9 0 4 -9 9 -4 0Z',body);
+        for(let i=0;i<8;i++)dot(13*Math.cos(i*TAU/8)-1,13*Math.sin(i*TAU/8)-1,light,2);
+        place(0,0,.8+.46*Math.sin(t*3)+pulse*(guard?-1:1),1,()=>{
+          shape('M0 -16L5 0 0 16 -5 0Z',light,ink);
+          shape('M0 -16L5 0 -5 0Z',accent);
+          shape('M0 -16L0 0 -5 0Z',light);
+          dot(-2,-2,ink,4);dot(-1,-1,body,2);
+        });
+      });
+    }
+    if(effect.depthPass==='back')return;
+    const orbit=frac(t*.47),span=(guard?68-pulse*24:68+pulse*12)*g;
+    for(let i=0;i<25;i++){
+      const u=i/24,x=(2*u-1)*span,y=16+Math.sin(Math.PI*u)*12;
+      dot(x,y,frac(orbit-u)<.22?light:body,i%4===0?2:1);
+    }
+    b.star((2*orbit-1)*span,16+Math.sin(Math.PI*orbit)*12,4);
+    if(!pulse)return;
+    ctx.save();ctx.globalAlpha*=pulse;
+    const travel=ease(phase);
+    if(guard){
+      for(const side of [-1,1])meteor(side*(84-48*travel),4+18*travel,side===1?2.78:.36,1);
+    }else{
+      for(let i=-1;i<=1;i++)meteor(21+61*travel,-6+24*i*travel,.36*i,1);
+    }
+    ctx.restore();
+  }
+
+  function sceneProfile(questId,sceneId,speaker) {
+    const quest = questProfiles[questId];
+    if (quest) return quest;
+    const id = String(sceneId || '').replace(/^(?:campaign|kanto-story-event):/,'');
+    const key = sceneStudies[id] || castStudies[speaker];
+    return profiles[key === 'snowfall' ? 'frost' : key];
+  }
+
+  function drawParticles(ctx,p,time,effect,stamp,colors) {
+    const count = limit(effect.particleCount || 24,8,64), seed = effect.seed || 1;
+    const alpha = ctx.globalAlpha;
+    for (let i=0; i<count; i++) {
+      const phase = noise(seed,i), cycle = frac(phase + time * .42);
+      const angle = TAU * cycle, offset = noise(seed+1,i);
+      const front = p.motion==='orbit' ? Math.sin(angle)>0 : i%3===0;
+      if (effect.depthPass && front !== (effect.depthPass==='front')) continue;
+      const sign = i%2 ? 1 : -1;
+      let x = sign*(22+offset*52), y;
+      if (p.motion==='orbit') {
+        x = Math.cos(angle)*(43+offset*31);
+        y = Math.sin(angle)*(16+offset*15)-12;
+      } else if (p.motion==='drift') {
+        x = 178*cycle-89;
+        y = 60*offset-45+Math.sin(angle+phase*6)*9;
+      } else {
+        x += Math.sin(angle*2+offset*6)*7;
+        y = 95*(p.motion==='fall' ? cycle : 1-cycle)-54;
+      }
+      x = Math.round(x+(effect.wind || 0)*cycle*18);
+      y = Math.round(y);
+      ctx.globalAlpha = alpha*(front ? 1 : .74)*(p.motion==='orbit' ? 1 : limit(Math.min(cycle,1-cycle)*6));
+      if (i%4 || (Math.abs(x)>35 && Math.abs(y+5)<19)) {
+        ctx.fillStyle=colors[i%3];
+        ctx.fillRect(x,y,2,2);
+        ctx.fillRect(x-sign*3,y+3,1,1);
+      } else {
+        ctx.drawImage(stamp,x-3,y-3);
+      }
+    }
+    ctx.globalAlpha = alpha;
+  }
+
+  function sceneSpark(stage,p) {
+    if (!stage || !p || root.document.hidden || root.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    const canvas=root.document.createElement('canvas'), ctx=canvas.getContext('2d');
+    if (!ctx) return;
+    canvas.width=240;
+    canvas.height=136;
+    canvas.setAttribute('aria-hidden','true');
+    canvas.style.cssText='position:absolute;inset:7% 0 auto;margin:auto;width:min(100%,86vh);height:auto;pointer-events:none;image-rendering:pixelated;z-index:5';
+    stage.appendChild(canvas);
+    const effect={particleId:'atelier-'+p.key,particleCount:16,scale:.84,seed:41};
+    const start=root.performance.now();
+    let frame, last=-50;
+    function stop() {
+      root.cancelAnimationFrame(frame);
+      root.document.removeEventListener('visibilitychange',stop);
+      canvas.remove();
+    }
+    function paint(now) {
+      const elapsed=now-start;
+      if (elapsed>=1650 || !canvas.isConnected) return stop();
+      if (elapsed-last>=49) {
+        last=elapsed;
+        ctx.clearRect(0,0,240,136);
+        ctx.globalAlpha=.87;
+        draw(ctx,effect,elapsed/1650*1.55,240,136,'entry');
+      }
+      frame=root.requestAnimationFrame(paint);
+    }
+    root.document.addEventListener('visibilitychange',stop);
+    frame=root.requestAnimationFrame(paint);
+    return stop;
+  }
+
   let cel,ctx;
   function draw(target,effect,time,width,height,style='entry'){
     const p=profile(effect.particleId);if(!p)return false;
@@ -860,10 +1411,12 @@
     const mirror=effect.mirror?-1:1,zoom=style==='outcome'?1.07:style==='aura'?.83:1;
     ctx.scale(mirror*zoom,zoom);
     if(style==='move')ctx.translate((1-g)*-26,0);
-    if(p.mode){sealScene(b,p,t,g,age,aura,effect.depthPass,effect,style);}else if(effect.depthPass!=='front'){
+    if(p.mode==='starfall')starTrail(b,t,g,effect);
+    else if(p.shape)miniature(b,p,t,g,effect);
+    else if(p.mode){sealScene(b,p,t,g,age,aura,effect.depthPass,effect,style);}else if(effect.depthPass!=='front'){
       rimLight(b,p.scene,t,g);wake(b,p.scene,t,g);painters[p.scene](b,t,g);motes(b,p.scene,t,g,effect);
     }
-    if(!p.mode&&effect.depthPass!=='back')accents(b,p.scene,t,g,age,aura);
+    if(!p.shape&&!p.mode&&effect.depthPass!=='back')accents(b,p.scene,t,g,age,aura);
     ctx.restore();
     const ratio=Math.min(width/170,height/94)*(effect.scale||1);
     target.save();target.imageSmoothingEnabled=false;target.globalAlpha*=value;
@@ -880,7 +1433,7 @@
     motes(b,p.scene,time*(effect.speed||1),1,effect);
     target.restore();
   }
-  const api={profiles,profile,medal,rewards,questProfiles,draw,details};
+  const api={profiles,profile,medal,rewards,questProfiles,sceneProfile,sceneSpark,draw,details};
   if(!root.document&&typeof module==='object'&&module.exports)module.exports=api;
   if(root.document)root.KantoAtelier=api;
 })(typeof window!=='undefined'?window:globalThis);

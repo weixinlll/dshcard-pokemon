@@ -1,8 +1,6 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data/kanto-campaign.json'), 'utf8'));
+const DATA = require('./public/data/kanto-campaign.json');
 const ITEM_CATALOG = [...require('./public/data/items.json'), ...require('./public/data/field-items.json'), ...require('./public/data/tmhm.json')];
 const ITEM_BY_ID = new Map(ITEM_CATALOG.map(item => [item.id, item]));
 const clone = value => structuredClone(value);

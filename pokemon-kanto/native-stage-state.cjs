@@ -3,19 +3,13 @@
 const {compileNativeDialogue}=require('./native-dialogue-expressions.cjs');
 const {projectPokemonCast,pokemonFigureId,NATIVE_PACK_ID}=require('./native-shiny-cast.cjs');
 const {characters}=require('./stage-cast.cjs');
-const items=[...require('./public/data/items.json'),...require('./public/data/field-items.json'),...require('./public/data/special-balls.json')];
-const {catalog,Dex}=require('./engine.cjs');
+const {baseItems:itemsById,itemAudit,itemNames,machines}=require('./item-catalog.cjs');
+const {catalog, Dex, speciesById} = require('./engine.cjs');
 const nativeCatalogue=require('./public/data/native-stage-catalogue.json');
-const speciesById=new Map(catalog.species.map(row=>[row.id,row]));
-const itemsById=new Map();
-for(const item of items)if(!itemsById.has(item.id))itemsById.set(item.id,item);
 const {toID}=require('./vendor/showdown/sim/dex.js');
 const locale=require('./public/data/locales.json');
 const abilityDescriptions=require('./public/data/ability-descriptions-zh.json');
-const machines=require('./public/data/tmhm.json').filter(row=>row.id!=='hm08');
 const {HOLDABLE_SET}=require('./party.cjs');
-const itemAudit=new Map(require('./public/data/gen3-item-audit.json').items.map(row=>[row.id,row]));
-const itemNames=new Map(require('./public/data/frlg-stage-item-catalog.json').items.flatMap(item=>[[item.id,item.name],[item.gameplayItemId,item.name]]).filter(([id])=>id));
 const locations=new Map(require('./public/data/map.json').map(row=>[row.id,row]));
 
 function catalogueIndex(catalogue) {
@@ -44,16 +38,7 @@ const nativeIndex=catalogueIndex(nativeCatalogue);
 // A pure presentation of the one responseState snapshot. No SDK call, queue,
 // narrative rewrite or MVU commit belongs here.
 function projectNativeStageState(state, selection={}, catalogue=nativeCatalogue) {
-  if(selection.compactStorage&&state.world?.电脑?.length){
-    // Keep unnamed captures for the stage naming prompt. The management
-    // surface requests the full roster and its catalog separately.
-    const {电脑:stored,...rest}=state.world;
-    const waiting=structuredClone(stored.filter(mon=>mon.待命名));
-    const onStage=new Set([...rest.队伍,...waiting].map(mon=>mon.uid));
-    const bonds=rest.羁绊?.伙伴;
-    if(bonds)rest.羁绊={...rest.羁绊,伙伴:Object.fromEntries(Object.entries(bonds).filter(([uid])=>onStage.has(uid)))};
-    state={...state,world:{...rest,电脑:waiting},storedCount:stored.length};
-  }
+  if(selection.compactStorage)state=require('./storage-slots.cjs').compactStorage(state);
   const world=state.world;
   const {figures,packId,byFigure,cast,pokemonFigures}=catalogue===nativeCatalogue?nativeIndex:catalogueIndex(catalogue);
   const focus=state.storyConversation;

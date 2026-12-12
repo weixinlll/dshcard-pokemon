@@ -133,13 +133,17 @@ function createExtensionRuntime(T, name, queue = require('./game-queue.cjs').cre
       adapters.customSetting(world,key,value);
       return {changed:true,variables:next,data:adapters.relationshipView(world)};
     }, 'write');
-    handle('custom-state', ({variables}) => adapters.customView(adapters.worldOf(variables)));
+    handle('custom-state', ({variables}) => {
+      const world=adapters.worldOf(variables);
+      return {...adapters.customView(world),library:require('./workshop-actions.cjs').library(world)};
+    });
     handle('workshop-equip', ({variables,head,kind,input}) => {
       const mvu=require('./mvu.cjs');
       const next=mvu.ensureMvuDefaults(variables,{projectTasks:false}),world=adapters.worldOf(next);
-      const receipt=require('./workshop-actions.cjs').apply(world,kind,input,{turn:head.turn});
+      const workshop=require('./workshop-actions.cjs');
+      const receipt=workshop.apply(world,kind,input,{turn:head.turn});
       mvu.validateMvu(next);
-      return {changed:true,variables:next,data:{...adapters.customView(world),receipt}};
+      return {changed:true,variables:next,data:{...adapters.customView(world),receipt,message:receipt&&workshop.receiptText(receipt)}};
     }, 'write');
     handle('custom-proposal', ({variables, kind, value}) => {
       const next = clone(variables), data = adapters.customApply(adapters.worldOf(next), kind, value);
@@ -150,7 +154,8 @@ function createExtensionRuntime(T, name, queue = require('./game-queue.cjs').cre
       return {changed:true,variables:next,data};
     }, 'write');
     handle('custom-setting', ({variables, key, value}) => {
-      const next = clone(variables), data = adapters.customSetting(adapters.worldOf(next), key, value);
+      const next = clone(variables),world=adapters.worldOf(next),data=adapters.customSetting(world,key,value);
+      if(key==='freeStudy')data.library=require('./workshop-actions.cjs').library(world);
       return {changed: true, variables: next, data};
     }, 'write');
   };

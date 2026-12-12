@@ -5,10 +5,9 @@
 // on a clone, so a full party/PC does not require a temporary extra slot.
 const {randomUUID}=require('node:crypto');
 const {hasNationalDex}=require('./species-rules.cjs');
-const {catalog}=require('./engine.cjs');
+const {speciesById: species} = require('./engine.cjs');
 const data=require('./public/data/national-trades.json');
 const ACTION='national-trade',trades=data.trades;
-const species=new Map(catalog.species.map(row=>[row.id,row]));
 const state=world=>world.剧情?.全国交换||{version:1,revision:0,completed:{}};
 const egg=mon=>mon?.isEgg||mon?.是蛋||mon?.蛋===true;
 const ready=mon=>!egg(mon)&&Number(mon?.当前HP)>0;

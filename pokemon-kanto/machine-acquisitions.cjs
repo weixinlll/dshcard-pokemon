@@ -1,10 +1,7 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-const DATA = path.join(__dirname, 'public', 'data');
-const machines = JSON.parse(fs.readFileSync(path.join(DATA, 'tmhm.json'), 'utf8'));
-const items = JSON.parse(fs.readFileSync(path.join(DATA, 'items.json'), 'utf8'));
+const machines = require('./public/data/tmhm.json');
+const items = require('./public/data/items.json');
 const machineById = new Map([...machines, ...items].map(item => [item.id, item]));
 const {catalog: gameCatalog} = require('./engine.cjs');
 const moveById = new Map(Object.values(gameCatalog.moves).map(move => [move.id, move]));

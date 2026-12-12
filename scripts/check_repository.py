@@ -1,7 +1,14 @@
 """Check current source versions, prepared media and public documentation."""
 import json
 import re
+import subprocess
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
+if __package__:
+    from . import build_card
+else:
+    import build_card
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "pokemon-kanto"
@@ -17,10 +24,22 @@ def check():
     card = read(ROOT / "card-source/card.json")
     metadata = read(ROOT / "card-source/dsh.json")
     release = read(ROOT / "release-manifest.json")
+    assert version == read(ROOT / 'package.json')['version']
     assert version == metadata["card"]["version"] == card["data"]["character_version"] == release["version"]
+    assert build_card.TITLE == metadata["card"]["title"] == card["data"]["name"]
     assert metadata["requires"]["tavernApi"] == 4
     assert len(metadata["plugins"]) == len(metadata["packs"]) == 1
     assert (PLUGIN / "vendor/showdown/sim/battle.js").is_file(), "Vendored engine missing"
+
+    with TemporaryDirectory() as workspace:
+        client = Path(workspace) / "client.js"
+        source = (PLUGIN / "client.js").read_bytes()
+        assert b"// KANTO INCLUDE " in source, "Expected client source tree"
+        client.write_bytes(source)
+        build_card.update_client(client, PLUGIN)
+        bundled = build_card.bundle_stage_renderer(client, PLUGIN)
+        subprocess.run(["node", "--input-type=module", "--check", "-"],
+                       input=bundled.encode("utf-8"), check=True)
 
     pack = read(NATIVE / "manifest.json")
     assert pack["contentHash"] == metadata["packs"][0]["contentHash"]

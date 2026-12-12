@@ -1,9 +1,8 @@
 'use strict';
 
 const DATA = require('./character-battle-profiles.json');
-const {catalog} = require('./engine.cjs');
+const {catalog, speciesById: species} = require('./engine.cjs');
 const growth = require('./growth-mechanics.cjs');
-const species = new Map(catalog.species.map(row => [row.id, row]));
 const items = new Set([...require('./public/data/items.json'), ...require('./public/data/field-items.json')]
   .filter(row => row.category === 'held').map(row => row.id));
 

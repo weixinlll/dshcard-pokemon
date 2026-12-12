@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {createHash} = require('node:crypto');
-const {Dex, catalog} = require('./engine.cjs');
+const {Dex, catalog, teachableMove, speciesById:byId} = require('./engine.cjs');
 const workshop=require('./workshop.cjs');
 const guestSpecies = require('./gen3-guest-species.cjs');
 const scenes = require('./scenes.cjs');
@@ -43,29 +43,15 @@ const rocketEvents=require('./rocket-boss-events.cjs');
 const bossProfiles=require('./boss-profiles.cjs');
 const {hasNationalDex}=require('./species-rules.cjs');
 const hellChallenges=require('./hell-challenges.cjs');
-const read = name => JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data', name), 'utf8').replace(/^\uFEFF/, ''));
+const read = name => require('./public/data/'+name);
 const locations = read('map.json');
 const byNode = new Map(locations.map(n => [n.id, n]));
-const byId = new Map(catalog.species.map(s => [s.id, s]));
 const playableMoves = new Map(catalog.species.map(species => [species.id, new Set(species.moves)]));
-const progression = fs.existsSync(path.join(__dirname, 'public/data/progression.json')) ? read('progression.json') : {};
+const progression = fs.existsSync(path.join(__dirname, 'public/data/progression.json')) ? {...read('progression.json')} : {};
 Object.assign(progression,read('frlg-sevii-world.json').progression);
 Object.assign(progression,Object.fromEntries(Object.entries(read('frlg-national-dex.json').progression).filter(([id])=>Number(id)>151)));
 Object.assign(progression,guestSpecies.progression);
-const itemCatalog = [...read('items.json'),...read('field-items.json'),...read('special-balls.json')];
-const battleItemIds = catalog.items.filter(item => item.battle).map(item => item.id);
-const knownItems=new Set(itemCatalog.map(item=>item.id));
-const sourceItemNames = new Map(read('frlg-stage-item-catalog.json').items.flatMap(item=>[[item.id,item.name],[item.gameplayItemId,item.name]]).filter(([id])=>id));
-for(const row of read('gen3-item-audit.json').items){
- if(knownItems.has(row.id)||row.sourcePocket==='POCKET_KEY_ITEMS'||row.sourcePocket==='POCKET_TM_CASE')continue;
- const mail=row.id.endsWith('mail'),held=mail||['cleansetag','everstone','stardust','redscarf','bluescarf','pinkscarf','greenscarf','yellowscarf'].includes(row.id);
- itemCatalog.push({id:row.id,name:sourceItemNames.get(row.id)||row.id,category:held?'held':'field',price:row.sourcePrice||0,description:row.note||'第三世代道具。'});
-}
-const tmhmCatalog = read('tmhm.json').filter(item => item.id !== 'hm08').map(item => {
- const moveNameZh=catalog.moves[item.move]?.name||item.moveName;
- return {...item,moveNameZh,nameZh:`${item.kind==='hm'?'HM':'TM'}${String(item.number).padStart(2,'0')} ${moveNameZh}`};
-});
-const itemsById = new Map([...itemCatalog, ...tmhmCatalog.map(item => ({...item, category: 'machine'}))].map(item => [item.id, item]));
+const {battleItemIds,itemCatalog,tmhmCatalog,itemsById,battleItems,compactBattleItems}=require('./item-catalog.cjs');
 const KEYS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
 const PP_UPS=[0,1,2,3];
 const ppLimits=new Map(Object.values(catalog.moves).map(({pp})=>[pp,PP_UPS.map(up=>Math.floor(pp*(5+up)/5))]));
@@ -131,7 +117,7 @@ function root(variables) {
  if (!w || typeof w !== 'object') throw Error('MVU缺少 stat_data.宝可梦。');
  return w;
 }
-function checkMon(mon,{allowOvercap=false}={}) {
+function checkMon(mon,{allowOvercap=false,owned=false}={}) {
  const s = byId.get(mon?.图鉴编号); if (!s) throw Error('MVU包含尚未开放的宝可梦。');
  if(mon.闪光!==undefined&&typeof mon.闪光!=='boolean')throw Error('闪光标记须为布尔值。');
  if(mon.性格值!==undefined)integer(mon.性格值,0,0xffffffff,'性格值');
@@ -144,7 +130,7 @@ function checkMon(mon,{allowOvercap=false}={}) {
  if (!s.abilities.includes(mon.特性)) throw Error(`${s.name}的特性不是第三世代特性。`);
  if(mon.自创特性&&workshop.verified(mon.自创特性,Dex).kind!=='ability')throw Error('自创特性资料无效。');
  if(mon.自创待装!==undefined&&(!Array.isArray(mon.自创待装)||mon.自创待装.length>8||
-  mon.自创待装.some(row=>workshop.verified(row,Dex).kind!=='move')))throw Error('待装备的自创招式资料无效。');
+  mon.自创待装.some(row=>row?.moveId ? !owned||!teachableMove(row.moveId) : workshop.verified(row,Dex).kind!=='move')))throw Error('待装备的招式资料无效。');
  if(mon.携带道具&&!itemsById.get(mon.携带道具)?.category?.includes('held'))throw Error('携带道具必须是本包支持的第三世代物品。');
  let evTotal=0;
  for(const k of KEYS){integer(mon.个体值?.[k],0,31,'个体值');evTotal+=integer(mon.努力值?.[k],0,252,'努力值');}
@@ -159,6 +145,8 @@ function checkMon(mon,{allowOvercap=false}={}) {
   if(m.自创){
    const spec=workshop.verified(m.自创,Dex);
    if(spec.kind!=='move'||spec.id!==m.id)throw Error('自创招式资料无效。');
+  }else if (m.自由研习===true){
+   if(!owned||!teachableMove(m.id))throw Error('自由研习招式无效。');
   }else if (!playableMoves.get(s.id).has(m.id)) throw Error(`${s.name}在火红叶绿无法学习${m.id}。`);
   const base=workshop.basePP(m,catalog);
   const limits=ppLimits.get(base);
@@ -221,13 +209,14 @@ function validateMvu(variables) {
  if (!Array.isArray(w.电脑)||w.电脑.length>420) throw Error('电脑精灵容量超过初版上限420。');
  const ids=new Set();
  for(const team of [w.队伍,w.电脑])for(const mon of team){
-  checkMon(mon);
+  checkMon(mon,{owned:true});
   if(ids.has(mon.uid))throw Error('精灵uid重复。');
   ids.add(mon.uid);
  }
  if (!byNode.has(w.地图?.节点)) throw Error('地图节点不存在。');
  integer(w.地图.轮次,0,1000000,'剧情轮次');integer(w.训练家?.金钱,0,9999999,'金钱');
  if(typeof w.设置?.bondBattleEffects!=='boolean')throw Error('羁绊战斗效果开关须为布尔值。');
+ if(w.设置.freeStudy!==undefined&&typeof w.设置.freeStudy!=='boolean')throw Error('自由研习开关须为布尔值。');
  if(w.设置.aiDecisions!==undefined&&typeof w.设置.aiDecisions!=='boolean')throw Error('AI出招判断开关须为布尔值。');
  for(const key of ['battleText','battleVoice'])if(w.设置[key]!==undefined&&typeof w.设置[key]!=='boolean')throw Error('对战演出开关须为布尔值。');
  if(w.设置.battleDialogue!==undefined&&typeof w.设置.battleDialogue!=='boolean')throw Error('人物对白开关须为布尔值。');
@@ -471,7 +460,8 @@ function ensureEncounter(variables,turn) {
 function toEngine(mon,{bondTrust=0,bondBattleEffects=false,custom=false}={}) {
  return {id:mon.图鉴编号,uid:mon.uid,name:mon.昵称,shiny:mon.闪光===true,level:mon.等级,ivs:mon.个体值,evs:mon.努力值,nature:mon.性格,ability:mon.特性,happiness:mon.亲密度??70,
  bondTrust,bondBattleEffects,
- ...(custom?{customMoves:mon.招式.flatMap(move=>move.自创?[move.自创]:[]),customAbility:mon.自创特性}:{}),
+ ...(custom?{customMoves:mon.招式.flatMap(move=>move.自创?[move.自创]:[]),customAbility:mon.自创特性,
+  taughtMoves:mon.招式.filter(move=>move.自由研习).map(move=>move.id)}:{}),
  item:mon.持有邮件&&mon.持有邮件.itemId===mon.携带道具?'mail':mon.携带道具==='expshare'?'':mon.携带道具||'',
  moves:mon.招式.map(m=>m.id),state:{hp:mon.当前HP,status:mon.状态,...(mon.极限训练||mon.极限训练项?.length||mon.训练性格?{trainedStats:clone(mon.能力值)}:{}),...(mon.突破?{overcap:clone(mon.突破)}:{}),moves:mon.招式.map(m=>({id:m.id,pp:m.PP,maxpp:m.PP上限,
  ppUps:[0,1,2,3].find(up=>Math.floor(workshop.basePP(m,catalog)*(5+up)/5)===m.PP上限)||0}))}};
@@ -691,7 +681,7 @@ function applyRentalBattleResult(next,record) {
  w.战斗.操作序号=Number.isSafeInteger(record.actionSeq)?record.actionSeq:0;
  w.战斗.最近战斗ID=record.id;w.战斗.对手背包={};w.战斗.对手用药次数=0;
  w.战斗.状态=b.ended?'finished':'active';w.战斗.结果=b.ended?(b.winner===b.p1.name?'win':b.winner?'lose':'draw'):'';
- w.战斗.摘要=`租借三连战 · ${w.遭遇.训练家} · 战斗第${b.turn}回合 · ${b.ended?({win:'胜利',lose:'败北',draw:'平局'}[w.战斗.结果]):'进行中'}。`;
+ w.战斗.摘要=`${trailTrial.title(w.剧情.场地服务.trailTrial)} · ${w.遭遇.训练家} · 战斗第${b.turn}回合 · ${b.ended?({win:'胜利',lose:'败北',draw:'平局'}[w.战斗.结果]):'进行中'}。`;
  if(b.ended&&!record.rewarded&&!w.战斗.已奖励){
   const award=trailTrial.onBattleEnd(w);
   w.战斗.奖励={物品:[],经验:[],金币:award,徽章:[],...(award?{连战奖金:award}:{})};
@@ -1382,7 +1372,7 @@ function theaterAction(variables,action,args={}, {validated=false}={}){
   require('./phone-encounters.cjs').meet(w,{name:questReceipt.npcName,id:questReceipt.npcId},questReceipt.storyTurn);
   Object.assign(w.剧情.剧场,{角色:questReceipt.npcId,对白:[questReceipt.result,questReceipt.ending].filter(Boolean).join('\n')});
  }
- storyConversation.prune(w);
+ storyConversation.prune(w,questReceipt);
  const acquisitionSource=action.startsWith('facility-safari-')?'狩猎地带收服':action.includes('trade')?'交换结伴':action.includes('gift')?'获赠伙伴':'旅途中结伴';
  journeyMemory.observe(w,journeyMemory.owned(w).filter(mon=>!previousOwned.has(mon.uid)),{obtained:true,source:acquisitionSource,turn:args.storyTurn});
  if(w.遭遇?.队伍?.[0]?.uid!==previousEncounter&&w.剧情.初始御三家已选)journeyMemory.observe(w,w.遭遇?.队伍?.slice(0,1),{turn:args.storyTurn});
@@ -1457,14 +1447,16 @@ function stageMenuView(world,storyTurn){
  return view;
 }
 
-function worldView(variables,{storyTurn,includeTileWorld=false,stageOnly=false,stageMenuOnly=false,battleOnly=false,owned=false}={}){
- const normalized=owned?variables:ensureMvuDefaults(variables,{storyTurn});validateMvu(normalized);const world=root(normalized);
+function worldView(variables,{storyTurn,includeTileWorld=false,stageOnly=false,stageMenuOnly=false,battleOnly=false,owned=false,dexLoaded=false}={}){
+ const normalized=owned?variables:ensureMvuDefaults(variables,{storyTurn,shareStorage:battleOnly||stageMenuOnly});
+ validateMvu(normalized);
+ const world=root(normalized);
  if(stageMenuOnly)return stageMenuView(world,storyTurn);
  if(battleOnly){
   const {equipped,parameters,inventory}=cosmetics.view(world,{includeWorld:false,inventoryOnly:true});
-  return {world,items:itemCatalog,tmhm:tmhmCatalog.filter(machine=>machine.kind==='hm'),
+  return require('./storage-slots.cjs').compactStorage({world,...(dexLoaded?compactBattleItems:battleItems),
    cosmetics:{equipped,parameters,catalog:inventory},
-   battleRule:encounterBattleRule(world)};
+   battleRule:encounterBattleRule(world)});
  }
  const battleRuleOptions=BATTLE_RULE_CHOICES.map(rule=>rule.id==='mono-random'?{...rule,drawnLabel:getBattleRules(world.设置.battleRules).monotype?getBattleRules(world.设置.battleRules).label:null}:rule);
  const battleRule=encounterBattleRule(world);

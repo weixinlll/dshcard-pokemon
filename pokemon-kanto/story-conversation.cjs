@@ -147,8 +147,13 @@ function locate(world, kind, id, turn) {
     const playerPrompt=nessa&&(nessa.choices.includes('singles-sunset')
       ? '我问露璃娜：“现在还想去长椅边看一会儿落日吗？”'
       : '我问露璃娜：“刚才你是从哪一刻开始觉得可以抢回主动的？”');
+    const gift=scene.现场核对?.find(row=>row.personalGift)?.personalGift;
+    const focus=scene.状态!=='completed'?[scene.诉求,scene.人物冲突,scene.阶段目标].filter(Boolean).join(' '):
+      nessa?'委托已交付。只回应当下的邀请或实战问题，长椅边的相处还没有发生。':
+      gift?.status==='可以当面收下'?'委托报酬已结清。回应玩家对这份私人赠礼的态度，尚未表态时给他留出决定的余地。':
+      '委托已交付。承接现场留下的变化，聊聊同行伙伴或委托人的近况。已领过的谢礼不再递出。';
     return {kind,id,node,title:scene.标题,actor:scene.委托人,...(scene.现场核对?{fieldContinuity:scene.现场核对}:{}),conversation:{
-      focus:[scene.诉求,scene.人物冲突,nessa?'委托已交付。只回应当下的邀请或实战问题，长椅边的相处还没有发生。':scene.阶段目标].filter(Boolean).join(' '),
+      focus,
       beats:[scene.当前节拍,scene.可探索线索||scene.接下来可探索].filter(Boolean),
       questions:[scene.本轮可追问||scene.可追问||scene.可由玩家决定||scene.人物选择].filter(Boolean),
       pacing:scene.节奏,...(playerPrompt?{playerPrompt}:{})
@@ -381,8 +386,14 @@ function detect(world,input) {
   return target?targetPayload(target):null;
 }
 
-function prune(world) {
+function prune(world, receipt) {
   const focus = world?.剧情?.对话互动?.focus;
+  // A receipt advances this conversation to a new quest phase. Looking it
+  // up at the previous dialogue turn would discard it as a future event.
+  if (receipt && focus?.kind==='quest' && focus.id===receipt.questId && receipt.storyTurn>=focus.lastTurn) {
+    focus.lastTurn=receipt.storyTurn;
+    focus.beat=0;
+  }
   const fallbackTurn = ['quest','field'].includes(focus?.kind) ? focus.lastTurn : undefined;
   if (focus && !resolve(world,focus,fallbackTurn)) return clear(world);
   return false;

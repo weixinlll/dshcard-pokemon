@@ -45,6 +45,8 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--archive',type=Path,help='Existing original release .dshcard');args=p.parse_args()
  manifest=json.loads((ROOT/'release-manifest.json').read_text(encoding='utf8'))
  archive=args.archive
+ if archive is not None and archive.stat().st_size!=manifest['bytes']:
+  manifest=manifest.get('mediaSource',manifest)
  if archive is None:
   archive=ROOT/'.cache'/manifest['asset'];archive.parent.mkdir(parents=True,exist_ok=True)
   if not archive.exists() or archive.stat().st_size!=manifest['bytes'] or digest(archive)!=manifest['sha256']:

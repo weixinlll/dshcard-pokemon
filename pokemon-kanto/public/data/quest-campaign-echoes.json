@@ -1,0 +1,58 @@
+{
+  "erika-garden-rest": {
+    "chapterId": "celadon-greenhouse",
+    "lines": {
+      "check-evidence": "上回你把箱盖掀开一线，我拿布遮了光。今天我也放下了帘子。你瞧，它肯把流苏还我半截了。",
+      "protect-the-greenhouse": "温室里那一回，你让我拿花香邀它出来。后来它只要闻见这股香，便来找我的袖子……我得少熏一点了。"
+    }
+  },
+  "koga-safari-watch": {
+    "chapterId": "fuchsia-traces",
+    "lines": {
+      "share-clue": "你上回在图上描了三个拐角。今日少走两个弯。先看看，风拐过墙角的时候，动的是哪一道影子？",
+      "follow-the-marks": "那张反贴的蓝签，你沿着折角就揭开了。今天又让你碰上纸角，看来我布机关的本事该再练练。"
+    }
+  },
+  "viridian-crossing-log": {
+    "chapterId": "viridian-cedar",
+    "lines": {
+      "set-clear-terms": "你那回先去安置点看了伙伴，对吧？我倒好，连这位长了几条腿都没看清，就给它画上了触角。",
+      "refuse-the-spectacle": "我听说你能顺着车辙找路。正好，请你看看这串印子。它怎么每走两步，就在地上打一个结呀？"
+    }
+  },
+  "vermilion-harbor-triage": {
+    "chapterId": "vermilion-current",
+    "lines": {
+      "inspect-grid": "停电那晚，是你拿止退楔卡住货梯的吧？手还挺稳。借我扶下帽子，再掉下去，这两只又得抢一回。",
+      "scout-together": "我听说上回卸货，你隔着气孔敲了两下，箱子里就安静了。这两只也许认声音。来，咱们试试。"
+    }
+  },
+  "brock-stone-practice": {
+    "chapterId": "pewter-afterglow",
+    "lines": {
+      "listen-first": "你还记得那张封条吧？斜着迎一下光，印子就有了。看小拳石也是，别光盯着拳头，瞧瞧它脚下的影子。",
+      "keep-moving": "还记得那道灰蓝色的矿粉吗？当时得贴近窗户才看得清。现在站远点，看看小拳石滚过来时，哪一边先扬灰。"
+    }
+  },
+  "sabrina-focus-ledger": {
+    "chapterId": "saffron-reflection",
+    "lines": {
+      "name-the-fear": "侧门的门牌，B-17。你擦掉灰才读到它。我的预测写在这张纸下，你也想先看一眼吗？",
+      "choose-the-next-step": "那天你跟小智扶着人下楼。三个人的脚步乱成一团，最后几级却踩在了同一拍上。你今天会跟谁合拍呢？"
+    }
+  },
+  "blaine-move-records": {
+    "chapterId": "cinnabar-records",
+    "lines": {
+      "rebuild-record": "上回转盘一停，仪表上的字就没了。还好你抄得快！今天我慢慢翻牌，给你多留三秒。",
+      "protect-private-data": "上回你挪开出口的架子，给大家让了条路。今天也给自己留一条吧。天气牌翻开前，你随时能改主意。"
+    }
+  },
+  "misty-water-memory": {
+    "chapterId": "cerulean-crossing",
+    "lines": {
+      "clear-the-bank": "小蓝教你的那个结，两圈一扣，还记得吗？我今早才打好。你看看，可达鸭把另一头也系在自己身上了。",
+      "settle-by-match": "上回你问我绳扣从哪儿漂来，咱们一路走到入水口。好啦，这次换你指给我看了！"
+    }
+  }
+}

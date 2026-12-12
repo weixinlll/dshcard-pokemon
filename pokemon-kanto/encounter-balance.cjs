@@ -1,7 +1,6 @@
 'use strict';
 
-const {catalog}=require('./engine.cjs');
-const species=new Map(catalog.species.map(row=>[row.id,row]));
+const {speciesById: species} = require('./engine.cjs');
 const DIFFICULTY_INFO=Object.freeze({
   easy:'训练家等级降低约一成，个体值最多 12，道具和换人压力较小。适合主要想体验剧情的训练家。',
   normal:'敌方使用章节固定等级，按属性克制出招。道馆保留关都招牌伙伴，升级与收服都能带来优势。',

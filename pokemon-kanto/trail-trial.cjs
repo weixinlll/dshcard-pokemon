@@ -1,9 +1,10 @@
 'use strict';
 
-const {catalog} = require('./engine.cjs');
+const {speciesById} = require('./engine.cjs');
 const {getBattleRules, selectBattleTeam} = require('./battle-rules.cjs');
-const speciesById = new Map(catalog.species.map(mon => [mon.id, mon]));
-const itemsById = new Map(catalog.items.map(item => [item.id,item]));
+const rogue = require('./rogue-trail.cjs');
+const rentals = require('./rental-draft.cjs');
+const {standard:RENTALS, candidates:rentalCandidates}=rentals;
 
 const LOCATION = 'route3';
 const TITLE = '山路三连战';
@@ -11,24 +12,16 @@ const ACTIVE_PHASES = new Set(['draft', 'match', 'intermission']);
 const PHASES = new Set(['draft', 'match', 'intermission', 'cleared', 'lost', 'withdrawn']);
 const DESCRIPTION = '连续击败三位训练家，体力和招式 PP 延续到下一场。首胜后可补给一次，或走高奖路线。离开3号道路会结束本次连战。';
 const ROSTERS = {
-  first: {trainer:'捕虫少年',text:'捕虫少年在山路口拦住你，把两颗精灵球放上路边的木桩。先试着稳稳打完这一场，再决定要不要走陡坡。',
+  first: {trainer:'捕虫少年',text:'捕虫少年把捕虫网倒扣在路标上。网里传来细碎的振翅声。“听见了吗？这儿的风会把鳞粉吹到山顶。想上去，先过我这关！”',
     team:[{speciesId:12,moves:['stunspore','gust','confusion']},{speciesId:15,moves:['twineedle','focusenergy','furyattack']}]},
-  rest: {trainer:'登山男',text:'登山男在石阶边等你。补给点已经用过了，后面还得留出一场的体力。',
+  rest: {trainer:'登山男',text:'登山男拧紧水壶盖，脚下的碎石滚了两级才停。“喝够了？那就站稳。我的伙伴一跺脚，这段石阶可全都会动。”',
     team:[{speciesId:27,moves:['sandattack','dig','slash']},{speciesId:74,moves:['defensecurl','rockthrow','magnitude']}]},
-  press: {trainer:'山路训练家青叶',text:'青叶收起急救箱，示意你走进草木围成的场地。这里没有战间补给，她的伙伴会用寄生种子拖住进攻。',
+  press: {trainer:'山路训练家青叶',text:'青叶合上急救箱，从你鞋带上摘下一粒带刺的种子。“走陡坡的人都赶时间。可只要让我的寄生种子扎下根，拖得越久，你就越吃亏。”',
     team:[{speciesId:1,moves:['leechseed','protect','vinewhip']},{speciesId:43,moves:['sleeppowder','absorb','acid']}]},
-  final: {trainer:'山路领队阿岚',text:'阿岚在山路终点抛出精灵球。已经走到这里，把前两场留下的判断用在最后一战吧。',
+  final: {trainer:'山路领队阿岚',text:'山顶的风把一点鳞粉送到阿岚掌心。他朝山脚挥挥手，捕虫少年举起网来回应。“到了。最后这段路，看看谁能抢到先手！”',
     team:[{speciesId:58,moves:['bite','ember','roar']},{speciesId:17,moves:['wingattack','quickattack','sandattack']}]}
 };
 
-const RENTALS = [
-  {speciesId:134, heldItem:'leftovers', moves:['surf','icebeam','toxic','protect']},
-  {speciesId:135, heldItem:'magnet', moves:['thunderbolt','bite','thunderwave','substitute']},
-  {speciesId:59, heldItem:'charcoal', moves:['flamethrower','extremespeed','bite','sunnyday']},
-  {speciesId:3, heldItem:'miracleseed', moves:['razorleaf','sleeppowder','leechseed','protect']},
-  {speciesId:123, heldItem:'sharpbeak', moves:['wingattack','slash','swordsdance','quickattack']},
-  {speciesId:28, heldItem:'softsand', moves:['earthquake','rockslide','swordsdance','aerialace']}
-];
 const RENTAL_ROSTERS = {
   first:[{speciesId:12,moves:['psychic','sleeppowder','gigadrain','silverwind']},
     {speciesId:15,moves:['twineedle','sludgebomb','agility','brickbreak']},
@@ -44,7 +37,6 @@ const RENTAL_ROSTERS = {
     {speciesId:131,moves:['surf','icebeam','bodyslam','confuseray']}]
 };
 const RENTAL_DESCRIPTION = '从六位50级候选中按出场顺序选三位，进行单打三连战。双方禁用背包道具，携带物照常生效；体力、异常状态、携带物和 PP 延续。整轮可在胜场间隙换将一次，新伙伴以完整状态接替原位置，其余伙伴状态保留。首胜后可补给一次或走高奖路线；对手50级起，按所选难度调整。原有队伍不参战、不获经验、不消耗物品，离开3号道路会结束本次连战。';
-const moveName = id => catalog.moves[id]?.name || id;
 const ROSTER_NAMES=Object.fromEntries(Object.entries(ROSTERS).map(([id,roster])=>[id,{
   standard:roster.team.map(mon=>speciesById.get(mon.speciesId).name).join('、'),
   rental:RENTAL_ROSTERS[id].map(mon=>speciesById.get(mon.speciesId).name).join('、')
@@ -55,17 +47,17 @@ function matchLevel(record, round, route=record.route) {
 function nextOpponent(record, rosterId, round, route=record.route) {
   return `下一场：${ROSTERS[rosterId].trainer}，${ROSTER_NAMES[rosterId][record.mode==='rental'?'rental':'standard']}，基准Lv.${matchLevel(record,round,route)}；实际强度按所选难度调整。`;
 }
-function rentalCandidates() {
-  return RENTALS.map((row,index)=>({...row,index,name:speciesById.get(row.speciesId).name,
-    moves:row.moves.map(id=>({id,name:moveName(id)})),itemName:itemsById.get(row.heldItem)?.name || row.heldItem}));
-}
 function rentalParty(world) {
   const record=saved(world);
   return record?.mode==='rental' && Array.isArray(record.rentalTeam) ? record.rentalTeam : [];
 }
+function currentMatch(world) {
+  const record=saved(world),match=world.遭遇?.trailTrial;
+  return match && record && record.attempt===match.attempt && record.round===match.round ? record : null;
+}
 function isRentalBattle(world) {
-  const record=saved(world),match=world?.遭遇?.trailTrial;
-  return record?.mode==='rental' && !['draft','withdrawn'].includes(record.phase) && record.rentalTeam?.length===3 && match?.attempt===record.attempt && match.round===record.round;
+  const record=currentMatch(world);
+  return record?.mode==='rental' && !['draft','withdrawn'].includes(record.phase) && record.rentalTeam?.length===3;
 }
 function battleParty(world) { return isRentalBattle(world) && world.战斗?.状态!=='finished' ? rentalParty(world) : world?.队伍 || []; }
 
@@ -73,7 +65,29 @@ function saved(world) { return world?.剧情?.场地服务?.trailTrial; }
 function eligible(world) { return world.地图?.节点 === LOCATION && world.训练家?.徽章?.includes('岩石徽章'); }
 function bonus(record) { return record?.route === 'press' ? 1800 : 1000; }
 function trialRule(record) { return getBattleRules(record?.ruleId); }
-function title(record) { return record?.mode==='rental' ? '租借三连战' : record?.ruleId ? trialRule(record).typeName + '属性三连战' : TITLE; }
+function title(record) {
+  if (record?.variant==='rogue') return rogue.title(record);
+  if (record?.mode==='rental') return '租借三连战';
+  return record?.ruleId ? trialRule(record).typeName + '属性三连战' : TITLE;
+}
+function previewRules(world) {
+  const record=currentMatch(world);
+  if (record?.phase!=='match') return [];
+  const rules=[];
+  if (record.mode==='rental') rules.push('租借队六选三，固定单打，双方禁用背包。原有队伍在营地休息。');
+  if (record.ruleId) rules.push(`本轮只派出${trialRule(record).typeName}属性的伙伴，中途更改设置不会改变报名属性。`);
+  const expedition=record.variant==='rogue'?rogue.view(record):null;
+  const total=expedition?.totalRounds||3;
+  rules.push(`${title(record)} · 第${record.round}场 · 已胜${record.wins}/${total}场。体力和招式 PP 延续到下一场。`);
+  if (expedition) {
+    if (expedition.relics.length) rules.push('星屑印记 · '+expedition.relics.join('、'));
+    rules.push(`走完星落山径可获 ${expedition.clearBonus} 金币，首次通关解锁「彗星罗盘」。`);
+  } else if (record.route) {
+    rules.push((record.route==='press'?'高奖路线':'补给路线')+`，三场全胜可获${bonus(record)}金币，途中不再补给。`);
+  } else rules.push('首胜后可选择补给一次，或保留伤势和 PP 进入高奖路线。');
+  if (record.round===total) rules.push('这是最后一场，获胜后领取通关奖金。');
+  return rules;
+}
 function eligibleTeam(world, rule) {
   return selectBattleTeam(world.队伍 || [], rule, {typeOf:mon => speciesById.get(mon.图鉴编号).types, isReady:mon => mon.当前HP > 0})
     .filter(mon => mon.当前HP > 0);
@@ -82,22 +96,19 @@ function battleRuleId(world) {
   if(world.遭遇?.campaignId==='indigo-tournament'&&world.遭遇.battleRuleId==='tournament-three')return 'tournament-three';
   if(world.遭遇?.hellRematchKey)return 'no-items';
   if(world.遭遇?.questDuelId && ['three-mon','standard'].includes(world.遭遇.battleRuleId)) return world.遭遇.battleRuleId;
-  const record = saved(world), match = world.遭遇?.trailTrial;
-  if (record?.phase==='match' && isRentalBattle(world)) return 'no-items';
-  return record?.ruleId && record.phase === 'match' && match?.attempt === record.attempt && match.round === record.round
-    ? record.ruleId : world.设置.battleRules;
+  const record = currentMatch(world);
+  const selected = world.设置.battleRules;
+  if (record?.phase !== 'match') return selected;
+  if (record.mode === 'rental') return 'no-items';
+  // Only the dedicated monotype bracket locks an element for all three rounds.
+  return record.ruleId || (getBattleRules(selected).monotype ? 'standard' : selected);
 }
 function payload(record, step) { return {step, attempt:record?.attempt || 0, round:record?.round || 0, ...(record?.mode==='rental'&&['draft','intermission'].includes(record.phase)?{revision:record.draftRevision}:{})}; }
-
-function makeRental(record, index) {
-  const row=RENTALS[index];
-  return require('./mvu.cjs').makeMon(row.speciesId,50,`rental-${record.attempt}-${index}`,{moves:row.moves,heldItem:row.heldItem,
-    ivs:{hp:25,atk:25,def:25,spa:25,spd:25,spe:25}});
-}
 
 function validate(world) {
   const record = saved(world);
   if (record === undefined) return;
+  if (record?.variant==='rogue') return rogue.validate(record);
   if (!record || !PHASES.has(record.phase) || !Number.isSafeInteger(record.attempt) || record.attempt < 1 ||
     !Number.isInteger(record.round) || record.round < 1 || record.round > 3 ||
     !Number.isInteger(record.wins) || record.wins < 0 || record.wins > 3 ||
@@ -108,18 +119,12 @@ function validate(world) {
   if (record.mode!==undefined && record.mode!=='rental') throw Error('山路连战模式无效。');
   if (record.mode==='rental') {
     if (record.swapUsed !== undefined && typeof record.swapUsed !== 'boolean') throw Error('租借换将记录无效。');
-    if (!Array.isArray(record.selection) || record.selection.length>3 || new Set(record.selection).size!==record.selection.length ||
-      record.selection.some(index=>!Number.isInteger(index)||!RENTALS[index]) || !Number.isSafeInteger(record.draftRevision) || record.draftRevision<0 ||
-      !Array.isArray(record.rentalTeam) || (record.phase==='draft' ? record.rentalTeam.length!==0 : record.phase!=='withdrawn' && record.rentalTeam.length!==3) ||
-      record.rentalTeam.length && (record.selection.length!==3 || record.rentalTeam.length!==3 || record.rentalTeam.some((mon,i)=>
-        mon.uid!==`rental-${record.attempt}-${record.selection[i]}` || mon.图鉴编号!==RENTALS[record.selection[i]].speciesId || mon.等级!==50)) || record.ruleId!==undefined) throw Error('租借队伍记录无效。');
+    rentals.validate(record,RENTALS);
   } else if (record.phase==='draft') throw Error('只有租借连战可以选择候选队伍。');
 }
 
-function view(world) {
-  if (!eligible(world)) return null;
-  const record = saved(world), phase = record?.phase || 'idle';
-  let statusText = '三位训练家在山路上等候。通关奖金为1000金币，高奖路线为1800金币。';
+function classicView(record,phase) {
+  let statusText = '阿岚把路牌转向你。“想和老搭档一起上山，就走三连战。想试试新搭档？挑三颗租借球，沿着星屑走到第五层。”';
   if (phase === 'draft') statusText = `已选${record.selection.length}/3位，选择顺序就是出场顺序。选满后确认开赛；点已选伙伴可撤回。`;
   if (phase === 'match') statusText = `第${record.round}场已准备，已胜${record.wins}场。`;
   if (phase === 'intermission') statusText = record.wins === 1 ?
@@ -127,11 +132,21 @@ function view(world) {
   if (phase === 'cleared') statusText = `三场全部获胜，本次通关奖金${record.lastBonus}金币已领取。`;
   if (phase === 'lost') statusText = `本次止步第${record.round}场。${record.mode==='rental'?'租借伙伴已交还领队，可以重新选队报名。':'准备好队伍后可以重新报名。'}`;
   if (phase === 'withdrawn') statusText = record.mode==='rental'?'本次租借连战已结束，可以重新选队报名。':'本次连战已结束。准备好后可以重新报名。';
-  return {title:title(record), description:(record?.mode==='rental'?RENTAL_DESCRIPTION:DESCRIPTION) + (record?.ruleId ? ` 本次锁定${trialRule(record).typeName}属性，双属性符合即可；中途调整赛制不会改变本次参赛属性。` : ''), phase, round:record?.round || 0, wins:record?.wins || 0,
+  return {title:title(record), description:(record?.mode==='rental'?RENTAL_DESCRIPTION:DESCRIPTION) + (record?.ruleId ? ` 本次锁定${trialRule(record).typeName}属性，双属性符合即可；中途调整赛制不会改变本次参赛属性。` : ''),
     routeName:record?.route === 'press' ? '高奖路线' : record?.route === 'rest' ? '补给路线' : '',
-    statusText:statusText+(record?.mode==='rental'&&phase==='intermission'?(record.swapUsed?' 本轮换将机会已使用。':' 继续前可换将一次。新伙伴满状态，其余伙伴保持原样。'):''), clearBonus:bonus(record), clears:record?.clears || 0,
-    ...(record?.mode==='rental'?{rental:true,selection:record.selection.map(index=>RENTALS[index].speciesId),
-      team:rentalParty(world).map(mon=>({uid:mon.uid,speciesId:mon.图鉴编号,name:mon.昵称,level:mon.等级,hp:mon.当前HP,maxHp:mon.能力值.hp,heldItem:mon.携带道具 || '',itemName:itemsById.get(mon.携带道具)?.name || '无携带物',status:mon.状态 || '',moves:mon.招式.map(move=>({...move,name:moveName(move.id)}))}))}:{})};
+    statusText:statusText+(record?.mode==='rental'&&phase==='intermission'?(record.swapUsed?' 本轮换将机会已使用。':' 继续前可换将一次。新伙伴满状态，其余伙伴保持原样。'):''), clearBonus:bonus(record),totalRounds:3,
+    ...(record?.mode==='rental'?{selection:record.selection.map(index=>RENTALS[index].speciesId)}:{})};
+}
+
+function view(world) {
+  if (!eligible(world)) return null;
+  const record=saved(world),phase=record?.phase||'idle';
+  const data=record?.variant==='rogue'?rogue.view(record):classicView(record,phase);
+  if(record?.mode==='rental'){
+    data.rental=true;
+    data.team=rentalParty(world).map(rentals.describe);
+  }
+  return {...data,phase,round:record?.round||0,wins:record?.wins||0,clears:record?.clears||0};
 }
 
 function options(world) {
@@ -141,30 +156,26 @@ function options(world) {
   const minimum = !rental && world.设置.battleMode==='doubles' ? 2 : 1;
   const ready = rental ? rentalParty(world).some(mon=>mon.当前HP>0) :
     eligibleTeam(world, ACTIVE_PHASES.has(record?.phase) ? rule : getBattleRules('standard')).length >= minimum;
-  const add = (step, label, description, enabled, reason = '') => out.push({id:'field-trial', label, description,
-    payload:payload(record, step), enabled, ...(enabled ? {} : {reason})});
+  const add = (step, label, description, enabled, reason = '',candidate) => out.push({id:'field-trial', label, description,
+    payload:payload(record, step), enabled, ...(enabled ? {} : {reason}), ...(candidate?{candidate}:{})});
   const reason = !finished ? '请先结束当前遭遇。' : !ready ? `请先恢复至少${minimum===2?'两':'一'}位${record?.ruleId?rule.typeName+'属性':''}伙伴的体力。` : '';
   if (!ACTIVE_PHASES.has(record?.phase)) {
+    add('start-moon', '星落山径 · 随机五连战', rogue.DESCRIPTION, finished, '请先结束当前遭遇。');
     const selectedRule = getBattleRules(world.设置.battleRules);
-    const monoMinimum = world.设置.battleMode === 'doubles' ? 2 : 1;
-    const monoReady = selectedRule.monotype && eligibleTeam(world, selectedRule).length >= monoMinimum;
+    const monoReady = selectedRule.monotype && eligibleTeam(world, selectedRule).length >= minimum;
+    add('start-daily', '每日星图 · 固定路线', rogue.dailyOffer(world.剧情.场地服务), finished, '请先结束当前遭遇。');
     add('start-rental', '报名租借三连战，六选三', RENTAL_DESCRIPTION, finished, '请先结束当前遭遇。');
-    add('start', record ? '重新报名山路三连战' : '报名山路三连战', DESCRIPTION, finished && ready, reason);
+    add('start', record ? '重新报名山路三连战' : '报名山路三连战', selectedRule.monotype ? '普通组不限属性。'+DESCRIPTION : DESCRIPTION, finished && ready, reason);
     add('start-mono', selectedRule.monotype ? `报名${selectedRule.typeName}属性三连战` : '报名单属性三连战',
       '在对战设置选择单属性队后报名；三场锁定该属性，双属性符合即可，补给与奖金规则相同。',
       finished && Boolean(monoReady), !finished ? '请先结束当前遭遇。' : !selectedRule.monotype ? '请先在对战设置中选择一种单属性队。' :
-        `本次${world.设置.battleMode === 'doubles' ? '双打' : '单打'}至少需要${monoMinimum}位可出战的${selectedRule.typeName}属性伙伴。`);
-  } else {
-    if (record.phase==='draft') {
-      for (const candidate of rentalCandidates()) {
-        const selected=record.selection.includes(candidate.index), allowed=selected || record.selection.length<3;
-        add('pick-'+candidate.index, `${selected?'撤回':'选择'}租借${candidate.name}${selected?'（第'+(record.selection.indexOf(candidate.index)+1)+'位）':''}`,
-          `Lv.50 · ${candidate.itemName} · ${candidate.moves.map(move=>move.name).join(' / ')}`, finished && allowed,
-          !finished?'请先结束当前遭遇。':'已经选满三位；先撤回一位再换人。');
-      }
-      add('confirm-rental','确认租借队，开始三连战',record.selection.map(index=>speciesById.get(RENTALS[index].speciesId).name).join(' → '),
-        finished && record.selection.length===3, !finished?'请先结束当前遭遇。':'请先选满三位租借伙伴。');
-    }
+        `本次${world.设置.battleMode === 'doubles' ? '双打' : '单打'}至少需要${minimum}位可出战的${selectedRule.typeName}属性伙伴。`);
+    return out;
+  }
+  if (record.phase==='draft') {
+    rentals.options(record,record.variant==='rogue'?rogue.draft(record):RENTALS,add,finished);
+  } else if (record.variant==='rogue') rogue.options(record,add,finished);
+  else {
     if (record.mode==='rental' && record.phase==='intermission' && !record.swapUsed) {
       const candidates=rentalCandidates();
       for (const [slot,mon] of rentalParty(world).entries()) for (const candidate of candidates) {
@@ -181,9 +192,9 @@ function options(world) {
     if (record.phase === 'intermission' && record.wins === 2) {
       add('final', '挑战山路领队，完成第三战', `本场获胜可领取${bonus(record)}金币通关奖。`+nextOpponent(record,'final',3), finished && ready, reason);
     }
-    const canWithdraw = finished || world.战斗?.状态 === 'pending' && world.遭遇?.trailTrial?.attempt === record.attempt;
-    add('withdraw', '结束本次连战', '保留已取得的战果，通关奖需要三场全部获胜。', canWithdraw, '请先完成正在进行的战斗。');
   }
+  const canWithdraw = finished || world.战斗?.状态 === 'pending' && currentMatch(world);
+  add('withdraw', '结束本次连战', '本轮进度到此为止，全胜后才能领取通关奖。', Boolean(canWithdraw), '请先完成正在进行的战斗。');
   return out;
 }
 
@@ -197,12 +208,18 @@ function prepareMatch(world, record, rosterId, {startBattle, describe}) {
   describe(world, roster.text, {action:'field-trial', text:roster.text});
 }
 
-function apply(world, choice, api) {
+function resolveChoice(world, choice) {
   if (!eligible(world)) throw Error('取得岩石徽章后，请到3号道路参加山路连战。');
-  const current = saved(world), offered = options(world).find(option => option.payload.step === choice.step);
-  if (!offered || !offered.enabled || choice.attempt !== offered.payload.attempt || choice.round !== offered.payload.round || choice.revision !== offered.payload.revision) {
+  const offered = options(world).find(option => option.payload.step === choice.step);
+  if (!offered?.enabled || choice.attempt !== offered.payload.attempt || choice.round !== offered.payload.round || choice.revision !== offered.payload.revision) {
     throw Error(offered?.reason || '连战进度已变化，请查看最新赛程。');
   }
+  return offered;
+}
+
+function apply(world, choice, api) {
+  resolveChoice(world,choice);
+  const current=saved(world);
   if (choice.step==='start-rental') {
     const record={attempt:(current?.attempt || 0)+1,phase:'draft',round:1,wins:0,route:null,level:50,clears:current?.clears || 0,
       mode:'rental',selection:[],draftRevision:0,rentalTeam:[]};
@@ -215,14 +232,18 @@ function apply(world, choice, api) {
     if(at<0) current.selection.push(index);else current.selection.splice(at,1);
     current.draftRevision++;return;
   }
+  if (choice.step==='start-moon'||choice.step==='start-daily'||
+      current?.variant==='rogue'&&ACTIVE_PHASES.has(current.phase)&&choice.step!=='withdraw') {
+    return rogue.apply(world,choice,api);
+  }
   if (choice.step==='confirm-rental') {
-    current.rentalTeam=current.selection.map(index=>makeRental(current,index));
+    current.rentalTeam=current.selection.map(index=>rentals.make(current,index));
     prepareMatch(world,current,'first',api);return;
   }
   if (choice.step.startsWith('swap-')) {
     const [,slotText,indexText]=choice.step.split('-'),slot=Number(slotText),index=Number(indexText);
     const outgoing=current.rentalTeam[slot].昵称;
-    current.rentalTeam[slot]=makeRental(current,index);
+    current.rentalTeam[slot]=rentals.make(current,index);
     current.selection[slot]=index;
     current.swapUsed=true;
     current.draftRevision++;
@@ -265,9 +286,10 @@ function apply(world, choice, api) {
 }
 
 function onBattleEnd(world) {
-  const record = saved(world), match = world.遭遇?.trailTrial;
-  if (!record || record.phase !== 'match' || !match || match.attempt !== record.attempt || match.round !== record.round) return 0;
+  const record = currentMatch(world);
+  if (record?.phase !== 'match') return 0;
   if (!['win', 'lose', 'draw'].includes(world.战斗?.结果)) return 0;
+  if (record.variant==='rogue') return rogue.onBattleEnd(world,record);
   if (world.战斗.结果 !== 'win') {
     record.phase = 'lost';
     recordBattleFeedback(world, record.mode==='rental'?'领队收起赛程表，把租借伙伴接回休息。这次到这里，想试别的组合随时可以重新选队。':'领队走来收起赛程表。先照顾好伙伴吧，准备好了随时可以重新报名。');
@@ -276,9 +298,9 @@ function onBattleEnd(world) {
   record.wins++;
   if (record.wins < 3) {
     record.phase = 'intermission';
-    const text = record.wins === 1 ? '捕虫少年收回伙伴，让开山路。你赢了。前面可以去补给点歇一下，也可以直接找青叶打高奖路线。' :
-      record.route === 'press' ? '青叶收起精灵球，朝山顶指了指。带着前一场的伤势，你也打赢了我们。最后一场是领队阿岚，留心他的先制攻击。' :
-      '登山男让开石阶。补给后的这一场也拿下了，再上去就是领队阿岚。把剩下的体力和招式 PP 留好。';
+    const text = record.wins === 1 ? '捕虫少年取下网，露出两支箭头。“石阶那边有水喝，能补体力和 PP。陡坡上是青叶，没得歇，通关奖金多八百。你走哪条？”' :
+      record.route === 'press' ? '青叶让开藤蔓，山顶就在眼前。“连补给都没用就赢了我……小心阿岚，他最擅长在你出手前抢攻。”' :
+      '登山男捡起滚落的碎石，垒在路旁的小石堆上。“第二场也过了。瞧，上面那堆是阿岚垒的。小心他的先制招式！”';
     recordBattleFeedback(world, text);
     return 0;
   }
@@ -301,4 +323,4 @@ function leave(world, from, to) {
   if (from === LOCATION && to !== from && record && ACTIVE_PHASES.has(record.phase)) record.phase = 'withdrawn';
 }
 
-module.exports = {rentalParty, battleParty, isRentalBattle, rentalCandidates, battleRuleId, options, view, apply, validate, leave, onBattleEnd};
+module.exports = {rentalParty, battleParty, isRentalBattle, rentalCandidates, battleRuleId, previewRules, title, options, resolveChoice, view, apply, validate, leave, onBattleEnd};

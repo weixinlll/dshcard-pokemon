@@ -2,7 +2,7 @@
 
 // Reversible party operations over the authoritative MVU. Battle state is
 // deliberately read-only here: the battle engine owns active HP and PP.
-const {Dex, catalog} = require('./engine.cjs');
+const {Dex, catalog, speciesById} = require('./engine.cjs');
 const mvu = require('./mvu.cjs');
 const growth = require('./growth-mechanics.cjs');
 const tradeEvolution = require('./trade-evolution.cjs');
@@ -154,7 +154,7 @@ function resolveEvolution(variables, uid, decisionId, accept) {
     if(mon.携带道具==='everstone')throw Error('携带不变之石时不会进化，请先取下。');
     const target=isTrade?{num:pending.to}:growth.evolutionAtLevel(mon.图鉴编号,mon.等级,mon.亲密度||0,growth.evolutionContext(mon,{nationalDex:hasNationalDex(world)}));
     if(pending.from!==mon.图鉴编号||target?.num!==pending.to)throw Error('当前不满足这次进化条件。');
-    const source=catalog.species.find(s=>s.id===mon.图鉴编号),info=catalog.species.find(s=>s.id===pending.to);
+    const source=speciesById.get(mon.图鉴编号),info=speciesById.get(pending.to);
     if(!source||!info)throw Error('进化结果不属于当前图鉴。');
     mvu.updateDexStats(world);
     const oldHp=mon.当前HP,oldMax=mon.能力值.hp,slot=Math.max(0,source.abilities.indexOf(mon.特性));
@@ -177,7 +177,7 @@ function cancelEvolution(variables,uid,decisionId){return resolveEvolution(varia
 
 function evolvePokemon(variables, uid, itemId) {
   const {next, world, mon} = monAndWorld(variables, uid);
-  const sourceInfo = catalog.species.find(entry => entry.id === mon.图鉴编号);
+  const sourceInfo = speciesById.get(mon.图鉴编号);
   const source = sourceInfo && Dex.species.get(sourceInfo.key);
   if (!source?.exists) throw Error('无法读取这只宝可梦的进化资料。');
   const evolutions = growth.evolutions(sourceInfo.id);
@@ -197,7 +197,7 @@ function evolvePokemon(variables, uid, itemId) {
   const bag = inventory(world, itemId);
   if (bag[itemId] < 1) throw Error(`背包中没有${stoneName}。`);
 
-  const targetInfo = catalog.species.find(entry => entry.id === target.target);
+  const targetInfo = speciesById.get(target.target);
   if (!targetInfo) throw Error('进化结果不属于当前图鉴。');
   const oldMaxHp = mon.能力值.hp;
   const oldHp = mon.当前HP;
@@ -211,7 +211,7 @@ function evolvePokemon(variables, uid, itemId) {
   if (mon.昵称 === oldSpeciesName || mon.昵称 === source.name) mon.昵称 = targetInfo.name;
   mon.特性 = targetInfo.abilities[Math.min(abilitySlot, targetInfo.abilities.length - 1)];
   require('./journey-memory.cjs').evolved(world,mon,sourceInfo.id);
-  const retained = mon.招式.filter(move => move.自创||growth.canKnowMove(target.target, move.id));
+  const retained = mon.招式.filter(move => move.自创||move.自由研习||growth.canKnowMove(target.target, move.id));
   if (!retained.length) {
     const first = growth.levelMoves(target.target).filter(entry => entry.level <= mon.等级).at(-1)?.move;
     if (!first) throw Error('进化结果没有可用招式，已取消进化。');

@@ -1,7 +1,5 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
 const clone = value => structuredClone(value);
 const SLOT_NAMES = Object.freeze({aura:'光环',entry:'登场',move:'招式',outcome:'胜利'});
 const ARCHETYPES = Object.freeze([
@@ -49,16 +47,17 @@ const PARTICLE_PALETTES=Object.freeze(Object.fromEntries([
   [['lotus-field'],['#ff85bd','#ffd6eb','#7cd7c8']],
   [['blood-lotus-field'],['#e34a6b','#ffc3cb','#992d4d']]
 ].flatMap(([keys,palette])=>keys.map(key=>[key,Object.freeze(palette)]))));
-const readData = name => JSON.parse(fs.readFileSync(path.join(__dirname, 'public/data', name), 'utf8').replace(/^\uFEFF/, ''));
-const DEEP_QUEST_CATALOG = readData('deep-quests.json');
-const LOCAL_QUEST_CATALOG = readData('npc-quests.json');
+const readData = name => require('./public/data/'+name);
+const deepQuests = new Map(readData('deep-quests.json').map(q=>[q.id,q]));
+const localQuests = new Map([...readData('npc-quests.json'), ...readData('character-duel-quests.json')].map(q=>[q.id,q]));
+const mapNames = new Map(readData('map.json').map(node=>[node.id,node.name]));
 const ROCKET_EVENTS = readData('rocket-boss-events.json').events;
 const tileWorld=require('./tile-world.cjs');
 const reachableHidden=tileWorld.hiddenItems.filter(item=>item.access!=='no-open-adjacent-tile');
 const HIDDEN_MAPS=Object.freeze([...new Set(reachableHidden.map(item=>item.mapId))]);
 const HIDDEN_EVENT_IDS=new Set(reachableHidden.map(item=>item.eventId));
 const BOSS_IDS = Object.freeze(['brock','misty','lt_surge','erika','koga','sabrina','blaine','giovanni','lorelei','bruno','agatha','lance','champion','apollo','athena','lance_rocket','lambda','rocket_viridian']);
-const DEEP_QUESTS = Object.freeze(DEEP_QUEST_CATALOG.map(quest => quest.id));
+const DEEP_QUESTS = Object.freeze([...deepQuests.keys()]);
 const SCENE_LABELS = Object.freeze({
   MAP_CELADON_CITY:'玉虹市', MAP_CELADON_CITY_GAME_CORNER:'玉虹游戏厅', MAP_CERULEAN_CAVE_1F:'华蓝洞窟一层',
   MAP_CERULEAN_CITY:'华蓝市', MAP_FIVE_ISLAND_MEMORIAL_PILLAR:'五之岛纪念碑', MAP_FIVE_ISLAND_RESORT_GORGEOUS:'五之岛豪华度假区',
@@ -85,7 +84,7 @@ const SCENE_LABELS = Object.freeze({
 });
 const SCENES = Object.freeze(HIDDEN_MAPS.slice(0, 8));
 const ACHIEVEMENTS = Object.freeze(['kanto-champion','rocket-network-broken','hidden-sites-8','deep-quest-3','perfect-teamwork']);
-const ACHIEVEMENT_LABELS = Object.freeze({'kanto-champion':'关都联盟冠军','rocket-network-broken':'火箭队网络瓦解','hidden-sites-8':'发现八处隐藏物品','deep-quest-3':'完成三项深度委托','perfect-teamwork':'伙伴信赖达到100'});
+const ACHIEVEMENT_LABELS = Object.freeze({'kanto-champion':'关都联盟冠军','rocket-network-broken':'火箭队网络瓦解','hidden-sites-8':'发现八处隐藏物品','deep-quest-3':'完成三项深度委托','perfect-teamwork':'伙伴信赖达到100','star-trail':'星落山径五关首通'});
 const COSTS = Object.freeze({money:[0,300,600,900,1400],coins:[50,100,200,400,800]});
 const all = [];
 for (let i=0;i<100;i++) {
@@ -241,11 +240,12 @@ function sourceCategory(item){
 }
 const STORY_UNLOCK_NAMES=Object.freeze(Object.fromEntries(readData('kanto-story-events.json').map(event=>[event.id,event.title])));
 function acquisitionText(item){const u=item.unlock;
+ if(u.kind==='achievement'&&u.id==='star-trail')return '首次走完「星落山径」五关后领取。装备为光环时，命中会射出流星，受击时双星回护。';
  if(u.kind==='achievement'&&u.id==='hell-rocket-all')return '五名火箭队干部的地狱重赛全部首胜后自动获得。';
  if(u.kind==='mythic')return '真实遭遇后观察离开、捕获或战胜，自动获得一次；不要求返程报告。';
  if(u.kind==='hell-first-win')return '取得关都联盟冠军后，在对手所在地赢得地狱首胜即可获得，可继续重赛。';
- if(u.kind==='local-quest'){const q=LOCAL_QUEST_CATALOG.find(q=>q.id===u.id);return `在${require('./public/data/map.json').find(n=>n.id===q?.location)?.name||'当地'}向${q?.npcName||'委托人'}完成「${q?.title||'当地委托'}」，再到背包的演出收藏领取。`;}
- if(u.kind==='quest'){const title=DEEP_QUEST_CATALOG.find(q=>q.id===u.id)?.title||'指定委托';return u.exact?`完成委托「${title}」后领取。`:`完成${u.count}项深度委托，或完成「${title}」后领取。`;}
+ if(u.kind==='local-quest'){const q=localQuests.get(u.id);return `在${mapNames.get(q?.location)||'当地'}向${q?.npcName||'委托人'}完成「${q?.title||'当地委托'}」，再到背包的演出收藏领取。`;}
+ if(u.kind==='quest'){const title=deepQuests.get(u.id)?.title||'指定委托';return u.exact?`完成委托「${title}」后领取。`:`完成${u.count}项深度委托，或完成「${title}」后领取。`;}
  if(u.kind==='story')return `完成剧情「${STORY_UNLOCK_NAMES[u.id]||'指定剧情'}」后领取。`;
  if(u.kind==='trust')return `伙伴信赖达到${u.count}后领取。`;
   if(u.kind==='boss')return `战胜${bossNames[u.id]||'对应首领'}后获得。`;
@@ -255,7 +255,21 @@ function acquisitionText(item){const u=item.unlock;
 }
 const REFERENCE_PARTICLES=Object.freeze([...PARTICLE_ROWS.map(([key,name,label],index)=>{const reward=ORDINARY_REWARDS.find(row=>row.id===key);return Object.freeze({id:`reference-${String(index+1).padStart(2,'0')}`,key,name:reward?.title||ART_NAMES[key]||name,label:reward?.title||ART_NAMES[key]||label,legacyName:name,legacyLabel:label,retired:RETIRED_PARTICLES.has(key),implemented:true,referenceVerified:false,description:reward?`${reward.title}：四动作原创奖励演出。`:`原创部件动画：${ART_NAMES[key]||label}，与原版名称仅保留兼容映射。`});}),Object.freeze({id:'ordinary-bond-canopy',key:'bond-canopy',name:'双羽同行',label:'双羽同行',implemented:true,referenceVerified:false,description:'信赖100解锁的四动作双羽演出。'})]);
 all.push(...readData('encounter-effects.json'));
-const byId=new Map(all.map(item=>[item.id,item]));
+const starfall=atelier.profile('starfall');
+all.push({
+  id:'atelier-starfall',name:starfall.name,slot:'aura',slotName:SLOT_NAMES.aura,slotChoices:Object.keys(SLOT_NAMES),rarity:'传说',
+  unlock:{kind:'achievement',id:'star-trail'},cost:{money:0},
+  effect:{particleId:'atelier-starfall',cosmeticSlot:'aura',colors:starfall.colors,scale:1,speed:1,particleCount:32,seed:515,layer:'auto'}
+});
+const byId=new Map(all.map((item,index)=>[item.id,{
+  item, index, sourceCategory:sourceCategory(item), archived:!isFeatured(item)
+}]));
+function catalogEntry(world,record,owned){
+  const {item,sourceCategory,archived}=record;
+  record.acquisition??=acquisitionText(item);
+  return {...item,sourceCategory,archived,acquisition:record.acquisition,owned,
+    unlockReason:unlockState(world,item),costReason:affordability(world,item)};
+}
 function uniqueStrings(value){return Array.isArray(value)?[...new Set(value.filter(id=>byId.has(id)))]:[];}
 function validParameters(p){return p&&typeof p==='object'&&!Array.isArray(p)&&Number.isFinite(p.scale)&&p.scale>=.8&&p.scale<=1.8&&Number.isFinite(p.speed)&&p.speed>=.5&&p.speed<=1.8&&Number.isInteger(p.particleCount)&&p.particleCount>=8&&p.particleCount<=64&&Number.isInteger(p.seed)&&p.seed>=1&&p.seed<=9999&&Number.isFinite(p.opacity)&&p.opacity>=0&&p.opacity<=1&&['front','back','auto'].includes(p.layer)
     &&(p.wind===undefined||Number.isFinite(p.wind)&&Math.abs(p.wind)<=1)
@@ -276,9 +290,9 @@ function ensure(world){
   state.首领胜利=Array.isArray(state.首领胜利)?[...new Set(state.首领胜利.filter(id=>BOSS_IDS.includes(id)))]:[];
   world.外观=state;return world;
 }
-function completedDeepQuests(world){return Object.entries(world?.委托?.深度记录||{}).filter(([id,record])=>DEEP_QUESTS.includes(id)&&record?.status==='completed').map(([id])=>id);}
+function completedDeepQuests(world){return Object.entries(world?.委托?.深度记录||{}).filter(([id,record])=>deepQuests.has(id)&&record?.status==='completed').map(([id])=>id);}
 function questComplete(world,id){
- const q=DEEP_QUEST_CATALOG.find(row=>row.id===id),owner=q?.mergedInto;
+ const q=deepQuests.get(id),owner=q?.mergedInto;
  if(owner){const r=world?.剧情?.旅程奖励?.[owner+':first'];return Boolean(r)||world?.剧情?.关都事件?.进度?.[owner]?.完成===true||world?.委托?.记录?.[owner]?.status==='completed'||world?.委托?.深度记录?.[owner]?.status==='completed';}
  return Boolean(q)&&world?.委托?.深度记录?.[id]?.status==='completed';
 }
@@ -293,6 +307,7 @@ function visitedHiddenScenes(world){const tileVisited=Object.entries(world?.tile
 function sceneVisited(world,id){const node=HIDDEN_MAP_NODE[id];return HIDDEN_MAPS.includes(id)&&(world?.tileWorld?.visited?.[id]===true||(node&&macroVisitedNodes(world).includes(node))||macroHiddenFinds(world).includes(id));}
 function collectedHiddenSites(world){const tileCollected=Object.entries(world?.tileWorld?.collected||{}).filter(([eventId,collected])=>collected===true&&HIDDEN_EVENT_IDS.has(eventId)).length;const macroCollected=macroHiddenFinds(world).length;return Math.max(tileCollected,macroCollected);}
 function achievementEarned(world,id){
+  if(id==='star-trail')return world?.剧情?.场地服务?.cleared?.[id]===true;
   if(id==='hell-rocket-all')return ROCKET_HELL_IDS.every(key=>world?.外观?.已拥有?.includes(key));
   if(id==='kanto-champion')return (world?.统计?.成就||[]).includes(id)||(world?.剧情?.联盟进度||0)>=5;
   if(id==='rocket-network-broken')return ROCKET_EVENTS.every(event=>world?.剧情?.火箭队剧情?.progress?.[event.id]?.complete===true);
@@ -307,16 +322,16 @@ function unlockState(world,item){
   if(u.kind==='hell-first-win')return world?.外观?.已拥有?.includes(item.id)?'':'取得关都联盟冠军后，在原地点赢得这场地狱重赛即可获得。';
   if(u.kind==='achievement'&&u.id==='hell-rocket-all')return '五名火箭队干部的地狱重赛全部首胜后自动获得。';
  if(u.kind==='mythic')return world?.剧情?.幻兽委托?.[u.id]?.status==='completed'?'':'需要完成这次真实相遇。';
-  if(u.kind==='local-quest')return world?.委托?.记录?.[u.id]?.status==='completed'?'':`完成当地委托「${LOCAL_QUEST_CATALOG.find(q=>q.id===u.id)?.title||u.id}」后解锁。`;
+  if(u.kind==='local-quest')return world?.委托?.记录?.[u.id]?.status==='completed'?'':`完成当地委托「${localQuests.get(u.id)?.title||u.id}」后解锁。`;
   if(u.kind==='badge')return (world?.训练家?.徽章?.length||0)>=u.count?'':'需要获得'+u.count+'枚徽章。';
   if(u.kind==='boss'){
     const wins=new Set([...(world?.外观?.首领胜利||[]),...(world?.剧情?.首领胜利||[]),...(world?.剧情?.已完成支线对战||[])]);
     return wins.has(u.id)?'':`需要战胜首领：${bossNames[u.id]||'关都首领'}。`;
   }
   if(u.kind==='story')return world?.剧情?.关都事件?.进度?.[u.id]?.完成===true?'':`需要完成剧情「${STORY_UNLOCK_NAMES[u.id]||'指定剧情'}」。`;
-  if(u.kind==='quest'&&u.exact)return questComplete(world,u.id)?'':`需要完成指定深度委托「${DEEP_QUEST_CATALOG.find(q=>q.id===u.id)?.title||'指定委托'}」。`;
+  if(u.kind==='quest'&&u.exact)return questComplete(world,u.id)?'':`需要完成指定深度委托「${deepQuests.get(u.id)?.title||'指定委托'}」。`;
   if(u.kind==='scene'&&u.exact)return sceneVisited(world,u.id)?'':`需要探索并到访「${SCENE_LABELS[u.id]||'对应地点'}」。`;
-  if(u.kind==='quest')return completedDeepQuests(world).length>=u.count||questComplete(world,u.id)?'':`需要完成${u.count}项深度委托，或完成「${DEEP_QUEST_CATALOG.find(quest=>quest.id===u.id)?.title||'指定深度委托'}」。`;
+  if(u.kind==='quest')return completedDeepQuests(world).length>=u.count||questComplete(world,u.id)?'':`需要完成${u.count}项深度委托，或完成「${deepQuests.get(u.id)?.title||'指定深度委托'}」。`;
   if(u.kind==='scene')return visitedHiddenScenes(world).length>=u.count||sceneVisited(world,u.id)?'':`需要探索${u.count}处含隐藏物品的地点，或到访「${SCENE_LABELS[u.id]||'隐藏地点'}」。`;
   if(u.kind==='achievement')return achievementEarned(world,u.id)?'':`需要达成「${ACHIEVEMENT_LABELS[u.id]||'特殊成就'}」。`;
   if(u.kind==='trust')return Object.values(world?.羁绊?.伙伴||{}).some(record=>Number(record?.信赖)>=u.count)?'':`需要任一伙伴信赖达到${u.count}。`;
@@ -325,19 +340,24 @@ function unlockState(world,item){
 function affordability(world,item){if(item.cost.coins){const wallet=world?.城市设施?.gameCorner;return wallet?.coinCase===true&&wallet.coins>=item.cost.coins?'':`需要游戏厅代币 ${item.cost.coins} 枚。`;}return (world?.训练家?.金钱||0)>=item.cost.money?'':`需要 ₽${item.cost.money}。`;}
 function view(world,{includeWorld=true,inventoryOnly=false}={}){
   const snapshot=includeWorld?ensure(clone(world)):ensure({...world,外观:clone(world.外观)}),state=snapshot.外观,ownedIds=new Set(state.已拥有);
-  const catalog=all.filter(item=>ownedIds.has(item.id)||!inventoryOnly&&isFeatured(item)).map(item=>({
-    ...item,sourceCategory:sourceCategory(item),acquisition:acquisitionText(item),owned:ownedIds.has(item.id),
-    archived:!isFeatured(item),unlockReason:unlockState(snapshot,item),costReason:affordability(snapshot,item)
-  }));
   const equipment={equipped:clone(state.已装备),parameters:clone(state.参数)};
-  if(inventoryOnly)return {inventory:catalog,...equipment};
+  if(inventoryOnly){
+    const inventory=state.已拥有.map(id=>byId.get(id)).sort((a,b)=>a.index-b.index)
+      .map(record=>catalogEntry(snapshot,record,true));
+    return {inventory,...equipment};
+  }
+  const catalog=[];
+  for(const record of byId.values()){
+    const owned=ownedIds.has(record.item.id);
+    if(owned||!record.archived)catalog.push(catalogEntry(snapshot,record,owned));
+  }
   const party=(snapshot.队伍||[]).map(mon=>({uid:mon.uid,name:mon.昵称||mon.name||`图鉴${mon.图鉴编号}`,speciesId:mon.图鉴编号,shiny:mon.闪光===true}));
   const {battleSceneFor,atelierFields,fields}=require('./battle-scenery.cjs');
   return {catalog,battlefields:{current:battleSceneFor(world).id,origins:atelierFields,fields},
     inventory:catalog.filter(item=>item.owned),...equipment,party,...(includeWorld?{world:snapshot}:{})};
 }
 function apply(world,action,payload={},options={}){
-  const next=ensure(clone(world)),id=payload?.id,item=byId.get(id),slot=payload?.slot,uid=payload?.uid;const state=next.外观;
+  const next=ensure(clone(world)),id=payload?.id,item=byId.get(id)?.item,slot=payload?.slot,uid=payload?.uid;const state=next.外观;
   action=String(action||'').replace(/^cosmetic-/,'');
   if(next.战斗?.状态&&next.战斗.状态!=='finished')throw new Error('请先结束当前对战，再管理舞台外观。');
   if(uid&&!(next.队伍||[]).some(mon=>mon.uid===uid))throw new Error('只能调整当前队伍伙伴的特效；电脑中的伙伴请先取出。');
@@ -372,7 +392,7 @@ function onBattleResult(world,{encounterId,result,awarded}={}){
     }
   }
   if(achievementEarned(world,'hell-rocket-all')&&!world.外观.已拥有.includes('journey-rocket-challenge')){
-    const reward=byId.get('journey-rocket-challenge');world.外观.已拥有.push(reward.id);
+    const reward=byId.get('journey-rocket-challenge').item;world.外观.已拥有.push(reward.id);
     awarded?.push({id:reward.id,名称:reward.name,来源:'火箭队干部地狱全组首胜'});
   }
   return world;
@@ -384,7 +404,7 @@ function awardHellFirstWin(world,encounter){
  const key=encounter?.hellRematchKey||(encounter?.storyEventId?encounter.bossProfileId:encounter?.specialId||encounter?.bossProfileId||(encounter?.类型==='gym'?gym[encounter.道馆]:encounter?.联盟!==undefined?league[encounter.联盟]:encounter?.类型==='trainer'&&encounter.训练家==='小茂'?'rival':null));
  if(!Object.hasOwn(HELL_REWARDS,key))return null;
  const id='hell-'+key.replaceAll('_','-');if(world.外观.已拥有.includes(id))return null;
- world.外观.已拥有.push(id);return byId.get(id);
+ world.外观.已拥有.push(id);return byId.get(id)?.item;
 }
 function validate(world){
   const state=world?.外观;if(!state||state.版本!==1||!Array.isArray(state.已拥有)||state.已拥有.length>all.length||new Set(state.已拥有).size!==state.已拥有.length||state.已拥有.some(id=>!byId.has(id))||!state.已装备||typeof state.已装备!=='object'||Array.isArray(state.已装备)||!state.已装备.全局||!state.已装备.伙伴||!Array.isArray(state.首领胜利)||state.首领胜利.some(id=>!BOSS_IDS.includes(id)))throw new Error('舞台外观资料无效。');

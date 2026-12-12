@@ -364,6 +364,7 @@ function buildTheater(world,{storyTurn,fieldOffers,mythicalOffers,fieldScenes,ro
 }
 
 function applyTheaterChoice(world, action, args = {}) {
+  if(action==='field-trial')return require('./trail-trial.cjs').resolveChoice(world,args);
   if(action==='quest-scene-act'){
     const fields=require('./quest-scenes.cjs');
     if(Object.hasOwn(args,'response'))return fields.resolveResponse(world,args);
@@ -372,7 +373,7 @@ function applyTheaterChoice(world, action, args = {}) {
       entry.payload.revision===args.revision&&entry.payload.uid===args.uid);
     if(!selected)throw Error('现场的选项已变化，请查看当前这一步。');
     if(args.partnerUid!==undefined){
-      if(!fields.definitions.find(scene=>scene.id===args.sceneId)?.autoPartner)throw Error('请使用现场当前的伙伴选项。');
+      if(!fields.hasAutoPartner(args.sceneId))throw Error('请使用现场当前的伙伴选项。');
       const mon=(world.队伍||[]).find(mon=>mon.uid===args.partnerUid);
       if(!mon||mon.当前HP<=0)throw Error('指定的伙伴当前无法同行，请重新选择能够同行的伙伴。');
       return {...selected,payload:{...selected.payload,partnerUid:mon.uid}};

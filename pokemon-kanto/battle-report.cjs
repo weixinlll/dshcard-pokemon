@@ -1,14 +1,13 @@
 'use strict';
 
-const {catalog} = require('./engine.cjs');
+const {catalog, speciesById} = require('./engine.cjs');
 const {getBattleRules} = require('./battle-rules.cjs');
 
 const STAT_NAMES = Object.freeze({hp: 'HP', atk: '攻击', def: '防御', spa: '特攻', spd: '特防', spe: '速度'});
 const STATUS_NAMES = Object.freeze({brn: '烧伤', psn: '中毒', tox: '剧毒', par: '麻痹', slp: '睡眠', frz: '冰冻'});
-const speciesById = new Map(catalog.species.map(item => [item.id, item]));
 const speciesByName = new Map(catalog.species.flatMap(item => [[norm(item.english), item], [norm(item.key), item], [norm(item.name), item]]));
 const moveByName = new Map(Object.values(catalog.moves).flatMap(item => [[norm(item.english), item], [norm(item.name), item], [norm(item.id), item]]));
-const itemById = new Map(catalog.items.map(item => [item.id, item]));
+const {baseItems:itemById}=require('./item-catalog.cjs');
 function norm(value) { return String(value || '').toLocaleLowerCase().replace(/[^a-z0-9\u3400-\u9fff]/g, ''); }
 function plain(value, max = 80) { return typeof value === 'string' ? value.replace(/[\u0000-\u001f|<>]/g, '').trim().slice(0, max) : ''; }
 function numeric(value) { return value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value)) ? Number(value) : null; }
